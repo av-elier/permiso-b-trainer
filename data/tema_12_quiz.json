@@ -50,7 +50,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Para obtener una lectura fiable y exacta, el vehículo debe estar en plano horizontal y el motor debe estar parado y frío.",
-    "explanation_ru": "Правило DGT: проверка уровня масла проводится ТОЛЬКО на ровной горизонтальной поверхности при заглушенном и холодном моторе.",
+    "explanation_ru": "Чтобы получить достоверное и точное показание, транспортное средство должно стоять на горизонтальной плоскости, а двигатель должен быть заглушен и холодным.",
     "trap_warning": "Ловушка DGT: никогда не проверяйте масло при работающем двигателе или на наклонной дороге!",
     "linguistic_focus": "Comprobación de nivel: terreno horizontal, motor apagado y en frío.",
     "vocabulary_hints": [
@@ -83,7 +83,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El nivel debe mantenerse entre MIN y MAX. Superar el máximo provoca sobrepresión en retenes, paso de aceite a las cámaras de combustión y destrucción del catalizador.",
-    "explanation_ru": "Превышать отметку MAX категорически нельзя: избыток масла выдавливает сальники, горит в цилиндрах и разрушает катализатор!",
+    "explanation_ru": "Уровень должен поддерживаться между MIN и MAX. Превышение максимума вызывает избыточное давление в сальниках, попадание масла в камеры сгорания и разрушение катализатора.",
     "trap_warning": "Ловушка 'чем больше, тем лучше': избыток масла столь же опасен для двигателя, как и его нехватка.",
     "linguistic_focus": "Nivel de aceite: debe estar entre MIN y MAX; el exceso daña el catalizador.",
     "vocabulary_hints": [
@@ -116,7 +116,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El testigo de aceitera roja señala falta de presión de engrase. Si no se apaga el motor al instante, el propulsor se gripará en cuestión de segundos.",
-    "explanation_ru": "Красная маслёнка означает отсутствие давления масла. Продолжать движение категорически запрещено: двигатель заклинит через секунды.",
+    "explanation_ru": "Красный индикатор масленки указывает на отсутствие давления смазки. Если не заглушить двигатель немедленно, мотор заклинит через считанные секунды.",
     "trap_warning": "Красный индикатор маслёнки требует немедленной остановки двигателя, а не спокойной поездки до сервиса!",
     "linguistic_focus": "Testigo rojo de aceitera: inmovilizar inmediatamente y parar el motor.",
     "vocabulary_hints": [
@@ -149,7 +149,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El filtro acumula residuos y partículas metálicas; debe sustituirse periódicamente según el fabricante, habitualmente con cada cambio de aceite.",
-    "explanation_ru": "Масляный фильтр меняют строго по регламенту изготовителя, обычно при каждой заливке свежего масла.",
+    "explanation_ru": "Фильтр накапливает отложения и металлические частицы; его необходимо периодически заменять в соответствии с указаниями производителя, обычно при каждой замене масла.",
     "trap_warning": "Не ждите техосмотра: грязный фильтр пускает неочищенное масло напрямую в двигатель!",
     "linguistic_focus": "Filtro de aceite: sustitución periódica según el fabricante, en cada cambio de aceite.",
     "vocabulary_hints": [
@@ -182,7 +182,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El refrigerante contiene agua destilada y aditivos químicos para no congelarse en invierno, no hervir a 100 ºC y no oxidar el interior del motor.",
-    "explanation_ru": "Антифриз защищает двигатель от перегрева (кипения), замерзания зимой и внутренней коррозии каналов.",
+    "explanation_ru": "Охлаждающая жидкость содержит дистиллированную воду и химические присадки, чтобы не замерзать зимой, не закипать при 100 ºC и не вызывать коррозию внутри двигателя.",
     "trap_warning": "Водопроводную воду заливать нельзя из-за накипи и коррозии!",
     "linguistic_focus": "Líquido refrigerante: mezcla con anticongelante para mantener temp. óptima (aprox. 90 ºC).",
     "vocabulary_hints": [
@@ -215,7 +215,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El circuito trabaja bajo presión para elevar el punto de ebullición. Al abrir en caliente, la presión cae bruscamente y el líquido hierve al instante saliendo despedido.",
-    "explanation_ru": "Открытие крышки на горячем двигателе приводит к взрывному выбросу кипятка и пара — тяжелейшие ожоги гарантированы!",
+    "explanation_ru": "Контур работает под давлением, чтобы повысить точку кипения. При открытии на горячем двигателе давление резко падает, и жидкость мгновенно закипает, вырываясь наружу.",
     "trap_warning": "Смертельно опасная ошибка: НИКОГДА не открывайте бачок охлаждения на горячем двигателе!",
     "linguistic_focus": "Vaso de expansión: prohibido abrir en caliente por riesgo de quemaduras por vapor.",
     "vocabulary_hints": [
@@ -248,7 +248,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Excepcionalmente se puede rellenar con agua para evitar que el motor gripe por falta de líquido, pero debe acudirse luego al taller para purgar y añadir refrigerante con anticongelante.",
-    "explanation_ru": "В крайнем случае допустимо долить чистую воду, но затем обязательно нужно заменить смесь на полноценный антифриз.",
+    "explanation_ru": "В виде исключения можно долить воды, чтобы не допустить заклинивания двигателя из-за нехватки жидкости, но затем необходимо обратиться в мастерскую, чтобы удалить воздух из системы и добавить охлаждающую жидкость с антифризом.",
     "trap_warning": "Ни в коем случае нельзя заливать другие технические жидкости (масло, тормозную жидкость) в радиатор!",
     "linguistic_focus": "Emergencia de refrigerante: agua limpia provisionalmente y posterior reposición de anticongelante.",
     "vocabulary_hints": [
@@ -281,7 +281,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La bomba impulsa el líquido entre el motor y el radiador. Si la correa se rompe, el líquido se detiene y el motor sufre un sobrecalentamiento crítico de inmediato.",
-    "explanation_ru": "Помпа гоняет охлаждающую жидкость. При обрыве ремня циркуляция замирает, и температура мотора моментально уходит в красную зону.",
+    "explanation_ru": "Насос перекачивает жидкость между двигателем и радиатором. Если ремень обрывается, жидкость останавливается, и двигатель немедленно подвергается критическому перегреву.",
     "trap_warning": "Обрыв ремня помпы ведет к перегреву двигателя, тормоза при этом не отказывают.",
     "linguistic_focus": "Bomba de agua: su detención paraliza la refrigeración y sobrecalienta el motor.",
     "vocabulary_hints": [
@@ -314,7 +314,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El freno de servicio (accionado con el pie) actúa obligatoriamente sobre todas las ruedas del automóvil para asegurar una deceleración estable.",
-    "explanation_ru": "Педаль рабочего тормоза тормозит ВСЕ 4 КОЛЕСА одновременно. Только ручник действует на заднюю ось.",
+    "explanation_ru": "Рабочий тормоз (приводимый в действие ногой) обязательно действует на все колеса автомобиля, чтобы обеспечить стабильное замедление.",
     "trap_warning": "Не путайте рабочий тормоз (4 колеса) со стояночным (только задние колеса)!",
     "linguistic_focus": "Freno de servicio: actúa obligatoriamente sobre las cuatro ruedas de forma simultánea.",
     "vocabulary_hints": [
@@ -347,7 +347,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El freno de mano actúa por transmisión mecánica (cable) sobre las ruedas traseras para impedir que el vehículo se mueva una vez aparcado.",
-    "explanation_ru": "Стояночный тормоз удерживает машину на месте на стоянке и воздействует механическим тросом на задние колеса.",
+    "explanation_ru": "Стояночный тормоз действует посредством механической передачи (троса) на задние колеса, чтобы не дать транспортному средству двигаться после парковки.",
     "trap_warning": "Ручной тормоз НЕ предназначен для торможения на ходу (опасность заноса)!",
     "linguistic_focus": "Freno de estacionamiento: acción mecánica sobre ruedas traseras para inmovilización.",
     "vocabulary_hints": [
@@ -380,7 +380,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los turismos disponen de circuito de frenos doble independiente. Si falla uno, el circuito restante conserva capacidad de frenado en dos ruedas.",
-    "explanation_ru": "Двухконтурная система гарантирует: при разрыве одной трубки машина сохранит тормоза как минимум на двух колесах.",
+    "explanation_ru": "Легковые автомобили имеют двойной независимый тормозной контур. Если один из них выходит из строя, оставшийся контур сохраняет тормозную способность на двух колесах.",
     "trap_warning": "При утечке в одном контуре тормоза не пропадают полностью, но тормозной путь сильно возрастает!",
     "linguistic_focus": "Doble circuito independiente: asegura frenada de al menos dos ruedas ante avería.",
     "vocabulary_hints": [
@@ -413,7 +413,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El líquido de frenos no se evapora. Su bajada indica que las pastillas están muy gastadas (los bombines quedan más salidos) o hay una fuga peligrosa.",
-    "explanation_ru": "Тормозная жидкость НЕ испаряется! Ее падение означает либо сильный износ колодок, либо опасную утечку.",
+    "explanation_ru": "Тормозная жидкость не испаряется. Снижение ее уровня указывает на сильный износ колодок (поршни выдвигаются больше) или на опасную утечку.",
     "trap_warning": "Ловушка DGT: тормозная жидкость не испаряется и не расходуется мотором!",
     "linguistic_focus": "Líquido de frenos: descenso debido a desgaste de pastillas o fuga en el circuito.",
     "vocabulary_hints": [
@@ -446,7 +446,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El líquido de frenos es higroscópico (absorbe agua del ambiente). Al envejecer, el agua hierve con facilidad al frenar, creando burbujas de gas que anulan los frenos.",
-    "explanation_ru": "Тормозная жидкость гигроскопична. Накопленная вода закипает при торможении, образуя паровые пробки и приводя к провалу педали.",
+    "explanation_ru": "Тормозная жидкость гигроскопична (поглощает воду из окружающей среды). Со временем вода при торможении легко закипает, образуя пузырьки газа, которые выводят тормоза из строя.",
     "trap_warning": "Понятие 'higroscópico' (впитывает влагу) — классический вопрос на экзамене DGT!",
     "linguistic_focus": "Líquido de frenos: higroscópico, absorbe humedad y baja su punto de ebullición.",
     "vocabulary_hints": [
@@ -479,7 +479,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El aire es compresible; si entra aire en las tuberías de freno, la presión se pierde en comprimir ese gas y el pedal se siente esponjoso y blando.",
-    "explanation_ru": "«Ватная» педаль — явный признак завоздушивания тормозной системы. Воздух сжимается, давление на колодки не передается, требуется прокачка.",
+    "explanation_ru": "Воздух сжимаем; если в тормозные трубки попадает воздух, давление теряется на сжатие этого газа, и педаль ощущается губчатой и мягкой.",
     "trap_warning": "Симптом неисправности: ощущение «ватной» педали тормоза указывает на воздух в гидравлическом контуре. Требуется немедленная прокачка тормозной системы.",
     "linguistic_focus": "Pedal esponjoso: presencia de aire en el circuito hidráulico, requiere purga.",
     "vocabulary_hints": [
@@ -512,7 +512,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El 'fading' es la pérdida de fricción por calor excesivo en discos y pastillas tras frenar continuamente en bajadas. Se evita reteniendo con el motor.",
-    "explanation_ru": "Фейдинг — перегрев тормозов на спусках. Колодки теряют трение, педаль давится, а машина не тормозит. Спасает торможение двигателем (пониженная передача).",
+    "explanation_ru": "'Фейдинг' (fading) — это потеря трения из-за чрезмерного нагрева дисков и колодок после непрерывного торможения на спусках. Он предотвращается торможением двигателем.",
     "trap_warning": "На затяжных спусках всегда используйте freno motor (пониженные передачи) во избежание fading!",
     "linguistic_focus": "Fading: pérdida de eficacia por sobrecalentamiento; prevención con marchas cortas y freno motor.",
     "vocabulary_hints": [
@@ -545,7 +545,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La misión fundamental del ABS no es necesariamente acortar la frenada, sino impedir el bloqueo para que las ruedas sigan respondiendo a los giros del volante.",
-    "explanation_ru": "Главная цель ABS — сохранить управляемость автомобиля. Незаблокированные колеса слушаются руля, позволяя объехать препятствие во время торможения в пол.",
+    "explanation_ru": "Основная задача ABS — не обязательно сократить тормозной путь, а предотвратить блокировку, чтобы колеса продолжали реагировать на повороты руля.",
     "trap_warning": "Ловушка: ABS не всегда сокращает тормозной путь, его главная цель — сохранить управляемость (control direccional)!",
     "linguistic_focus": "Sistema ABS: evita el bloqueo de ruedas y mantiene el control de la dirección.",
     "vocabulary_hints": [
@@ -578,7 +578,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La vibración del pedal es la respuesta normal del ABS al modular la presión. No debe soltarse el pedal bajo ningún concepto hasta detenerse.",
-    "explanation_ru": "Вибрация педали — нормальная работа АБС. Ни в коем случае нельзя пугаться и отпускать педаль: жмите изо всех сил до полной остановки!",
+    "explanation_ru": "Вибрация педали — это нормальная реакция ABS на регулирование давления. Ни в коем случае нельзя отпускать педаль до полной остановки.",
     "trap_warning": "При срабатывании ABS педаль дрожит — продолжайте давить со всей силы, не отпуская!",
     "linguistic_focus": "Frenada con ABS: la vibración es normal; mantener pisado a fondo sin soltar ni bombear.",
     "vocabulary_hints": [
@@ -611,7 +611,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La normativa española y europea fija en 1,6 mm la profundidad mínima obligatoria en las ranuras principales de los neumáticos de turismos.",
-    "explanation_ru": "Золотое правило DGT: минимальная законная глубина протектора для легковых машин (turismos) составляет ровно 1,6 мм.",
+    "explanation_ru": "Испанские и европейские нормы устанавливают обязательную минимальную глубину 1,6 мм в основных канавках шин легковых автомобилей.",
     "trap_warning": "Цифра 1,6 мм для легковых автомобилей — фундаментальный вопрос экзамена DGT!",
     "linguistic_focus": "Profundidad mínima legal de turismos: 1,6 mm en ranuras principales.",
     "vocabulary_hints": [
@@ -644,7 +644,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Los tacos TWI miden 1,6 mm. Cuando la banda de rodadura se desgasta y queda a la misma altura que el taco testigo, la rueda debe cambiarse de inmediato.",
-    "explanation_ru": "Индикаторы TWI в канавках имеют высоту ровно 1,6 мм. Когда протектор сровнялся с перемычкой TWI — шина полностью изношена и незаконна.",
+    "explanation_ru": "Индикаторы TWI имеют высоту 1,6 мм. Когда протектор изнашивается и оказывается на одном уровне с индикатором, шину необходимо немедленно заменить.",
     "trap_warning": "TWI (Tread Wear Indicator) на одном уровне с протектором = шина достигла 1,6 мм!",
     "linguistic_focus": "Testigos TWI: enrasados con la banda indican que se ha alcanzado el límite de 1,6 mm.",
     "vocabulary_hints": [
@@ -677,7 +677,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Un abultamiento lateral indica rotura interna de las lonas de la carcasa. El riesgo de reventón violento es inminente y está prohibido circular así.",
-    "explanation_ru": "«Грыжа» на боковине означает разрыв внутреннего корда. Шина может лопнуть в любой момент — движение строго запрещено!",
+    "explanation_ru": "Боковая выпуклость указывает на внутренний разрыв слоев каркаса. Риск сильного разрыва шины неминуем, и двигаться в таком состоянии запрещено.",
     "trap_warning": "Глубина протектора не имеет значения, если на боковине есть деформация или трещина до корда!",
     "linguistic_focus": "Deformaciones y ampollas en flancos: prohibición estricta de circular por riesgo de reventón.",
     "vocabulary_hints": [
@@ -710,7 +710,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En un mismo eje los neumáticos deben ser idénticos en tipo de estructura (no mezclar radial con diagonal) y medidas. Pueden diferir en marca, pero no es recomendable.",
-    "explanation_ru": "На одной оси шины ОБЯЗАНЫ быть одинакового размера и одной конструкции (обе радиальные). Разные марки допустимы по закону, но не рекомендуются.",
+    "explanation_ru": "На одной оси шины должны быть одинаковыми по типу конструкции (нельзя смешивать радиальные с диагональными) и по размерам. Они могут отличаться по марке, но это не рекомендуется.",
     "trap_warning": "Никогда нельзя смешивать на одной оси шины радиальной и диагональной конструкции!",
     "linguistic_focus": "Mismo eje: idéntica estructura y medidas; no mezclar radial y diagonal.",
     "vocabulary_hints": [
@@ -743,7 +743,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El calor del rodaje expande el aire aumentando la presión entre 0,2 y 0,4 bares. Medir en caliente falsea la lectura al alza.",
-    "explanation_ru": "При качении шина греется от трения, воздух внутри расширяется и манометр показывает завышенное давление. Точный замер возможен только на холодную.",
+    "explanation_ru": "Нагрев при качении расширяет воздух, повышая давление на 0,2–0,4 бара. Измерение на горячих шинах завышает показание.",
     "trap_warning": "Давление ВСЕГДА проверяется НА ХОЛОДНУЮ (en frío)!",
     "linguistic_focus": "Presión en frío: al rodar el aire se calienta y dilata falseando la medición.",
     "vocabulary_hints": [
@@ -776,7 +776,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Jamás se debe quitar aire a una rueda caliente. Ese aumento térmico está previsto por los ingenieros; si se baja la presión, al enfriarse quedará desinflada.",
-    "explanation_ru": "Классическая ловушка DGT: НИКОГДА не спускайте воздух из горячей шины! При остывании колесо окажется полуспущенным.",
+    "explanation_ru": "Никогда нельзя спускать воздух из горячей шины. Это тепловое повышение предусмотрено инженерами; если снизить давление, при остывании шина окажется недокачанной.",
     "trap_warning": "НИКОГДА не стравливайте воздух из горячих шин!",
     "linguistic_focus": "Neumático caliente: nunca retirar aire ni desinflar.",
     "vocabulary_hints": [
@@ -809,7 +809,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Con presión baja, la rueda se deforma y apoya en los bordes (hombros). Además, la mayor resistencia eleva el consumo y la flexión extrema sobrecalienta la goma hasta reventar.",
-    "explanation_ru": "При низком давлении стираются КРАЯ (hombros), растет расход бензина, а резина перегревается и может взорваться на скорости.",
+    "explanation_ru": "При низком давлении шина деформируется и опирается на края (плечи). Кроме того, возросшее сопротивление повышает расход, а чрезмерный изгиб перегревает резину вплоть до разрыва.",
     "trap_warning": "Низкое давление = износ по КРАЯМ (hombros) + перегрев + больше расход топлива!",
     "linguistic_focus": "Presión baja: desgaste en hombros/bordes, mayor consumo y riesgo de reventón.",
     "vocabulary_hints": [
@@ -842,7 +842,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Con exceso de presión, el neumático se abomba por el centro, apoyando menos goma en el suelo (menos agarre) y gastando la zona central.",
-    "explanation_ru": "При избыточном давлении колесо раздувается по центру: стирается ЦЕНТР протектора, пятно контакта уменьшается, сцепление падает.",
+    "explanation_ru": "При избыточном давлении шина выпячивается по центру, меньше резины соприкасается с землей (меньше сцепления), и изнашивается центральная зона.",
     "trap_warning": "Высокое давление = износ по ЦЕНТРУ (centro) + меньше сцепление!",
     "linguistic_focus": "Presión excesiva: desgaste en el centro de la banda de rodadura y menor adherencia.",
     "vocabulary_hints": [
@@ -875,7 +875,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La ley exige llevar una de estas tres opciones homologadas: rueda completa, rueda de uso temporal (galleta) o kit antipinchazos con compresor.",
-    "explanation_ru": "Закон DGT разрешает любой из трех вариантов: полноразмерная запаска, докатка (galleta) или ремонтный герметик с компрессором.",
+    "explanation_ru": "Закон требует иметь один из этих трех омологированных вариантов: полноценное запасное колесо, временное колесо (galleta) или набор для ремонта проколов с компрессором.",
     "trap_warning": "Достаточно иметь ОДИН из трех вариантов, возить все три не требуется!",
     "linguistic_focus": "Dotación para pinchazos: rueda completa, rueda temporal ('galleta') o kit antipinchazos.",
     "vocabulary_hints": [
@@ -908,7 +908,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La rueda de galleta es muy estrecha y reduce la estabilidad. Su velocidad máxima legal está limitada habitualmente a 80 km/h y debe sustituirse de inmediato.",
-    "explanation_ru": "Докатка (rueda de galleta) рассчитана максимум на 80 км/ч и только для того, чтобы доковылять до ближайшего шиномонтажа.",
+    "explanation_ru": "Временное колесо (galleta) очень узкое и снижает устойчивость. Его максимальная разрешенная скорость обычно ограничена 80 км/ч, и его необходимо немедленно заменить.",
     "trap_warning": "Максимальная скорость с докаткой — 80 км/ч!",
     "linguistic_focus": "Rueda de uso temporal (galleta): velocidad máxima 80 km/h y trayecto indispensable.",
     "vocabulary_hints": [
@@ -941,7 +941,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La rueda de repuesto debe llevarse a la presión más alta estipulada para plena carga; si se monta en vacío, siempre es fácil desinflar un poco.",
-    "explanation_ru": "Запаску качают по верхней планке (для полной загрузки). Спустить излишек на дороге легко, а накачать спущенное без насоса не выйдет.",
+    "explanation_ru": "Запасное колесо необходимо держать при самом высоком давлении, предусмотренном для полной загрузки; если оно устанавливается на ненагруженный автомобиль, всегда легко немного спустить воздух.",
     "trap_warning": "Запаску накачивают до САМОГО ВЫСОКОГО давления из таблицы нагрузок!",
     "linguistic_focus": "Rueda de repuesto completa: inflar a la presión más alta recomendada para plena carga.",
     "vocabulary_hints": [
@@ -974,7 +974,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Ante un reventón, clavar el freno causa un trompo o vuelco. Se debe sujetar el volante firmemente, dejar de acelerar y decelerar con suavidad.",
-    "explanation_ru": "При разрыве шины резкое торможение переворачивает машину! Крепко держите руль двумя руками, плавно отпустите газ и плавно съезжайте на обочину.",
+    "explanation_ru": "При разрыве шины резкое нажатие на тормоз вызывает занос или опрокидывание. Следует крепко держать руль, перестать ускоряться и плавно замедляться.",
     "trap_warning": "При разрыве шины категорически запрещено резко бить по тормозам!",
     "linguistic_focus": "Reventón: sujetar firmemente el volante con ambas manos, no frenar bruscamente y decelerar suavemente.",
     "vocabulary_hints": [
@@ -1007,7 +1007,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La ley estipula que las cadenas o elementos antideslizantes deben colocarse al menos en las ruedas que transmiten la tracción del motor.",
-    "explanation_ru": "Цепи противоскольжения ставятся КАК МИНИМУМ на ВЕДУЩИЕ колеса (ruedas motrices).",
+    "explanation_ru": "Закон предусматривает, что цепи или противоскользящие средства должны устанавливаться как минимум на колеса, передающие тягу двигателя.",
     "trap_warning": "Цепи ставят на ведущие колеса (motrices), а не на любые!",
     "linguistic_focus": "Cadenas de nieve: obligatorias al menos en las ruedas motrices.",
     "vocabulary_hints": [
@@ -1040,7 +1040,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En vehículos de propulsión trasera, las ruedas motrices son las traseras; por tanto, las cadenas deben instalarse obligatoriamente en el eje trasero.",
-    "explanation_ru": "Задний привод (propulsión) = ведущие колеса сзади. Цепи ставятся на заднюю ось.",
+    "explanation_ru": "На транспортных средствах с задним приводом ведущими являются задние колеса; следовательно, цепи должны обязательно устанавливаться на заднюю ось.",
     "trap_warning": "Правило установки цепей: цепи противоскольжения монтируются строго на ведущие колёса (задний привод — задняя ось, передний привод — передняя ось).",
     "linguistic_focus": "Propulsión trasera: cadenas obligatorias en el eje trasero por ser el eje motriz.",
     "vocabulary_hints": [
@@ -1073,7 +1073,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El alternador genera corriente eléctrica con el motor en marcha, recargando la batería y alimentando las luces, la radio y la electrónica.",
-    "explanation_ru": "При работающем моторе электричество вырабатывает ГЕНЕРАТОР (alternador). Стартер нужен только для запуска двигателя.",
+    "explanation_ru": "Генератор (alternador) вырабатывает электрический ток при работающем двигателе, подзаряжая аккумулятор и питая огни, радио и электронику.",
     "trap_warning": "Аккумулятор питает стартер при запуске, но на ходу электричество дает генератор (alternador)!",
     "linguistic_focus": "Alternador: recarga la batería y abastece la electricidad con motor en marcha.",
     "vocabulary_hints": [
@@ -1106,7 +1106,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En una batería con tapones solo se evapora el agua por calor. Debe rellenarse ÚNICAMENTE con agua destilada hasta cubrir las placas. Jamás añadir ácido.",
-    "explanation_ru": "В аккумуляторе выкипает ТОЛЬКО вода! Кислота не испаряется. Доливать можно ИСКЛЮЧИТЕЛЬНО дистиллированную воду.",
+    "explanation_ru": "В аккумуляторе с пробками под действием тепла испаряется только вода. Доливать необходимо ИСКЛЮЧИТЕЛЬНО дистиллированную воду до покрытия пластин. Никогда не добавлять кислоту.",
     "trap_warning": "Ловушка DGT: в аккумулятор доливают ТОЛЬКО дистиллированную воду, кислоту доливать ЗАПРЕЩЕНО!",
     "linguistic_focus": "Mantenimiento de batería: rellenar exclusivamente con agua destilada; nunca con ácido.",
     "vocabulary_hints": [
@@ -1139,7 +1139,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los bornes deben estar apretados y limpios. La vaselina o grasa neutra crea una película protectora que evita que se forme sulfato (polvillo blanco corrosivo).",
-    "explanation_ru": "Клеммы должны быть плотно затянуты, а тонкий слой технического вазелина защищает их от окисления и сульфатации.",
+    "explanation_ru": "Клеммы должны быть затянуты и чисты. Вазелин или нейтральная смазка создает защитную пленку, препятствующую образованию сульфата (едкого белого налета).",
     "trap_warning": "Вазелин или нейтральная смазка защищают клеммы от сульфатации и плохого контакта!",
     "linguistic_focus": "Bornes de batería: limpios, apretados y protegidos con vaselina o grasa neutra.",
     "vocabulary_hints": [
@@ -1172,7 +1172,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El humo azulado persistente denota paso y quema de aceite en los cilindros, provocado por holgura en los segmentos del pistón o guías de válvula.",
-    "explanation_ru": "Сизый (синеватый) дым из выхлопной трубы — безошибочный признак того, что мотор «жрет» и сжигает масло в цилиндрах.",
+    "explanation_ru": "Постоянный синеватый дым указывает на попадание и сгорание масла в цилиндрах, вызванное люфтом в поршневых кольцах или направляющих клапанов.",
     "trap_warning": "Сизый (голубоватый) дым = горит моторное масло! Черный дым = избыток топлива.",
     "linguistic_focus": "Humo azulado: el motor quema aceite lubricante en los cilindros.",
     "vocabulary_hints": [
@@ -1205,7 +1205,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El humo negro se debe a combustible mal quemado (hollín). La causa más frecuente es un filtro de aire tupido que no deja entrar suficiente oxígeno a la mezcla.",
-    "explanation_ru": "Черный дым — неполное сгорание топлива (сажа). Чаще всего виноват забитый воздушный фильтр, перекрывший кислород мотору.",
+    "explanation_ru": "Черный дым вызван не полностью сгоревшим топливом (сажей). Наиболее частая причина — забитый воздушный фильтр, не пропускающий достаточно кислорода в смесь.",
     "trap_warning": "Черный дым = переобогащенная смесь или грязный воздушный фильтр (filtro de aire sucio)!",
     "linguistic_focus": "Humo negro: mala combustión, mezcla rica o filtro de aire sucio.",
     "vocabulary_hints": [
@@ -1238,7 +1238,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los amortiguadores mantienen la rueda pegada al suelo. Si fallan, el coche bota, la frenada se alarga hasta un 50% y los neumáticos se gastan a parches irregulares.",
-    "explanation_ru": "Изношенные амортизаторы удлиняют тормозной путь до 50%! Колеса подпрыгивают, стираясь неравномерными «пятнами» (a parches).",
+    "explanation_ru": "Амортизаторы удерживают колесо прижатым к земле. Если они выходят из строя, автомобиль подпрыгивает, тормозной путь увеличивается до 50%, а шины изнашиваются неравномерными пятнами.",
     "trap_warning": "Плохие амортизаторы удлиняют тормозной путь ДО 50% и вызывают пятнистый износ шин (desgaste a parches)!",
     "linguistic_focus": "Amortiguadores en mal estado: aumentan la distancia de frenado hasta un 50% y causan desgaste a parches.",
     "vocabulary_hints": [

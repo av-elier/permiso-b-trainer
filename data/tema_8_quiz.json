@@ -17,7 +17,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Está prohibido instalar en los vehículos más luces que las autorizadas, prohibiéndose expresamente el uso de dispositivos luminosos, pinturas o reflectantes no autorizados.",
-    "explanation_ru": "Закон запрещает установку любых несертифицированных световых приборов, диодных лент и цветных подсветок, не предусмотренных конструкцией автомобиля.",
+    "explanation_ru": "Запрещено устанавливать на транспортных средствах больше огней, чем разрешено, при этом прямо запрещается использование неавторизованных световых устройств, красок или отражателей.",
     "trap_warning": "Любой самодельный световой тюнинг, не прошедший омологацию, строго запрещен!",
     "linguistic_focus": "Prohibición taxativa de instalar más luces que las autorizadas reglamentariamente.",
     "vocabulary_hints": [
@@ -50,7 +50,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Las luces de posición solo indican la presencia y anchura del vehículo, pero no alumbran la vía. Está prohibido circular de forma aislada con ellas: siempre deben acompañar a otro alumbrado.",
-    "explanation_ru": "Габариты не освещают дорогу. Ехать только с габаритными огнями категорически запрещено: в движении они обязаны работать совместно с ближним, дальним или ПТФ.",
+    "explanation_ru": "Габаритные огни лишь указывают на наличие и ширину транспортного средства, но не освещают дорогу. Запрещено двигаться только с ними: они всегда должны сопровождать другое освещение.",
     "trap_warning": "Никогда нельзя ехать только на габаритах — это одна из частых ошибок новичков!",
     "linguistic_focus": "Prohibido circular aisladamente con luces de posición: siempre acompañadas de cruce o carretera.",
     "vocabulary_hints": [
@@ -83,7 +83,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En los túneles y tramos afectados por la señal túnel (S-5) es obligatorio encender el alumbrado de corto alcance a cualquier hora del día o de la noche, aunque el túnel esté muy iluminado.",
-    "explanation_ru": "Знак тоннеля (S-5) обязывает включить ближний свет в любое время дня и ночи, независимо от яркости ламп внутри тоннеля.",
+    "explanation_ru": "В тоннелях и на участках, обозначенных знаком «тоннель» (S-5), обязательно включать ближний свет в любое время дня и ночи, даже если тоннель хорошо освещен.",
     "trap_warning": "Даже если в тоннеле светло как днем — ближний свет включать ОБЯЗАТЕЛЬНО!",
     "linguistic_focus": "En túneles a cualquier hora del día: obligatorio corto alcance + posición.",
     "vocabulary_hints": [
@@ -116,7 +116,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Todo vehículo inmovilizado de noche en la calzada o en el arcén debe mantener encendidas obligatoriamente las luces de posición para indicar su presencia a los vehículos que se aproximen.",
-    "explanation_ru": "Оставив сломанную машину на обочине ночью, водитель обязан оставить включенными габаритные огни, чтобы в нее не врезались попутные машины.",
+    "explanation_ru": "Любое транспортное средство, остановившееся ночью на проезжей части или на обочине, должно обязательно держать включенными габаритные огни, чтобы указать на свое присутствие приближающимся транспортным средствам.",
     "trap_warning": "Выключать габариты при вынужденной ночной стоянке на обочине запрещено!",
     "linguistic_focus": "Inmovilización nocturna en arcén: obligatorias las luces de posición.",
     "vocabulary_hints": [
@@ -149,7 +149,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En travesías insuficientemente iluminadas se pueden sustituir las luces de posición por las de estacionamiento o por las dos de posición del lado exterior (lado de la calzada) cuando se aparque en línea.",
-    "explanation_ru": "Для экономии заряда на темной травесии закон разрешает оставить габариты только с внешнего борта (со стороны дороги) либо включить стояночные огни.",
+    "explanation_ru": "На недостаточно освещенных травесиях при парковке вдоль дороги можно заменить габаритные огни стояночными огнями или двумя габаритными огнями внешней стороны (со стороны проезжей части).",
     "trap_warning": "При парковке в линию можно включить огни только со стороны дороги!",
     "linguistic_focus": "En travesía insuficientemente iluminada: sustitución por luz de estacionamiento o posición del lado de la calzada.",
     "vocabulary_hints": [
@@ -182,7 +182,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En vías urbanas ordinarias bien iluminadas donde el vehículo sea perfectamente visible a distancia suficiente, no es obligatorio dejar encendidas las luces al estacionar.",
-    "explanation_ru": "В городе при горящих фонарях оставлять свет на припаркованной машине не требуется — это бережет аккумулятор.",
+    "explanation_ru": "На обычных городских дорогах с хорошим освещением, где транспортное средство прекрасно видно с достаточного расстояния, при парковке не обязательно оставлять огни включенными.",
     "trap_warning": "В городе при хорошем освещении оставлять габариты на парковке НЕ нужно!",
     "linguistic_focus": "En vías urbanas iluminadas: no obligatorio mantener luces de posición encendidas.",
     "vocabulary_hints": [
@@ -215,7 +215,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En vías urbanas (poblado) está estrictamente prohibido utilizar la luz de largo alcance, incluso si la calle está totalmente a oscuras. Siempre se debe utilizar la luz de corto alcance.",
-    "explanation_ru": "В населенном пункте дальний свет фар ЗАПРЕЩЕН ВСЕГДА, даже если на улице абсолютная тьма. В городе разрешен только ближний свет.",
+    "explanation_ru": "На городских дорогах (в населенных пунктах) строго запрещено использовать дальний свет, даже если на улице совсем темно. Всегда необходимо использовать ближний свет.",
     "trap_warning": "В городе дальний свет запрещен категорически, даже на неосвещенных улицах!",
     "linguistic_focus": "En poblado: siempre corto alcance (cruce), prohibido el largo alcance.",
     "vocabulary_hints": [
@@ -248,7 +248,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En vías interurbanas suficientemente iluminadas es obligatorio circular con el alumbrado de corto alcance (cruce), quedando prohibido utilizar el largo alcance.",
-    "explanation_ru": "Если загородная трасса освещена фонарями, водители обязаны ехать с ближним светом. Дальний свет на освещенных трассах запрещен.",
+    "explanation_ru": "На достаточно освещенных междугородных дорогах обязательно двигаться с ближним светом, использование дальнего света запрещено.",
     "trap_warning": "На освещенной трассе включать дальний свет фар запрещено!",
     "linguistic_focus": "En vías interurbanas suficientemente iluminadas: obligatorio corto alcance, prohibido largo alcance.",
     "vocabulary_hints": [
@@ -281,7 +281,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "A velocidad no superior a 40 km/h en vía insuficientemente iluminada, la luz de carretera es opcional: el conductor puede elegir entre utilizar corto o largo alcance (siempre que no deslumbre).",
-    "explanation_ru": "При скорости 40 км/ч и менее на темной дороге дальний свет не обязателен: можно ехать как с ближним, так и с дальним светом.",
+    "explanation_ru": "При скорости не выше 40 км/ч на недостаточно освещенной дороге дальний свет не обязателен: водитель может выбрать между ближним и дальним светом (при условии, что он не ослепляет).",
     "trap_warning": "До 40 км/ч дальний свет факультативен (можно ехать с ближним), выше 40 км/ч — обязателен!",
     "linguistic_focus": "A velocidad no superior a 40 km/h: se puede utilizar corto o largo alcance.",
     "vocabulary_hints": [
@@ -314,7 +314,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Las motocicletas tienen la obligación legal de circular con la luz de corto alcance (cruce) encendida las 24 horas del día por cualquier tipo de vía.",
-    "explanation_ru": "Мотоциклы обязаны всегда и везде (в городе и за городом) ехать с включенным ближним светом фар даже в ясный солнечный полдень.",
+    "explanation_ru": "Мотоциклы по закону обязаны двигаться с включенным ближним светом 24 часа в сутки по любым типам дорог.",
     "trap_warning": "Мотоцикл днем — свет фар обязателен всегда! Для мопеда — добровольно.",
     "linguistic_focus": "Motocicletas: obligatorio llevar corto alcance durante el día por cualquier vía.",
     "vocabulary_hints": [
@@ -347,7 +347,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En los carriles reversibles es obligatorio llevar encendido, al menos, el alumbrado de corto alcance tanto de día como de noche.",
-    "explanation_ru": "На реверсивной полосе включение ближнего света фар строго обязательно в любое время суток, даже при палящем солнце.",
+    "explanation_ru": "На реверсивных полосах обязательно иметь включенным как минимум ближний свет как днем, так и ночью.",
     "trap_warning": "Реверсивная полоса требует ближнего света фар днем в 100% случаев!",
     "linguistic_focus": "En carril reversible: obligatorio al menos corto alcance tanto de día como de noche.",
     "vocabulary_hints": [
@@ -380,7 +380,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La obligación de llevar encendido el alumbrado de corto alcance atañe tanto a los vehículos que van por el carril en sentido contrario como a los que circulan por el carril contiguo a los conos.",
-    "explanation_ru": "Фары обязаны включить не только те, кто едет по встречке в конусах, но и те, кто едет по обычному ряду вплотную к этим конусам!",
+    "explanation_ru": "Обязанность иметь включенный ближний свет касается как транспортных средств, движущихся по полосе встречного направления, так и тех, кто движется по полосе, смежной с конусами.",
     "trap_warning": "Соседняя полоса (carril contiguo) ТОЖЕ обязана включить ближний свет!",
     "linguistic_focus": "Carril en sentido contrario y carril contiguo: ambos obligados a llevar luz de cruce.",
     "vocabulary_hints": [
@@ -413,7 +413,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En los tramos con carril adicional circunstancial, los vehículos del carril adicional y los de los dos carriles contiguos (es decir, todos los del tramo) deben llevar encendida la luz de cruce.",
-    "explanation_ru": "При организации дополнительной полосы все три полосы дороги (дополнительная и обе соседние) обязаны ехать с включенным ближним светом.",
+    "explanation_ru": "На участках с временной дополнительной полосой транспортные средства на дополнительной полосе и на двух смежных полосах (то есть все транспортные средства на участке) должны иметь включенный ближний свет.",
     "trap_warning": "Все три полосы дороги с carril adicional обязаны включить фары!",
     "linguistic_focus": "Carril adicional y los dos contiguos: todos con luz de cruce obligatoria.",
     "vocabulary_hints": [
@@ -446,7 +446,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Es obligatorio el largo alcance cuando concurran: 1) entre el ocaso y la salida del sol, 2) fuera de poblado, 3) vía insuficientemente iluminada, y 4) a más de 40 km/h (y sin deslumbrar).",
-    "explanation_ru": "Дальний свет обязателен только при совпадении 4 факторов: 1) ночь, 2) за городом, 3) темная дорога и 4) скорость более 40 км/ч.",
+    "explanation_ru": "Дальний свет обязателен, когда совпадают: 1) период между закатом и восходом солнца, 2) нахождение вне населенного пункта, 3) недостаточно освещенная дорога и 4) скорость более 40 км/ч (и при условии, что он не ослепляет).",
     "trap_warning": "Запомните формулу 4 факторов: ночь + за городом + темно + более 40 км/ч!",
     "linguistic_focus": "Cuatro condiciones de obligatoriedad del largo alcance.",
     "vocabulary_hints": [
@@ -479,7 +479,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La definición legal de vía insuficientemente iluminada exige la concurrencia métrica de: no poder leerse la placa de matrícula a 10 metros o no distinguirse un vehículo pintado de oscuro a 50 metros.",
-    "explanation_ru": "Точный критерий DGT: если с нормальным зрением нельзя прочесть номер за 10 м или увидеть темный автомобиль за 50 м — дорога темная.",
+    "explanation_ru": "Законодательное определение недостаточно освещенной дороги требует наличия метрического критерия: невозможности прочитать номерной знак с 10 метров или различить автомобиль темного цвета с 50 метров.",
     "trap_warning": "Цифры DGT: 10 метров для номерного знака и 50 метров для темного автомобиля!",
     "linguistic_focus": "Definición legal métrica: 10 metros placa de matrícula y 50 metros vehículo oscuro.",
     "vocabulary_hints": [
@@ -512,7 +512,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Está terminantemente prohibido encender el largo alcance: en poblado (vías urbanas) y siempre que el vehículo esté parado o estacionado.",
-    "explanation_ru": "Дальний свет категорически запрещен в населенных пунктах, а также при остановке и стоянке на обочине.",
+    "explanation_ru": "Категорически запрещено включать дальний свет: в населенных пунктах (на городских дорогах) и всегда, когда транспортное средство остановлено или припарковано.",
     "trap_warning": "В городе и на стоящей машине дальний свет запрещен абсолютно!",
     "linguistic_focus": "Prohibición categórica de largo alcance en poblado y vehículo inmovilizado.",
     "vocabulary_hints": [
@@ -545,7 +545,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El cambio de carretera a cruce debe realizarse de forma anticipada tan pronto como haya riesgo de deslumbramiento, sin esperar a recibir quejas ni ráfagas del conductor que viene de frente.",
-    "explanation_ru": "Переключаться на ближний свет нужно заранее, как только возникает риск ослепить встречного, не дожидаясь его возмущенных вспышек.",
+    "explanation_ru": "Переключение с дальнего света на ближний должно выполняться заблаговременно, как только возникает риск ослепления, не дожидаясь возражений или вспышек фар от водителя, едущего навстречу.",
     "trap_warning": "Не ждите, пока вам поморгают: переключайтесь на ближний заблаговременно!",
     "linguistic_focus": "Tan pronto como se aprecie la posibilidad de deslumbramiento.",
     "vocabulary_hints": [
@@ -578,7 +578,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La obligación de evitar el deslumbramiento también protege a los conductores que circulan delante en el mismo sentido, quienes pueden ser deslumbrados a través de los espejos retrovisores.",
-    "explanation_ru": "Ослепить можно и сзади через зеркала заднего вида. Поэтому, догнав попутную машину, необходимо сразу переключиться на ближний свет.",
+    "explanation_ru": "Обязанность избегать ослепления также защищает водителей, движущихся впереди в том же направлении, которые могут быть ослеплены через зеркала заднего вида.",
     "trap_warning": "Дальний свет слепит и впереди идущих через их зеркала: переключайтесь на ближний!",
     "linguistic_focus": "Obligación de cambiar a cruce para no deslumbrar por los retrovisores al precedente.",
     "vocabulary_hints": [
@@ -611,7 +611,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Ante el deslumbramiento, se debe frenar paulatinamente manteniéndose dentro del propio carril, incluso hasta parar. Desviarse al arcén a ciegas es peligrosísimo por riesgo de atropello o vuelco.",
-    "explanation_ru": "При ослеплении нужно плавно тормозить строго в своем ряду до полной остановки. Съезжать вслепую на обочину категорически запрещено — там могут быть люди или обрыв.",
+    "explanation_ru": "При ослеплении необходимо тормозить постепенно, оставаясь в пределах своей полосы, вплоть до остановки. Отклоняться вслепую на обочину крайне опасно из-за риска наезда или опрокидывания.",
     "trap_warning": "Никаких резких съездов на обочину при ослеплении: тормозите строго в своей полосе!",
     "linguistic_focus": "Reducir la velocidad hasta la detención en el carril, sin desviarse al arcén.",
     "vocabulary_hints": [
@@ -644,7 +644,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Las ráfagas o destellos luminosos solo se permiten para dos finalidades legales: avisar de un adelantamiento en carretera abierta o advertir para evitar un accidente inminente.",
-    "explanation_ru": "По закону моргать фарами можно только в двух случаях: перед обгоном на загородной трассе или для предотвращения аварии. Предупреждать о полиции строго запрещено.",
+    "explanation_ru": "Световые импульсы или вспышки разрешены только для двух законных целей: предупреждения об обгоне на открытой дороге или предупреждения с целью избежать неминуемой аварии.",
     "trap_warning": "Моргать фарами о засадах полиции запрещено законом Испании!",
     "linguistic_focus": "Destellos luminosos: solo para adelantar fuera de poblado o evitar accidentes.",
     "vocabulary_hints": [
@@ -677,7 +677,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La luz antiniebla delantera es totalmente voluntaria y opcional: ni es obligatorio que el coche la tenga de fábrica ni es obligatorio encenderla si no se desea.",
-    "explanation_ru": "Передние противотуманные фары — чисто добровольная опция. Машина может законно продаваться и ездить без них вовсе.",
+    "explanation_ru": "Передний противотуманный свет — полностью добровольный и опциональный: автомобиль не обязан иметь его с завода, и его не обязательно включать, если водитель этого не желает.",
     "trap_warning": "Передние ПТФ — опциональны! Задний противотуманный фонарь — обязателен!",
     "linguistic_focus": "Antiniebla delantera: instalación y uso de carácter puramente opcional.",
     "vocabulary_hints": [
@@ -710,7 +710,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Se autoriza encender la antiniebla delantera en tramos de calzada estrecha de 6,50 metros o menor anchura con curvas sucesivas señalizadas, para iluminar mejor las cunetas de noche.",
-    "explanation_ru": "Закон разрешает включать передние ПТФ без тумана только на узких (до 6,5 метров) серпантинах со знаками опасных поворотов.",
+    "explanation_ru": "Разрешается включать передний противотуманный свет на участках узкой проезжей части шириной 6,50 метра или менее с обозначенными последовательными поворотами, чтобы лучше освещать кюветы ночью.",
     "trap_warning": "Узкая извилистая дорога до 6,50 м — единственное место, где передние ПТФ разрешены без тумана!",
     "linguistic_focus": "Vías estrechas <= 6,50 m con curvas peligrosas: antiniebla delantera autorizada sin niebla.",
     "vocabulary_hints": [
@@ -743,7 +743,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La luz antiniebla delantera puede ir sola, con cruce o con carretera, pero en todo caso debe estar activada conjuntamente con las luces de posición.",
-    "explanation_ru": "Передние ПТФ всегда обязаны включаться вместе с габаритными огнями (позицией).",
+    "explanation_ru": "Передний противотуманный свет может работать отдельно, с ближним или с дальним светом, но в любом случае он должен быть включен совместно с габаритными огнями.",
     "trap_warning": "Любые фары на ходу обязаны сопровождаться габаритными огнями (posición)!",
     "linguistic_focus": "Antiniebla delantera: siempre conjuntamente con las luces de posición.",
     "vocabulary_hints": [
@@ -776,7 +776,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "A diferencia de la antiniebla delantera (que es opcional), la instalación de la luz antiniebla trasera es obligatoria para todos los turismos y automóviles.",
-    "explanation_ru": "Задний противотуманный фонарь ОБЯЗАТЕЛЕН на всех автомобилях без исключения, тогда как передние ПТФ опциональны.",
+    "explanation_ru": "В отличие от переднего противотуманного света (который не обязателен), установка заднего противотуманного фонаря обязательна для всех легковых автомобилей и автомобилей.",
     "trap_warning": "Передние ПТФ — опциональны, задний противотуманный фонарь — строго обязателен!",
     "linguistic_focus": "Luz antiniebla trasera: obligatoria por reglamento.",
     "vocabulary_hints": [
@@ -809,7 +809,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La luz antiniebla trasera solo debe encenderse en situaciones meteorológicas especialmente desfavorables: niebla espesa, lluvia MUY intensa, fuerte nevada o nubes densas de humo o polvo.",
-    "explanation_ru": "Задний фонарь включают только в экстремальную непогоду: густой туман, ОЧЕНЬ сильный ливень, сильная метель или густой дым.",
+    "explanation_ru": "Задний противотуманный фонарь должен включаться только в особо неблагоприятных погодных условиях: густой туман, ОЧЕНЬ сильный дождь, сильный снегопад или густые облака дыма или пыли.",
     "trap_warning": "Заднюю противотуманку включают только при словах 'espesa', 'muy intensa', 'fuerte' или 'densas'!",
     "linguistic_focus": "Supuestos tasados de antiniebla trasera: niebla espesa, lluvia muy intensa, fuerte nevada, nubes densas.",
     "vocabulary_hints": [
@@ -842,7 +842,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Con lluvia intensa está prohibida la luz antiniebla trasera porque la potente luz roja se refleja en el agua del parabrisas trasero y ciega a los que vienen detrás. Solo se permite con lluvia MUY intensa.",
-    "explanation_ru": "При сильном дожде задняя противотуманка слепит водителей сзади сквозь залитое водой стекло. Она разрешена ТОЛЬКО при ОЧЕНЬ сильном ливне (lluvia muy intensa).",
+    "explanation_ru": "При сильном дожде задний противотуманный фонарь запрещен, так как мощный красный свет отражается в воде на заднем стекле и ослепляет едущих сзади. Он разрешен только при ОЧЕНЬ сильном дожде.",
     "trap_warning": "Lluvia intensa = ТРАСЕРА ЗАПРЕЩЕНА! Lluvia muy intensa = ТРАСЕРА РАЗРЕШЕНА!",
     "linguistic_focus": "Lluvia intensa: prohibida la trasera. Lluvia muy intensa: autorizada la trasera.",
     "vocabulary_hints": [
@@ -875,7 +875,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El testigo de la luz antiniebla trasera en el cuadro de mandos es siempre de color amarillo auto (no intermitente). El testigo verde corresponde a la antiniebla delantera y el azul al largo alcance.",
-    "explanation_ru": "Задняя противотуманка отображается на приборной панели желто-оранжевым индикатором постоянного горения. Синий — дальний свет, зеленый — ближний/передние ПТФ.",
+    "explanation_ru": "Индикатор заднего противотуманного фонаря на приборной панели всегда автожелтого цвета (не мигающий). Зеленый индикатор соответствует переднему противотуманному свету, а синий — дальнему свету.",
     "trap_warning": "Индикатор задней противотуманки на торпедо — желтый (amarillo auto)!",
     "linguistic_focus": "Testigo en salpicadero: color amarillo auto no intermitente.",
     "vocabulary_hints": [
@@ -908,7 +908,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La luz de gálibo es obligatoria en vehículos de más de 2,10 metros de anchura (y opcional entre 1,80 m y 2,10 m). Son blancas delante y rojas detrás.",
-    "explanation_ru": "Контурные огни gálibo обязательны при ширине кузова более 2,10 м (а в диапазоне от 1,80 до 2,10 м — факультативны).",
+    "explanation_ru": "Контурные огни обязательны для транспортных средств шириной более 2,10 метра (и опциональны от 1,80 м до 2,10 м). Спереди они белые, сзади — красные.",
     "trap_warning": "Порог обязательного галиба — более 2,10 метра!",
     "linguistic_focus": "Luz de gálibo: obligatoria en más de 2,10 metros de anchura.",
     "vocabulary_hints": [
@@ -941,7 +941,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Los catadióptricos laterales deben ser de color amarillo auto (los delanteros son blancos y los traseros son rojos).",
-    "explanation_ru": "Сбоку на автомобиле отражатели всегда автожелтые (оранжевые), спереди — белые, сзади — красные.",
+    "explanation_ru": "Боковые светоотражатели должны быть автожелтого цвета (передние — белые, задние — красные).",
     "trap_warning": "Боковые катафоты — всегда желтые (amarillo auto)!",
     "linguistic_focus": "Catadióptricos: blancos delante, amarillos laterales, rojos detrás.",
     "vocabulary_hints": [
@@ -974,7 +974,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los remolques y semirremolques se identifican de noche porque llevan obligatoriamente dos catadióptricos traseros rojos en forma de triángulo.",
-    "explanation_ru": "Красные треугольные катафоты сзади — отличительный знак прицепов и полуприцепов. На обычных легковушках треугольники запрещены.",
+    "explanation_ru": "Прицепы и полуприцепы опознаются ночью, потому что они обязательно имеют два красных треугольных задних светоотражателя.",
     "trap_warning": "Красные треугольники сзади есть ТОЛЬКО у прицепов!",
     "linguistic_focus": "Remolques: catadióptricos traseros rojos de forma triangular.",
     "vocabulary_hints": [
@@ -1007,7 +1007,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El dispositivo de iluminación de la placa posterior de matrícula debe permitir leer sus caracteres de noche con tiempo claro a una distancia de 20 metros.",
-    "explanation_ru": "Подсветка заднего номера должна обеспечивать его четкую читаемость с расстояния не менее 20 метров при ясном небе ночью.",
+    "explanation_ru": "Устройство освещения заднего номерного знака должно позволять читать его символы ночью при ясной погоде с расстояния 20 метров.",
     "trap_warning": "Подсветка номера: четкая читаемость ровно с 20 метров!",
     "linguistic_focus": "Alumbrado de matrícula: lectura nítida a 20 metros de noche con tiempo claro.",
     "vocabulary_hints": [
@@ -1040,7 +1040,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Para advertir de una deceleración brusca se debe pulsar de forma reiterada y breve el pedal del freno para hacer parpadear las luces de freno rojas sin clavar el vehículo.",
-    "explanation_ru": "Прерывистые короткие нажатия на тормоз заставляют стоп-сигналы мигать, предупреждая едущих сзади о внезапной опасности и резком торможении.",
+    "explanation_ru": "Чтобы предупредить о резком замедлении, необходимо многократно и коротко нажимать на педаль тормоза, чтобы заставить мигать красные сигналы торможения, без резкой остановки транспортного средства.",
     "trap_warning": "Частые легкие нажатия на тормоз — официальный способ предупреждения о резкой остановке!",
     "linguistic_focus": "Frenada brusca: advertir mediante accionamiento reiterado del pedal de freno.",
     "vocabulary_hints": [
@@ -1073,7 +1073,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La luz de marcha atrás es blanca y solo debe poder encenderse cuando esté engranada la marcha hacia atrás en la caja de cambios.",
-    "explanation_ru": "Фонарь заднего хода светит белым цветом и зажигается автоматически исключительно при включении задней передачи.",
+    "explanation_ru": "Фонарь заднего хода белый и должен включаться только тогда, когда в коробке передач включена передача заднего хода.",
     "trap_warning": "Сзади белый свет излучает только фонарь заднего хода (и подсветка номера)!",
     "linguistic_focus": "Luz de marcha atrás: blanca y conectada con la marcha atrás.",
     "vocabulary_hints": [
@@ -1106,7 +1106,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La señal de emergencia consiste en el funcionamiento simultáneo e intermitente de todos los indicadores de dirección del vehículo, acompañado de un testigo rojo en el salpicadero.",
-    "explanation_ru": "Аварийная сигнализация — это одновременная пульсация всех указателей поворота автомобиля.",
+    "explanation_ru": "Аварийная сигнализация заключается в одновременной прерывистой работе всех указателей поворота транспортного средства, сопровождаемой красным индикатором на приборной панели.",
     "trap_warning": "Аварийка — это синхронная работа всех указателей поворота!",
     "linguistic_focus": "Señal de emergencia: funcionamiento simultáneo de todos los intermitentes.",
     "vocabulary_hints": [
@@ -1139,7 +1139,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La luz de emergencia debe utilizarse para advertir la inmovilización del vehículo por avería o accidente y para avisar a los que vienen detrás de una retención súbita en autopistas.",
-    "explanation_ru": "Аварийку на автостраде обязательно включают при внезапной резкой пробке или поломке, чтобы летящие сзади машины успели затормозить.",
+    "explanation_ru": "Аварийная сигнализация должна использоваться, чтобы предупредить об остановке транспортного средства из-за поломки или аварии и чтобы предупредить едущих сзади о внезапном заторе на автомагистралях.",
     "trap_warning": "Подъезжая к пробке на автостраде, включите аварийку для защиты своего багажника!",
     "linguistic_focus": "Luz de emergencia obligatoria ante retenciones súbitas e inmovilizaciones.",
     "vocabulary_hints": [
@@ -1172,7 +1172,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El vehículo no prioritario en servicio de urgencia debe advertirlo con la luz de emergencia, el claxon de forma intermitente y agitando un pañuelo, respetando siempre las normas de tráfico.",
-    "explanation_ru": "Частный автомобиль в экстренной роли скорой помощи включает аварийку, подает звуковые сигналы и машет белым платком, не нарушая запрещающих знаков светофора.",
+    "explanation_ru": "Неприоритетное транспортное средство, выполняющее срочную поездку, должно предупреждать об этом аварийной сигнализацией, прерывистым звуковым сигналом и размахиванием платком, всегда соблюдая правила дорожного движения.",
     "trap_warning": "Частная машина со включенной аварийкой и платком НЕ имеет права проезжать на красный свет!",
     "linguistic_focus": "Vehículo no prioritario en urgencia: luz de emergencia, claxon y pañuelo.",
     "vocabulary_hints": [
@@ -1205,7 +1205,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Al circular con alumbrado de intensidad inferior por avería en ruta, es obligatorio reducir la marcha hasta que la distancia de frenado quede contenida dentro del campo que iluminan los faros.",
-    "explanation_ru": "При слабом свете скорость должна быть снижена так, чтобы тормозной путь машины укладывался в видимое пятно света фар.",
+    "explanation_ru": "При движении с освещением меньшей интенсивности из-за поломки в пути обязательно снизить скорость настолько, чтобы тормозной путь оставался в пределах зоны, освещаемой фарами.",
     "trap_warning": "Скорость должна позволять затормозить внутри видимого пятна света!",
     "linguistic_focus": "Reducir la velocidad hasta permitir la detención dentro de la zona iluminada.",
     "vocabulary_hints": [
@@ -1238,7 +1238,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Circular sin alumbrado en situaciones de falta o disminución de visibilidad (de noche, en niebla o en túneles) tiene la consideración legal de infracción grave sancionada con 200 euros.",
-    "explanation_ru": "Езда без света в темноте или в тоннеле — это грубое правонарушение (infracción grave) со стандартным штрафом 200 евро.",
+    "explanation_ru": "Движение без освещения в условиях отсутствия или снижения видимости (ночью, в туман или в тоннелях) юридически считается серьезным нарушением, наказуемым штрафом в 200 евро.",
     "trap_warning": "Езда без света ночью или в тоннеле — infracción grave и 200 евро штрафа!",
     "linguistic_focus": "Circular sin alumbrado con visibilidad reducida: infracción grave de 200 euros.",
     "vocabulary_hints": [

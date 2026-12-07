@@ -50,7 +50,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El conductor debe mostrar con suficiente antelación, mediante la reducción paulatina de la velocidad, que efectivamente va a ceder el paso, sin obligar al que tiene prioridad a frenar o esquivar.",
-    "explanation_ru": "Водитель обязан заблаговременно и плавно снизить скорость, чтобы водитель главной дороги не испытывал сомнений и не был вынужден резко тормозить или менять курс.",
+    "explanation_ru": "Водитель должен заблаговременно показать, посредством постепенного снижения скорости, что он действительно собирается уступить дорогу, не вынуждая того, кто имеет приоритет, тормозить или уклоняться.",
     "trap_warning": "Если водителю на главной дороге пришлось даже слегка нажать на тормоз из-за вашего позднего замедления — вы нарушили требование 'уступить дорогу'!",
     "linguistic_focus": "Mandato de preaviso de conducta: 'reducción paulatina de velocidad sin forzar a modificar bruscamente trayectoria o marcha'.",
     "vocabulary_hints": [
@@ -83,7 +83,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Aun cuando se tenga semáforo verde o prioridad, ningún conductor debe penetrar en una intersección si la congestión del tráfico puede hacer que quede detenido obstaculizando el tráfico transversal.",
-    "explanation_ru": "Даже на зеленый свет категорически запрещено выезжать на перекресток, если затор не позволит освободить его и приведет к блокировке поперечного потока.",
+    "explanation_ru": "Даже при зеленом сигнале светофора или наличии приоритета ни один водитель не должен въезжать на перекресток, если затор может привести к тому, что он останется на нем, препятствуя поперечному движению.",
     "trap_warning": "Зеленый свет НЕ дает права блокировать перекресток! Если выезда нет — стойте перед стоп-линией.",
     "linguistic_focus": "Límite a la prioridad formal: 'Aun cuando goce de prioridad, ningún conductor deberá penetrar si puede quedar detenido'.",
     "vocabulary_hints": [
@@ -116,7 +116,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En defecto de señal que regule la preferencia, rige la regla general básica de prioridad a la derecha: se debe ceder el paso a los vehículos que se aproximen por el ramal derecho.",
-    "explanation_ru": "При отсутствии знаков действует базовое правило: помеха справа. Водитель уступает всем ТС, приближающимся с правой стороны.",
+    "explanation_ru": "При отсутствии знака, регулирующего приоритет, действует основное общее правило приоритета справа: необходимо уступать дорогу транспортным средствам, приближающимся по правому ответвлению.",
     "trap_warning": "Скорость автомобиля или намерение ехать прямо не дают преимущества на равнозначном перекрестке без знаков!",
     "linguistic_focus": "Regla supletoria universal: 'está obligado a cederlo a los vehículos que se aproximen por su derecha'.",
     "vocabulary_hints": [
@@ -150,7 +150,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Es una de las 4 excepciones a la regla de la derecha: los vehículos que circulan por una vía pavimentada tienen preferencia sobre los que proceden de una vía sin pavimentar, aunque vengan por la derecha.",
-    "explanation_ru": "Это исключение из помехи справа: ТС на асфальтированной дороге имеет безусловный приоритет перед выезжающим с грунтовки, даже если тот справа.",
+    "explanation_ru": "Это одно из 4 исключений из правила приоритета справа: транспортные средства, движущиеся по дороге с покрытием, имеют приоритет над теми, которые выезжают с дороги без покрытия, даже если они приближаются справа.",
     "trap_warning": "Ловушка помехи справа: выезжающий с грунтовки (camino de tierra) ВСЕГДА уступает асфальту!",
     "linguistic_focus": "Excepción tasada: 'preferencia de los que circulen por vía pavimentada frente a los procedentes de vía sin pavimentar'.",
     "vocabulary_hints": [
@@ -184,7 +184,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Segunda excepción a la regla de la derecha: los vehículos sobre raíles (trenes y tranvías) tienen derecho de prioridad sobre los demás usuarios, cualquiera que sea el lado por el que se aproximen.",
-    "explanation_ru": "Второе исключение из помехи справа: трамваи и поезда имеют приоритет перед безрельсовыми ТС, с какой бы стороны они ни ехали (даже слева!).",
+    "explanation_ru": "Второе исключение из правила приоритета справа: транспортные средства на рельсах (поезда и трамваи) имеют право приоритета над остальными участниками движения, с какой бы стороны они ни приближались.",
     "trap_warning": "Правило помехи справа НЕ действует против трамваев на нерегулируемых перекрестках: трамваю уступают всегда!",
     "linguistic_focus": "Privilegio de raíles: 'tienen prioridad sobre los demás usuarios, cualquiera que sea el lado por el que se aproximen'.",
     "vocabulary_hints": [
@@ -218,7 +218,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Tercera excepción a la regla de la derecha: en las glorietas, la prioridad corresponde a los vehículos que ya están dentro del anillo giratorio frente a los que pretenden entrar.",
-    "explanation_ru": "Третье исключение: на кольце приоритет у тех, кто уже едет внутри круга. Въезжающий обязан уступить.",
+    "explanation_ru": "Третье исключение из правила приоритета справа: на кольцевых развязках приоритет принадлежит транспортным средствам, уже находящимся внутри кольца, по отношению к тем, которые намереваются въехать.",
     "trap_warning": "В Испании на круге помеха справа не действует: въезжающие уступают едущим по кругу (хотя видят их слева)!",
     "linguistic_focus": "Regla del anillo: 'los que se hallen dentro de la vía circular tendrán preferencia sobre los que pretendan acceder'.",
     "vocabulary_hints": [
@@ -252,7 +252,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Cuarta excepción a la regla de la derecha: los vehículos que circulan por la autopista o autovía tienen prioridad de paso sobre los que pretenden acceder a ella por el carril de aceleración.",
-    "explanation_ru": "Четвертое исключение: основной поток автострады имеет безусловный приоритет перед въезжающими с полосы разгона.",
+    "explanation_ru": "Четвертое исключение из правила приоритета справа: транспортные средства, движущиеся по автомагистрали или автостраде, имеют приоритет над теми, которые намереваются въехать на нее по полосе разгона.",
     "trap_warning": "Выезжающий по полосе разгона ОБЯЗАН уступить основному потоку и при необходимости остановиться в начале полосы!",
     "linguistic_focus": "Preferencia de vía troncal: 'los vehículos que circulen por autopista tendrán preferencia sobre los que acceden'.",
     "vocabulary_hints": [
@@ -286,7 +286,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En la jerarquía de señales de tráfico, los agentes de la circulación ocupan el primer escalón absoluto y prevalecen sobre semáforos, señales verticales y marcas viales.",
-    "explanation_ru": "В иерархии сигналов жесты регулировщика стоят на самом верху и отменяют сигналы светофоров и дорожных знаков.",
+    "explanation_ru": "В иерархии дорожных сигналов агенты дорожного движения занимают первую, абсолютную ступень и имеют преимущество над светофорами, вертикальными знаками и дорожной разметкой.",
     "trap_warning": "Иерархия DGT: 1. Агенты > 2. Временные знаки > 3. Светофоры > 4. Вертикальные знаки > 5. Разметка > 6. Общие правила.",
     "linguistic_focus": "Jerarquía absoluta: 'las señales de los agentes prevalecen sobre cualquier otra norma o señal'.",
     "vocabulary_hints": [
@@ -319,7 +319,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La señal R-3 indica que la vía por la que se circula es una calzada con prioridad en todas las intersecciones sucesivas hasta que aparezca la señal de fin de prioridad (R-4).",
-    "explanation_ru": "Знак R-3 дает приоритет на всем протяжении дороги через все перекрестки до знака R-4 'Конец главной дороги'.",
+    "explanation_ru": "Знак R-3 указывает, что дорога, по которой осуществляется движение, является проезжей частью с приоритетом на всех последующих перекрестках, пока не появится знак конца приоритета (R-4).",
     "trap_warning": "В отличие от знака P-1 (приоритет на одном конкретном перекрестке), знак R-3 действует на всем протяжении улицы/дороги!",
     "linguistic_focus": "Alcance espacial continuado: 'calzada con prioridad sobre vehículos que circulen por otra vía hasta fin de prioridad'.",
     "vocabulary_hints": [
@@ -352,7 +352,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La señal P-2 advierte de una intersección en la que ninguna vía tiene preferencia sobre otra, por lo que rige la norma general de ceder el paso a la derecha.",
-    "explanation_ru": "Знак P-2 означает равнозначный перекресток: приоритета нет ни у кого, вы обязаны уступить тем, кто едет СПРАВА.",
+    "explanation_ru": "Знак P-2 предупреждает о перекрестке, на котором ни одна дорога не имеет приоритета над другой, поэтому действует общая норма уступать дорогу справа.",
     "trap_warning": "Опасная ловушка: знак P-2 НЕ дает вам приоритета, он напоминает, что вы обязаны пропустить помеху справа!",
     "linguistic_focus": "Significado normativo preventivo: 'peligro por proximidad de intersección donde tienen prioridad los de la derecha'.",
     "vocabulary_hints": [
@@ -385,7 +385,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La 'regla del doble STOP': primero se detiene siempre de forma obligatoria ante la línea de detención y, si no hay visibilidad, se avanza despacio y se hace una segunda parada con visibilidad total.",
-    "explanation_ru": "Правило двойного STOP: первая остановка всегда строго перед стоп-линией (скорость 0), затем плавный подъезд к краю и вторая полная остановка с обзором.",
+    "explanation_ru": "'Правило двойного STOP': сначала всегда обязательно останавливаются перед стоп-линией и, если нет видимости, медленно продвигаются вперед и делают вторую остановку с полной видимостью.",
     "trap_warning": "Проезд стоп-линии без остановки даже при плохой видимости — автоматический провал экзамена DGT!",
     "linguistic_focus": "Obligación de doble detención: 'detenerse ante la línea de detención y realizar segunda detención con visibilidad'.",
     "vocabulary_hints": [
@@ -419,7 +419,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los peatones gozan de preferencia absoluta en los pasos de peatones señalizados, en las aceras y en las zonas peatonales; los vehículos deben detenerse para dejarles pasar.",
-    "explanation_ru": "Пешеходы пользуются абсолютным приоритетом на зебрах, тротуарах и пешеходных зонах. Водитель обязан остановиться.",
+    "explanation_ru": "Пешеходы пользуются абсолютным приоритетом на обозначенных пешеходных переходах, на тротуарах и в пешеходных зонах; транспортные средства должны останавливаться, чтобы пропустить их.",
     "trap_warning": "Ждать, пока пешеход дойдет до середины, нельзя: как только пешеход ступил на переход (или намеревается перейти), вы обязаны уступить!",
     "linguistic_focus": "Preferencia absoluta: 'los peatones tienen preferencia en pasos para peatones, aceras y zonas peatonales'.",
     "vocabulary_hints": [
@@ -452,7 +452,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El Reglamento General de Circulación obliga a ceder el paso a los peatones cuando se gire con el vehículo para entrar en otra vía y haya peatones cruzándola, 'aunque no exista paso para éstos'.",
-    "explanation_ru": "Статья 65 RGC прямо обязывает уступать дорогу пешеходам при любом повороте на другую улицу, 'даже если там нет пешеходного перехода'.",
+    "explanation_ru": "Общий регламент дорожного движения обязывает уступать дорогу пешеходам, когда транспортное средство поворачивает для въезда на другую дорогу и есть пешеходы, пересекающие ее, 'даже если пешеходного перехода для них нет'.",
     "trap_warning": "Супер-ловушка DGT: отсутствие нарисованной зебры при повороте на другую улицу НЕ лишает пешеходов преимущества!",
     "linguistic_focus": "Tutela peatonal en giros: 'al girar para entrar en otra vía cederá el paso, aunque no exista paso para éstos'.",
     "vocabulary_hints": [
@@ -485,7 +485,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La ley impone el deber de ceder el paso a tropas en formación, filas escolares y comitivas organizadas, quedando totalmente prohibido cortar o cruzar a través de ellas.",
-    "explanation_ru": "Водители обязаны пропускать воинские колонны, ряды школьников и организованные процессии, пересекать их строй строго запрещено.",
+    "explanation_ru": "Закон возлагает обязанность уступать дорогу войскам в строю, школьным шеренгам и организованным процессиям; полностью запрещено разрывать их строй или пересекать его.",
     "trap_warning": "Категорически запрещено разрезать или вклиниваться в колонну школьников или военный строй!",
     "linguistic_focus": "Obligación de respeto colectivo: 'obligación de ceder el paso a tropas en formación, filas escolares y comitivas'.",
     "vocabulary_hints": [
@@ -518,7 +518,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los animales sólo tienen preferencia en cañadas debidamente señalizadas con la placa 'CAÑADA' bajo la señal P-23, o al girar el vehículo para entrar en otra vía.",
-    "explanation_ru": "Животные имеют приоритет только на каньядах (cañadas) с обязательной табличкой 'CAÑADA' под знаком P-23, либо при повороте ТС на другую дорогу.",
+    "explanation_ru": "Животные имеют приоритет только на скотопрогонных дорогах (cañadas), надлежащим образом обозначенных табличкой 'CAÑADA' под знаком P-23, или при повороте транспортного средства для въезда на другую дорогу.",
     "trap_warning": "Один лишь знак с коровой P-23 приоритета животным НЕ дает — обязательна табличка с надписью 'CAÑADA'!",
     "linguistic_focus": "Requisito cumulativo de señalización: 'en cañadas debidamente señalizadas con el panel CAÑADA'.",
     "vocabulary_hints": [
@@ -551,7 +551,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "A efectos de prioridad, los ciclistas en grupo constituyen una única unidad móvil: una vez que el primer ciclista entra en la glorieta o cruce, TODO el grupo adquiere la prioridad.",
-    "explanation_ru": "Группа велосипедистов приравнивается к одной большой машине: как только заехал первый — вся группа пользуется преимуществом до последнего велосипедиста.",
+    "explanation_ru": "В целях приоритета велосипедисты в группе образуют единую подвижную единицу: как только первый велосипедист въезжает на кольцевую развязку или пересечение, ВСЯ группа приобретает приоритет.",
     "trap_warning": "Ни в коем случае нельзя вклиниваться внутрь пелотона: вы обязаны дождаться проезда ВСЕЙ группы!",
     "linguistic_focus": "Principio de unidad móvil: 'serán considerados como una única unidad móvil; todo el grupo tiene prioridad'.",
     "vocabulary_hints": [
@@ -584,7 +584,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En un paso para ciclistas (señalizado con marcas viales discontinuas paralelas), los ciclistas tienen prioridad y no están obligados a bajarse de la bicicleta (a diferencia del paso de peatones común).",
-    "explanation_ru": "На велосипедном переезде (две параллельные прерывистые полосы) велосипедист имеет приоритет и едет ВЕРХОМ, слезать не требуется.",
+    "explanation_ru": "На велосипедном переходе (обозначенном параллельными прерывистыми линиями разметки) велосипедисты имеют приоритет и не обязаны слезать с велосипеда (в отличие от обычного пешеходного перехода).",
     "trap_warning": "На обычной пешеходной зебре велосипедист обязан спешиться, но на специальном paso para ciclistas он едет верхом с приоритетом!",
     "linguistic_focus": "Preferencia ciclista específica: 'tienen prioridad cuando circulen por carril bici o paso para ciclistas debidamente señalizado'.",
     "vocabulary_hints": [
@@ -617,7 +617,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Los conductores de vehículos de motor deben ceder el paso a los ciclistas cuando giren a derecha o izquierda para entrar en otra vía y haya un ciclista en sus proximidades.",
-    "explanation_ru": "При повороте направо или налево водитель автомобиля обязан пропустить велосипедиста, едущего рядом.",
+    "explanation_ru": "Водители механических транспортных средств должны уступать дорогу велосипедистам, когда они поворачивают направо или налево для въезда на другую дорогу и рядом находится велосипедист.",
     "trap_warning": "Классическая опасная авария: водитель поворачивает направо и сбивает едущего прямо попутного велосипедиста. Виноват всегда водитель авто!",
     "linguistic_focus": "Deber de cesión en giro: 'deberán ceder el paso a los ciclistas cuando giren para entrar en otra vía'.",
     "vocabulary_hints": [
@@ -651,7 +651,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Desde la reforma de la señal V-1, TODOS los vehículos de servicios de urgencia (policía, bomberos, ambulancias y protección civil) utilizan la luz de color AZUL en España.",
-    "explanation_ru": "По закону маячок V-1 синего цвета является единым для ВСЕХ экстренных служб Испании (полиции, пожарных, скорой помощи). Оранжевый маячок V-2 — только для тихоходов, дорожников и тракторов!",
+    "explanation_ru": "С момента реформы знака V-1 ВСЕ транспортные средства экстренных служб (полиция, пожарные, машины скорой помощи и гражданская защита) используют в Испании свет СИНЕГО цвета.",
     "trap_warning": "Раньше на скорых был оранжевый маяк, но сейчас в Испании СТРОГО СИНИЙ для всех экстренных служб!",
     "linguistic_focus": "Unificación cromática: 'señal luminosa V-1 de color azul para todos los servicios de urgencia'.",
     "vocabulary_hints": [
@@ -684,7 +684,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Tan pronto perciban las señales de un vehículo prioritario, los conductores deben facilitar el paso apartándose hacia la derecha o deteniéndose para dejar la vía expedita.",
-    "explanation_ru": "Водители обязаны немедленно принять вправо или остановиться, освобождая коридор движения спецтранспорту.",
+    "explanation_ru": "Как только водители воспринимают сигналы приоритетного транспортного средства, они должны облегчить проезд, отъезжая вправо или останавливаясь, чтобы освободить дорогу.",
     "trap_warning": "В пробках на автострадах действует правило спасательного коридора: левый ряд смещается влево, правые — вправо!",
     "linguistic_focus": "Obligación de facilitación: 'adoptar las medidas para facilitarles el paso, apartándose hacia su derecha o deteniéndose'.",
     "vocabulary_hints": [
@@ -717,7 +717,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La luz roja hacia adelante del vehículo policial es una orden de detención: el conductor debe detenerse en el margen derecho DELANTE del vehículo policial y permanecer sentado en su interior.",
-    "explanation_ru": "Красный свет вперед от полиции — приказ остановиться на правой обочине впереди патруля и оставаться внутри машины, ожидая указаний по мегафону.",
+    "explanation_ru": "Красный свет, направленный вперед от полицейского транспортного средства, является приказом об остановке: водитель должен остановиться на правой обочине ПЕРЕД полицейским транспортным средством и оставаться сидеть внутри своего автомобиля.",
     "trap_warning": "Категорически запрещено выходить из машины самостоятельно — оставайтесь внутри салона!",
     "linguistic_focus": "Orden policial imperativa: 'detenerlo en el lado derecho delante del vehículo policial y permanecer en su interior'.",
     "vocabulary_hints": [
@@ -750,7 +750,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Aunque un particular señalice una urgencia vital con claxon, emergencia o pañuelo, NO tiene la consideración de vehículo prioritario y está obligado a respetar todas las normas, especialmente semáforos y STOPs.",
-    "explanation_ru": "Частный автомобиль с платком НЕ становится спецмашиной: проезжать на красный сигнал светофора или игнорировать STOP ему строго запрещено!",
+    "explanation_ru": "Даже если частное лицо обозначает жизненно важную срочность звуковым сигналом, аварийной сигнализацией или платком, оно НЕ считается приоритетным транспортным средством и обязано соблюдать все нормы, особенно светофоры и знаки STOP.",
     "trap_warning": "Топ-ловушка DGT: платок и аварийка лишь просят понимания других водителей, но НИКОГДА не дают права нарушать правила!",
     "linguistic_focus": "Límite legal inquebrantable: 'en todo caso se deberán respetar las normas de circulación, sobre todo en intersecciones'.",
     "vocabulary_hints": [
@@ -783,7 +783,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La normativa de seguridad vial exige reducir la velocidad y dejar un margen de separación lateral mínimo de 1,5 metros al pasar junto a operarios y vehículos de auxilio prestando servicio.",
-    "explanation_ru": "Правила безопасности требуют обязательно снизить скорость и оставить боковой интервал не менее 1,5 метров при объезде машин техпомощи и людей на обочине.",
+    "explanation_ru": "Нормы безопасности дорожного движения требуют снизить скорость и оставить минимальный боковой интервал 1,5 метра при проезде мимо работников и транспортных средств помощи, находящихся при исполнении.",
     "trap_warning": "Интервал 1,5 метра обязателен не только для велосипедистов, но и для рабочих дорожных служб и эвакуаторов!",
     "linguistic_focus": "Margen de seguridad obligatorio: 'reducir la velocidad y dejar al menos 1,5 metros de separación lateral'.",
     "vocabulary_hints": [
@@ -816,7 +816,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La señal R-5 prohíbe el paso en estrechamientos si obliga a detenerse a los que vienen en sentido contrario (prioridad al sentido contrario). La señal contraria R-6 (cuadrada azul) da la prioridad.",
-    "explanation_ru": "Знак R-5 означает 'Приоритет встречного движения'. Красная стрелка с вашей стороны указывает на запрет проезда при наличии встречной машины.",
+    "explanation_ru": "Знак R-5 запрещает проезд в сужениях, если это вынуждает останавливаться тех, кто движется навстречу (приоритет встречного направления). Противоположный знак R-6 (синий квадрат) дает приоритет.",
     "trap_warning": "Круглый красный знак R-5 = уступи встречному! Квадратный синий знак R-6 = у тебя преимущество.",
     "linguistic_focus": "Significado de señales de estrechamiento: 'R-5 prohíbe el paso si obliga a detenerse al sentido contrario'.",
     "vocabulary_hints": [
@@ -849,7 +849,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Regla de oro de los estrechamientos sin señalizar: la preferencia de paso la tiene el que hubiere entrado primero. Sólo en caso de duda sobre quién entró primero se acude a la tabla de vehículos.",
-    "explanation_ru": "Главное правило нерегулируемого сужения: преимущество у того, кто ЗАЕХАЛ ПЕРВЫМ. Таблица типов машин применяется только при сомнениях (одновременном въезде)!",
+    "explanation_ru": "Золотое правило нерегулируемых сужений: преимущество имеет тот, кто въехал первым. Только в случае сомнения в том, кто въехал первым, прибегают к таблице транспортных средств.",
     "trap_warning": "Типичная ошибка: сразу смотреть таблицу ТС. Нет! Сначала проверяется, кто заехал первым.",
     "linguistic_focus": "Criterio temporal prioritario: 'tendrá derecho de preferencia el que hubiere entrado primero'.",
     "vocabulary_hints": [
@@ -882,7 +882,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En el orden oficial de estrechamientos: 4. Turismos con remolque hasta 750 kg > 5. Autobuses > 6. Camiones rígidos. El turismo con remolque tiene prioridad sobre el camión.",
-    "explanation_ru": "По таблице DGT маневрировать задним ходом с прицепом сложнее: легковой авто с прицепом (4) имеет приоритет перед автобусом (5) и грузовиком (6)!",
+    "explanation_ru": "В официальном порядке для сужений: 4. Легковые автомобили с прицепом до 750 кг > 5. Автобусы > 6. Одиночные грузовые автомобили. Легковой автомобиль с прицепом имеет приоритет над грузовым автомобилем.",
     "trap_warning": "Ловушка экзамена: многие думают, что тяжелый грузовик имеет приоритет перед легковой с прицепом. Наоборот, прицеп выше в списке!",
     "linguistic_focus": "Orden de maniobrabilidad: 'turismos con remolque (4.º) prevalecen sobre autobuses (5.º) y camiones (6.º)'.",
     "vocabulary_hints": [
@@ -916,7 +916,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En la escala de preferencia de paso: 5. Vehículos destinados al transporte colectivo de viajeros (autobuses) tienen preferencia sobre 6. Camiones, tractocamiones y furgones.",
-    "explanation_ru": "В таблице очередности: автобусы (5) пропускаются вперед перед грузовиками (6). Пассажирский транспорт имеет приоритет перед грузовым.",
+    "explanation_ru": "В шкале приоритета: 5. Транспортные средства, предназначенные для коллективной перевозки пассажиров (автобусы), имеют приоритет над 6. Грузовыми автомобилями, седельными тягачами и фургонами.",
     "trap_warning": "Автобус всегда имеет приоритет перед одиночным грузовиком при разъезде в узком месте!",
     "linguistic_focus": "Prelación de transporte público: 'autobuses (5.º) prevalecen sobre camiones (6.º)'.",
     "vocabulary_hints": [
@@ -982,7 +982,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En tramos con gran pendiente (>= 7%), la preferencia es siempre del vehículo que sube (sentido ascendente), salvo que tenga un apartadero más cerca. Tropezar o arrancar en subida es mucho más complejo y peligroso.",
-    "explanation_ru": "На крутом уклоне (от 7%) преимущество ВСЕГДА у того, кто ЕДЕТ ВВЕРХ (на подъем). Тот, кто едет вниз, обязан остановиться и уступить дорогу.",
+    "explanation_ru": "На участках с большим уклоном (>= 7%) преимущество всегда у транспортного средства, которое поднимается (восходящее направление), если только у него нет разъезда ближе. Останавливаться или трогаться на подъеме гораздо сложнее и опаснее.",
     "trap_warning": "Золотое правило DGT и симулятора: на уклоне >= 7% преимущество ВСЕГДА у того, кто ПОДНИМАЕТСЯ (ascendente)!",
     "linguistic_focus": "Preferencia ascendente: 'tendrá preferencia el vehículo que circule en sentido ascendente, salvo apartadero'.",
     "vocabulary_hints": [
@@ -1016,7 +1016,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La ley prohíbe taxativamente que dos vehículos que necesiten autorización especial de circulación se crucen en puentes si el ancho de la calzada es inferior a 6 metros (al menos 3 metros por sentido).",
-    "explanation_ru": "Закон запрещает разъезд спецтранспорта на мостах шириной менее 6 метров (требуется не менее 3 метров на полосу).",
+    "explanation_ru": "Закон категорически запрещает разъезд двух транспортных средств, требующих специального разрешения на движение, на мостах, если ширина проезжей части менее 6 метров (по крайней мере 3 метра на направление).",
     "trap_warning": "Критерий для мостов: минимум 6 метров ширины для безопасного разъезда негабаритов!",
     "linguistic_focus": "Prohibición técnica en puentes: 'no podrán cruzarse en los puentes si el ancho es inferior a 6 metros'.",
     "vocabulary_hints": [
@@ -1049,7 +1049,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En obras, los vehículos deben colocarse en fila uno detrás de otro lo más arrimados posible al borde derecho sin adelantar, y seguir estrictamente las órdenes del personal de obra.",
-    "explanation_ru": "На дорожных работах запрещено обгонять очередь: нужно встать позади в ряд как можно правее и подчиняться командам рабочих.",
+    "explanation_ru": "В местах дорожных работ транспортные средства должны выстраиваться друг за другом как можно ближе к правому краю, не обгоняя, и строго следовать указаниям персонала дорожных работ.",
     "trap_warning": "Указания дорожных рабочих со знаками/жезлами обязательны для выполнения всеми водителями!",
     "linguistic_focus": "Disciplina de cola en obras: 'se colocará detrás de él lo más arrimado a la derecha y seguirá las indicaciones del personal de obra'.",
     "vocabulary_hints": [
@@ -1083,7 +1083,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Está terminantemente prohibido penetrar en un paso a nivel cuando las barreras o semibarreras estén cerradas o en movimiento, o cuando el semáforo rojo lo prohíba.",
-    "explanation_ru": "Запрещено выезжать на пути, если шлагбаумы закрыты ИЛИ находятся в движении (начинают опускаться или подниматься).",
+    "explanation_ru": "Категорически запрещено въезжать на железнодорожный переезд, когда шлагбаумы или полушлагбаумы закрыты или движутся, либо когда это запрещает красный сигнал светофора.",
     "trap_warning": "Движение шлагбаума (даже если он только шевельнулся) категорически запрещает въезд на рельсы!",
     "linguistic_focus": "Prohibición taxativa: 'ningún usuario deberá penetrar cuyas barreras estén cerradas o en movimiento'.",
     "vocabulary_hints": [
@@ -1116,7 +1116,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La primera obligación ineludible es el rápido desalojo de los ocupantes para poner a salvo sus vidas. Después se intentará dejar el paso expedito y avisar a los maquinistas.",
-    "explanation_ru": "Первое и безусловное действие — спасение жизней: немедленно высадить всех пассажиров из машины и отвести от путей!",
+    "explanation_ru": "Первой неукоснительной обязанностью является быстрая эвакуация находящихся внутри людей для спасения их жизней. Затем необходимо попытаться освободить переезд и предупредить машинистов.",
     "trap_warning": "Человеческая жизнь всегда важнее автомобиля: сначала высадка людей, потом попытки толкать машину!",
     "linguistic_focus": "Prioridad de salvamento: 'rápido desalojo de los ocupantes del vehículo y dejar el paso expedito'.",
     "vocabulary_hints": [
@@ -1182,7 +1182,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En túneles la distancia de seguridad está cuantificada por ley: mínimo 100 metros (4 segundos) para vehículos de hasta 3.500 kg, y mínimo 150 metros (6 segundos) para vehículos de más de 3.500 kg.",
-    "explanation_ru": "В тоннелях закон устанавливает жесткую дистанцию: для легковых авто — минимум 100 метров (4 секунды); для грузовиков >3,5 т — минимум 150 метров (6 секунд).",
+    "explanation_ru": "В тоннелях дистанция безопасности установлена законом: минимум 100 метров (4 секунды) для транспортных средств массой до 3 500 кг и минимум 150 метров (6 секунд) для транспортных средств массой более 3 500 кг.",
     "trap_warning": "Вне тоннеля дистанция в метрах не фиксирована, а ВНУТРИ ТОННЕЛЯ — жестко 100 метров для легковых авто!",
     "linguistic_focus": "Cuantificación métrica reforzada en túneles: 'al menos 100 metros o un intervalo mínimo de cuatro segundos'.",
     "vocabulary_hints": [
@@ -1215,7 +1215,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En incendio en túnel es vital dejar las llaves puestas y las puertas abiertas sin seguro para que los equipos de rescate y bomberos puedan desplazar el vehículo. Los ocupantes huyen a pie hacia la salida o refugio en sentido contrario al fuego.",
-    "explanation_ru": "При пожаре в тоннеле ключи ОСТАВЛЯЮТ В ЗАМКЕ, а двери НЕ ЗАПИРАЮТ, чтобы пожарные могли убрать машину с дороги. Люди бегут от огня к выходу.",
+    "explanation_ru": "При пожаре в тоннеле жизненно важно оставить ключи в замке зажигания и двери открытыми без блокировки, чтобы спасатели и пожарные могли переместить транспортное средство. Находящиеся внутри люди убегают пешком к выходу или укрытию в направлении от огня.",
     "trap_warning": "Ловушка экзамена: закрыть машину на ключ при пожаре в тоннеле категорически ЗАПРЕЩЕНО!",
     "linguistic_focus": "Protocolo contra incendios en túnel: 'dejará la llave puesta y las puertas abiertas... en sentido contrario al fuego'.",
     "vocabulary_hints": [
@@ -1248,7 +1248,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Si la inmovilización es por tráfico (atasco), NO se abandona el vehículo por seguridad. Se debe apagar el motor para no acumular monóxido de carbono tóxico y mantener las luces de posición.",
-    "explanation_ru": "При пробке выходить из машины в тоннеле ЗАПРЕЩЕНО. Водитель глушит двигатель (чтобы не отравиться выхлопными газами) и оставляет габариты.",
+    "explanation_ru": "Если транспортное средство остановилось из-за движения (затора), из соображений безопасности его НЕ покидают. Следует заглушить двигатель, чтобы не накапливался токсичный угарный газ, и оставить включенными габаритные огни.",
     "trap_warning": "Различие DGT: при пожаре/аварии машину покидают, при заторе/пробке — остаются внутри и глушат двигатель!",
     "linguistic_focus": "Conducta en retención: 'no deberán abandonar el vehículo; apagará el motor y mantendrá luces de posición'.",
     "vocabulary_hints": [

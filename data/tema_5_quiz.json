@@ -17,7 +17,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los estudios de seguridad vial señalan que la velocidad excesiva o inadecuada es un factor determinante en más del 25% de los siniestros con víctimas mortales y heridos graves.",
-    "explanation_ru": "Исследования безопасности движения показывают, что чрезмерная или несоответствующая скорость выступает ключевым фактором более чем в 25% ДТП с пострадавшими.",
+    "explanation_ru": "Исследования в области безопасности дорожного движения показывают, что чрезмерная или несоответствующая скорость является определяющим фактором более чем в 25% аварий с погибшими и тяжелоранеными.",
     "trap_warning": "Ловушка категоричности: ответ '100%' неверен, так как есть и другие независимые причины (отвлечение внимания, алкоголь). Нормативный показатель — более 25%.",
     "linguistic_focus": "Cuantificación estadística oficial: 'factor de riesgo determinante en más de un 25% de los siniestros'.",
     "vocabulary_hints": [
@@ -50,7 +50,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La velocidad máxima es el límite superior de velocidad legalmente permitido para la vía por la que se circula, bien de forma genérica o señalizada.",
-    "explanation_ru": "Максимальная скорость — это установленный законом верхний предел скорости для данной дороги (общий либо по знакам).",
+    "explanation_ru": "Максимальная скорость — это верхний предел скорости, законодательно разрешенный для дороги, по которой осуществляется движение, будь то в общем порядке или по знакам.",
     "trap_warning": "Субъективное ощущение комфорта водителя не имеет юридической силы при определении максимального лимита!",
     "linguistic_focus": "Definición legal: 'límite superior de velocidad permitido para la vía'.",
     "vocabulary_hints": [
@@ -83,7 +83,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Circular a una velocidad inferior a la mínima permitida sin justificación constituye circular a 'velocidad anormalmente reducida', lo cual está prohibido por entorpecer el tráfico.",
-    "explanation_ru": "Движение ниже минимального предела без уважительной причины квалифицируется как 'аномально сниженная скорость' и запрещено, так как создает опасность для потока.",
+    "explanation_ru": "Движение со скоростью ниже минимально разрешенной без уважительной причины означает движение с 'аномально сниженной скоростью', что запрещено, поскольку мешает движению.",
     "trap_warning": "Экономия топлива или неуверенность за рулем НЕ являются уважительной причиной для езды с аномально низкой скоростью!",
     "linguistic_focus": "Término legal taxativo: 'velocidad anormalmente reducida' (inferior a la mínima permitida).",
     "vocabulary_hints": [
@@ -116,7 +116,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Aunque numéricamente no supere el límite máximo de 90 km/h, la velocidad es inadecuada porque no se adapta a las condiciones meteorológicas adversas y genera grave riesgo de accidente.",
-    "explanation_ru": "Даже если цифра на спидометре укладывается в 90 км/ч, скорость является неадекватной, так как не соответствует дождю и туману и создает прямую угрозу потери управления.",
+    "explanation_ru": "Хотя численно она не превышает максимальный предел 90 км/ч, скорость является несоответствующей, потому что не приспособлена к неблагоприятным погодным условиям и создает серьезный риск аварии.",
     "trap_warning": "Классическая ловушка DGT: разрешенная законом цифра может быть опасной и неадекватной скоростью при плохой погоде!",
     "linguistic_focus": "Distinción conceptual: velocidad dentro de los límites numéricos pero 'inadecuada' por circunstancias.",
     "vocabulary_hints": [
@@ -149,7 +149,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La velocidad adecuada está siempre entre la máxima y la mínima permitida, adaptándose a las circunstancias de la vía, del tráfico, del vehículo y del conductor para poder controlar el vehículo ante imprevistos.",
-    "explanation_ru": "Адекватная скорость находится строго между минимальным и максимальным лимитами, непрерывно подстраиваясь под дорожную обстановку для полного контроля над автомобилем.",
+    "explanation_ru": "Соответствующая скорость всегда находится между максимально и минимально разрешенной, приспосабливаясь к обстоятельствам, связанным с дорогой, движением, транспортным средством и водителем, чтобы иметь возможность контролировать транспортное средство при непредвиденных ситуациях.",
     "trap_warning": "Адекватная скорость не равна автоматически максимальной! На сухой свободной трассе она может быть близка к максимуму, а в плотном потоке — существенно ниже.",
     "linguistic_focus": "Definición canónica: 'por debajo de la velocidad máxima y por encima de la mínima, adaptándose a las condiciones cambiantes'.",
     "vocabulary_hints": [
@@ -215,7 +215,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En autopistas y autovías, los turismos, motocicletas, autocaravanas de MMA <= 3.500 kg y pick-ups tienen un límite máximo de 120 km/h y un mínimo genérico de 60 km/h.",
-    "explanation_ru": "На автомагистралях и автовиях для легковых авто, мотоциклов, легких автодомов и пикапов предел составляет 120 км/ч максимум и 60 км/ч минимум.",
+    "explanation_ru": "На автомагистралях и автострадах для легковых автомобилей, мотоциклов, автодомов с MMA <= 3 500 кг и пикапов максимальный предел составляет 120 км/ч, а общий минимум — 60 км/ч.",
     "trap_warning": "Минимум на автомагистрали строго 60 км/ч для всех типов ТС, которым разрешен въезд!",
     "linguistic_focus": "Horquilla reglamentaria básica: 'límite máximo 120 km/h y mínimo 60 km/h'.",
     "vocabulary_hints": [
@@ -248,7 +248,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los derivados de turismo, los vehículos mixtos adaptables y los autobuses tienen un límite máximo de 100 km/h en autopistas y autovías.",
-    "explanation_ru": "Для derivados de turismo, mixtos adaptables и автобусов максимальная скорость на автомагистралях составляет 100 км/ч.",
+    "explanation_ru": "Производные легковых автомобилей (derivados de turismo), грузопассажирские автомобили (vehículos mixtos adaptables) и автобусы имеют максимальный предел 100 км/ч на автомагистралях и автострадах.",
     "trap_warning": "Внешне производные фургоны похожи на легковушки, но по документам это derivados/mixtos, их лимит на автописте — 100 км/ч, а не 120!",
     "linguistic_focus": "Escalón intermedio de velocidad: '100 km/h para derivados de turismo, mixtos y autobuses'.",
     "vocabulary_hints": [
@@ -281,7 +281,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Todo automóvil con remolque (sea ligero o no ligero) tiene un límite máximo de 90 km/h en autopistas y autovías.",
-    "explanation_ru": "Любой легковой автомобиль с прицепом (независимо от того, легкий прицеп до 750 кг или тяжелый) на скоростных трассах ограничен скоростью 90 км/ч.",
+    "explanation_ru": "Любой автомобиль с прицепом (легким или нет) имеет максимальный предел 90 км/ч на автомагистралях и автострадах.",
     "trap_warning": "Частая ошибка: думать, что легкий прицеп (<=750 кг) позволяет ехать 120 км/ч. Нет, любой прицеп снижает планку на трассе до 90 км/ч!",
     "linguistic_focus": "Norma de conjuntos: 'automóviles con remolque: límite máximo 90 km/h en autopistas y autovías'.",
     "vocabulary_hints": [
@@ -314,7 +314,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En carreteras convencionales rige el límite general unificado de 90 km/h tanto para turismos, motocicletas y autocaravanas ligeras como para autobuses y vehículos mixtos.",
-    "explanation_ru": "На обычных загородных трассах действует единый лимит 90 км/ч как для легковых машин и мотоциклов, так и для автобусов и mixtos.",
+    "explanation_ru": "На обычных дорогах действует единый общий предел 90 км/ч как для легковых автомобилей, мотоциклов и легких автодомов, так и для автобусов и грузопассажирских автомобилей.",
     "trap_warning": "Внимание: автобус на обычной дороге имеет тот же предел, что и легковая машина — 90 км/ч (а на автостраде автобус ограничен 100, а легковушка 120)!",
     "linguistic_focus": "Equiparación normativa: 'límite de 90 km/h aplicable a turismos, motocicletas y autobuses'.",
     "vocabulary_hints": [
@@ -347,7 +347,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El titular de la vía puede elevar el límite a 100 km/h en carreteras convencionales con separación física de sentidos, pero requiere señal expresa y sólo beneficia a turismos, motocicletas y autocaravanas de MMA <= 3.500 kg.",
-    "explanation_ru": "Собственник дороги вправе поднять планку до 100 км/ч при наличии физического разделителя, но обязательно через знак и только для легковых машин, мотоциклов и легких автодомов.",
+    "explanation_ru": "Владелец дороги может повысить предел до 100 км/ч на обычных дорогах с физическим разделением направлений, но для этого требуется специальный знак, и это распространяется только на легковые автомобили, мотоциклы и автодомы с MMA <= 3 500 кг.",
     "trap_warning": "Этот повышенный лимит 100 км/ч не распространяется на грузовики, фургоны или автомобили с прицепом!",
     "linguistic_focus": "Facultad administrativa reglada: 'el titular de la vía podrá fijar un límite máximo de 100 km/h exclusivamente para...'.",
     "vocabulary_hints": [
@@ -380,7 +380,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En carreteras convencionales, los camiones, tractocamiones, furgonetas, vehículos articulados y automóviles con remolque tienen un límite de 80 km/h.",
-    "explanation_ru": "На обычных загородных дорогах грузовики, фургоны, тягачи, автопоезда и машины с прицепом имеют лимит 80 км/ч.",
+    "explanation_ru": "На обычных дорогах грузовые автомобили, седельные тягачи, фургоны, сочлененные транспортные средства и автомобили с прицепом имеют предел 80 км/ч.",
     "trap_warning": "Фургоны (furgonetas) не приравнены к легковушкам: на обычной трассе они едут 80 км/ч, а не 90!",
     "linguistic_focus": "Límite específico de transporte de mercancías: '80 km/h para camiones y furgonetas'.",
     "vocabulary_hints": [
@@ -413,7 +413,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En autopistas y autovías que discurren dentro de poblado, el límite genérico es de 80 km/h (ampliable por acuerdo municipal sin superar los límites de fuera de poblado).",
-    "explanation_ru": "На скоростных трассах в пределах городской черты действует общий лимит 80 км/ч для всех ТС (может быть увеличен знаками, но не выше 120).",
+    "explanation_ru": "На автомагистралях и автострадах, проходящих в пределах населенного пункта, общий предел составляет 80 км/ч (может быть повышен по муниципальному соглашению без превышения пределов, действующих вне населенных пунктов).",
     "trap_warning": "В черте города на обычной улице — 50/30/20, а на городской автомагистрали — именно 80 км/ч, а не 120!",
     "linguistic_focus": "Límite territorial específico: 'autopistas y autovías dentro de poblado: 80 km/h'.",
     "vocabulary_hints": [
@@ -446,7 +446,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En vías sin pavimentar (caminos de tierra o grava), el límite máximo de velocidad es de 30 km/h para todo tipo de vehículos sin excepción.",
-    "explanation_ru": "На дорогах без покрытия (грунтовка, гравий) действует жесткий предел 30 км/ч для абсолютно любого транспорта, включая полноприводные внедорожники.",
+    "explanation_ru": "На дорогах без покрытия (грунтовых или гравийных) максимальный предел скорости составляет 30 км/ч для всех типов транспортных средств без исключения.",
     "trap_warning": "Полный привод 4х4 не дает права превышать лимит 30 км/ч на грунтовке!",
     "linguistic_focus": "Universalidad de la norma: 'en vías sin pavimentar, 30 km/h para todo tipo de vehículos'.",
     "vocabulary_hints": [
@@ -512,7 +512,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El Reglamento General de Circulación permite a los ciclistas superar los 45 km/h en aquellos tramos (como descensos prolongados) donde sea seguro hacerlo. Los ciclomotores, en cambio, nunca pueden superarla.",
-    "explanation_ru": "Правила разрешают велосипедистам превышать 45 км/ч на благоприятных участках и спусках при условии безопасности. Водителям мопедов это категорически запрещено.",
+    "explanation_ru": "Общий регламент дорожного движения разрешает велосипедистам превышать 45 км/ч на тех участках (например, затяжных спусках), где это безопасно. Мопедам, напротив, никогда нельзя превышать эту скорость.",
     "trap_warning": "Исключение касается ТОЛЬКО велосипедов! Мопеды превышать 45 км/ч не имеют права ни при каких обстоятельствах.",
     "linguistic_focus": "Excepción legal expresa: 'los conductores de bicicletas podrán superar dicha velocidad máxima en aquellos tramos favorables'.",
     "vocabulary_hints": [
@@ -578,7 +578,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Si un vehículo especial puede desarrollar más de 60 km/h en llano por construcción, puede acceder a autopistas y autovías y su velocidad máxima permitida es de 70 km/h.",
-    "explanation_ru": "Если спецтехника способна по паспорту ехать быстрее 60 км/ч по ровной дороге, ей разрешен выезд на автомагистрали с максимальной скоростью 70 км/ч.",
+    "explanation_ru": "Если специальное транспортное средство по своей конструкции может развивать более 60 км/ч на ровной дороге, оно может выезжать на автомагистрали и автострады, и его максимально разрешенная скорость составляет 70 км/ч.",
     "trap_warning": "Если спецтехника не может развивать 60 км/ч в llano, въезд на автомагистраль категорически запрещен!",
     "linguistic_focus": "Requisito de acceso a vías rápidas: 'superior a 60 km/h en llano -> velocidad máxima 70 km/h'.",
     "vocabulary_hints": [
@@ -611,7 +611,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El conductor debe circular a velocidad moderada y, si fuera preciso, detener el vehículo cuando haya peatones en la calzada o pueda preverse su irrupción, especialmente niños o ancianos.",
-    "explanation_ru": "Водитель обязан снизить скорость до умеренной и, при необходимости, полностью остановиться, если на дороге есть пешеходы или вероятно их появление.",
+    "explanation_ru": "Водитель должен двигаться с умеренной скоростью и, при необходимости, останавливать транспортное средство, когда на проезжей части находятся пешеходы или можно предвидеть их появление, особенно детей или пожилых людей.",
     "trap_warning": "Подача звукового сигнала пешеходам в городе запрещена, правильное действие — снижение скорости вплоть до остановки!",
     "linguistic_focus": "Mandato preventivo reforzado: 'Se circulará a velocidad moderada y, si fuera preciso, se detendrá el vehículo'.",
     "vocabulary_hints": [
@@ -644,7 +644,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Se debe moderar la velocidad y detenerse si fuera preciso, previendo que los viajeros (sobre todo niños) puedan cruzar la calzada de forma imprevista ocultos por el autobús.",
-    "explanation_ru": "Необходимо снизить скорость и при необходимости остановиться, так как выходящие пассажиры (особенно школьники) могут неожиданно выйти из-за автобуса на дорогу.",
+    "explanation_ru": "Следует снижать скорость и при необходимости останавливаться, предполагая, что пассажиры (особенно дети) могут неожиданно пересекать проезжую часть, скрытые автобусом.",
     "trap_warning": "Останавливаться намертво позади автобуса не требуется, если дорога свободна и обеспечена безопасность — требуется именно модерация скорости.",
     "linguistic_focus": "Focalización de riesgo: 'aproximarse a un autobús en parada, principalmente transporte escolar'.",
     "vocabulary_hints": [
@@ -677,7 +677,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El Reglamento General de Circulación establece que en intersecciones señalizadas sin prioridad donde la visibilidad sea prácticamente nula, la velocidad de los vehículos no deberá exceder de 50 km/h.",
-    "explanation_ru": "ПДД Испании четко устанавливают: на обозначенных перекрестках без приоритета при практически нулевой видимости скорость не должна превышать 50 км/ч.",
+    "explanation_ru": "Общий регламент дорожного движения устанавливает, что на обозначенных перекрестках без приоритета, где видимость практически нулевая, скорость транспортных средств не должна превышать 50 км/ч.",
     "trap_warning": "Точная цифра по регламенту — не более 50 км/ч. Разумеется, если нужно уступить дорогу — придется остановиться совсем.",
     "linguistic_focus": "Tope legal específico: 'no deberá exceder de 50 kilómetros por hora'.",
     "vocabulary_hints": [
@@ -710,7 +710,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Ante un deslumbramiento, se debe reducir la velocidad e incluso detenerse totalmente DENTRO DEL PROPIO CARRIL. Está prohibido tirarse al arcén a ciegas por riesgo de atropellar peatones o ciclistas.",
-    "explanation_ru": "При ослеплении водитель обязан снизить скорость вплоть до полной остановки СТРОГО В ПРЕДЕЛАХ СВОЕЙ ПОЛОСЫ. Сворачивать на обочину вслепую смертельно опасно!",
+    "explanation_ru": "При ослеплении необходимо снизить скорость и даже полностью остановиться В ПРЕДЕЛАХ СВОЕЙ ПОЛОСЫ. Запрещено вслепую бросаться на обочину из-за риска сбить пешеходов или велосипедистов.",
     "trap_warning": "Ловушка DGT: вариант 'съехать на обочину' — частая фатальная ошибка учеников. Тормозить можно ТОЛЬКО в своей полосе!",
     "linguistic_focus": "Mandato de permanencia en carril: 'incluso hasta la detención total dentro de su carril'.",
     "vocabulary_hints": [
@@ -743,7 +743,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En vías urbanas que disponen de plataforma única (calzada y acera al mismo nivel sin bordillo delimitador), el límite genérico es de 20 km/h.",
-    "explanation_ru": "На городских улицах с единым уровнем покрытия (без перепада высот и бордюров) действует лимит 20 км/ч.",
+    "explanation_ru": "На городских дорогах с единым дорожным полотном (проезжая часть и тротуар на одном уровне без разграничительного бордюра) общий предел составляет 20 км/ч.",
     "trap_warning": "Формула городских скоростей: платформа уника = 20, одна полоса = 30, две и более полосы = 50 км/ч!",
     "linguistic_focus": "Primer escalón urbano: '20 km/h en vías con plataforma única de calzada y acera'.",
     "vocabulary_hints": [
@@ -809,7 +809,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La normativa estipula expresamente que los carriles reservados al transporte público (carril bus) no se contabilizan para el cómputo de carriles. Al quedar sólo 1 carril ordinario, el límite es de 30 km/h.",
-    "explanation_ru": "ПДД Испании прямо указывают, что полосы bus/taxi не засчитываются при расчете лимита. Поскольку для обычного транспорта осталась 1 полоса, действует лимит 30 км/ч!",
+    "explanation_ru": "Нормативные правила прямо предусматривают, что полосы, зарезервированные для общественного транспорта (полоса для автобусов), не учитываются при подсчете полос. Поскольку остается только 1 обычная полоса, предел составляет 30 км/ч.",
     "trap_warning": "Топ-ловушка экзаменов DGT: наличие полосы bus/taxi НЕ дает права ехать 50 км/ч, лимит остается 30 км/ч!",
     "linguistic_focus": "Regla técnica de cómputo excluyente: 'los carriles reservados para transporte público no serán contabilizados'.",
     "vocabulary_hints": [
@@ -842,7 +842,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El límite genérico de velocidad en travesías es de 50 km/h para todo tipo de vehículos (salvo acuerdo municipal y titular de la vía debidamente señalizado).",
-    "explanation_ru": "Общий лимит на травесиях (сквозных участках трасс через поселки) составляет 50 км/ч для всех типов ТС.",
+    "explanation_ru": "Общий предел скорости на травесиях составляет 50 км/ч для всех типов транспортных средств (за исключением случая, когда иное установлено соглашением муниципалитета и владельца дороги и надлежащим образом обозначено знаками).",
     "trap_warning": "На травесии скорость не 90 и не 30 (по формуле улиц), а именно 50 км/ч для всех видов транспорта!",
     "linguistic_focus": "Límite específico para travesías: 'el límite genérico en travesías es de 50 km/h para todo tipo de vehículos'.",
     "vocabulary_hints": [
@@ -908,7 +908,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En autopistas y autovías se prohíbe la circulación de vehículos de motor a menos de 60 km/h sin causa justificada, 'aunque no circulen otros vehículos'. Es velocidad anormalmente reducida.",
-    "explanation_ru": "На автомагистралях запрещено двигаться со скоростью менее 60 км/ч без причины, 'даже если на дороге нет других автомобилей'. Это прямое нарушение правил.",
+    "explanation_ru": "На автомагистралях и автострадах запрещается движение механических транспортных средств со скоростью менее 60 км/ч без уважительной причины, 'даже если по дороге не едут другие транспортные средства'. Это аномально сниженная скорость.",
     "trap_warning": "Фраза 'хотя и нет других машин' — типичная уловка! Минимальный предел 60 км/ч действует абсолютно всегда, вне зависимости от плотности трафика.",
     "linguistic_focus": "Prohibición categórica: 'se prohíbe a una velocidad inferior a 60 km/h, aunque no circulen otros vehículos'.",
     "vocabulary_hints": [
@@ -1040,7 +1040,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Sobre las velocidades genéricas prevalecen las fijadas por señales, las impuestas a determinados conductores por causas personales y las derivadas de las características del vehículo o su carga.",
-    "explanation_ru": "Над общими нормами дороги всегда превалируют конкретные дорожные знаки, ограничения по здоровью водителя и особенности автомобиля или груза.",
+    "explanation_ru": "Над общими скоростями имеют преимущество скорости, установленные знаками, предписанные отдельным водителям по личным причинам и вытекающие из характеристик транспортного средства или его груза.",
     "trap_warning": "Скорость потока не оправдывает нарушение знака! Знак всегда выше общего правила дороги.",
     "linguistic_focus": "Principio de jerarquía normativa: 'prevalecerán las velocidades que se fijen a través de las correspondientes señales'.",
     "vocabulary_hints": [
@@ -1139,7 +1139,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La señal S-7 es de velocidad máxima aconsejada: recomienda no rebasar esa velocidad aunque las condiciones sean buenas, pero no tiene carácter sancionador por sí misma.",
-    "explanation_ru": "Знак S-7 — рекомендуемая максимальная скорость: он советует не ехать быстрее 70 км/ч, но сам по себе не является запретом и штраф за него не выписывается.",
+    "explanation_ru": "Знак S-7 — это рекомендуемая максимальная скорость: он рекомендует не превышать эту скорость, даже если условия хорошие, но сам по себе не имеет санкционного характера.",
     "trap_warning": "Форма знака определяет его юридическую силу: круглый красный = запрет, круглый синий = обязанность, КВАДРАТНЫЙ синий = рекомендация!",
     "linguistic_focus": "Valor modal de consejo: 'velocidad máxima aconsejada... recomienda... no prohíbe ni sanciona'.",
     "vocabulary_hints": [
@@ -1205,7 +1205,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Si no tiene intención de adelantar, debe mantener el espacio de frenado seguro propio Y además una separación suplementaria que permita a quien le siga insertarse al adelantar.",
-    "explanation_ru": "Если водитель не намерен обгонять, он должен держать дистанцию для собственной остановки ПЛЮС дистанцию, дающую возможность обогнавшему его автомобилю безопасно вернуться в ряд.",
+    "explanation_ru": "Если он не намерен совершать обгон, он должен сохранять собственное безопасное пространство для торможения И, кроме того, дополнительный интервал, позволяющий следующему за ним транспортному средству встраиваться при обгоне.",
     "trap_warning": "50 метров обязательны только для тяжелых (>3,5 т) или длинных (>10 м) ТС, а легковой авто держит дистанцию безопасности + дистанцию обгона.",
     "linguistic_focus": "Doble exigencia de seguridad y cooperación: 'espacio libre para detenerse sin colisionar y que permita ser adelantado con seguridad'.",
     "vocabulary_hints": [
@@ -1238,7 +1238,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La regla de los 50 metros para vehículos > 3.500 kg o > 10 m de longitud no rige en: 1) poblado, 2) donde esté prohibido adelantar, 3) donde haya 2 o más carriles para el mismo sentido, y 4) en retenciones.",
-    "explanation_ru": "Правило 50 метров для грузовиков не действует: 1) в городе, 2) там где обгон запрещен, 3) где есть 2+ полосы в одну сторону, 4) в дорожных заторах.",
+    "explanation_ru": "Правило 50 метров для транспортных средств > 3 500 кг или > 10 м длины не действует: 1) в населенных пунктах, 2) там, где обгон запрещен, 3) там, где есть 2 или более полосы для одного направления, и 4) в заторах.",
     "trap_warning": "Четыре исключения из правила 50 метров — любимый вопрос экзаменаторов DGT!",
     "linguistic_focus": "Catálogo taxativo de exenciones legales a los 50 m: 'en poblado, donde esté prohibido adelantar o haya más de un carril'.",
     "vocabulary_hints": [

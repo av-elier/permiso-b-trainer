@@ -17,7 +17,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La conducción preventiva se fundamenta en la anticipación activa de los peligros del tráfico para tener margen de reacción y no depender de la suerte.",
-    "explanation_ru": "Главная цель защитного вождения — предвидеть опасность заранее и реагировать вовремя, исключая фактор неожиданности.",
+    "explanation_ru": "Профилактическое вождение основывается на активном предвосхищении дорожных опасностей, чтобы иметь запас времени на реакцию и не полагаться на удачу.",
     "trap_warning": "Защитное вождение — это предвидение и безопасность, а не скорость или агрессия!",
     "linguistic_focus": "Conducción preventiva: anticipar peligros y adaptar el comportamiento para evitar siniestros.",
     "vocabulary_hints": [
@@ -50,7 +50,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Mirar a lo lejos (15 a 20 segundos hacia adelante) permite ver retenciones, peatones y curvas con antelación, dando tiempo a frenar con suavidad.",
-    "explanation_ru": "Правило DGT: смотреть вдаль на 15–20 секунд вперед, а не утыкаться взглядом в бампер передней машины!",
+    "explanation_ru": "Смотреть вдаль (на 15–20 секунд вперед) позволяет заранее видеть заторы, пешеходов и повороты, оставляя время плавно затормозить.",
     "trap_warning": "Ловушка: никогда не фиксируйте взгляд только на машине впереди — смотрите на 15–20 секунд вперед!",
     "linguistic_focus": "Técnica de visión: mirar a lo lejos (15-20 segundos hacia adelante).",
     "vocabulary_hints": [
@@ -83,7 +83,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En ciudad el entorno es muy dinámico (motos, peatones, bicis). Se deben mirar los espejos cada 5-10 segundos y antes de cualquier frenada.",
-    "explanation_ru": "В городе зеркала проверяют каждые 5–10 секунд (на трассе каждые 10–15 секунд), и ВСЕГДА перед торможением!",
+    "explanation_ru": "В городе обстановка очень динамична (мотоциклы, пешеходы, велосипеды). Следует смотреть в зеркала каждые 5–10 секунд и перед каждым торможением.",
     "trap_warning": "Частота зеркал: в городе каждые 5–10 секунд; на трассе каждые 10–15 секунд!",
     "linguistic_focus": "Retrovisores en ciudad: consultar cada 5 a 10 segundos y antes de frenar.",
     "vocabulary_hints": [
@@ -116,7 +116,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El barrido visual implica mover ojos y cabeza para ver de izquierda a derecha y detectar peatones ocultos tras coches o vehículos en calles transversales.",
-    "explanation_ru": "Перед перекрестком и переходами обязательно сканируют стороны слева направо, поворачивая глаза и голову.",
+    "explanation_ru": "Визуальное сканирование подразумевает двигать глазами и головой, чтобы осматривать слева направо и замечать пешеходов, скрытых за автомобилями, или транспортные средства на поперечных улицах.",
     "trap_warning": "Не застывайте взглядом: делайте активный barrido visual de izquierda a derecha!",
     "linguistic_focus": "Barrido visual: de izquierda a derecha antes de alcanzar la intersección.",
     "vocabulary_hints": [
@@ -149,7 +149,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El efecto túnel estrecha el ángulo de visión con la velocidad (de 110º a menos de 30º a 130 km/h), haciendo invisibles las señales y peatones de los laterales.",
-    "explanation_ru": "Эффект туннельного зрения (efecto túnel) сжимает угол обзора на скорости: боковые опасности просто перестают восприниматься мозгом.",
+    "explanation_ru": "Эффект тоннеля сужает угол зрения с ростом скорости (со 110° до менее 30° на скорости 130 км/ч), делая невидимыми знаки и пешеходов по бокам.",
     "trap_warning": "Скорость сужает поле зрения — это 'efecto túnel'!",
     "linguistic_focus": "Efecto túnel: estrechamiento del campo visual periférico con el aumento de velocidad.",
     "vocabulary_hints": [
@@ -182,7 +182,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El principio de desconfianza implica esperar lo inesperado: no asumir que el otro cederá el paso y tener siempre un hueco o plan de frenada preparado.",
-    "explanation_ru": "Принцип здорового недоверия: исходить из того, что другие могут ошибиться (проехать на красный, шагнуть под колеса), и иметь путь отхода.",
+    "explanation_ru": "Принцип недоверия означает ожидать неожиданного: не предполагать, что другой уступит дорогу, и всегда иметь готовый свободный промежуток или план торможения.",
     "trap_warning": "Никогда не надейтесь слепо на правоту — всегда просчитывайте чужую ошибку и путь отхода (vía de escape)!",
     "linguistic_focus": "Principio de desconfianza: prever errores ajenos y preparar una vía de escape.",
     "vocabulary_hints": [
@@ -215,7 +215,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La comunicación óptica mediante intermitentes y toques suaves de freno permite a los coches que vienen detrás anticipar nuestra deceleración sin sorpresa.",
-    "explanation_ru": "Включение поворотников заранее и легкие касания тормоза дают сзади едущим время плавно сбросить скорость.",
+    "explanation_ru": "Оптическая коммуникация с помощью поворотников и легких нажатий на тормоз позволяет едущим сзади автомобилям заранее предвидеть наше замедление без сюрпризов.",
     "trap_warning": "Поворотники включают ДО начала маневра (con suficiente antelación), а не во время поворота!",
     "linguistic_focus": "Comunicación activa: señalizar con suficiente antelación con intermitentes y luces de freno.",
     "vocabulary_hints": [
@@ -248,7 +248,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Llevar el pie suspendido sobre el freno elimina los 0,75 segundos del tiempo de traslado del pie, ahorrando metros vitales si un niño invade la calzada.",
-    "explanation_ru": "Занесение ноги над педалью тормоза убирает время на перенос ноги и спасает жизнь, если ребенок неожиданно шагнет на дорогу.",
+    "explanation_ru": "Держание ноги над педалью тормоза исключает 0,75 секунды на перенос ноги, экономя жизненно важные метры, если ребенок выходит на проезжую часть.",
     "trap_warning": "Рядом с детьми: сбросить газ и держать ногу НАД педалью тормоза наготове!",
     "linguistic_focus": "Usuarios vulnerables: pie suspendido sobre el freno para suprimir el tiempo de reacción.",
     "vocabulary_hints": [
@@ -281,7 +281,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Ante una invasión contraria, ceñirse a la derecha abre espacio y frena progresivamente. Nunca esquivar por la izquierda, pues chocaríamos si el otro rectifica.",
-    "explanation_ru": "При встречном разъезде: только вправо к обочине и тормозить! Уклоняться влево на встречку смертельно опасно.",
+    "explanation_ru": "При выезде встречного транспортного средства на нашу полосу прижимание вправо открывает пространство; необходимо тормозить постепенно. Никогда не уклоняться влево, так как мы столкнулись бы, если бы другой исправил траекторию.",
     "trap_warning": "При встречной опасности ВСЕГДА прижимайтесь ВПРАВО (ceñirse al borde derecho)!",
     "linguistic_focus": "Invasión contraria: ceñirse a la derecha, frenar progresivamente y avisar con ráfagas.",
     "vocabulary_hints": [
@@ -314,7 +314,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En condiciones idóneas (seco, visibilidad perfecta) la distancia mínima frontal de seguridad equivale a un intervalo temporal de al menos dos segundos.",
-    "explanation_ru": "В хорошую погоду минимальная безопасная дистанция — ровно 2 секунды (regla de los 2 segundos: 1001, 1002).",
+    "explanation_ru": "В идеальных условиях (сухо, идеальная видимость) минимальная дистанция безопасности впереди эквивалентна временному интервалу не менее двух секунд.",
     "trap_warning": "Дистанция в секундах автоматически масштабируется со скоростью: 2 секунды на сухом асфальте!",
     "linguistic_focus": "Regla de los 2 segundos: intervalo temporal mínimo frontal en condiciones óptimas.",
     "vocabulary_hints": [
@@ -347,7 +347,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Con asfalto mojado la distancia de frenado puede duplicarse; por ello, la distancia de seguridad debe elevarse a 3 o 4 segundos como mínimo.",
-    "explanation_ru": "В дождь и на мокрой дороге тормозной путь вырастает вдвое, поэтому дистанцию увеличивают до 3–4 секунд!",
+    "explanation_ru": "На мокром асфальте тормозной путь может удвоиться; поэтому дистанцию безопасности необходимо увеличить до 3 или 4 секунд как минимум.",
     "trap_warning": "На мокром асфальте: увеличивать дистанцию до 3–4 секунд (en mojado: 3-4 segundos)!",
     "linguistic_focus": "Calzada mojada: ampliar la distancia de seguridad a 3 o 4 segundos.",
     "vocabulary_hints": [
@@ -380,7 +380,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Si alguien nos acosa por detrás, frenar de golpe es una temeridad que provocará que nos embista. La técnica correcta es ampliar el hueco delantero para frenar muy suavemente y dejarle pasar.",
-    "explanation_ru": "Классическая ловушка DGT: если сзади жмут, увеличьте дистанцию СПЕРЕДИ! Это позволит тормозить плавно без риска удара в спину.",
+    "explanation_ru": "Если кто-то подъезжает к нам вплотную сзади, резкое торможение — это безрассудство, которое приведет к тому, что он врежется в нас. Правильная техника — увеличить промежуток впереди, чтобы тормозить очень плавно, и дать ему проехать.",
     "trap_warning": "Никогда не тормозите резко назло сзади идущему — увеличьте дистанцию спереди (aumentar distancia delantera)!",
     "linguistic_focus": "Vehículo pegado detrás: aumentar distancia delantera y facilitar el adelantamiento.",
     "vocabulary_hints": [
@@ -413,7 +413,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Ver las ruedas traseras del coche de delante apoyadas en el asfalto asegura unos 2-3 metros de margen para maniobrar si se avería y evita que nos aplasten en un golpe por detrás.",
-    "explanation_ru": "Золотое правило остановки: вы должны видеть задние колеса впереди стоящей машины на асфальте (около 2–3 метров дистанции).",
+    "explanation_ru": "Видеть задние колеса впереди идущего автомобиля, стоящие на асфальте, обеспечивает запас около 2–3 метров для маневра, если он сломается, и предотвращает сминание нашего автомобиля при ударе сзади.",
     "trap_warning": "В очереди на светофоре останавливайтесь так, чтобы видеть задние колеса переднего автомобиля!",
     "linguistic_focus": "Detención en semáforo: ver ruedas traseras del vehículo precedente apoyadas en el suelo.",
     "vocabulary_hints": [
@@ -446,7 +446,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Distancia de detención total = Distancia recorrida durante el tiempo de reacción + Distancia de frenado sobre el asfalto.",
-    "explanation_ru": "Остановочный путь = путь реакции водителя + чистый тормозной путь машины.",
+    "explanation_ru": "Полный остановочный путь = Расстояние, пройденное за время реакции, + Тормозной путь по асфальту.",
     "trap_warning": "Не путайте дистанцию торможения (distancia de frenado) с полной дистанцией остановки (distancia de detención)!",
     "linguistic_focus": "Distancia de detención = distancia de reacción + distancia de frenado.",
     "vocabulary_hints": [
@@ -479,7 +479,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El 'colchón de seguridad' es el perímetro libre que rodea al coche. Permite tener siempre un hueco donde esquivar un peligro si alguien frena o se cruza.",
-    "explanation_ru": "«Подушка безопасности» (colchón de seguridad) — это свободное пространство вокруг всей машины (спереди, сзади, по бокам), готовое стать зоной спасения.",
+    "explanation_ru": "Запас безопасности (colchón de seguridad) — это свободное пространство вокруг автомобиля. Он позволяет всегда иметь промежуток, куда уклониться от опасности, если кто-то затормозит или пересечет путь.",
     "trap_warning": "Colchón de seguridad — это свободное пространство вокруг машины, а не надувная подушка в салоне!",
     "linguistic_focus": "Colchón de seguridad: espacio libre perimetral alrededor del vehículo como zona de escape.",
     "vocabulary_hints": [
@@ -512,7 +512,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Circular en paralelo nos sitúa en el ángulo muerto de los retrovisores del otro vehículo. Se debe acelerar o decelerar para no permanecer en su punto ciego.",
-    "explanation_ru": "Езда бок о бок опасна тем, что вы попадаете в слепую зону зеркал соседа. Либо опередите его, либо отстаньте!",
+    "explanation_ru": "Движение параллельно помещает нас в мертвую зону зеркал другого транспортного средства. Следует ускориться или замедлиться, чтобы не оставаться в его слепой зоне.",
     "trap_warning": "Не висите в слепой зоне соседа — избегайте длительной параллельной езды!",
     "linguistic_focus": "Circular en paralelo: riesgo de permanecer en el ángulo muerto ajeno.",
     "vocabulary_hints": [
@@ -545,7 +545,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Dejar al menos 1 metro de distancia lateral respecto a los coches aparcados evita colisionar si alguien abre una puerta sin mirar o si un peatón cruza entre coches.",
-    "explanation_ru": "Боковой интервал не менее 1 метра защищает от внезапно распахнутой двери и выскочившего из-за машин пешехода.",
+    "explanation_ru": "Соблюдение не менее 1 метра бокового расстояния до припаркованных автомобилей позволяет избежать столкновения, если кто-то, не глядя, откроет дверь или если пешеход перейдет между автомобилями.",
     "trap_warning": "Около припаркованных машин держите боковой интервал не менее 1 метра!",
     "linguistic_focus": "Vehículos estacionados: margen lateral de al menos un metro ante puertas y peatones.",
     "vocabulary_hints": [
@@ -578,7 +578,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La conducción eficiente ahorra un 15-20% de carburante, reduce emisiones de CO2 y desgastes mecánicos, aumentando la tranquilidad del viaje.",
-    "explanation_ru": "Эко-вождение дает реальную экономию топлива 15–20%, снижает токсичность выхлопа, бережет колодки и снижает стресс.",
+    "explanation_ru": "Эффективное вождение экономит 15–20% топлива, снижает выбросы CO2 и механический износ, повышая спокойствие поездки.",
     "trap_warning": "Цифра экономии DGT: от 15% до 20% снижения расхода топлива!",
     "linguistic_focus": "Conducción eficiente: ahorro de carburante (15-20%), menos emisiones y menor desgaste.",
     "vocabulary_hints": [
@@ -611,7 +611,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los motores modernos regulan la mezcla por centralita. Pisar el acelerador al arrancar solo malgasta combustible y contamina sin aportar nada.",
-    "explanation_ru": "В современных машинах запуск мотора производится СТРОГО БЕЗ НАЖАТИЯ НА ГАЗ!",
+    "explanation_ru": "Современные двигатели регулируют смесь с помощью электронного блока управления. Нажатие на акселератор при запуске лишь напрасно расходует топливо и загрязняет среду, не давая ничего.",
     "trap_warning": "Никогда не нажимайте на педаль газа при запуске современного автомобиля!",
     "linguistic_focus": "Arranque moderno: sin pisar el acelerador bajo ningún concepto.",
     "vocabulary_hints": [
@@ -644,7 +644,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En gasolina se avanza al instante. En diésel con turbo, esperar 3-5 segundos al ralentí garantiza que el aceite llegue al eje de la turbina antes de exigirle esfuerzo.",
-    "explanation_ru": "На бензиновом авто трогаются сразу плавно. На дизеле ждут 3–5 секунд, чтобы масло дошло до турбины.",
+    "explanation_ru": "На бензиновом двигателе трогаются сразу. На дизельном двигателе с турбонаддувом ожидание 3–5 секунд на холостом ходу гарантирует, что масло дойдет до оси турбины, прежде чем от нее потребуется нагрузка.",
     "trap_warning": "Бензин: сразу плавно в путь. Дизель: подождать 3–5 секунд для смазки турбины!",
     "linguistic_focus": "Inicio de marcha: inmediato en gasolina; esperar 3-5 s en diésel por el turbo.",
     "vocabulary_hints": [
@@ -677,7 +677,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La primera velocidad es muy corta y de altísimo consumo. Solo sirve para romper la inercia; a los 2 segundos o 6 metros se debe meter segunda.",
-    "explanation_ru": "Первая передача — только для трогания! Переключаться на 2-ю передачу нужно уже через 2 секунды или 5–6 метров.",
+    "explanation_ru": "Первая передача очень короткая и с очень высоким расходом. Она служит только для преодоления инерции; через 2 секунды или 6 метров необходимо включить вторую.",
     "trap_warning": "Первая передача: только тронуться (2 секунды или 5-6 метров)!",
     "linguistic_focus": "Primera marcha: cambiar a 2ª a los 2 segundos o 5-6 metros.",
     "vocabulary_hints": [
@@ -710,7 +710,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La regla de oro del bajo consumo es marchas largas y bajas revoluciones. Cuanto más alta la marcha, menos vueltas da el motor por metro recorrido.",
-    "explanation_ru": "Золотое правило эко-вождения: высокие передачи (marchas largas) и низкие обороты двигателя!",
+    "explanation_ru": "Золотое правило низкого расхода — высокие передачи и низкие обороты. Чем выше передача, тем меньше оборотов делает двигатель на пройденный метр.",
     "trap_warning": "Marchas largas a bajas revoluciones = максимальная экономия топлива!",
     "linguistic_focus": "Cambio de marchas eficiente: marchas largas y bajas revoluciones con aceleraciones progresivas.",
     "vocabulary_hints": [
@@ -743,7 +743,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En motores de gasolina el cambio hacia arriba se realiza entre 2.000 y 2.500 rpm para aprovechar el rendimiento sin quemar combustible extra.",
-    "explanation_ru": "На бензиновом двигателе передачу вверх переключают между 2000 и 2500 об/мин.",
+    "explanation_ru": "На бензиновых двигателях переключение на повышенную передачу выполняется между 2 000 и 2 500 об/мин, чтобы использовать отдачу без сжигания лишнего топлива.",
     "trap_warning": "Бензин: переключение между 2.000 и 2.500 rpm!",
     "linguistic_focus": "Motores gasolina: cambio a marcha superior entre 2.000 y 2.500 rpm.",
     "vocabulary_hints": [
@@ -776,7 +776,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El motor diésel tiene mucho empuje a bajo régimen; por ello, se debe cambiar antes que en gasolina: entre 1.500 y 2.000 rpm.",
-    "explanation_ru": "На дизеле переключаются еще раньше, чем на бензине: в диапазоне 1500–2000 об/мин.",
+    "explanation_ru": "Дизельный двигатель имеет большую тягу на низких оборотах; поэтому переключаться необходимо раньше, чем на бензиновом: между 1 500 и 2 000 об/мин.",
     "trap_warning": "Дизель: переключение между 1.500 и 2.000 rpm!",
     "linguistic_focus": "Motores diésel: cambio a marcha superior entre 1.500 y 2.000 rpm.",
     "vocabulary_hints": [
@@ -809,7 +809,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En retención (marcha metida y sin acelerar por encima de ralentí), los inyectores se cierran totalmente: el consumo es estrictamente CERO.",
-    "explanation_ru": "При торможении двигателем (педаль газа отпущена, передача включена) подача топлива ПОЛНОСТЬЮ ПРЕКРАЩАЕТСЯ: расход строго 0.0 л/100км!",
+    "explanation_ru": "При торможении двигателем (передача включена, без нажатия на акселератор, обороты выше холостых) форсунки полностью закрываются: расход строго НУЛЕВОЙ.",
     "trap_warning": "На передаче без газа расход равен ровно 0,0 л/100 км (cut-off de inyección)!",
     "linguistic_focus": "Retención en marcha: corte de inyección y consumo instantáneo de 0,0 l/100 km.",
     "vocabulary_hints": [
@@ -842,7 +842,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En punto muerto el motor gasta combustible al ralentí (0,5-1 l/h) y no retiene, sobrecalentando los frenos y arriesgando un 'fading'.",
-    "explanation_ru": "Спуск на нейтралке опасен (перегрев тормозов) и НЕ экономит топливо (мотор жжет бензин на холостых вместо нуля на передаче)!",
+    "explanation_ru": "На нейтральной передаче двигатель расходует топливо на холостом ходу (0,5–1 л/ч) и не тормозит, что приводит к перегреву тормозов и риску 'фейдинга'.",
     "trap_warning": "Спуск на нейтралке опасен и тратит бензин (на передаче расход 0.0, на нейтралке 0.5-1.0 л/ч)!",
     "linguistic_focus": "Punto muerto en bajada: peligroso por anular freno motor y más consumidor que retener.",
     "vocabulary_hints": [
@@ -875,7 +875,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Soltar el acelerador con antelación rueda a coste cero (0,0 l/100km). Se frena suave y no se reduce marcha hasta casi estar parado.",
-    "explanation_ru": "Самый экономичный способ: бросить газ заранее (расход 0.0), катиться на текущей передаче и плавно тормозить перед остановкой.",
+    "explanation_ru": "Раннее отпускание акселератора позволяет катиться с нулевыми затратами (0,0 л/100 км). Тормозить нужно плавно и не понижать передачу, пока автомобиль почти не остановится.",
     "trap_warning": "Не перебирайте передачи вниз попусту: катитесь на текущей передаче без газа с расходом 0.0!",
     "linguistic_focus": "Frenado eficiente: soltar acelerador con antelación y postergar la reducción de marchas.",
     "vocabulary_hints": [
@@ -908,7 +908,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El protocolo de eficiencia DGT establece que en detenciones de más de 60 segundos (atasco parado, paso a nivel) conviene apagar el motor.",
-    "explanation_ru": "Правило DGT: глушить двигатель при остановках длительностью БОЛЕЕ 60 СЕКУНД (retenciones > 60 s).",
+    "explanation_ru": "Протокол эффективности DGT устанавливает, что при остановках более 60 секунд (стоящий затор, железнодорожный переезд) целесообразно заглушить двигатель.",
     "trap_warning": "Золотой порог глушения двигателя: более 60 секунд (más de 60 segundos)!",
     "linguistic_focus": "Detenciones de más de 60 segundos: apagar el motor para ahorrar combustible.",
     "vocabulary_hints": [
@@ -941,7 +941,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los cambios bruscos de ritmo son el mayor enemigo de la eficiencia: acelerar gasta combustible y frenar disipa esa energía en calor.",
-    "explanation_ru": "Рваный темп езды (газ-тормоз) увеличивает расход топлива до 30% и ускоренно убивает тормоза и резину.",
+    "explanation_ru": "Резкие изменения темпа — главный враг эффективности: ускорение расходует топливо, а торможение рассеивает эту энергию в тепло.",
     "trap_warning": "Рваная езда увеличивает расход топлива до 30%!",
     "linguistic_focus": "Velocidad constante: evita acelerones y frenazos que disparan el consumo hasta un 30%.",
     "vocabulary_hints": [
@@ -1007,7 +1007,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "A alta velocidad (> 80-90 km/h), las ventanillas abiertas crean un freno aerodinámico brutal que gasta más gasolina que el compresor del aire acondicionado.",
-    "explanation_ru": "На скорости свыше 80–90 км/ч открытые окна превращаются в «парашют». На трассе кондиционер с закрытыми окнами экономичнее!",
+    "explanation_ru": "На высокой скорости (> 80–90 км/ч) открытые окна создают сильное аэродинамическое сопротивление, которое расходует больше бензина, чем компрессор кондиционера.",
     "trap_warning": "На трассе (120 км/ч) экономичнее кондиционер с закрытыми окнами, чем опущенные стекла!",
     "linguistic_focus": "Alta velocidad en autopista: ventanillas cerradas con aire acondicionado es más eficiente.",
     "vocabulary_hints": [
@@ -1040,7 +1040,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Incluso vacía, la baca rompe el flujo aerodinámico y aumenta el consumo hasta un 10-25%. Cuando no se use, debe desmontarse.",
-    "explanation_ru": "Даже ПУСТОЙ багажник на крыше увеличивает расход топлива на 10–25%! Его обязательно нужно снимать, когда он не нужен.",
+    "explanation_ru": "Даже пустой багажник на крыше нарушает аэродинамический поток и увеличивает расход до 10–25%. Когда он не используется, его необходимо демонтировать.",
     "trap_warning": "Ловушка DGT: пустая багажная дуга на крыше ТОЖЕ увеличивает расход на 10-25%!",
     "linguistic_focus": "Baca portaequipajes vacía: incrementa el consumo hasta un 10-25%, debe desmontarse.",
     "vocabulary_hints": [
@@ -1073,7 +1073,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La carga debe ir en el maletero (sin estropear la aerodinámica). Lo más pesado abajo y pegado al respaldo para mantener bajo el centro de gravedad.",
-    "explanation_ru": "Тяжелый груз — только в багажник, на самое дно и вплотную к спинке сидений, чтобы центр тяжести оставался внизу.",
+    "explanation_ru": "Груз должен находиться в багажнике (чтобы не ухудшать аэродинамику). Самое тяжелое — внизу и вплотную к спинке сидений, чтобы центр тяжести оставался низким.",
     "trap_warning": "Тяжелый багаж кладут в багажник на дно и к спинке сидений (fondo y pegado al respaldo)!",
     "linguistic_focus": "Estiba de equipaje: en el maletero, lo más pesado abajo y pegado al respaldo.",
     "vocabulary_hints": [
@@ -1106,7 +1106,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los ADAS son asistentes de seguridad activa (frenado automático, mantenimiento de carril, etc.) diseñados para mitigar errores humanos y evitar choques.",
-    "explanation_ru": "Системы ADAS — это электронные помощники безопасности, созданные для компенсации человеческих ошибок и предотвращения аварий.",
+    "explanation_ru": "Системы ADAS — это ассистенты активной безопасности (автоматическое торможение, удержание в полосе и т.д.), предназначенные для смягчения человеческих ошибок и предотвращения столкновений.",
     "trap_warning": "ADAS помогают водителю, но не заменяют его и не разрешают отвлекаться от дороги!",
     "linguistic_focus": "Sistemas ADAS: asistencia activa al conductor para mitigar el error humano.",
     "vocabulary_hints": [
@@ -1139,7 +1139,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Principio legal inmutable: los ADAS son asistentes de apoyo; el conductor es en todo momento el único responsable de la conducción y del siniestro.",
-    "explanation_ru": "Юридическая ответственность ВСЕГДА лежит ТОЛЬКО НА ВОДИТЕЛЕ. Системы ADAS не освобождают от вины!",
+    "explanation_ru": "Неизменный правовой принцип: системы ADAS — это вспомогательные системы; водитель в любой момент несет единоличную ответственность за управление транспортным средством и за происшествие.",
     "trap_warning": "Вина за ДТП всегда лежит на водителе, даже если система ADAS не успела затормозить!",
     "linguistic_focus": "Responsabilidad legal: siempre del conductor, los sistemas ADAS no eximen de culpa.",
     "vocabulary_hints": [
@@ -1172,7 +1172,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El AEB detecta la colisión inminente; avisa al conductor y, si este no pisa el freno, frena a fondo por sí solo para evitar el impacto o reducir su violencia.",
-    "explanation_ru": "Система AEB сначала сигналит водителю, а при отсутствии реакции сама бьет по тормозам со всей силы до остановки.",
+    "explanation_ru": "Система AEB обнаруживает неизбежное столкновение; предупреждает водителя и, если тот не нажимает на тормоз, самостоятельно тормозит до упора, чтобы избежать удара или уменьшить его силу.",
     "trap_warning": "AEB: сначала предупреждает (alerta), а если реакции нет — тормозит сам на полную мощность!",
     "linguistic_focus": "Sistema AEB: alerta y frena a fondo automáticamente ante colisión inminente.",
     "vocabulary_hints": [
@@ -1205,7 +1205,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El ISA lee las señales de tráfico con cámaras y mapa GPS; avisa si vas a más velocidad de la permitida y ayuda a no sobrepasar el límite.",
-    "explanation_ru": "Ассистент ISA считывает знаки скорости камерами и по GPS, предупреждая о превышении лимита.",
+    "explanation_ru": "Система ISA считывает дорожные знаки с помощью камер и карты GPS; предупреждает, если вы едете быстрее разрешенной скорости, и помогает не превышать предел.",
     "trap_warning": "ISA — это ассистент распознавания знаков скорости и предупреждения о превышении!",
     "linguistic_focus": "Sistema ISA: reconocimiento de señales de velocidad y advertencia de exceso de velocidad.",
     "vocabulary_hints": [
@@ -1238,7 +1238,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El detector de fatiga analiza movimientos del volante y parpadeo; si detecta sueño o más de 2 horas de marcha, enciende una taza de café invitando a parar.",
-    "explanation_ru": "Детектор усталости показывает значок чашки кофе (taza de café) со звуковым сигналом, призывая водителя остановиться и отдохнуть.",
+    "explanation_ru": "Детектор усталости анализирует движения руля и моргание; если он обнаруживает сонливость или более 2 часов движения, он включает значок чашки кофе, предлагая остановиться.",
     "trap_warning": "Значок детектора усталости — чашка кофе (taza de café)!",
     "linguistic_focus": "Detector de fatiga: icono de taza de café humeante para instar a descansar.",
     "vocabulary_hints": [

@@ -17,7 +17,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En el orden de prioridad entre señales, las órdenes y señales de los agentes de la autoridad ocupan el primer lugar y prevalecen sobre semáforos, señales verticales y marcas viales.",
-    "explanation_ru": "В иерархии дорожных сигналов распоряжения регулировщиков полиции занимают высшую ступень и отменяют действие любых светофоров, знаков и разметки.",
+    "explanation_ru": "В порядке приоритета сигналов распоряжения и сигналы агентов власти занимают первое место и имеют преимущество над светофорами, вертикальными знаками и дорожной разметкой.",
     "trap_warning": "Распоряжения регулировщика ВСЕГДА главнее светофоров и дорожных знаков!",
     "linguistic_focus": "Orden de prioridad: agentes > circunstanciales > semáforos > verticales > marcas viales.",
     "vocabulary_hints": [
@@ -51,7 +51,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Entre señales del mismo rango jerárquico que parezcan entrar en contradicción, prevalecerá siempre la que resulte más restrictiva.",
-    "explanation_ru": "При противоречии между знаками одного уровня (например, два вертикальных знака) закон обязывает водителя следовать наиболее строгому ограничению.",
+    "explanation_ru": "Среди сигналов одного иерархического ранга, которые, казалось бы, противоречат друг другу, всегда будет превалировать тот, который окажется более ограничительным.",
     "trap_warning": "Между знаками ОДНОГО ранга выбирается не самый удобный, а САМЫЙ СТРОГИЙ знак!",
     "linguistic_focus": "Mismo tipo de señales en contradicción: prevalece la más restrictiva.",
     "vocabulary_hints": [
@@ -85,7 +85,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Cuando las señales a izquierda y derecha son distintas, los conductores que sigan de frente o giren a la izquierda deben obedecer la señal situada a su izquierda.",
-    "explanation_ru": "Классическая ловушка DGT: при разных знаках по бокам дороги поворачивающие направо смотрят на правый знак, а идущие прямо и налево ОБЯЗАНЫ подчиняться знаку слева!",
+    "explanation_ru": "Когда знаки слева и справа различаются, водители, которые едут прямо или поворачивают налево, должны подчиняться знаку, расположенному слева от них.",
     "trap_warning": "Правило сторон: идущие ПРЯМО и НАЛЕВО подчиняются знаку СЛЕВА, даже если справа горит зеленый!",
     "linguistic_focus": "Señales asimétricas bilaterales: izquierda para frente y giro a la izquierda.",
     "vocabulary_hints": [
@@ -119,7 +119,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Las señales de obras tienen fondo amarillo para advertir de labores en la calzada, pero su significado y fuerza vinculante son idénticos a los de las señales ordinarias.",
-    "explanation_ru": "Желтый фон указывает на ремонтные работы, но юридическая сила и штрафы за нарушения точно такие же, как у постоянных знаков.",
+    "explanation_ru": "Знаки дорожных работ имеют желтый фон, чтобы предупредить о работах на проезжей части, но их значение и обязательная сила идентичны обычным знакам.",
     "trap_warning": "Желтые знаки дорожных работ ОБЯЗАТЕЛЬНЫ к исполнению точно так же, как белые!",
     "linguistic_focus": "Señales de obras sobre fondo amarillo: idéntica fuerza y obligatoriedad.",
     "vocabulary_hints": [
@@ -153,7 +153,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El brazo levantado verticalmente por un agente es una orden de detención universal para todos los usuarios que se aproximen desde cualquier dirección.",
-    "explanation_ru": "Рука регулировщика, поднятая вертикально вверх, останавливает движение на 360 градусов со всех подъездов к перекрестку.",
+    "explanation_ru": "Рука агента, поднятая вертикально, — это универсальный приказ об остановке для всех участников движения, приближающихся с любого направления.",
     "trap_warning": "Вертикально поднятая рука регулировщика — это остановка для ВСЕХ направлений (как желтый/красный свет)!",
     "linguistic_focus": "Brazo levantado verticalmente: detención para todos los usuarios que se acerquen.",
     "vocabulary_hints": [
@@ -187,7 +187,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Los brazos extendidos horizontalmente prohíben el paso a quienes se acerquen de frente o por detrás, y la orden sigue vigente aunque baje los brazos.",
-    "explanation_ru": "Ловушка DGT: опускание рук регулировщиком НЕ открывает движение! Запрет для груди и спины действует, пока он не повернется к вам боком.",
+    "explanation_ru": "Руки, вытянутые горизонтально, запрещают проезд тем, кто приближается спереди или сзади, и приказ остается в силе, даже если он опустит руки.",
     "trap_warning": "Опускание рук регулировщиком НЕ означает разрешение движения!",
     "linguistic_focus": "Brazos extendidos: la orden permanece en vigor aunque el agente baje los brazos.",
     "vocabulary_hints": [
@@ -221,7 +221,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El balanceo de una luz roja o amarilla por un agente de tráfico obliga a detenerse exclusivamente a los usuarios hacia quienes se dirija la luz.",
-    "explanation_ru": "Покачивание красным или желтым светом — это адресная команда на остановку тому водителю, на которого направлен луч.",
+    "explanation_ru": "Покачивание агентом дорожного движения красным или желтым светом обязывает остановиться исключительно тех участников движения, к кому направлен свет.",
     "trap_warning": "Покачивание фонарем обязывает остановиться только того, на кого направлен свет!",
     "linguistic_focus": "Balanceo de luz roja o amarilla: detención para los usuarios a quienes va dirigida.",
     "vocabulary_hints": [
@@ -255,7 +255,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La bandera roja en un vehículo policial indica que la calzada queda temporalmente cerrada al tráfico para todos los usuarios a partir del paso del vehículo.",
-    "explanation_ru": "Красный флаг на мотоцикле полиции полностью закрывает проезд по трассе позади него. Обгон патруля категорически запрещен.",
+    "explanation_ru": "Красный флаг на полицейском транспортном средстве означает, что проезжая часть временно закрыта для движения всех участников начиная с места проезда этого транспортного средства.",
     "trap_warning": "Красный флаг полиции = дорога полностью закрыта для движения!",
     "linguistic_focus": "Bandera roja en vehículo policial: calzada temporalmente cerrada al tráfico.",
     "vocabulary_hints": [
@@ -289,7 +289,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Toques cortos y frecuentes = orden de detención (frenar). Un toque largo = reanudación de la marcha (acelerar/pasar).",
-    "explanation_ru": "Классическая мнемоника DGT: Cortos = Detención (стой); Largo = Reanudación (едь). Не путайте их между собой!",
+    "explanation_ru": "Короткие и частые сигналы = приказ об остановке (тормозить). Один длинный сигнал = возобновление движения (ускоряться/проезжать).",
     "trap_warning": "Короткие и частые = СТОЙ! Один длинный = ПОЕХАЛИ!",
     "linguistic_focus": "Silbato del agente: cortos y frecuentes (alto) vs largo (reanudación).",
     "vocabulary_hints": [
@@ -322,7 +322,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Los conos y balizas prohíben el paso a través de la línea imaginaria que los une, actuando con el mismo rigor que una línea continua infranqueable.",
-    "explanation_ru": "Воображаемая линия между конусами имеет статус сплошной линии — ее пересечение строго запрещено.",
+    "explanation_ru": "Конусы и маячки запрещают проезд через воображаемую линию, их соединяющую, действуя с той же строгостью, что и непреодолимая сплошная линия.",
     "trap_warning": "Пересекать воображаемую линию между конусами категорически запрещено!",
     "linguistic_focus": "Conos de balizamiento: prohibición terminante de cruzar la línea imaginaria.",
     "vocabulary_hints": [
@@ -356,7 +356,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En calzadas de sentido único o autopistas, los hitos de arista tienen reflectante amarillo a la izquierda y blanco a la derecha para delimitar la calzada.",
-    "explanation_ru": "На дорогах с односторонним движением правый край обозначается белым катафотом, а левый разделительный край — желтым.",
+    "explanation_ru": "На проезжих частях с односторонним движением или на автомагистралях краевые столбики имеют желтый отражатель слева и белый справа для обозначения границ проезжей части.",
     "trap_warning": "На односторонней дороге слева катафот ЖЕЛТЫЙ, справа — БЕЛЫЙ!",
     "linguistic_focus": "Hitos de arista: reflectante amarillo a la izquierda en calzadas de sentido único.",
     "vocabulary_hints": [
@@ -389,7 +389,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los paneles de mensaje variable adaptan el tráfico a circunstancias cambiantes; sus mandatos son obligatorios y prevalecen sobre las señales verticales fijas.",
-    "explanation_ru": "Табло PMV относятся к категории обстоятельственных знаков и отменяют действие постоянных вертикальных щитов.",
+    "explanation_ru": "Табло переменных сообщений подстраивают движение под меняющиеся обстоятельства; их предписания обязательны и имеют преимущество над стационарными вертикальными знаками.",
     "trap_warning": "Ограничение скорости на табло PMV главнее постоянного круглого знака на столбе!",
     "linguistic_focus": "Paneles de mensaje variable (PMV): obligatorios y prevalecen sobre señalización fija.",
     "vocabulary_hints": [
@@ -423,7 +423,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La luz verde intermitente de peatones avisa de la inminente fase roja: quienes ya están cruzando deben llegar a la acera y los demás no deben entrar en la calzada.",
-    "explanation_ru": "Мигающий зеленый пешеходный сигнал запрещает сходить с тротуара тем, кто еще не начал движение.",
+    "explanation_ru": "Мигающий зеленый сигнал для пешеходов предупреждает о скорой красной фазе: те, кто уже переходит, должны дойти до тротуара, а остальные не должны выходить на проезжую часть.",
     "trap_warning": "На мигающий зеленый пешеходный сигнал ВСТУПАТЬ на проезжую часть ЗАПРЕЩЕНО!",
     "linguistic_focus": "Verde intermitente de peatones: abstenerse de iniciar el cruce.",
     "vocabulary_hints": [
@@ -457,7 +457,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La detención obligatoria ante luz roja debe efectuarse antes de la línea transversal de detención o, en su defecto, inmediatamente antes del semáforo sin rebasarlo.",
-    "explanation_ru": "При красном сигнале водитель должен встать до стоп-линии. Если разметки нет — до самого светофора, не переезжая его створ.",
+    "explanation_ru": "Обязательная остановка при красном сигнале должна выполняться перед поперечной стоп-линией или, при ее отсутствии, непосредственно перед светофором, не переезжая его.",
     "trap_warning": "Не переезжайте стоп-линию! Если линии нет — останавливайтесь строго перед светофором.",
     "linguistic_focus": "Semáforo en rojo: detención antes de la línea o antes del semáforo.",
     "vocabulary_hints": [
@@ -491,7 +491,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Amarilla fija = detención obligatoria en las mismas condiciones que roja (salvo falta de seguridad). Amarilla intermitente = precaución y respeto de la prioridad (no exime de STOP/Ceda ni regla de la derecha).",
-    "explanation_ru": "Постоянный желтый приравнивается к красному (стой, если можешь безопасно). Мигающий желтый — осторожно, уступи по знакам или помехе справа.",
+    "explanation_ru": "Постоянный желтый = обязательная остановка на тех же условиях, что и при красном (за исключением случаев, когда это небезопасно). Мигающий желтый = осторожность и соблюдение приоритета (не освобождает от STOP / «Уступи дорогу» и правила приоритета справа).",
     "trap_warning": "Постоянный желтый свет — это требование СТОЯТЬ, а не 'газ в пол'!",
     "linguistic_focus": "Amarilla fija (detención obligatoria) vs amarilla intermitente (precaución y ceder el paso).",
     "vocabulary_hints": [
@@ -525,7 +525,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Si en un carril compartido se ilumina la flecha verde de giro y un vehículo detrás pretende girar, el primer conductor está obligado a avanzar girando para no entorpecer.",
-    "explanation_ru": "Если сзади подъехала машина, желающая повернуть по включившейся стрелке, вы обязаны повернуть по стрелке, даже если хотели ехать прямо!",
+    "explanation_ru": "Если на общей полосе загорается зеленая стрелка поворота, а транспортное средство сзади намеревается повернуть, первый водитель обязан продвинуться вперед, повернув, чтобы не мешать.",
     "trap_warning": "Если сзади ждут поворота по зеленой стрелке — вы ОБЯЗАНЫ повернуть и освободить полосу!",
     "linguistic_focus": "Flecha verde adicional: obligación de avanzar si obstaculiza a vehículos traseros.",
     "vocabulary_hints": [
@@ -564,7 +564,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los semáforos cuadrados de carril solo autorizan a utilizar el carril; NO conceden prioridad en las intersecciones ni anulan señales verticales o de velocidad.",
-    "explanation_ru": "Зеленая стрелка реверсивного светофора над полосой означает лишь «полоса открыта». Она НЕ дает приоритета на перекрестках!",
+    "explanation_ru": "Квадратные светофоры над полосами лишь разрешают использовать полосу; они НЕ дают приоритета на перекрестках и не отменяют вертикальные знаки или знаки ограничения скорости.",
     "trap_warning": "Стрелка полосного светофора НЕ отменяет знаки STOP, Ceda или ограничения скорости!",
     "linguistic_focus": "Semáforo cuadrado de carril: flecha verde no exime de cumplir señales de prioridad.",
     "vocabulary_hints": [
@@ -632,7 +632,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Salvo que un panel complementario indique otra distancia, las señales de peligro en carretera se colocan entre 150 y 250 metros antes del tramo peligroso.",
-    "explanation_ru": "Стандартная дистанция заблаговременной установки знаков опасности вне населенного пункта — от 150 до 250 метров.",
+    "explanation_ru": "Если дополнительная табличка не указывает другое расстояние, знаки опасности на загородных дорогах устанавливаются за 150–250 метров до опасного участка.",
     "trap_warning": "Дистанция установки предупреждающих знаков на трассе — от 150 до 250 метров!",
     "linguistic_focus": "Señales de advertencia de peligro: colocación reglamentaria entre 150 y 250 metros.",
     "vocabulary_hints": [
@@ -666,7 +666,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La señal P-2 advierte de una intersección con prioridad de la derecha: no da preferencia, sino que recuerda la obligación de ceder el paso a la derecha.",
-    "explanation_ru": "Знак P-2 (крест) обозначает равнозначный перекресток, где действует классическое правило помехи справа.",
+    "explanation_ru": "Знак P-2 предупреждает о перекрестке с приоритетом справа: он не дает преимущества, а напоминает об обязанности уступать дорогу справа.",
     "trap_warning": "Знак P-2 НЕ дает приоритета! Он обязывает уступить дорогу тем, кто справа!",
     "linguistic_focus": "Señal P-2: peligro por intersección con prioridad de la derecha.",
     "vocabulary_hints": [
@@ -700,7 +700,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La baliza con 1 franja (cercanía, P-11) es la más próxima a las vías; la de 2 franjas es intermedia y la de 3 franjas es la primera y más lejana.",
-    "explanation_ru": "Три полоски = далеко (проксимидад); две = ближе (апроксимасьон); одна полоска = вплотную к рельсам (серкания).",
+    "explanation_ru": "Маячок с одной полоской (близость, P-11) — ближайший к рельсам; маячок с двумя полосками — промежуточный, а маячок с тремя полосками — первый и самый дальний.",
     "trap_warning": "1 полоска = самая близкая к переезду! 3 полоски = самая дальняя!",
     "linguistic_focus": "Balizas de paso a nivel: 3 franjas (proximidad), 2 (aproximación), 1 (cercanía inmediata).",
     "vocabulary_hints": [
@@ -734,7 +734,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Bajo la señal de STOP la detención es incondicional y absoluta: las ruedas deben detenerse por completo siempre, incluso con la carretera 100% despejada.",
-    "explanation_ru": "Под знак STOP остановка обязательна ВСЕГДА, даже на абсолютно пустой ночной дороге.",
+    "explanation_ru": "При знаке STOP остановка безусловная и абсолютная: колеса должны полностью останавливаться всегда, даже если дорога на 100% свободна.",
     "trap_warning": "STOP — это 100% остановка колес (0 км/ч), даже если вокруг ни души!",
     "linguistic_focus": "Señal R-2 (STOP): detención obligatoria absoluta, se aproximen o no vehículos.",
     "vocabulary_hints": [
@@ -768,7 +768,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La señal R-5 prohíbe el acceso al paso estrecho si se obliga al contrario a detenerse; la prioridad corresponde a los vehículos del sentido opuesto.",
-    "explanation_ru": "Знак R-5 (круглый с красной попутной стрелкой) обязывает уступить дорогу встречному движению в узком месте.",
+    "explanation_ru": "Знак R-5 запрещает въезд на узкий участок, если это вынуждает встречных останавливаться; приоритет принадлежит транспортным средствам встречного направления.",
     "trap_warning": "Круглый знак с красной стрелкой (R-5) = уступи встречному! Квадратный синий (R-6) = у тебя приоритет!",
     "linguistic_focus": "Señal R-5: prohibición de entrada en estrechamiento si se obliga al contrario a detenerse.",
     "vocabulary_hints": [
@@ -802,7 +802,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "R-100 prohíbe la circulación de vehículos en ambos sentidos (calle peatonal/cerrada). R-101 prohíbe el acceso en ese sentido (calle de sentido contrario).",
-    "explanation_ru": "R-100 = движение закрыто в обе стороны. R-101 («кирпич») = запрещен только въезд, со встречной стороны машины едут.",
+    "explanation_ru": "R-100 запрещает движение транспортных средств в обоих направлениях (пешеходная/закрытая улица). R-101 запрещает въезд в этом направлении (улица с встречным движением).",
     "trap_warning": "R-100 = движение запрещено в оба конца! R-101 = въезд запрещен (односторонняя улица навстречу)!",
     "linguistic_focus": "R-100 (circulación prohibida en ambos sentidos) vs R-101 (entrada prohibida).",
     "vocabulary_hints": [
@@ -836,7 +836,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La señal R-102 prohíbe la entrada a todos los vehículos de motor. No solo a turismos, sino a cualquier vehículo provisto de motor para su propulsión.",
-    "explanation_ru": "Знак R-102 с легковушкой запрещает въезд ВСЕМ механическим ТС (автобусам, грузовикам, мотоциклам и легковым)!",
+    "explanation_ru": "Знак R-102 запрещает въезд всем механическим транспортным средствам. Не только легковым автомобилям, а любому транспортному средству, имеющему двигатель для движения.",
     "trap_warning": "Силуэт легкового автомобиля на знаке R-102 запрещает въезд ВСЕМ механическим ТС!",
     "linguistic_focus": "Señal R-102: prohíbe la entrada a todos los vehículos de motor.",
     "vocabulary_hints": [
@@ -870,7 +870,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La señal R-201 limita por peso real (masa en carga). Prohíbe circular si en ese preciso instante el vehículo pesa más de 5,5 t, independientemente de su MMA.",
-    "explanation_ru": "Знак R-201 с тоннами без силуэта грузовика действует по ФАКТИЧЕСКОМУ весу на весах, а не по документам MMA.",
+    "explanation_ru": "Знак R-201 ограничивает по фактическому весу (массе в загруженном состоянии). Он запрещает движение, если в данный момент транспортное средство весит более 5,5 т, независимо от его MMA.",
     "trap_warning": "R-201 = фактический вес в данный момент (masa en carga), а не паспортная MMA!",
     "linguistic_focus": "Señal R-201: prohibición por masa en carga real superior a la indicada.",
     "vocabulary_hints": [
@@ -904,7 +904,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Cuando una señal de velocidad máxima está situada bajo una señal de peligro en el mismo soporte, la limitación de velocidad finaliza al terminar el tramo peligroso.",
-    "explanation_ru": "Классическая ловушка DGT: знак скорости ПОД знаком опасности действует ТОЛЬКО на время этой опасности и снимается сам по окончании поворота/участка!",
+    "explanation_ru": "Когда знак ограничения скорости расположен под знаком опасности на одной опоре, ограничение скорости заканчивается по окончании опасного участка.",
     "trap_warning": "Знак скорости под знаком опасности отменяется окончанием опасного участка!",
     "linguistic_focus": "Señal de velocidad bajo señal de peligro: finaliza cuando cesa el peligro.",
     "vocabulary_hints": [
@@ -938,7 +938,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La señal R-304 prohíbe el cambio de sentido pero NO prohíbe girar a la izquierda. (Al revés sí: la R-303 de giro a la izquierda sí prohíbe cambiar el sentido).",
-    "explanation_ru": "Золотое правило DGT: Разворот запрещен (R-304) -> поворот налево РАЗРЕШЕН! Но если запрещен поворот налево (R-303) -> разворот тоже ЗАПРЕЩЕН.",
+    "explanation_ru": "Знак R-304 запрещает разворот, но НЕ запрещает поворот налево. (А вот наоборот: R-303, запрещающая поворот налево, запрещает и разворот).",
     "trap_warning": "Знак «Разворот запрещен» (R-304) НЕ запрещает поворот налево!",
     "linguistic_focus": "R-304: prohíbe el cambio de sentido pero NO prohíbe el giro a la izquierda.",
     "vocabulary_hints": [
@@ -1006,7 +1006,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La prohibición de estacionar en la primera quincena rige desde las 9:00 horas del día 1 hasta las 9:00 horas del día 16 (no a medianoche).",
-    "explanation_ru": "Убойная ловушка DGT: первая quincena заканчивается ровно в 9:00 утра 16-го числа, а не в полночь!",
+    "explanation_ru": "Запрет на стоянку в первой половине месяца действует с 9:00 дня 1 до 9:00 дня 16 (а не до полуночи).",
     "trap_warning": "Смена запрета парковки по quincenas происходит строго в 9:00 утра 16-го и 1-го числа!",
     "linguistic_focus": "Señal R-308c: primera quincena finaliza a las 9:00 horas del día 16.",
     "vocabulary_hints": [
@@ -1040,7 +1040,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Las señales de la serie R-400 son de obligación estricta: imponen la dirección señalada por la flecha y prohíben cualquier otro movimiento.",
-    "explanation_ru": "Круглый синий знак со стрелкой направо — это приказ повернуть направо. Движение прямо или налево категорически запрещено.",
+    "explanation_ru": "Знаки серии R-400 являются знаками строгого предписания: они требуют движения в направлении, указанном стрелкой, и запрещают любое другое движение.",
     "trap_warning": "Круглый синий знак — это ЖЕСТКИЙ ПРИКАЗ, а не рекомендация!",
     "linguistic_focus": "Señal de obligación R-400: impone la trayectoria e interdice cualquier otra maniobra.",
     "vocabulary_hints": [
@@ -1074,7 +1074,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La señal R-407a obliga a los conductores de ciclos a utilizar la vía segregada y prohíbe terminantemente su utilización a cualquier otro usuario (turismos, motos, ciclomotores, peatones).",
-    "explanation_ru": "Знак R-407a носит ИСКЛЮЧИТЕЛЬНЫЙ характер: обязывает велосипедистов ехать по ней и запрещает вход/въезд всем остальным!",
+    "explanation_ru": "Знак R-407a обязывает водителей велосипедов использовать выделенную дорогу и категорически запрещает ее использование любым другим участником движения (легковыми автомобилями, мотоциклами, мопедами, пешеходами).",
     "trap_warning": "Знак R-407a обязывает велосипедистов и ЗАПРЕЩАЕТ проезд всем остальным ТС и пешеходам!",
     "linguistic_focus": "Señal R-407a: vía reservada para ciclos, obligatoria y excluyente de otros usuarios.",
     "vocabulary_hints": [
@@ -1108,7 +1108,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La señal R-500 extingue las prohibiciones específicas para vehículos en movimiento (como velocidad o adelantamiento), pero no afecta a la parada ni al estacionamiento.",
-    "explanation_ru": "Знак R-500 снимает запреты движения (скорость, обгон, звуковой сигнал), но НЕ отменяет запреты парковки (R-307/R-308)!",
+    "explanation_ru": "Знак R-500 отменяет специальные запреты для движущихся транспортных средств (например, ограничения скорости или обгона), но не влияет на остановку и стоянку.",
     "trap_warning": "Знак 'Конец всех ограничений' (R-500) НЕ отменяет запрет парковки!",
     "linguistic_focus": "Señal R-500: anula prohibiciones para vehículos en movimiento, no de parada o estacionamiento.",
     "vocabulary_hints": [
@@ -1142,7 +1142,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La señal S-28 (calle residencial) fija la velocidad en 20 km/h, otorga preferencia total a peatones (que pueden jugar en la calle) y prohíbe estacionar fuera de marcas.",
-    "explanation_ru": "Знак S-28 (calle residencial): скорость строго 20 км/ч, пешеходы могут ходить и играть по всей дороге, парковка только по разметке.",
+    "explanation_ru": "Знак S-28 (жилая зона) устанавливает скорость 20 км/ч, предоставляет пешеходам полный приоритет (они могут играть на улице) и запрещает стоянку вне разметки.",
     "trap_warning": "В жилой зоне (S-28) скорость 20 км/ч, пешеходы имеют абсолютный приоритет везде!",
     "linguistic_focus": "Señal S-28 (calle residencial): 20 km/h, prioridad peatonal y aparcamiento solo en plazas.",
     "vocabulary_hints": [
@@ -1176,7 +1176,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La placa con flechas laterales verticales (S-810) indica la longitud o extensión del tramo afectado. Si no tuviera flechas (S-800), indicaría la distancia hasta el inicio del peligro.",
-    "explanation_ru": "Табличка со стрелками по бокам = протяженность опасного участка (опасность длится 4 км). Без стрелок = опасность начнется через 4 км.",
+    "explanation_ru": "Табличка с вертикальными стрелками по бокам (S-810) указывает длину или протяженность затронутого участка. Если бы на ней не было стрелок (S-800), она указывала бы расстояние до начала опасности.",
     "trap_warning": "Стрелки по бокам = ПРОТЯЖЕННОСТЬ (longitud)! Без стрелок = ДИСТАНЦИЯ ДО НАЧАЛА (distancia)!",
     "linguistic_focus": "Panel complementario S-810 con flechas: longitud del tramo peligroso.",
     "vocabulary_hints": [
@@ -1210,7 +1210,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En líneas longitudinales adosadas, el conductor debe tener en cuenta exclusivamente la línea situada del lado de su propio carril.",
-    "explanation_ru": "При комбинированной разметке водитель смотрит ТОЛЬКО на ту линию, которая ближе к его автомобилю.",
+    "explanation_ru": "При сдвоенных продольных линиях водитель должен учитывать исключительно линию, расположенную со стороны его собственной полосы.",
     "trap_warning": "При сплошной рядом с прерывистой водитель подчиняется ТОЛЬКО СВОЕЙ ближней линии!",
     "linguistic_focus": "Líneas adosadas: obedecer únicamente a la línea situada del lado del carril propio.",
     "vocabulary_hints": [
@@ -1244,7 +1244,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Una línea transversal discontinua es una línea de Ceda el paso: no obliga a detenerse si la vía está libre, solo si es necesario para ceder la preferencia.",
-    "explanation_ru": "Поперечная прерывистая линия — это стоп-линия знака «Ceda el paso»: остановка нужна ТОЛЬКО если есть помеха.",
+    "explanation_ru": "Поперечная прерывистая линия — это линия знака «Уступи дорогу»: она не обязывает останавливаться, если дорога свободна, а только если это необходимо для уступки приоритета.",
     "trap_warning": "Поперечная прерывистая = остановка ТОЛЬКО если едут другие машины! Поперечная сплошная = стоп ВСЕГДА.",
     "linguistic_focus": "Línea transversal discontinua: obligación de ceder el paso si es necesario.",
     "vocabulary_hints": [
@@ -1278,7 +1278,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La cuadrícula amarilla prohíbe penetrar en el cruce cuando sea previsible quedar bloqueado en su interior impidiendo el paso de los vehículos transversales, aunque el semáforo esté verde.",
-    "explanation_ru": "Желтая вафельная разметка запрещает выезд на перекресток, если впереди затор и машина может встать на сетке, перекрыв путь поперечному потоку.",
+    "explanation_ru": "Желтая сетка запрещает въезжать на перекресток, когда можно предположить, что транспортное средство окажется заблокированным внутри него, препятствуя проезду поперечных транспортных средств, даже если светофор зеленый.",
     "trap_warning": "Даже на зеленый свет ЗАПРЕЩЕНО выезжать на желтую сетку, если за перекрестком пробка!",
     "linguistic_focus": "Cuadrícula amarilla entrecruzada: prohíbe penetrar si es previsible quedar inmovilizado.",
     "vocabulary_hints": [

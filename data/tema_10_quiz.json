@@ -17,7 +17,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El permiso B autoriza a conducir turismos de hasta 3.500 kg de MMA con un remolque ligero (hasta 750 kg) en todo caso, pudiendo el conjunto alcanzar hasta 4.250 kg.",
-    "explanation_ru": "Категория B позволяет всегда буксировать легкий прицеп (до 750 кг) без каких-либо дополнительных категорий.",
+    "explanation_ru": "Права категории B разрешают управлять легковыми автомобилями с MMA до 3 500 кг с легким прицепом (до 750 кг) в любом случае, при этом автопоезд может достигать массы до 4 250 кг.",
     "trap_warning": "Легкий прицеп (до 750 кг) с правами B можно цеплять ВСЕГДА!",
     "linguistic_focus": "Permiso B: remolque ligero (hasta 750 kg de MMA) permitido en todo caso.",
     "vocabulary_hints": [
@@ -50,7 +50,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La equivalencia que permite conducir motos de hasta 125 cc con 3 años de permiso B es una norma nacional que solo tiene validez legal dentro de España.",
-    "explanation_ru": "Ловушка DGT: вождение 125 cc с 3 годами прав B разрешено ТОЛЬКО внутри Испании! Во Франции или Португалии это штраф за езду без категории.",
+    "explanation_ru": "Эквивалентность, позволяющая управлять мотоциклами до 125 см³ при наличии 3 лет стажа по правам категории B, является национальной нормой, которая имеет юридическую силу только в пределах Испании.",
     "trap_warning": "Вождение 125 cc с правами B разрешено ИСКЛЮЧИТЕЛЬНО в Испании!",
     "linguistic_focus": "Permiso B de 3 años para motos A1: exclusivamente dentro del territorio nacional.",
     "vocabulary_hints": [
@@ -83,7 +83,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Para obtener el permiso A se exigen 20 años cumplidos y ser titular previo del permiso A2 con un mínimo de dos años de experiencia, además de un curso de formación.",
-    "explanation_ru": "Категорию A нельзя получить сразу в 18 лет: нужно сначала получить A2, отъездить 2 года и достичь возраста 20 лет.",
+    "explanation_ru": "Для получения прав категории A требуются 20 полных лет и предшествующее владение правами категории A2 с минимум двухлетним опытом, а также курс подготовки.",
     "trap_warning": "Категория A требует минимум 20 лет и 2 года стажа на A2!",
     "linguistic_focus": "Permiso A: 20 años cumplidos y 2 años de experiencia previa en A2.",
     "vocabulary_hints": [
@@ -149,7 +149,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Conducir con el permiso caducado es una infracción grave (200€) pero no penal ni detrae puntos; el delito del art. 384 CP se reserva a quien nunca ha obtenido permiso o ha sido privado judicialmente de él.",
-    "explanation_ru": "Просроченные права — это административный штраф 200 евро без потери баллов. Уголовная ответственность наступает, только если прав не было вообще.",
+    "explanation_ru": "Управление с просроченными правами является серьезным нарушением (200 €), но не уголовным преступлением и не влечет снятия баллов; преступление по ст. 384 Уголовного кодекса предусмотрено только для тех, кто никогда не получал прав или был лишен их по решению суда.",
     "trap_warning": "Езда с просроченными правами — штраф 200€, но НЕ тюрьма и НЕ потеря баллов!",
     "linguistic_focus": "Permiso caducado: infracción administrativa grave (200 euros) sin pérdida de puntos.",
     "vocabulary_hints": [
@@ -182,7 +182,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La condición legal de conductor novel dura exactamente un año desde la obtención del primer permiso de conducción.",
-    "explanation_ru": "Статус водителя-новичка (и обязанность носить знак L) длится ровно 1 год.",
+    "explanation_ru": "Статус водителя-новичка по закону длится ровно один год с момента получения первых водительских прав.",
     "trap_warning": "Статус novél и знак L длятся ровно 1 год (не путать с алкоголем — он 2 года)!",
     "linguistic_focus": "Conductor novel: condición legal de exactamente un año.",
     "vocabulary_hints": [
@@ -215,7 +215,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La placa L (señal V-13) debe colocarse obligatoriamente en la parte posterior izquierda del vehículo, en sitio visible.",
-    "explanation_ru": "Знак L обязан находиться сзади СЛЕВА, чтобы его видели водители при обгоне и перестроении.",
+    "explanation_ru": "Знак L (знак V-13) должен обязательно размещаться в задней левой части транспортного средства в видном месте.",
     "trap_warning": "Знак L крепится строго СЗАДИ СЛЕВА (parte posterior izquierda)!",
     "linguistic_focus": "Señal V-13 (placa L): colocación obligatoria en la parte posterior izquierda.",
     "vocabulary_hints": [
@@ -248,7 +248,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Durante los dos primeros años de permiso, la tasa máxima para noveles es de 0,15 mg/l en aire (0,30 g/l en sangre). Esta tasa reducida dura dos años.",
-    "explanation_ru": "Для новичков норма алкоголя составляет 0,15 мг/л в воздухе (0,30 г/л в крови), и это ограничение действует первые ДВА года!",
+    "explanation_ru": "В течение первых двух лет после получения прав максимальная норма для новичков составляет 0,15 мг/л в выдыхаемом воздухе (0,30 г/л в крови). Эта пониженная норма действует два года.",
     "trap_warning": "Пониженная норма алкоголя 0,15 мг/л действует ДВА года, а не один!",
     "linguistic_focus": "Alcoholemia noveles: 0,15 mg/l en aire espirado durante los dos primeros años.",
     "vocabulary_hints": [
@@ -281,7 +281,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los conductores noveles ya no tienen un límite específico de velocidad: se aplican exactamente los mismos límites genéricos de la vía (120 km/h en autopista).",
-    "explanation_ru": "Старое правило «не более 80 км/ч для новичков» давно отменено! Новички едут с той же скоростью 120 км/ч, что и все.",
+    "explanation_ru": "У водителей-новичков больше нет специального ограничения скорости: применяются точно такие же общие пределы, установленные для дороги (120 км/ч на автомагистрали).",
     "trap_warning": "У новичков НЕТ отдельного ограничения скорости: на автостраде разрешено 120 км/ч!",
     "linguistic_focus": "Velocidad para noveles: límites genéricos idénticos a los del resto de conductores.",
     "vocabulary_hints": [
@@ -314,7 +314,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Todo conductor novel parte de un saldo inicial de 8 puntos. Si pasa 2 años sin cometer infracciones con pérdida de puntos, asciende a 12.",
-    "explanation_ru": "Новичок начинает с 8 баллов. Переход на 12 баллов происходит автоматически через 2 года безаварийной езды.",
+    "explanation_ru": "Каждый водитель-новичок начинает с начального остатка в 8 баллов. Если проходит 2 года без нарушений со снятием баллов, остаток повышается до 12.",
     "trap_warning": "Начальный баланс новичка — строго 8 баллов (не 12)!",
     "linguistic_focus": "Saldo inicial de puntos: 8 puntos para conductores noveles.",
     "vocabulary_hints": [
@@ -347,7 +347,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El techo legal máximo del permiso por puntos en España es de 15 puntos (12 iniciales + 2 tras tres años sin multas + 1 tras otros tres años).",
-    "explanation_ru": "Абсолютный максимум баллов в Испании — 15 баллов. Больше 15 накопить невозможно ни при каких условиях.",
+    "explanation_ru": "Максимальный законодательный потолок системы баллов в Испании составляет 15 баллов (12 начальных + 2 после трех лет без штрафов + 1 после еще трех лет).",
     "trap_warning": "Абсолютный максимум баллов — 15 (не 12 и не 18)!",
     "linguistic_focus": "Máximo legal de puntos: 15 puntos acumulables por buen comportamiento.",
     "vocabulary_hints": [
@@ -380,7 +380,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La Ley de Tráfico solo tipifica detracciones de 2, 3, 4 o 6 puntos. No existen en la legislación española multas que resten 1 o 5 puntos.",
-    "explanation_ru": "В Испании баллы снимаются только номиналами: 2, 3, 4 или 6 баллов. Снятия 1 или 5 баллов в законе не существует!",
+    "explanation_ru": "Закон о дорожном движении предусматривает снятие только 2, 3, 4 или 6 баллов. В испанском законодательстве не существует штрафов, снимающих 1 или 5 баллов.",
     "trap_warning": "Снимаются ТОЛЬКО 2, 3, 4 или 6 баллов! 1 и 5 баллов не существует.",
     "linguistic_focus": "Escala de detracción: únicamente 2, 3, 4 o 6 puntos por infracción.",
     "vocabulary_hints": [
@@ -413,7 +413,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La reforma de la Ley de Tráfico elevó a 6 puntos la detracción por conducir sujetando con la mano dispositivos de telefonía móvil.",
-    "explanation_ru": "По новой редакции закона держать телефон в руке за рулем наказывается списанием 6 баллов и штрафом 200€ (даже на светофоре!).",
+    "explanation_ru": "Реформа Закона о дорожном движении повысила до 6 баллов снятие за управление транспортным средством с удерживанием в руке устройств мобильной связи.",
     "trap_warning": "Держать телефон в руке за рулем = минус 6 БАЛЛОВ!",
     "linguistic_focus": "Móvil sujetándolo con la mano: pérdida de 6 puntos y 200 euros.",
     "vocabulary_hints": [
@@ -446,7 +446,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "No hacer uso del cinturón de seguridad, del casco de protección o de los sistemas de retención infantil (SRI) está castigado con la detracción de 4 puntos.",
-    "explanation_ru": "Непристегнутый ремень безопасности карается снятием 4 баллов и штрафом 200€ (ранее было 3 балла).",
+    "explanation_ru": "Неиспользование ремня безопасности, защитного шлема или детских удерживающих систем (SRI) наказывается снятием 4 баллов.",
     "trap_warning": "Непристегнутый ремень = минус 4 балла (а не 3)!",
     "linguistic_focus": "No usar cinturón de seguridad: detracción de 4 puntos y 200 euros.",
     "vocabulary_hints": [
@@ -479,7 +479,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El tope ordinario diario de pérdida de puntos es de 8 puntos; no obstante, si se cometen infracciones muy graves (alcohol, drogas, temeraria), se pierden todos sin límite diario.",
-    "explanation_ru": "Максимальный суточный лимит списания — 8 баллов, НО при очень серьезных нарушениях (алкоголь, наркотики, антирадар) снимаются все баллы без ограничений.",
+    "explanation_ru": "Обычный дневной предел потери баллов составляет 8 баллов; однако, если совершаются очень серьезные нарушения (алкоголь, наркотики, безрассудное вождение), теряются все баллы без дневного ограничения.",
     "trap_warning": "Суточный лимит — 8 баллов, НО при очень тяжких нарушениях сгорают ВСЕ баллы!",
     "linguistic_focus": "Límite diario: máximo de 8 puntos al día, salvo infracciones muy graves.",
     "vocabulary_hints": [
@@ -512,7 +512,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Los conductores particulares solo pueden realizar el curso de recuperación parcial (12 horas) una vez cada 2 años; los profesionales pueden hacerlo una vez al año.",
-    "explanation_ru": "Частный водитель может проходить курс частичного восстановления баллов (12 часов) не чаще чем 1 раз в 2 года.",
+    "explanation_ru": "Водители-непрофессионалы могут проходить курс частичного восстановления (12 часов) только один раз в 2 года; профессиональные водители могут делать это один раз в год.",
     "trap_warning": "Частный водитель может проходить курс восстановления баллов только 1 раз в 2 года!",
     "linguistic_focus": "Curso de recuperación parcial: una vez cada dos años para particulares.",
     "vocabulary_hints": [
@@ -578,7 +578,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Tras la reforma legal, el plazo para recuperar los 12 puntos por transcurso del tiempo quedó unificado en 2 años sin sanciones para todas las infracciones.",
-    "explanation_ru": "Срок автоматического восстановления до 12 баллов теперь ЕДИНЫЙ: ровно 2 года без нарушений для всех типов штрафов!",
+    "explanation_ru": "После правовой реформы срок восстановления 12 баллов с течением времени был унифицирован и составляет 2 года без санкций для всех нарушений.",
     "trap_warning": "Срок восстановления до 12 баллов — строго 2 ГОДА без штрафов!",
     "linguistic_focus": "Recuperación por tiempo: dos años continuados sin infracciones para volver a 12 puntos.",
     "vocabulary_hints": [
@@ -611,7 +611,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La pérdida total de puntos declara la pérdida de vigencia del permiso; conducir a partir de la notificación formal es delito penal (art. 384 CP).",
-    "explanation_ru": "При 0 баллов водитель теряет право садиться за руль. Езда после уведомления является уголовным преступлением!",
+    "explanation_ru": "Полная потеря баллов означает утрату действия водительских прав; управление транспортным средством после официального уведомления является уголовным преступлением (ст. 384 Уголовного кодекса).",
     "trap_warning": "При 0 баллов садиться за руль ЗАПРЕЩЕНО — это уголовное преступление!",
     "linguistic_focus": "Pérdida de vigencia: inhabilitación absoluta para conducir y entrega física del carné.",
     "vocabulary_hints": [
@@ -644,7 +644,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El período de inhabilitación para conductores no profesionales es de 6 meses (3 meses para conductores profesionales) en la primera pérdida de vigencia.",
-    "explanation_ru": "Период ожидания (лишения прав) для обычного водителя составляет 6 месяцев (для профессионала — 3 месяца).",
+    "explanation_ru": "Период лишения права управления для водителей-непрофессионалов составляет 6 месяцев (3 месяца для профессиональных водителей) при первой утрате действия прав.",
     "trap_warning": "Срок лишения за баллы: 6 месяцев для частников и 3 месяца для профи!",
     "linguistic_focus": "Inhabilitación por puntos: seis meses para particulares (tres meses profesionales).",
     "vocabulary_hints": [
@@ -677,7 +677,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La recuperación del permiso tras perder todos los puntos exige realizar un curso de 24 horas y superar un examen teórico en Tráfico (no se repite el examen práctico).",
-    "explanation_ru": "Для возврата прав нужно отсидеть 24 часа курса и сдать теорию в DGT. Практику в городе заново сдавать НЕ нужно!",
+    "explanation_ru": "Восстановление прав после потери всех баллов требует прохождения 24-часового курса и сдачи теоретического экзамена в Tráfico (практический экзамен не повторяется).",
     "trap_warning": "Восстановление прав: курс 24 часа + ТЕОРИЯ (практику в городе сдавать НЕ нужно)!",
     "linguistic_focus": "Recuperación tras pérdida total: curso de 24 horas y examen teórico en Tráfico.",
     "vocabulary_hints": [
@@ -710,7 +710,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El permiso de circulación es el documento que acredita la matrícula del vehículo y le autoriza legalmente a circular por las vías públicas.",
-    "explanation_ru": "Permiso de circulación — это техпаспорт автомобиля: он подтверждает регистрацию машины и дает право выезжать на дороги.",
+    "explanation_ru": "Разрешение на движение (permiso de circulación) — это документ, удостоверяющий регистрацию транспортного средства и дающий ему законное право двигаться по общественным дорогам.",
     "trap_warning": "Permiso de circulación относится к АВТОМОБИЛЮ (техпаспорт), а не к водителю!",
     "linguistic_focus": "Permiso de circulación: acredita la matriculación y autoriza a circular.",
     "vocabulary_hints": [
@@ -743,7 +743,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Cualquier variación en el domicilio del titular del permiso de circulación debe comunicarse a Tráfico en el plazo perentorio de 15 días.",
-    "explanation_ru": "О смене прописки владельца машины нужно уведомить дорожную полицию в течение 15 дней.",
+    "explanation_ru": "О любом изменении места жительства владельца разрешения на движение необходимо сообщить в Tráfico в предельный срок 15 дней.",
     "trap_warning": "Смена адреса владельца автомобиля сообщается в DGT в течение 15 ДНЕЙ!",
     "linguistic_focus": "Cambio de domicilio del titular: plazo legal improrrogable de 15 días.",
     "vocabulary_hints": [
@@ -776,7 +776,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En una compraventa: el vendedor dispone de 10 días para notificar la transmisión; el comprador tiene 30 días para tramitar el nuevo permiso de circulación.",
-    "explanation_ru": "Золотое правило купли-продажи DGT: продавцу дается 10 дней на уведомление о сделке, а покупателю — 30 дней на переоформление.",
+    "explanation_ru": "При купле-продаже: у продавца есть 10 дней, чтобы уведомить о передаче; у покупателя есть 30 дней, чтобы оформить новое разрешение на движение.",
     "trap_warning": "Продажа авто: 10 дней продавцу и 30 дней покупателю!",
     "linguistic_focus": "Transmisión de vehículo: 10 días el vendedor y 30 días el comprador.",
     "vocabulary_hints": [
@@ -809,7 +809,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Instalar un enganche se considera reforma de importancia: es obligatorio pasar por la estación ITV para su inspección e inscripción en la tarjeta técnica.",
-    "explanation_ru": "Установка фаркопа — это reforma de importancia. Ее обязательно нужно зарегистрировать и вписать в карту ITV в течение установленного срока.",
+    "explanation_ru": "Установка фаркопа считается существенной модернизацией (reforma de importancia): обязательно пройти проверку на станции ITV для его осмотра и внесения в техническую карточку.",
     "trap_warning": "Любой фаркоп требует обязательного техосмотра и записи в карте ITV!",
     "linguistic_focus": "Reformas de importancia (enganche): homologación e inscripción obligatoria en tarjeta ITV.",
     "vocabulary_hints": [
@@ -842,7 +842,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Los turismos particulares pasan la ITV: hasta 4 años exentos; de 4 a 10 años cada 2 años (bienal); y con más de 10 años, anualmente.",
-    "explanation_ru": "Машине 6 лет — она попадает в интервал «от 4 до 10 лет», поэтому техосмотр проходится каждые 2 года.",
+    "explanation_ru": "Частные легковые автомобили проходят ITV: до 4 лет — освобождены; от 4 до 10 лет — каждые 2 года (раз в два года); и после 10 лет — ежегодно.",
     "trap_warning": "Возраст от 4 до 10 лет = техосмотр раз в 2 года (bienal)!",
     "linguistic_focus": "Periodicidad ITV turismos: de 4 a 10 años de antigüedad se pasa cada 2 años.",
     "vocabulary_hints": [
@@ -875,7 +875,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Los ciclomotores están exentos de ITV durante los primeros 3 años; superados los 3 años, pasan la ITV cada 2 años de por vida.",
-    "explanation_ru": "Мопеды проходят первую ITV в возрасте 3 лет (в отличие от мотоциклов и легковых машин, у которых первая проверка в 4 года!).",
+    "explanation_ru": "Мопеды освобождены от ITV в течение первых 3 лет; после 3 лет они проходят ITV каждые 2 года на протяжении всего срока службы.",
     "trap_warning": "Мопеды проходят первую ITV через 3 года, а мотоциклы — через 4 года!",
     "linguistic_focus": "ITV ciclomotores: exentos hasta los 3 años y luego bienal.",
     "vocabulary_hints": [
@@ -908,7 +908,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La señal V-19 de la ITV debe colocarse en el ángulo superior derecho del parabrisas por su cara interior (visto desde dentro del coche).",
-    "explanation_ru": "Наклейка ITV клеится строго в правом верхнем углу лобового стекла изнутри салона.",
+    "explanation_ru": "Знак ITV V-19 должен размещаться в правом верхнем углу лобового стекла с его внутренней стороны (если смотреть изнутри автомобиля).",
     "trap_warning": "Наклейка ITV клеится СВЕРХУ СПРАВА изнутри лобового стекла!",
     "linguistic_focus": "Señal V-19 (ITV): ángulo superior derecho del parabrisas por su cara interior.",
     "vocabulary_hints": [
@@ -941,7 +941,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Con ITV desfavorable el vehículo solo puede circular para ir al taller y volver a la ITV en el plazo máximo de 2 meses. (La grúa obligatoria es para ITV negativa).",
-    "explanation_ru": "При ITV Desfavorable можно ехать своим ходом, но ТОЛЬКО в автосервис и обратно на техосмотр в течение 2 месяцев.",
+    "explanation_ru": "При неблагоприятном результате ITV транспортное средство может двигаться только для поездки в мастерскую и возвращения на ITV в максимальный срок 2 месяца. (Обязательная эвакуация применяется при отрицательном результате ITV).",
     "trap_warning": "ITV Desfavorable = ехать можно ТОЛЬКО в автосервис и на ITV!",
     "linguistic_focus": "ITV Desfavorable: autorizado exclusivamente para desplazarse al taller y volver a la ITV.",
     "vocabulary_hints": [
@@ -974,7 +974,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Con resultado Negativo (defectos muy graves que suponen peligro inminente), está totalmente prohibido circular por medios propios: el traslado debe hacerse obligatoriamente en grúa.",
-    "explanation_ru": "При ITV Negativa машина признана смертельно опасной: ехать своим ходом нельзя ни метра, только на эвакуаторе!",
+    "explanation_ru": "При отрицательном результате (очень серьезные дефекты, представляющие непосредственную опасность) полностью запрещено двигаться своим ходом: транспортировка должна осуществляться обязательно на эвакуаторе.",
     "trap_warning": "ITV Negativa = эвакуатор ОБЯЗАТЕЛЕН, своим ходом ехать запрещено!",
     "linguistic_focus": "ITV Negativa: inmovilización inmediata y traslado obligatorio en grúa.",
     "vocabulary_hints": [
@@ -1007,7 +1007,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Todo vehículo matriculado debe mantener el seguro obligatorio de responsabilidad civil en vigor, aunque no circule y esté en garaje, salvo que se dé de baja en Tráfico.",
-    "explanation_ru": "Классическая ловушка DGT: машина в гараже ОБЯЗАНА быть застрахована, пока с нее не сняли номера (baja temporal)!",
+    "explanation_ru": "Каждое зарегистрированное транспортное средство должно иметь действующий обязательный договор страхования гражданской ответственности, даже если оно не эксплуатируется и находится в гараже, если только оно не снято с учета в Tráfico.",
     "trap_warning": "Даже стоящая в гараже неисправная машина ОБЯЗАНА иметь страховку, пока не оформлена baja temporal!",
     "linguistic_focus": "Seguro obligatorio: preceptivo para todo vehículo matriculado, incluso en garaje privado.",
     "vocabulary_hints": [
@@ -1040,7 +1040,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El Seguro Obligatorio cubre a terceros perjudicados (incluidos los pasajeros de nuestro coche), pero NUNCA cubre los daños corporales ni materiales del conductor culpable.",
-    "explanation_ru": "ОСАГО (Seguro Obligatorio) защищает только третьих лиц. Сам виновный водитель выплат за свои травмы по обязательной страховке НЕ получает!",
+    "explanation_ru": "Обязательное страхование покрывает ущерб пострадавшим третьим лицам (включая пассажиров нашего автомобиля), но НИКОГДА не покрывает телесные повреждения и материальный ущерб виновного водителя.",
     "trap_warning": "Обязательная страховка НЕ оплачивает лечение виновного водителя!",
     "linguistic_focus": "Seguro obligatorio: excluye los daños corporales del conductor culpable.",
     "vocabulary_hints": [
@@ -1073,7 +1073,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Ya no es obligatorio llevar el justificante bancario de pago del seguro en el coche: la Guardia Civil y policías locales comprueban telemáticamente la póliza en el FIVA.",
-    "explanation_ru": "Бумажную квитанцию об оплате страховки возить больше не требуется: полиция проверяет наличие страховки по электронной базе FIVA.",
+    "explanation_ru": "Больше не обязательно возить в автомобиле банковское подтверждение оплаты страховки: Гражданская гвардия и местная полиция проверяют полис дистанционно по электронной базе FIVA.",
     "trap_warning": "Бумажная квитанция страховки в машине больше НЕ обязательна (проверяется по FIVA)!",
     "linguistic_focus": "Recibo del seguro: no es obligatorio llevarlo físicamente por consulta telemática en FIVA.",
     "vocabulary_hints": [
@@ -1106,7 +1106,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Circular sin seguro conlleva una multa de 601 a 3.005 euros y la inmovilización inmediata del vehículo en depósito municipal, aunque no resta puntos.",
-    "explanation_ru": "Езда без страховки карается штрафом от 601 до 3005 евро и немедленным арестом машины на штрафстоянку (баллы за это не снимаются).",
+    "explanation_ru": "Движение без страховки влечет штраф от 601 до 3 005 евро и немедленное задержание транспортного средства на муниципальной штрафстоянке, хотя баллы при этом не снимаются.",
     "trap_warning": "Езда без страховки — штраф от 601 до 3005€ и эвакуатор!",
     "linguistic_focus": "Carecer de seguro: multa de 601 a 3.005 euros e inmovilización cautelar del vehículo.",
     "vocabulary_hints": [
@@ -1172,7 +1172,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La distancia entre la cabeza y el reposacabezas debe ser mínima para evitar el latigazo cervical, sin superar nunca los 4 centímetros.",
-    "explanation_ru": "Зазор между затылком и подголовником должен быть минимальным — не более 4 см, чтобы голова не разогналась при ударе сзади.",
+    "explanation_ru": "Расстояние между головой и подголовником должно быть минимальным, чтобы избежать хлыстовой травмы шеи, и никогда не должно превышать 4 сантиметра.",
     "trap_warning": "Расстояние до подголовника — НЕ БОЛЕЕ 4 САНТИМЕТРОВ!",
     "linguistic_focus": "Apoyacabezas: distancia respecto a la cabeza nunca superior a 4 cm.",
     "vocabulary_hints": [
@@ -1205,7 +1205,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Si el retrovisor interior queda tapado o inutilizado, el espejo retrovisor exterior derecho pasa a ser estrictamente obligatorio (junto con el izquierdo).",
-    "explanation_ru": "Если салонное зеркало перекрыто вещами или прицепом, правое наружное зеркало становится СТРОГО ОБЯЗАТЕЛЬНЫМ!",
+    "explanation_ru": "Если внутреннее зеркало закрыто или выведено из строя, правое наружное зеркало заднего вида становится строго обязательным (вместе с левым).",
     "trap_warning": "Если салонное зеркало закрыто — правое зеркало становится ОБЯЗАТЕЛЬНЫМ!",
     "linguistic_focus": "Espejos retrovisores: el exterior derecho es obligatorio si el interior queda tapado.",
     "vocabulary_hints": [

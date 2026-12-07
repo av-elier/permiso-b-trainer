@@ -17,7 +17,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El número de personas transportadas no podrá ser jamás superior al de plazas que tenga autorizadas el vehículo en su documentación oficial.",
-    "explanation_ru": "Количество перевозимых людей ни в коем случае не может превышать число разрешенных мест, зафиксированное в техническом паспорте и Permiso de Circulación.",
+    "explanation_ru": "Количество перевозимых людей ни в коем случае не может превышать число мест, разрешенных для транспортного средства в его официальной документации.",
     "trap_warning": "Ловушка 'trayecto corto' или 'niños pequeños': для DGT не существует оправданий перегруза пассажирами.",
     "linguistic_focus": "Perífrasis modal de imposibilidad jurídica categórica: 'no podrá ser superior a las plazas autorizadas'.",
     "vocabulary_hints": [
@@ -50,7 +50,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En ningún caso se podrá sobrepasar, entre viajeros y equipaje, la masa máxima autorizada para el vehículo, pues compromete los frenos y la estabilidad.",
-    "explanation_ru": "MMA является предельным техническим лимитом безопасности: превышать ее запрещено ни при каких обстоятельствах.",
+    "explanation_ru": "Ни в коем случае нельзя превышать, с учетом пассажиров и багажа, максимальную разрешенную массу транспортного средства, так как это ставит под угрозу работу тормозов и устойчивость.",
     "trap_warning": "Ловушка псевдотехнических условий ('presión de neumáticos' / 'bien sujeta'): законы физики и закон запрещают перегруз.",
     "linguistic_focus": "Locución de prohibición absoluta: 'En ningún caso se podrá sobrepasar...'.",
     "vocabulary_hints": [
@@ -83,7 +83,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El uso del cinturón de seguridad o sistema de retención homologado es obligatorio para todos los ocupantes del vehículo en todo tipo de vías.",
-    "explanation_ru": "Использование ремней безопасности обязательно для всех пассажиров и водителя на всех местах и на любых типах дорог.",
+    "explanation_ru": "Использование ремня безопасности или омологированной удерживающей системы обязательно для всех находящихся в транспортном средстве на всех типах дорог.",
     "trap_warning": "Ловушка устаревших правил: когда-то сзади в городе разрешалось не пристегиваться; сейчас пристегиваться обязаны ВСЕ и ВСЕГДА.",
     "linguistic_focus": "Obligación deóntica universal: 'Las personas que viajen en el vehículo deben utilizar...'.",
     "vocabulary_hints": [
@@ -116,7 +116,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los menores de estatura igual o inferior a 1,35 metros deben ocupar obligatoriamente los asientos traseros con un SRI adaptado a su talla y peso.",
-    "explanation_ru": "Золотое правило DGT: дети ростом <= 1,35 м обязаны ехать сзади в автокресле (SRI).",
+    "explanation_ru": "Дети ростом, равным 1,35 метра или ниже, обязаны занимать задние сиденья в детской удерживающей системе (SRI), соответствующей их росту и весу.",
     "trap_warning": "Ловушка возраста вместо роста: важен именно рост (порог 1,35 м), а не возраст!",
     "linguistic_focus": "Cuantificador de umbral y deóntico espacial: 'igual o inferior a 1,35 m ocuparán obligatoriamente los asientos traseros'.",
     "vocabulary_hints": [
@@ -149,7 +149,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Es una de las 3 excepciones legales: si el vehículo no dispone de asientos traseros por diseño, el menor puede ocupar el asiento delantero con su SRI.",
-    "explanation_ru": "Исключение 1: если задних сидений в авто конструктивно нет (двухместный спорткар/пикап), ребенок может ехать спереди в автокресле.",
+    "explanation_ru": "Это одно из 3 законных исключений: если конструкция транспортного средства не предусматривает задних сидений, ребенок может занимать переднее сиденье в своей детской удерживающей системе (SRI).",
     "trap_warning": "Ловушка ложного запрета: многие думают, что в двухместных машинах детей возить нельзя вообще — закон прямо разрешает это как исключение.",
     "linguistic_focus": "Excepción condicional sobre carencia de plazas: 'Excepcionalmente... si el vehículo no dispone de asientos traseros'.",
     "vocabulary_hints": [
@@ -182,7 +182,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Cuando todas las plazas traseras están ocupadas por otros menores con sus sistemas de retención, se permite excepcionalmente que otro menor ocupe la plaza delantera con su SRI.",
-    "explanation_ru": "Исключение 2: если сзади все места заняты другими детьми с автокреслами, следующий ребенок может ехать спереди в автокресле.",
+    "explanation_ru": "Когда все задние места заняты другими детьми в их удерживающих системах, в виде исключения разрешается другому ребенку занимать переднее место в своей детской удерживающей системе (SRI).",
     "trap_warning": "Ловушка: места сзади должны быть заняты ДЕТЬМИ в креслах, а не взрослыми или чемоданами!",
     "linguistic_focus": "Condición de agotamiento de plazas traseras: 'cuando estén ya ocupadas por otros menores en las mismas condiciones'.",
     "vocabulary_hints": [
@@ -215,7 +215,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La normativa permite el uso del asiento delantero cuando resulte imposible instalar en las plazas traseras todos los sistemas de retención necesarios.",
-    "explanation_ru": "Исключение 3: техническая невозможность поставить кресло сзади дает законное право поставить его на переднее сиденье.",
+    "explanation_ru": "Нормативные правила разрешают использовать переднее сиденье, когда оказывается невозможным установить на задних местах все необходимые удерживающие системы.",
     "trap_warning": "Никогда не выбирайте 'en brazos de un adulto' — это смертельно опасно и категорически запрещено!",
     "linguistic_focus": "Cláusula subordinada de imposibilidad: 'cuando no sea posible instalar en los asientos traseros...'.",
     "vocabulary_hints": [
@@ -248,7 +248,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Si se utiliza un SRI orientado hacia atrás en el asiento delantero, el airbag frontal debe desactivarse obligatoriamente; su despliegue causaría gravísimas lesiones o la muerte al menor.",
-    "explanation_ru": "Фронтальный аирбаг ОБЯЗАН быть отключен при установке кресла против хода движения, иначе выстрел подушки раздавит автокресло.",
+    "explanation_ru": "Если на переднем сиденье используется детская удерживающая система (SRI), установленная спиной по ходу движения, фронтальная подушка безопасности обязательно должна быть отключена; ее срабатывание вызвало бы у ребенка крайне тяжелые травмы или смерть.",
     "trap_warning": "Ловушка 'para mayor seguridad': аирбаг рассчитан на взрослого человека и смертельно опасен для младенца в кресле спиной вперед.",
     "linguistic_focus": "Restricción absoluta de seguridad: 'únicamente podrán... si el airbag ha sido desactivado'.",
     "vocabulary_hints": [
@@ -281,7 +281,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los menores que miden más de 1,35 metros pueden ocupar indistintamente las plazas traseras o delanteras utilizando directamente el cinturón de seguridad de adultos.",
-    "explanation_ru": "При росте более 1,35 м ребенок имеет законное право ехать спереди, используя штатный ремень безопасности для взрослых.",
+    "explanation_ru": "Дети ростом более 1,35 метра могут по своему выбору занимать задние или передние места, непосредственно используя ремень безопасности для взрослых.",
     "trap_warning": "Порог 1,35 м — водораздел между обязанностью ехать сзади в кресле и правом ехать спереди со штатным ремнем.",
     "linguistic_focus": "Condición superada de umbral: 'Cuando la estatura... sea superior a 1,35 m, podrán ocupar el asiento delantero...'.",
     "vocabulary_hints": [
@@ -314,7 +314,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Está terminantemente prohibido transportar personas en lugares no homologados ni equipados con asientos y cinturones, como el maletero o la caja abierta.",
-    "explanation_ru": "Категорически запрещено перевозить людей в багажниках, кузовах пикапов и грузовых отсеках: только на оборудованных пассажирских местах.",
+    "explanation_ru": "Категорически запрещено перевозить людей в местах, не омологированных и не оборудованных сиденьями и ремнями, таких как багажник или открытый кузов.",
     "trap_warning": "Любые оговорки 'a baja velocidad' или 'trayecto corto' в данном вопросе являются дистракторами.",
     "linguistic_focus": "Prohibición categórica: 'Está prohibido transportar personas en emplazamientos distintos al destinado...'.",
     "vocabulary_hints": [
@@ -347,7 +347,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Los vehículos mixtos deben contar con un elemento de protección que separe eficazmente la carga de los ocupantes para evitar el impacto de objetos proyectados.",
-    "explanation_ru": "Грузопассажирские авто обязаны иметь защитную решетку или прочную сетку, защищающую людей от летящего груза при торможении.",
+    "explanation_ru": "Грузопассажирские транспортные средства должны иметь защитный элемент, который эффективно отделяет груз от находящихся в салоне людей, чтобы избежать удара отбрасываемых предметов.",
     "trap_warning": "Тяжелый багаж в салоне без перегородки при ударе на скорости 50 км/ч весит как слон (эффект 'снаряда').",
     "linguistic_focus": "Exigencia de dispositivo de seguridad: 'deberán estar provistos de una protección adecuada al tipo de carga...'.",
     "vocabulary_hints": [
@@ -380,7 +380,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los ciclos construidos para una persona pueden transportar a un menor de hasta 7 años en asiento adicional homologado si el conductor es mayor de edad.",
-    "explanation_ru": "Совершеннолетний велосипедист может везти ребенка до 7 лет только в специальном детском велокресле.",
+    "explanation_ru": "Циклы, рассчитанные на одного человека, могут перевозить ребенка не старше 7 лет на дополнительном омологированном сиденье, если водитель является совершеннолетним.",
     "trap_warning": "Две ловушки: 1) возраст ребенка до 7 лет (не до 12); 2) водитель обязан быть совершеннолетним (mayor de edad).",
     "linguistic_focus": "Excepción cumulativa: 'conductor mayor de edad + menor de hasta 7 años + asiento adicional homologado'.",
     "vocabulary_hints": [
@@ -413,7 +413,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El casco es obligatorio para conductor y pasajero de motocicletas y ciclomotores en todo tipo de vías, y debe ir correctamente abrochado.",
-    "explanation_ru": "Шлем обязателен везде и всегда, как для водителя, так и для пассажира мотоцикла и мопеда, и должен быть обязательно застегнут.",
+    "explanation_ru": "Шлем обязателен для водителя и пассажира мотоциклов и мопедов на всех типах дорог и должен быть правильно застегнут.",
     "trap_warning": "Езда в незастегнутом шлеме приравнивается к езде без шлема (-4 балла и 200 € штрафа).",
     "linguistic_focus": "Obligación sin reservas: 'están obligados a utilizar... el casco'.",
     "vocabulary_hints": [
@@ -446,7 +446,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La Ley de Tráfico establece la obligación del uso del casco para conductores de VMP conforme al desarrollo reglamentario y las ordenanzas municipales.",
-    "explanation_ru": "Закон о дорожном движении устанавливает обязанность ношения шлема на электросамокатах согласно регламенту и муниципальным нормам.",
+    "explanation_ru": "Закон о дорожном движении устанавливает обязанность использования шлема водителями транспортных средств индивидуальной мобильности (VMP) в соответствии с регламентом и муниципальными постановлениями.",
     "trap_warning": "VMP вообще запрещено выезжать на автострады, поэтому вариант с автострадами вдвойне абсурден.",
     "linguistic_focus": "Prescripción legal futura/deóntica: 'estará obligado a utilizar casco de protección...'.",
     "vocabulary_hints": [
@@ -479,7 +479,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Para los menores de 16 años el casco en bicicleta es SIEMPRE obligatorio en cualquier vía (urbana, interurbana o travesía).",
-    "explanation_ru": "Для детей младше 16 лет шлем на велосипеде обязателен ВСЕГДА и ВЕЗДЕ: в городе, на велодорожках и на трассе.",
+    "explanation_ru": "Для лиц младше 16 лет шлем при езде на велосипеде ВСЕГДА обязателен на любой дороге (городской, междугородной или травесии).",
     "trap_warning": "Взрослым в городе шлем рекомендован, но для тех, кому меньше 16 лет — СТРОГО ОБЯЗАТЕЛЕН везде.",
     "linguistic_focus": "Régimen reforzado por minoría de edad: 'siendo obligatorio su uso por los menores de 16 años en cualquier vía'.",
     "vocabulary_hints": [
@@ -512,7 +512,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Como regla general: mayor de 12 años, casco homologado, a horcajadas, pies apoyados en los reposapiés y sentado detrás del conductor en moto de 2 plazas.",
-    "explanation_ru": "Базовые 5 условий: мотоцикл на 2 места, возраст > 12 лет, шлем, верхом (не боком), ноги на подножках, позади водителя.",
+    "explanation_ru": "Как общее правило: возраст старше 12 лет, омологированный шлем, посадка верхом, ноги на подножках и сидение позади водителя на мотоцикле с 2 местами.",
     "trap_warning": "Пассажиру мотоцикла не нужны водительские права, но критически важен возраст от 12 лет и подножки.",
     "linguistic_focus": "Requisitos copulativos acumulativos: 'mayor de 12 años + casco + a horcajadas + reposapiés'.",
     "vocabulary_hints": [
@@ -545,7 +545,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En ningún caso podrá situarse el pasajero entre el conductor y el manillar, ya que obstaculiza la dirección y supone un peligro extremo.",
-    "explanation_ru": "Ни в коем случае! Сажать кого-либо между водителем и рулем категорически запрещено: пассажир должен сидеть ТОЛЬКО СЗАДИ.",
+    "explanation_ru": "Ни в коем случае пассажир не должен находиться между водителем и рулем, так как это препятствует рулению и представляет собой крайнюю опасность.",
     "trap_warning": "Ловушка мнимого родительского контроля: сидеть спереди смертельно опасно и наказывается суровым штрафом.",
     "linguistic_focus": "Negación enfática absoluta: 'En ningún caso podrá situarse el pasajero en lugar intermedio...'.",
     "vocabulary_hints": [
@@ -578,7 +578,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Excepcionalmente, los mayores de 7 años pueden viajar en moto conducida por sus padres, tutores o personas autorizadas si cumplen todos los requisitos de seguridad.",
-    "explanation_ru": "Исключение по возрасту: с родителями или опекунами планка снижается с 12 до 7 лет (но ребенок обязательно должен доставать до подножек!).",
+    "explanation_ru": "В виде исключения лица старше 7 лет могут ездить на мотоцикле под управлением своих родителей, опекунов или уполномоченных лиц, если соблюдаются все требования безопасности.",
     "trap_warning": "Если ребенку 8 лет, но он не достает ногами до подножек, везти его НЕЛЬЗЯ даже родителям.",
     "linguistic_focus": "Excepción por vínculo de tutela: 'Excepcionalmente, los mayores de 7 años conducidos por su padre, madre o tutor...'.",
     "vocabulary_hints": [
@@ -611,7 +611,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El remolque de moto debe pesar <= 50% del tractor en vacío, circular solo de DÍA y con buena visibilidad, velocidad -10% y JAMÁS llevar personas.",
-    "explanation_ru": "4 жестких условия для мотоприцепа: масса <= 50% пустой массы мотоцикла, движение ТОЛЬКО ДНЕМ, скорость -10%, людей в прицепе возить ЗАПРЕЩЕНО.",
+    "explanation_ru": "Мотоприцеп должен весить <= 50% массы тягача без нагрузки, двигаться только ДНЕМ и при хорошей видимости, скорость -10% и НИКОГДА не перевозить людей.",
     "trap_warning": "Ловушка: ночью мотоциклам с прицепом ездить ЗАПРЕЩЕНО категорически.",
     "linguistic_focus": "Enumeración de 4 condiciones limitativas para arrastre de remolques ligeros.",
     "vocabulary_hints": [
@@ -644,7 +644,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En zona urbana, el arrastre de remolques por ciclos, ciclomotores y motos se rige por lo dispuesto en las ordenanzas municipales locales.",
-    "explanation_ru": "В черте города буксировка прицепов велосипедами и мотоциклами подчиняется местным муниципальным постановлениям (ordenanzas municipales).",
+    "explanation_ru": "В городской зоне буксировка прицепов циклами, мопедами и мотоциклами регулируется местными муниципальными постановлениями.",
     "trap_warning": "В Испании местное городское законодательство имеет право уточнять условия движения легких прицепов в городе.",
     "linguistic_focus": "Remisión competencial: 'se estará a lo dispuesto por las ordenanzas municipales correspondientes'.",
     "vocabulary_hints": [
@@ -677,7 +677,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Como norma general la anchura máxima autorizada es de 2,55 metros. Los vehículos acondicionados (frigoríficos) pueden alcanzar los 2,60 metros.",
-    "explanation_ru": "Стандартная максимальная ширина ТС в Испании — 2,55 м. Для рефрижераторов с толстыми стенками — 2,60 м.",
+    "explanation_ru": "Как общее правило, максимальная разрешенная ширина составляет 2,55 метра. Транспортные средства со специально оборудованным кузовом (рефрижераторы) могут достигать 2,60 метра.",
     "trap_warning": "Не путайте 2,55 м (общая норма) и 2,60 м (только для frigoríficos / acondicionados).",
     "linguistic_focus": "Norma general y excepción tarifada: 'anchura máxima... es de 2,55 m, excepto acondicionados 2,60 m'.",
     "vocabulary_hints": [
@@ -710,7 +710,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Como norma general, la altura máxima de los vehículos, incluida la carga, es de 4 metros. Solo tienen excepciones autobuses urbanos (4,20 m) y portavehículos (4,50 m).",
-    "explanation_ru": "Базовый предел высоты для всех ТС с грузом — ровно 4,00 метра.",
+    "explanation_ru": "Как общее правило, максимальная высота транспортных средств, включая груз, составляет 4 метра. Исключение имеют только городские автобусы (4,20 м) и автовозы (4,50 м).",
     "trap_warning": "4,50 м разрешено только специальным автовозам и контейнеровозам, но НЕ обычным машинам.",
     "linguistic_focus": "Estándar numérico general: 'La altura máxima incluida la carga, como norma general, es de 4 metros'.",
     "vocabulary_hints": [
@@ -743,7 +743,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La longitud máxima autorizada para los vehículos de motor rígidos aislados es de 12 metros. Los articulados (tráiler) alcanzan 16,50 m y los trenes de carretera 18,75 m.",
-    "explanation_ru": "Одиночные грузовики (rígidos) имеют максимальную длину 12 метров. 16,50 м — для фур с полуприцепом, 18,75 м — для автопоездов с прицепом.",
+    "explanation_ru": "Максимальная разрешенная длина одиночных жестких механических транспортных средств составляет 12 метров. Сочлененные (трейлеры) достигают 16,50 м, а автопоезда — 18,75 м.",
     "trap_warning": "Запомните линейку: 12 м (одиночный) -> 16,50 м (седельный тягач) -> 18,75 м (грузовик + прицеп).",
     "linguistic_focus": "Distinción morfológica de vehículos de transporte: rígido (12 m) vs articulado (16,50 m).",
     "vocabulary_hints": [
@@ -776,7 +776,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los vehículos o conjuntos de vehículos que rebasen los 12 metros de longitud deben llevar en su parte trasera la placa V-6 (fondo amarillo y borde rojo).",
-    "explanation_ru": "При длине ТС или автопоезда свыше 12 метров сзади обязательна табличка V-6 (желтая с красной рамкой).",
+    "explanation_ru": "Транспортные средства или автопоезда длиной более 12 метров должны иметь сзади табличку V-6 (желтый фон и красная окантовка).",
     "trap_warning": "Не путайте V-20 (выступающий груз) и V-6 (длинномерное ТС более 12 метров).",
     "linguistic_focus": "Señalización preceptiva por cota lineal: 'cuya longitud rebase los 12 metros... placa V-6'.",
     "vocabulary_hints": [
@@ -809,7 +809,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El peso en carga jamás puede superar la MMA del vehículo, la masa técnica máxima autorizada para cada eje ni las limitaciones de peso de la vía.",
-    "explanation_ru": "Превышать нагрузку на ось запрещено даже при соблюдении общего веса: перегруз одной оси ломает подвеску и разрушает дорожное полотно.",
+    "explanation_ru": "Вес в загруженном состоянии ни в коем случае не может превышать максимальную разрешенную массу (MMA) транспортного средства, технически максимально разрешенную массу для каждой оси и ограничения по весу, установленные для дороги.",
     "trap_warning": "Контроль на дорогах Испании взвешивает машины поосно (báscula por ejes).",
     "linguistic_focus": "Prohibición integral: 'no deberá rebasar en ningún caso... para el mismo, para sus ejes o para la vía'.",
     "vocabulary_hints": [
@@ -842,7 +842,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La carga debe ir sujeta de modo que no oculte dispositivos de alumbrado, señalización luminosa ni la placa de matrícula. Si los tapa, debe instalarse un soporte supletorio homologado.",
-    "explanation_ru": "Груз не должен закрывать ни фары, ни фонари, ни номерной знак. Если велобагажник закрывает их — обязательна дублирующая панель с номером и фонарями.",
+    "explanation_ru": "Груз должен быть закреплен так, чтобы не закрывать световые приборы, световую сигнализацию и номерной знак. Если он их закрывает, должна быть установлена омологированная дополнительная опора.",
     "trap_warning": "Запрещено закрывать номер или фонари даже 'совсем чуть-чуть' — штраф 200 €.",
     "linguistic_focus": "Condición negativa de no interferencia: 'de tal forma que no puedan ocultar... placas o luces'.",
     "vocabulary_hints": [
@@ -875,7 +875,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El transporte de materias que produzcan polvo o puedan caer debe efectuarse SIEMPRE cubriéndolas totalmente y de forma eficaz.",
-    "explanation_ru": "Сыпучие и пылящие грузы (песок, грунт, щебень) обязаны быть ПОЛНОСТЬЮ укрыты тентом или брезентом.",
+    "explanation_ru": "Перевозка материалов, которые образуют пыль или могут рассыпаться, должна осуществляться ВСЕГДА с их полным и эффективным укрытием.",
     "trap_warning": "Смачивание водой не заменяет тент: правило требует обязательного полного укрытия (cubriéndolas totalmente).",
     "linguistic_focus": "Obligación de cobertura completa: 'se efectuará siempre cubriéndolas totalmente y de forma eficaz'.",
     "vocabulary_hints": [
@@ -908,7 +908,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La regla básica de la DGT es que la carga debe quedar contenida dentro del perímetro del vehículo. Solo por excepción reglamentaria puede sobresalir.",
-    "explanation_ru": "Базовое правило DGT: груз не должен выступать за пределы кузова автомобиля. Выступание — это строго регламентированное исключение.",
+    "explanation_ru": "Основное правило DGT состоит в том, что груз должен оставаться в пределах габаритов транспортного средства. Выступать он может только в виде исключения, предусмотренного регламентом.",
     "trap_warning": "Запомните формулировку: 'Como norma general NO puede sobresalir nada'. Все остальное — исключения.",
     "linguistic_focus": "Regla general prohibitiva: 'Como norma general, la carga no sobresaldrá de la proyección en planta...'.",
     "vocabulary_hints": [
@@ -941,7 +941,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En vehículos no destinados exclusivamente a mercancías (turismos): delante nada, laterales nada; detrás 10% si es divisible y 15% si es indivisible.",
-    "explanation_ru": "Золотое правило для легковых: спереди 0, сбоку 0; сзади 10% для делимого груза и 15% для неделимого (например, велосипед на багажнике).",
+    "explanation_ru": "В транспортных средствах, не предназначенных исключительно для грузов (легковых автомобилях): спереди ничего, по бокам ничего; сзади 10%, если груз делимый, и 15%, если он неделимый.",
     "trap_warning": "2 метра и 1/3 относятся к грузовым автомобилям, а не к легковым!",
     "linguistic_focus": "Proporciones porcentuales asimétricas: 'hasta un 10% si fuera divisible, o 15% si fuera indivisible'.",
     "vocabulary_hints": [
@@ -974,7 +974,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En vehículos de mercancías de longitud SUPERIOR a 5 metros con carga indivisible, puede sobresalir hasta 2 metros por delante y 3 metros por detrás.",
-    "explanation_ru": "Для грузовиков длиной БОЛЕЕ 5 метров: 2 метра спереди и 3 метра сзади.",
+    "explanation_ru": "В грузовых транспортных средствах длиной БОЛЕЕ 5 метров с неделимым грузом груз может выступать вперед до 2 метров и назад до 3 метров.",
     "trap_warning": "Мнемоника: машина > 5 м -> спереди меньше (2 м), сзади больше (3 м).",
     "linguistic_focus": "Medidas métricas fijas para camiones largos: '2 metros anterior y 3 metros posterior'.",
     "vocabulary_hints": [
@@ -1007,7 +1007,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En vehículos de mercancías de longitud IGUAL O INFERIOR a 5 metros, la carga puede sobresalir 1/3 de la longitud del vehículo por delante y 1/3 por detrás.",
-    "explanation_ru": "Для грузовых авто длиной 5 метров ИЛИ МЕНЕЕ: одна треть (1/3) спереди и одна треть (1/3) сзади.",
+    "explanation_ru": "В грузовых транспортных средствах длиной, РАВНОЙ 5 метрам ИЛИ МЕНЬШЕЙ, груз может выступать на 1/3 длины транспортного средства спереди и на 1/3 сзади.",
     "trap_warning": "Не путайте: > 5 м -> 2 м/3 м; <= 5 м -> 1/3 с каждого конца.",
     "linguistic_focus": "Regla del tercio simétrico: 'un tercio de la longitud del vehículo por cada extremo, anterior y posterior'.",
     "vocabulary_hints": [
@@ -1040,7 +1040,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En camiones de mercancías puede sobresalir hasta 40 cm por lateral, pero el ancho total jamás podrá superar los 2,55 m reglamentarios.",
-    "explanation_ru": "На грузовиках груз может выступать до 40 см с боков, но общая ширина ТС с грузом не должна превышать 2,55 м.",
+    "explanation_ru": "В грузовых автомобилях груз может выступать до 40 см с каждого бока, но общая ширина ни в коем случае не может превышать регламентированные 2,55 м.",
     "trap_warning": "50 см с боков относится к мотоциклам (от центральной оси), а для грузовиков — 40 см!",
     "linguistic_focus": "Límite dimensional relativo y absoluto conjunto: 'hasta 40 cm por lateral... ancho total <= 2,55 m'.",
     "vocabulary_hints": [
@@ -1073,7 +1073,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En vehículos de anchura menor a 1 metro: delante nada, detrás máx. 25 cm, laterales máx. 50 cm a cada lado del eje longitudinal central.",
-    "explanation_ru": "Для мотоциклов: спереди 0, сзади 25 см, по бокам — до 50 см от центральной продольной оси.",
+    "explanation_ru": "В транспортных средствах шириной менее 1 метра: спереди ничего, сзади не более 25 см, по бокам не более 50 см с каждой стороны от центральной продольной оси.",
     "trap_warning": "Ловушка точки отсчета: 50 см измеряются НЕ от руля или сиденья, а ОТ ПРОДОЛЬНОЙ ОСИ (del eje longitudinal).",
     "linguistic_focus": "Medición referencial desde el eje central: '50 cm a cada lado del eje longitudinal del vehículo'.",
     "vocabulary_hints": [
@@ -1106,7 +1106,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Toda carga que sobresalga por la parte posterior de un turismo debe ir señalizada obligatoriamente con el panel homologado V-20.",
-    "explanation_ru": "Любой груз, выступающий сзади легковушки, обязан обозначаться знаком V-20 (квадрат 50х50 см в диагональную красно-белую полоску). Тряпки и платки запрещены!",
+    "explanation_ru": "Любой груз, выступающий сзади легкового автомобиля, должен быть обязательно обозначен омологированной панелью V-20.",
     "trap_warning": "Тряпка ('un trapo rojo') — классическая народная привычка, которая в тестах DGT является грубой ошибкой со штрафом.",
     "linguistic_focus": "Obligación instrumental de señalización: 'deberá ser señalizada obligatoriamente por medio de un panel V-20'.",
     "vocabulary_hints": [
@@ -1139,7 +1139,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Cuando la carga sobresale por toda la anchura de la parte trasera, se colocarán obligatoriamente 2 paneles V-20 en los extremos formando una V invertida.",
-    "explanation_ru": "Если груз занимает всю заднюю ширину кузова, ставятся ДВЕ панели V-20 по краям, причем их полосы должны сходиться вверх (как перевернутая V).",
+    "explanation_ru": "Когда груз выступает по всей ширине задней части, обязательно устанавливаются 2 панели V-20 по краям, образующие перевернутую букву V.",
     "trap_warning": "Один знак ставят, когда груз узкий по центру; если на всю ширину — обязательно ДВА знака.",
     "linguistic_focus": "Disposición geométrica en V invertida: 'dos paneles transversalmente... formando una V invertida'.",
     "vocabulary_hints": [
@@ -1172,7 +1172,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "De noche o con baja visibilidad, además del panel V-20 debe colocarse obligatoriamente una luz roja en el extremo posterior saliente.",
-    "explanation_ru": "В темноте знак V-20 дополняется красным фонарем (luz roja) сзади. Спереди (если выступает на грузовике) ставится белый фонарь.",
+    "explanation_ru": "Ночью или при ограниченной видимости, в дополнение к панели V-20, на выступающем заднем конце обязательно должен быть размещен красный фонарь.",
     "trap_warning": "Цвета огней: сзади — КРАСНЫЙ (luz roja); спереди — БЕЛЫЙ (luz blanca).",
     "linguistic_focus": "Coordinación de señal pasiva y activa: 'panel V-20 y además una luz roja'.",
     "vocabulary_hints": [
@@ -1205,7 +1205,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Está prohibido depositar mercancías en la calzada, arcén y aceras; el traslado debe ser continuo y por el lado más próximo al borde de la calzada.",
-    "explanation_ru": "Запрещено бросать или складировать груз на асфальте, обочине или тротуаре: выгрузка должна идти сразу в помещение без создания помех.",
+    "explanation_ru": "Запрещено складировать грузы на проезжей части, обочине и тротуарах; перемещение грузов должно быть непрерывным и осуществляться по стороне, ближайшей к краю проезжей части.",
     "trap_warning": "Ловушка 'si es por poco tiempo': бросать паллеты на тротуар запрещено даже на 1 секунду.",
     "linguistic_focus": "Prohibición categórica de ocupación del suelo público: 'queda prohibido depositar la mercancía en la calzada, arcén y zonas peatonales'.",
     "vocabulary_hints": [
@@ -1238,7 +1238,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En España la señalización de ángulos muertos en autobuses y camiones es voluntaria (de carácter informativo), a diferencia de otros países como Francia donde sí es obligatoria.",
-    "explanation_ru": "В Испании наклейка 'Angles Morts' (слепые зоны) носит ДОБРОВОЛЬНЫЙ характер (uso voluntario, no obligatorio).",
+    "explanation_ru": "В Испании обозначение слепых зон на автобусах и грузовых автомобилях является добровольным (носит информационный характер), в отличие от других стран, таких как Франция, где оно обязательно.",
     "trap_warning": "В Испании — добровольно; во Франции — обязательно. В тестах DGT вопрос на знание испанского регламента: 'voluntario'.",
     "linguistic_focus": "Modalidad dispositiva facultativa: 'El uso de esta señal es voluntario, no obligatorio'.",
     "vocabulary_hints": [

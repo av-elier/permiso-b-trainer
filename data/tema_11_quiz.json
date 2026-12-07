@@ -17,7 +17,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El factor humano (distracciones, alcohol, velocidad, fatiga) está presente como causa principal en entre el 70% y el 90% de los siniestros viales.",
-    "explanation_ru": "Человеческий фактор (ошибки, алкоголь, скорость, телефон) виновен в 70–90% всех аварий на дорогах.",
+    "explanation_ru": "Человеческий фактор (отвлечение внимания, алкоголь, скорость, усталость) присутствует как основная причина в 70–90% дорожных происшествий.",
     "trap_warning": "Человеческий фактор — причина от 70% до 90% всех ДТП!",
     "linguistic_focus": "Factor humano: causa determinante en entre el 70% y el 90% de los accidentes.",
     "vocabulary_hints": [
@@ -50,7 +50,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Las carreteras convencionales son las más mortíferas: concentran más del 75% de las muertes en carretera por colisiones frontales y salidas de vía.",
-    "explanation_ru": "Более 75% смертей на дорогах Испании происходит на обычных загородных трассах (carreteras convencionales) из-за лобовых ударов.",
+    "explanation_ru": "Обычные дороги являются самыми смертоносными: на них приходится более 75% смертей на дорогах из-за лобовых столкновений и съездов с дороги.",
     "trap_warning": "Самые опасные дороги по числу смертей — обычные загородные трассы (75% погибших), а не автострады!",
     "linguistic_focus": "Carreteras convencionales: concentran más del 75% de las víctimas mortales.",
     "vocabulary_hints": [
@@ -83,7 +83,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Todo usuario que presencie un accidente está legalmente obligado a detenerse y ayudar, salvo que los servicios de rescate ya estén actuando en el lugar.",
-    "explanation_ru": "Обязанность помощи всеобщая. Единственное исключение — если скорая помощь и полиция уже работают на месте аварии.",
+    "explanation_ru": "Каждый участник движения, ставший свидетелем аварии, по закону обязан остановиться и помочь, если только спасательные службы уже не действуют на месте.",
     "trap_warning": "Помогать обязаны ВСЕ свидетели, пока на месте нет скорой помощи!",
     "linguistic_focus": "Obligación de auxilio: universal salvo que la ayuda esté organizada.",
     "vocabulary_hints": [
@@ -116,7 +116,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Omitir el auxilio a una víctima en peligro grave constituye delito penal de omisión del deber de socorro (art. 195 CP), castigado con prisión de 6 meses a 4 años.",
-    "explanation_ru": "Оставление в опасности (omisión del deber de socorro) — это тяжкое уголовное преступление, наказываемое тюремным заключением до 4 лет!",
+    "explanation_ru": "Неоказание помощи жертве в серьезной опасности является уголовным преступлением — неисполнением обязанности по оказанию помощи (ст. 195 Уголовного кодекса), наказуемым лишением свободы на срок от 6 месяцев до 4 лет.",
     "trap_warning": "Побег с места ДТП без помощи — это ТЮРЬМА (delito penal), а не просто штраф!",
     "linguistic_focus": "Delito de omisión del deber de socorro: penas de prisión de hasta 4 años en el Código Penal.",
     "vocabulary_hints": [
@@ -149,7 +149,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Cuando la ayuda ya está organizada, los conductores deben seguir su marcha con precaución; pararse a mirar (efecto mirón) genera atascos y colisiones por alcance.",
-    "explanation_ru": "Если скорая и полиция уже на месте, останавливаться и глазеть ЗАПРЕЩЕНО. Проезжайте аккуратно мимо, чтобы не спровоцировать новую аварию.",
+    "explanation_ru": "Когда помощь уже организована, водители должны продолжать движение с осторожностью; останавливаться, чтобы смотреть (эффект зеваки), создает заторы и попутные столкновения.",
     "trap_warning": "Когда помощь уже организована, останавливаться ЗАПРЕЩЕНО (бороться с «эффектом зеваки»)!",
     "linguistic_focus": "Ayuda organizada: continuar la marcha con precaución y evitar el efecto mirón.",
     "vocabulary_hints": [
@@ -182,7 +182,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El protocolo P.A.S. exige siempre el orden: 1º Proteger (para no ser atropellado), 2º Avisar al 112 (para que vengan los médicos) y 3º Socorrer.",
-    "explanation_ru": "Порядок PAS незыблем: сначала Proteger (защитить себя и других), затем Avisar (звонок 112) и только потом Socorrer (помощь).",
+    "explanation_ru": "Протокол P.A.S. всегда требует порядка: 1º Proteger (Защитить — чтобы не попасть под колеса), 2º Avisar al 112 (Сообщить на 112 — чтобы приехали врачи) и 3º Socorrer (Помочь).",
     "trap_warning": "Сначала ЗАЩИТИТЬ (P), потом ВЫЗВАТЬ 112 (A), потом ПОМОЧЬ (S)! Не спасать до защиты!",
     "linguistic_focus": "Protocolo P.A.S.: 1º Proteger, 2º Avisar, 3º Socorrer.",
     "vocabulary_hints": [
@@ -215,7 +215,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En la fase Proteger es vital apagar los motores quitando el contacto y prohibir fumar para evitar explosiones por derrames de combustible.",
-    "explanation_ru": "Заглушить моторы и запретить курение — базовые действия фазы Proteger для предотвращения взрыва пролитого бензина.",
+    "explanation_ru": "На этапе Proteger (Защитить) жизненно важно заглушить двигатели, выключив зажигание, и запретить курить, чтобы избежать взрывов из-за разливов топлива.",
     "trap_warning": "Выключить зажигание и категорически запретить курить — основа фазы Proteger!",
     "linguistic_focus": "Fase Proteger: cortar el encendido de los motores y prohibición terminante de fumar.",
     "vocabulary_hints": [
@@ -248,7 +248,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El chaleco reflectante debe ponerse siempre dentro del habitáculo antes de descender del vehículo, para salir a la carretera siendo ya visible.",
-    "explanation_ru": "Убойная ловушка DGT: жилет надевается ВНУТРИ САЛОНА ДО выхода на дорогу! Идти за ним в багажник строго запрещено.",
+    "explanation_ru": "Светоотражающий жилет всегда должен надеваться внутри салона, прежде чем выходить из транспортного средства, чтобы выйти на дорогу уже видимым.",
     "trap_warning": "Жилет надевается ВНУТРИ САЛОНА ДО выхода из машины!",
     "linguistic_focus": "Chaleco reflectante: ponerse obligatoriamente dentro del habitáculo antes de descender.",
     "vocabulary_hints": [
@@ -281,7 +281,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En vías de doble sentido sin mediana se colocan dos triángulos (delante y detrás) a un mínimo de 50 metros cada uno, visibles a 100 metros.",
-    "explanation_ru": "На двусторонней дороге ставятся ДВА треугольника (спереди и сзади) на расстоянии от 50 метров, видимые за 100 метров.",
+    "explanation_ru": "На дорогах с двусторонним движением без разделительной полосы устанавливаются два треугольника (спереди и сзади) на расстоянии не менее 50 метров каждый, видимые с 100 метров.",
     "trap_warning": "На двусторонней дороге — ДВА треугольника (спереди и сзади) минимум за 50 метров!",
     "linguistic_focus": "Triángulos en vía de doble sentido: uno por delante y otro por detrás a un mínimo de 50 metros.",
     "vocabulary_hints": [
@@ -314,7 +314,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Sin la localización exacta (carretera, PK y sentido) las ambulancias no pueden llegar. Es el dato inicial más crítico que se debe facilitar.",
-    "explanation_ru": "Самое важное для диспетчера 112 — точные координаты: номер дороги, километровый столбик (PK) и направление движения.",
+    "explanation_ru": "Без точного местоположения (дорога, километровая отметка и направление) машины скорой помощи не могут добраться. Это самые критичные первоначальные данные, которые нужно сообщить.",
     "trap_warning": "Главное при звонке 112 — ТОЧНОЕ МЕСТО (дорога, PK и направление)!",
     "linguistic_focus": "Avisar al 112: la localización exacta (carretera, punto kilométrico y sentido) es prioritaria.",
     "vocabulary_hints": [
@@ -347,7 +347,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La regla de oro del triaje: el que grita está consciente y tiene la vía aérea abierta; el que calla e inmóvil puede estar muriendo asfixiado o en paro cardíaco.",
-    "explanation_ru": "Тот, кто кричит — дышит и в сознании. Тот, кто молчит — может умирать от остановки сердца или удушья. Спасают сначала «тихого»!",
+    "explanation_ru": "Золотое правило сортировки: тот, кто кричит, в сознании, и его дыхательные пути открыты; тот, кто молчит и не двигается, может умирать от удушья или остановки сердца.",
     "trap_warning": "Сначала спасают тех, кто МОЛЧИТ и не двигается, а НЕ тех, кто громко кричит!",
     "linguistic_focus": "Triaje: atender primero a las víctimas inconscientes o silenciosas antes que a los que gritan.",
     "vocabulary_hints": [
@@ -380,7 +380,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Nunca se debe mover a un herido para no agravar posibles lesiones vertebrales, salvo riesgo inminente de muerte (fuego, explosión o parada que exija RCP).",
-    "explanation_ru": "Раненых НЕЛЬЗЯ трогать и вытаскивать из машины из-за риска перелома позвоночника, кроме ситуации пожара или взрыва!",
+    "explanation_ru": "Никогда нельзя перемещать раненого, чтобы не усугубить возможные травмы позвоночника, за исключением непосредственной угрозы смерти (пожар, взрыв или остановка сердца, требующая сердечно-легочной реанимации — RCP).",
     "trap_warning": "НЕ извлекайте раненого из машины, если нет угрозы пожара или взрыва!",
     "linguistic_focus": "Prohibición de mover al herido: salvo peligro inminente como incendio o explosión.",
     "vocabulary_hints": [
@@ -413,7 +413,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Jamás se debe quitar el casco a un motorista: cualquier tirón o giro puede fracturar las vértebras cervicales y seccionar la médula espinal.",
-    "explanation_ru": "НИКОГДА не снимайте шлем с мотоциклиста! Это смертельно опасно и приводит к разрыву спинного мозга.",
+    "explanation_ru": "Никогда нельзя снимать шлем с мотоциклиста: любой рывок или поворот может привести к перелому шейных позвонков и разрыву спинного мозга.",
     "trap_warning": "Шлем с мотоциклиста НИКОГДА НЕ СНИМАЮТ (только медики)!",
     "linguistic_focus": "Motoristas accidentados: jamás quitar el casco de protección.",
     "vocabulary_hints": [
@@ -446,7 +446,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Está prohibido dar agua a los heridos: puede provocar asfixia por vómito y anula la anestesia si tienen que operarlo de urgencia. Solo se humedecen los labios.",
-    "explanation_ru": "Поить раненого водой ЗАПРЕЩЕНО: он может захлебнуться рвотой, и ему нельзя будет дать наркоз на операции. Можно только смочить губы.",
+    "explanation_ru": "Запрещено давать воду раненым: это может вызвать удушье от рвоты и сделает невозможной анестезию, если потребуется срочная операция. Можно только смочить губы.",
     "trap_warning": "НЕ поите раненого водой! Можно только слегка смочить губы салфеткой.",
     "linguistic_focus": "Prohibición de dar líquidos: jamás dar agua a un herido, solo humedecer los labios.",
     "vocabulary_hints": [
@@ -479,7 +479,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Nunca se retiran objetos clavados: hacen de tapón en vasos sanguíneos rotos. Si se quitan, el herido puede desangrarse en segundos.",
-    "explanation_ru": "Воткнутые предметы НЕЛЬЗЯ вытаскивать! Они затыкают пробитые сосуды. Выдергивание приведет к мгновенной смерти от потери крови.",
+    "explanation_ru": "Никогда не удаляют застрявшие предметы: они служат пробкой в разорванных кровеносных сосудах. Если их извлечь, раненый может истечь кровью за секунды.",
     "trap_warning": "НИКОГДА не вытаскивайте воткнутые предметы (осколки, железо) из тела!",
     "linguistic_focus": "Objetos clavados: jamás extraerlos, inmovilizarlos para evitar hemorragias mortales.",
     "vocabulary_hints": [
@@ -512,7 +512,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En vehículos particulares no se puede inmovilizar la columna ni dar soporte vital: doblar a un herido en un coche particular puede dejarlo tetrapléjico o matarlo en ruta.",
-    "explanation_ru": "Перевозить тяжелораненого в своей легковушке ЗАПРЕЩЕНО. Любая кочка на дороге сломает ему шею. Ждите реанимобиль скорой помощи!",
+    "explanation_ru": "В частном автомобиле нельзя ни обездвижить позвоночник, ни обеспечить поддержку жизнедеятельности: если в частном автомобиле согнуть раненого, он может стать тетраплегиком или умереть в пути.",
     "trap_warning": "НЕ везите раненого на своей машине! Ждите специализированную скорую помощь.",
     "linguistic_focus": "Traslado de heridos: no realizarlo en vehículos particulares, esperar ambulancia medicalizada.",
     "vocabulary_hints": [
@@ -578,7 +578,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La maniobra frente-mentón hiperextiende con suavidad el cuello mediante una mano en la frente y dedos elevando la barbilla, evitando que la lengua tape la garganta.",
-    "explanation_ru": "Прием «лоб-подбородок»: одна рука на лоб назад, пальцы другой под подбородок вверх. Язык поднимается и освобождает дыхание.",
+    "explanation_ru": "Прием «лоб — подбородок» мягко переразгибает шею: одна рука на лбу, пальцы поднимают подбородок, не давая языку перекрыть горло.",
     "trap_warning": "Никаких пальцев в рот! Дыхательные пути открываются приемом «лоб-подбородок»!",
     "linguistic_focus": "Maniobra frente-mentón: mano en la frente y dedos elevando el mentón para despejar la vía aérea.",
     "vocabulary_hints": [
@@ -611,7 +611,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La respiración se comprueba durante un máximo de 10 segundos. No se debe demorar más el inicio de la reanimación.",
-    "explanation_ru": "На проверку дыхания отводится МАКСИМУМ 10 секунд. Дольше ждать нельзя: мозг умирает без кислорода.",
+    "explanation_ru": "Дыхание проверяется не более 10 секунд. Нельзя дольше откладывать начало реанимации.",
     "trap_warning": "Проверка дыхания длится МАКСИМУМ 10 СЕКУНД (не минуты)!",
     "linguistic_focus": "Comprobación de respiración: máximo de 10 segundos con Ver, Oír y Sentir.",
     "vocabulary_hints": [
@@ -644,7 +644,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La PLS (posición lateral de seguridad) se aplica exclusivamente a personas inconscientes que SÍ respiran, para evitar que se asfixien con vómitos o con la lengua.",
-    "explanation_ru": "Боковое положение (PLS) применяется ТОЛЬКО если человек без сознания, но ДЫШИТ! Если не дышит — кладут на спину для реанимации.",
+    "explanation_ru": "Устойчивое боковое положение (PLS, posición lateral de seguridad) применяется исключительно к людям без сознания, которые ДЫШАТ, чтобы они не задохнулись рвотными массами или языком.",
     "trap_warning": "Положение на боку (PLS) — ТОЛЬКО если пострадавший БЕЗ СОЗНАНИЯ, но ДЫШИТ!",
     "linguistic_focus": "Posición Lateral de Seguridad (PLS): para heridos inconscientes que respiran con normalidad.",
     "vocabulary_hints": [
@@ -677,7 +677,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El estándar universal de RCP básica para adultos es 30 compresiones seguidas de 2 insuflaciones (30:2) a un ritmo de 100-120 por minuto.",
-    "explanation_ru": "Универсальный стандарт реанимации взрослых: 30 нажатий на грудину и 2 вдоха (30:2) со скоростью 100–120 нажатий в минуту.",
+    "explanation_ru": "Универсальный стандарт базовой сердечно-легочной реанимации (RCP) для взрослых — 30 нажатий, за которыми следуют 2 вдоха (30:2), в ритме 100–120 в минуту.",
     "trap_warning": "Схема СЛР: 30 нажатий : 2 вдоха со скоростью 100-120 в минуту!",
     "linguistic_focus": "Pauta universal de RCP: 30 compresiones torácicas y 2 insuflaciones (30:2).",
     "vocabulary_hints": [
@@ -710,7 +710,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La profundidad correcta de compresión en un adulto es de entre 5 y 6 cm, permitiendo que el pecho vuelva a su posición original tras cada compresión.",
-    "explanation_ru": "Глубина продавливания грудной клетки взрослого человека при массаже сердца составляет строго от 5 до 6 см.",
+    "explanation_ru": "Правильная глубина нажатия у взрослого составляет от 5 до 6 см, при этом грудная клетка должна возвращаться в исходное положение после каждого нажатия.",
     "trap_warning": "Глубина продавливания груди при массаже сердца — от 5 до 6 см!",
     "linguistic_focus": "Compresiones torácicas: profundidad reglamentaria de entre 5 y 6 cm en adultos.",
     "vocabulary_hints": [
@@ -743,7 +743,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Si no se puede o no se quiere hacer ventilación boca a boca, se debe realizar RCP solo con compresiones torácicas continuas (100-120 cpm).",
-    "explanation_ru": "Если дыхание «рот в рот» невозможно или неприятно — делайте ТОЛЬКО компрессии груди (массаж сердца) непрерывно со скоростью 100-120 в минуту!",
+    "explanation_ru": "Если искусственную вентиляцию «рот в рот» невозможно или не хочется выполнять, необходимо проводить реанимацию (RCP) только непрерывными нажатиями на грудную клетку (100–120 в минуту).",
     "trap_warning": "Если не можете делать «рот в рот» — делайте НЕПРЕРЫВНЫЙ МАССАЖ СЕРДЦА без пауз!",
     "linguistic_focus": "RCP solo con las manos: compresiones torácicas continuas a 100-120 por minuto.",
     "vocabulary_hints": [
@@ -776,7 +776,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Es fundamental gritar '¡Nadie toque!' y verificar que nadie roza al paciente durante el análisis y la descarga del DESA para evitar descargas accidentales al rescatador.",
-    "explanation_ru": "Никто не должен прикасаться к телу во время анализа ритма и разряда дефибриллятора, иначе спасателя самого ударит током!",
+    "explanation_ru": "Крайне важно крикнуть 'Никто не прикасается!' и убедиться, что никто не касается пациента во время анализа и разряда дефибриллятора (DESA), чтобы избежать случайного удара током спасателя.",
     "trap_warning": "Во время разряда дефибриллятора НИКТО НЕ ДОЛЖЕН КАСАТЬСЯ пострадавшего!",
     "linguistic_focus": "Desfibrilador DESA: nadie debe tocar al herido durante el análisis ni la descarga.",
     "vocabulary_hints": [
@@ -809,7 +809,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Nunca se retira la primera gasa empapada porque se destruiría el coágulo en formación; se añaden apósitos limpios encima y se sigue apretando.",
-    "explanation_ru": "Первую марлю снимать ЗАПРЕЩЕНО: вы сорвете образующийся тромб. Кладите новые салфетки прямо поверх пропитанных!",
+    "explanation_ru": "Никогда не снимают первую пропитанную марлевую салфетку, так как это разрушит формирующийся сгусток; сверху добавляют чистые повязки и продолжают прижимать.",
     "trap_warning": "НЕ убирайте пропитанную кровью марлю! Новые салфетки кладут ПОВЕРХ старых.",
     "linguistic_focus": "Hemorragias: colocar nuevos apósitos sobre el primero sin retirarlo jamás.",
     "vocabulary_hints": [
@@ -842,7 +842,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El torniquete solo se usa como último recurso (amputación o riesgo de muerte por hemorragia incontrolable); una vez puesto se anota la hora y no se afloja.",
-    "explanation_ru": "Жгут — это мера ПОСЛЕДНЕГО РЕСУРСА (ампутация конечности). Его нельзя накладывать при обычных порезах, а после наложения запрещено ослаблять!",
+    "explanation_ru": "Жгут используется только как крайнее средство (ампутация или риск смерти из-за неконтролируемого кровотечения); после наложения записывается время, и его не ослабляют.",
     "trap_warning": "Жгут — это ПОСЛЕДНИЙ РЕСУРС (ампутация), а не первая помощь! И его НЕ ослабляют.",
     "linguistic_focus": "Torniquete: medida extrema de último recurso en amputaciones o riesgo vital.",
     "vocabulary_hints": [
@@ -875,7 +875,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La sangre por el oído suele indicar fractura de la base del cráneo: taponarlo aumentaría la presión dentro del cerebro. Se le tumba sobre ese lado sin taponar.",
-    "explanation_ru": "Кровь из уха — симптом перелома основания черепа. Затыкать ухо СТРОЖАЙШЕ ЗАПРЕЩЕНО: кровь должна вытекать, иначе разорвет мозг от давления.",
+    "explanation_ru": "Кровь из уха обычно указывает на перелом основания черепа: затыкание уха повысило бы давление внутри мозга. Пострадавшего укладывают на этот бок, не затыкая ухо.",
     "trap_warning": "Кровь из уха НЕЛЬЗЯ ЗАТЫКАТЬ! Положить раненого на бок на больное ухо.",
     "linguistic_focus": "Otorragia: jamás taponar el oído, colocar en PLS sobre el lado que sangra.",
     "vocabulary_hints": [
@@ -908,7 +908,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La posición antishock consiste en colocar al paciente tumbado boca arriba con las piernas elevadas para que la sangre fluya hacia el cerebro y el corazón.",
-    "explanation_ru": "При шоке пострадавшего кладут на спину и поднимают ноги на 30–45 см (положение Trendelenburg), чтобы кровь прилила к мозгу и сердцу.",
+    "explanation_ru": "Противошоковое положение заключается в том, чтобы уложить пациента на спину с приподнятыми ногами, чтобы кровь притекала к мозгу и сердцу.",
     "trap_warning": "Положение при шоке — лежа на спине с ПРИПОДНЯТЫМИ НОГАМИ (antishock)!",
     "linguistic_focus": "Posición antishock: tumbado boca arriba con piernas elevadas 30-45 cm.",
     "vocabulary_hints": [
@@ -941,7 +941,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La sospecha de fractura vertebral exige mantener el eje cabeza-cuello-tronco completamente recto e inmóvil sin doblar el cuello.",
-    "explanation_ru": "При травме позвоночника голова, шея и туловище должны составлять абсолютно прямую единую линию без изгибов и поворотов!",
+    "explanation_ru": "При подозрении на перелом позвоночника необходимо держать ось «голова — шея — туловище» полностью прямой и неподвижной, не сгибая шею.",
     "trap_warning": "Травма позвоночника: голова, шея и туловище должны составлять ЕДИНУЮ ПРЯМУЮ ЛИНИЮ!",
     "linguistic_focus": "Lesión de columna: mantener alineado e inmóvil el eje cabeza-cuello-tronco.",
     "vocabulary_hints": [
@@ -974,7 +974,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La maniobra de Rautek solo se usa ante peligro inminente de muerte (coche ardiendo o paro cardíaco); de lo contrario se espera a los bomberos.",
-    "explanation_ru": "Прием Раутека применяется ТОЛЬКО при угрозе гибели (пожар машины или клиническая смерть в кресле). Без огня раненого из машины НЕ вытаскивают!",
+    "explanation_ru": "Прием Раутека используется только при непосредственной угрозе жизни (горящий автомобиль или остановка сердца); в противном случае ждут пожарных.",
     "trap_warning": "Прием Раутека — ТОЛЬКО при риске пожара/взрыва или остановке сердца в машине!",
     "linguistic_focus": "Maniobra de Rautek: justificada exclusivamente ante peligro vital inminente como incendio o parada.",
     "vocabulary_hints": [
@@ -1007,7 +1007,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En quemaduras: enfriar con agua limpia 10-15 minutos, tapar con apósitos húmedos. Jamás aplicar pomadas, no pinchar ampollas y no arrancar la ropa pegada.",
-    "explanation_ru": "Ожоги охлаждают чистой водой 10–15 минут и накрывают мокрой стерильной салфеткой. Никаких мазей, масла, прокалывания пузырей или отдирания одежды!",
+    "explanation_ru": "При ожогах: охлаждать чистой водой 10–15 минут, накрыть влажными повязками. Никогда не наносить мази, не прокалывать пузыри и не отрывать прилипшую одежду.",
     "trap_warning": "При ожогах — ТОЛЬКО вода 10-15 мин! Никаких мазей, масла и не прокалывать пузыри!",
     "linguistic_focus": "Quemaduras: enfriar con agua limpia 10-15 min, sin pomadas y sin despegar ropa.",
     "vocabulary_hints": [
@@ -1040,7 +1040,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Jamás se intentan recolocar los huesos rotos: se inmoviliza la fractura tal como esté sujetando la articulación superior e inferior.",
-    "explanation_ru": "Вправлять сломанные кости СТРОГО ЗАПРЕЩЕНО! Конечность фиксируют шиной как есть, обездвиживая суставы выше и ниже перелома.",
+    "explanation_ru": "Никогда нельзя пытаться вправить сломанные кости: перелом обездвиживают в том состоянии, в каком он есть, фиксируя верхний и нижний суставы.",
     "trap_warning": "НИКОГДА не вправляйте сломанные кости на месте ДТП!",
     "linguistic_focus": "Fracturas: terminantemente prohibido intentar recolocar los huesos, inmovilizar tal como esté.",
     "vocabulary_hints": [
@@ -1073,7 +1073,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En la normativa de tráfico española, el botiquín de primeros auxilios NO es obligatorio para turismos particulares (a diferencia de otros países europeos), aunque sí es recomendable.",
-    "explanation_ru": "Убойнейшая ловушка DGT: в Испании аптечка в частном легковом автомобиле НЕ ОБЯЗАТЕЛЬНА по закону (хотя и рекомендуется). Штрафа за нее нет!",
+    "explanation_ru": "По испанским нормам дорожного движения аптечка первой помощи НЕ обязательна для частных легковых автомобилей (в отличие от других европейских стран), хотя и рекомендована.",
     "trap_warning": "В Испании аптечка в легковом автомобиле НЕ ОБЯЗАТЕЛЬНА (но рекомендуется)!",
     "linguistic_focus": "Botiquín en turismos: no es obligatorio por ley en España, aunque sí muy recomendable.",
     "vocabulary_hints": [
@@ -1106,7 +1106,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El apoyo psicológico debe tranquilizar a la víctima: se le habla con calma, se le da seguridad y jamás se le da información dramática que pueda provocar un shock.",
-    "explanation_ru": "Раненых нужно успокаивать, говорить мягко и уверенно, не пугать и ни в коем случае не говорить о тяжести травм или гибели других людей.",
+    "explanation_ru": "Психологическая поддержка должна успокаивать жертву: с ней говорят спокойно, дают ей чувство защищенности и никогда не сообщают драматическую информацию, которая может вызвать шок.",
     "trap_warning": "Успокаивайте раненого! НЕ сообщайте ему пугающих деталей об аварии.",
     "linguistic_focus": "Apoyo psicológico: transmitir calma y evitar comentarios dramáticos o alarmistas.",
     "vocabulary_hints": [
@@ -1139,7 +1139,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La sillita infantil actúa como la mejor estructura de retención y protección espinal; si no hay fuego ni peligro, es mejor mantener al bebé dentro de ella bien abrigado.",
-    "explanation_ru": "Детское кресло идеально фиксирует шею и позвоночник ребенка. Если нет пожара, малыша лучше оставить в кресле и укрыть пледом до приезда врачей.",
+    "explanation_ru": "Детское автокресло служит наилучшей удерживающей конструкцией и защитой позвоночника; если нет огня и опасности, лучше оставить малыша внутри него, хорошо укрытым.",
     "trap_warning": "Младенца без угрозы пожара лучше оставить в детском автокресле до приезда скорой!",
     "linguistic_focus": "Niños en accidentes: mantener en su sillita infantil bien abrigados si no hay peligro añadido.",
     "vocabulary_hints": [
@@ -1172,7 +1172,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Si el cierre del cinturón está atascado y oprime a la víctima, se debe cortar la cinta con precaución, sosteniendo al paciente para evitar caídas bruscas.",
-    "explanation_ru": "Если замок заклинило, ремень безопасности аккуратно разрезают, придерживая пострадавшего от удара о руль или панель.",
+    "explanation_ru": "Если замок ремня заклинило и он давит на жертву, необходимо с осторожностью разрезать лямку, придерживая пациента, чтобы избежать резкого падения.",
     "trap_warning": "Заклинивший ремень разрезают, ПРИДЕРЖИВАЯ тело раненого!",
     "linguistic_focus": "Cinturón bloqueado: cortar la banda sujetando el cuerpo para evitar movimientos bruscos.",
     "vocabulary_hints": [
@@ -1205,7 +1205,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Colocarse entre dos vehículos en el arcén es mortal: cualquier impacto por alcance aplasta al auxiliador entre los parachoques.",
-    "explanation_ru": "НИКОГДА не вставайте между двумя автомобилями на обочине! Удар сзади мгновенно раздавит человека насмерть.",
+    "explanation_ru": "Находиться между двумя транспортными средствами на обочине смертельно опасно: любой удар сзади раздавит человека, оказывающего помощь, между бамперами.",
     "trap_warning": "НИКОГДА не стойте между двумя машинами на обочине — это смертельная ловушка раздавливания!",
     "linguistic_focus": "Autoprotección: jamás situarse entre dos vehículos por riesgo letal de aplastamiento.",
     "vocabulary_hints": [
@@ -1238,7 +1238,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La Ley de Contrato de Seguro fija en 7 días naturales el plazo para comunicar el siniestro y remitir el parte amistoso a la aseguradora.",
-    "explanation_ru": "Срок сдачи подписанного европротокола (DAA) в свою страховую компанию составляет 7 календарных дней.",
+    "explanation_ru": "Закон о договоре страхования устанавливает срок в 7 календарных дней для сообщения о страховом случае и отправки извещения о ДТП (parte amistoso) в страховую компанию.",
     "trap_warning": "Срок передачи европротокола в страховую компанию — ровно 7 ДНЕЙ!",
     "linguistic_focus": "Parte amistoso (DAA): plazo máximo de 7 días naturales para enviarlo a la aseguradora.",
     "vocabulary_hints": [

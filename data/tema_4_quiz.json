@@ -17,7 +17,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La vía urbana es toda vía pública situada dentro de poblado, EXCEPTO las travesías. La travesía es el tramo de una carretera interurbana que discurre por poblado.",
-    "explanation_ru": "Городская улица (vía urbana) — это любая дорога в черте города, ЗА ИСКЛЮЧЕНИЕМ травесий. Травесия — это участок загородной дороги, проходящий через город.",
+    "explanation_ru": "Городская дорога — это любая общественная дорога, расположенная в пределах населенного пункта, ЗА ИСКЛЮЧЕНИЕМ травесий. Травесия — это участок междугородной дороги, проходящий через населенный пункт.",
     "trap_warning": "Ловушка категоричности: многие считают, что раз дорога внутри города, она автоматически 'vía urbana'. Закон строго исключает травесии из этого понятия.",
     "linguistic_focus": "Cláusula exceptiva legal: 'excepto las travesías'.",
     "vocabulary_hints": [
@@ -50,7 +50,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "No tendrán la consideración de travesías aquellos tramos de carretera que dispongan de una alternativa viaria o variante a la cual se tenga acceso.",
-    "explanation_ru": "Участки дороги, имеющие объездную дорогу (variante) или альтернативный путь с доступом к нему, юридически не считаются травесией.",
+    "explanation_ru": "Не считаются травесиями те участки дороги, которые имеют альтернативную дорогу или объезд, к которым есть доступ.",
     "trap_warning": "Дистракторы часто ссылаются на число полос или фонари, но единственным юридическим критерием исключения является наличие объездной дороги (variante).",
     "linguistic_focus": "Condición resolutoria de exclusión: 'No tendrán la consideración de travesías aquellos tramos que dispongan de una alternativa viaria o variante'.",
     "vocabulary_hints": [
@@ -83,7 +83,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La autopista se caracteriza por no tener acceso a las propiedades colindantes en ningún caso, mientras que la autovía tiene acceso limitado a las mismas.",
-    "explanation_ru": "Автомагистраль не имеет прямого доступа к прилегающим объектам вообще (no tiene acceso), тогда как автовия имеет ограниченный доступ (acceso limitado). Раздельные проезжие части и скорость 120 км/ч у них одинаковы.",
+    "explanation_ru": "Автомагистраль характеризуется тем, что ни в коем случае не имеет доступа к прилегающим владениям, тогда как автострада имеет ограниченный доступ к ним.",
     "trap_warning": "И автописта, и автовия имеют скорость 120 км/ч и медиану. Главная правовая разница — доступ к участкам: у autopista его НЕТ вообще, у autovía он ОГРАНИЧЕН.",
     "linguistic_focus": "Diferencia deóntica clave: 'no tener acceso' (autopista) vs 'acceso limitado' (autovía).",
     "vocabulary_hints": [
@@ -116,7 +116,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Por definición legal, la autovía es una carretera con distintas calzadas para cada sentido que tiene acceso limitado a las propiedades colindantes.",
-    "explanation_ru": "По закону автовия имеет ограниченный доступ (acceso limitado) к прилегающим территориям, в отличие от автописты, где доступа нет вовсе.",
+    "explanation_ru": "По законодательному определению, автострада — это дорога с отдельными проезжими частями для каждого направления, имеющая ограниченный доступ к прилегающим владениям.",
     "trap_warning": "Слово 'No, en ningún caso' — классическая ловушка категоричности, описывающая автописту, а не автовию.",
     "linguistic_focus": "Gradación jurídica: 'acceso limitado' frente a 'acceso prohibido total'.",
     "vocabulary_hints": [
@@ -149,7 +149,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La vía para automóviles es una carretera de una sola calzada (sin mediana separadora), con limitación total de accesos a propiedades colindantes y reservada a automóviles (señal S-3).",
-    "explanation_ru": "Vía para automóviles имеет одну проезжую часть (без медианы), полное ограничение доступа и предназначена только для автомобилей (знак S-3).",
+    "explanation_ru": "Дорога для автомобилей — это дорога с одной проезжей частью (без разделительной полосы), с полным ограничением доступа к прилегающим владениям и предназначенная только для автомобилей (знак S-3).",
     "trap_warning": "Не путайте с автопистой: у 'vía para automóviles' всего одна calzada (нет разделения встречных потоков медианой).",
     "linguistic_focus": "Sintagma definitorio: 'con una sola calzada y limitación total de accesos'.",
     "vocabulary_hints": [
@@ -182,7 +182,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La vía o calzada de servicio es un camino sensiblemente paralelo a una carretera, respecto de la cual tiene carácter secundario y sirve a las propiedades o edificios contiguos.",
-    "explanation_ru": "Сервисная дорога идет параллельно трассе, имеет второстепенный статус и обеспечивает подъезд к придорожным участкам, отелям, заправкам.",
+    "explanation_ru": "Служебная дорога или служебная проезжая часть — это путь, идущий примерно параллельно дороге, по отношению к которой имеет второстепенный характер и обслуживает прилегающие владения или здания.",
     "trap_warning": "Сервисная дорога никогда не предназначена для скоростного движения или обгона попутных машин на шоссе.",
     "linguistic_focus": "Atributo relacional: 'de carácter secundario y sirve a las propiedades contiguas'.",
     "vocabulary_hints": [
@@ -215,7 +215,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La plataforma es la zona de la carretera dedicada al uso de vehículos, formada conjuntamente por la calzada y los arcenes.",
-    "explanation_ru": "Платформа (plataforma) состоит строго из проезжей части и обочин (calzada + arcenes). Медиана и бермы в состав платформы не входят.",
+    "explanation_ru": "Дорожное полотно — это зона дороги, предназначенная для использования транспортными средствами, образованная совместно проезжей частью и обочинами.",
     "trap_warning": "Классическая ловушка анатомии дороги: в plataforma входят только calzada и arcenes!",
     "linguistic_focus": "Fórmula de composición anatómica: 'formada por la calzada y los arcenes'.",
     "vocabulary_hints": [
@@ -248,7 +248,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Se define como carril la banda longitudinal esté o no delimitada por marcas viales, siempre que tenga anchura suficiente para permitir la circulación de una fila de automóviles que no sean motocicletas.",
-    "explanation_ru": "Полоса движения признается юридически полосой независимо от наличия разметки (esté o no delimitada), если ее ширины хватает для ряда легковых машин.",
+    "explanation_ru": "Полосой движения называется продольная полоса, обозначена она дорожной разметкой или нет, при условии, что ее ширины достаточно для движения ряда автомобилей, не являющихся мотоциклами.",
     "trap_warning": "Многие думают: 'нет разметки = нет полос'. Закон прямо говорит: carril существует и без разметки по фактической ширине!",
     "linguistic_focus": "Cláusula concesiva: 'esté o no delimitada por marcas viales longitudinales'.",
     "vocabulary_hints": [
@@ -281,7 +281,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "No son glorietas propiamente dichas las glorietas partidas en las que dos tramos se conectan directamente a través de la isleta central, por lo que el tráfico pasa directo y no la rodea.",
-    "explanation_ru": "Glorieta partida не является настоящей ротондой, поскольку сквозной поток едет прямо через островок, не совершая кругового движения вокруг него.",
+    "explanation_ru": "Разделенные кольцевые развязки, в которых два участка соединяются напрямую через центральный островок, не являются кольцевыми развязками в собственном смысле, так как транспортный поток проходит напрямую и не огибает их.",
     "trap_warning": "Внешне glorieta partida напоминает круг, но правила ротонды (приоритет находящегося на кольце) там не действуют!",
     "linguistic_focus": "Negación taxativa: 'no tienen la consideración de glorietas... por lo que no la rodea'.",
     "vocabulary_hints": [
@@ -314,7 +314,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En las sendas ciclopeatonales, en presencia de personas caminando, los ciclos deberán reducir su velocidad para garantizar la seguridad y la convivencia pacífica.",
-    "explanation_ru": "На совмещенных велопешеходных дорожках при наличии пешеходов велосипедисты обязаны снизить скорость ради безопасности.",
+    "explanation_ru": "На совмещенных велопешеходных дорожках в присутствии идущих людей велосипеды должны снижать скорость, чтобы гарантировать безопасность и мирное сосуществование.",
     "trap_warning": "Спешиваться закон не требует, но требует обязательного снижения скорости перед пешеходами.",
     "linguistic_focus": "Mandato de subordinación de velocidad: 'deberán reducir su velocidad para garantizar la seguridad'.",
     "vocabulary_hints": [
@@ -347,7 +347,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Como norma general se circulará por la derecha y, especialmente en curvas y cambios de rasante de reducida visibilidad, lo más arrimado posible al borde derecho de la calzada.",
-    "explanation_ru": "По общему правилу едут по правой стороне и как можно ближе к правому краю, оставляя встречную половину абсолютно свободной.",
+    "explanation_ru": "Как общее правило, движение должно осуществляться по правой стороне и, особенно на поворотах и переломах профиля с ограниченной видимостью, как можно ближе к правому краю проезжей части.",
     "trap_warning": "Никакого 'движения по центру для безопасности': в слепых поворотах прижиматься к правому краю — железный закон.",
     "linguistic_focus": "Superlativo relativo posicional: 'lo más cerca posible de su borde derecho'.",
     "vocabulary_hints": [
@@ -380,7 +380,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En vías de doble sentido, se circulará por la parte que quede a la derecha de refugios o isletas. Sólo en vías de sentido único se puede circular por cualquiera de los dos lados.",
-    "explanation_ru": "При двустороннем движении островок объезжают строго СПРАВА. С любой стороны можно объезжать только на односторонней дороге (sentido único).",
+    "explanation_ru": "На дорогах с двусторонним движением необходимо двигаться по части, находящейся справа от островков безопасности или разделительных островков. Только на дорогах с односторонним движением можно двигаться по любой из двух сторон.",
     "trap_warning": "С любой стороны разрешено объезжать ТОЛЬКО на дороге с односторонним движением!",
     "linguistic_focus": "Regla directiva condicional: 'se circulará por la parte... a la derecha... salvo en vía de sentido único'.",
     "vocabulary_hints": [
@@ -414,7 +414,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En las plazas, glorietas y encuentros de vías los vehículos circularán dejando siempre a su izquierda el centro de aquéllas.",
-    "explanation_ru": "На площадях и круговых развязках центр всегда оставляют СЛЕВА от себя (вращение против часовой стрелки).",
+    "explanation_ru": "На площадях, кольцевых развязках и пересечениях дорог транспортные средства должны двигаться, всегда оставляя центр этих мест слева от себя.",
     "trap_warning": "Оставить центр справа означало бы поехать по встречке по часовой стрелке!",
     "linguistic_focus": "Orientación espacial normativa: 'dejando a su izquierda el centro de aquéllas'.",
     "vocabulary_hints": [
@@ -447,7 +447,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Progresión normal es circular dentro de la corriente del tráfico adaptándose a ella, manteniendo la debida separación, velocidad y observación sin cambios injustificados.",
-    "explanation_ru": "Progresión normal — это спокойное следование в потоке без неоправданных перестроений и с соблюдением безопасной дистанции.",
+    "explanation_ru": "Нормальное продвижение — это движение в транспортном потоке, приспосабливаясь к нему, с соблюдением должного интервала, скорости и наблюдения без неоправданных изменений.",
     "trap_warning": "Постоянное 'шахматное' перестроение нарушает принцип progresión normal и наказывается штрафом.",
     "linguistic_focus": "Concepto de integración pacífica: 'sin alterar injustificadamente la posición en la calzada'.",
     "vocabulary_hints": [
@@ -480,7 +480,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Fuera de poblado y en travesías, los peatones deben circular por su izquierda para ver venir de frente a los vehículos que se acercan.",
-    "explanation_ru": "Вне населенного пункта пешеходы идут по ЛЕВОЙ стороне, чтобы видеть приближающийся транспорт лицом к лицу.",
+    "explanation_ru": "Вне населенных пунктов и на травесиях пешеходы должны идти по своей левой стороне, чтобы видеть приближающиеся навстречу транспортные средства.",
     "trap_warning": "В городе пешеход идет по любой стороне тротуара, но за городом по трассе — строго по ЛЕВОЙ.",
     "linguistic_focus": "Finalidad preventiva expresa: 'para ver aproximarse de frente a los vehículos'.",
     "vocabulary_hints": [
@@ -513,7 +513,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Circularán obligatoriamente por la derecha fuera de poblado: los que empujen un ciclo o ciclomotor de 2 ruedas, carros de mano, sillas de ruedas y grupos de peatones o cortejos.",
-    "explanation_ru": "По правой стороне за городом идут те, кто катит велосипед или мопед, инвалиды в колясках и организованные группы пешеходов.",
+    "explanation_ru": "Вне населенных пунктов обязаны двигаться по правой стороне: те, кто ведет велосипед или двухколесный мопед, ручные тележки, инвалидные коляски, группы пешеходов или процессии.",
     "trap_warning": "Пешеход с велосипедом — это исключение! Он идет СПРАВА, а не слева.",
     "linguistic_focus": "Enumeración cerrada de excepciones: 'quienes empujen un ciclo o ciclomotor, carros de mano, sillas de ruedas y grupos'.",
     "vocabulary_hints": [
@@ -546,7 +546,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Fuera de poblado entre el ocaso y la salida del sol, el peatón debe llevar un elemento luminoso o retrorreflectante homologado visible a una distancia mínima de 150 metros.",
-    "explanation_ru": "Пешеход за городом в темноте обязан иметь светоотражающий элемент, видимый с расстояния не менее 150 метров.",
+    "explanation_ru": "Вне населенных пунктов в период между закатом и восходом солнца пешеход должен иметь омологированный светящийся или световозвращающий элемент, видимый на расстоянии не менее 150 метров.",
     "trap_warning": "Цифра 150 м стандартна в DGT для видимости пешеходов и аварийных треугольников/знаков.",
     "linguistic_focus": "Exigencia métrica reglamentaria: 'visible a una distancia mínima de 150 metros'.",
     "vocabulary_hints": [
@@ -579,7 +579,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Se prohíbe terminantemente la circulación de animales y vehículos de tracción animal por autopistas y autovías sin ninguna excepción.",
-    "explanation_ru": "Движение животных и гужевого транспорта по автомагистралям и автовиям категорически запрещено без исключений.",
+    "explanation_ru": "Движение животных и транспортных средств на животной тяге по автомагистралям и автострадам категорически запрещено без каких-либо исключений.",
     "trap_warning": "Правило 'совершеннолетний погонщик' действует на обычных дорогах, но на autopistas и autovías животные запрещены абсолютно!",
     "linguistic_focus": "Prohibición absoluta taxativa: 'se prohíbe terminantemente la circulación... por autopistas y autovías'.",
     "vocabulary_hints": [
@@ -612,7 +612,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El conductor de un automóvil circulará por la calzada y nunca por el arcén, salvo por estrictas razones de emergencia o avería.",
-    "explanation_ru": "Легковой автомобиль обязан двигаться по проезжей части и никогда по обочине (только при вынужденной аварийной ситуации).",
+    "explanation_ru": "Водитель автомобиля должен двигаться по проезжей части и никогда — по обочине, за исключением случаев, когда это строго необходимо из-за чрезвычайной ситуации или поломки.",
     "trap_warning": "Обочина не предназначена для движения легковых авто или обгонов, штраф 200 евро.",
     "linguistic_focus": "Interdicción categórica: 'circulará por la calzada y nunca por el arcén, salvo emergencia'.",
     "vocabulary_hints": [
@@ -646,7 +646,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En calzadas con doble sentido y dos carriles se circulará siempre por el carril de la derecha, usando el izquierdo sólo para adelantar cuando esté permitido.",
-    "explanation_ru": "На дороге с 2 полосами и 2 направлениями едут строго по правой полосе, левая полоса — встречная.",
+    "explanation_ru": "На проезжих частях с двусторонним движением и двумя полосами необходимо всегда двигаться по правой полосе, используя левую только для обгона, когда он разрешен.",
     "trap_warning": "Скорость не дает права занимать встречную левую полосу.",
     "linguistic_focus": "Prescripción de carril propio: 'circulará siempre por el de su derecha'.",
     "vocabulary_hints": [
@@ -679,7 +679,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En calzadas de 3 carriles y doble sentido, el carril central se usará EXCLUSIVAMENTE para adelantar y girar a la izquierda. El carril situado más a la izquierda está terminantemente prohibido.",
-    "explanation_ru": "На трехполосной дороге с двусторонним движением средняя полоса используется ТОЛЬКО для обгона и поворота налево. Крайняя левая полоса строго запрещена!",
+    "explanation_ru": "На проезжих частях с 3 полосами и двусторонним движением центральная полоса используется ИСКЛЮЧИТЕЛЬНО для обгона и поворота налево. Полоса, расположенная левее всех, категорически запрещена.",
     "trap_warning": "По средней полосе нельзя ехать непрерывно — только для обгона или левого поворота. Выезд на 3-й ряд слева — встречка!",
     "linguistic_focus": "Mandato de uso exclusivo: 'el carril central sólo se utilizará para efectuar los adelantamientos precisos y para cambiar de dirección a la izquierda'.",
     "vocabulary_hints": [
@@ -713,7 +713,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Fuera de poblado se circulará normalmente por el carril situado más a la derecha. Los otros carriles sólo se utilizarán cuando el tráfico lo aconseje, sin entorpecer a quien siga.",
-    "explanation_ru": "За городом всегда едут по крайней правой полосе. Езда по средней при свободной правой — наказуемое нарушение.",
+    "explanation_ru": "Вне населенных пунктов движение обычно должно осуществляться по крайней правой полосе. Другие полосы используются только тогда, когда это целесообразно по условиям движения, не мешая следующим сзади.",
     "trap_warning": "Распространенное заблуждение: ехать посередине 'для удобства'. Закон DGT требует держаться правее.",
     "linguistic_focus": "Obligación preferente: 'normalmente por el situado más a su derecha'.",
     "vocabulary_hints": [
@@ -747,7 +747,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Los camiones > 3.500 kg y conjuntos de vehículos > 7 metros de longitud sólo pueden usar el carril derecho y el inmediato (segundo). El tercer carril les está terminantemente prohibido. (Los autobuses SÍ pueden usarlo).",
-    "explanation_ru": "Грузовикам > 3,5 т и автопоездам > 7 м запрещено выезжать на 3-ю полосу (только 1-я и 2-я). Автобусам выезд на 3-ю полосу разрешен!",
+    "explanation_ru": "Грузовики > 3 500 кг и автопоезда > 7 метров длиной могут использовать только правую полосу и соседнюю (вторую). Третья полоса им категорически запрещена. (Автобусы МОГУТ ее использовать).",
     "trap_warning": "Автобусы НЕ попадают под этот запрет! Запрет касается camiones > 3.500 kg и conjuntos > 7 metros.",
     "linguistic_focus": "Doble condición restrictiva: 'camiones con MMA superior a 3.500 kg y conjuntos de más de 7 metros'.",
     "vocabulary_hints": [
@@ -780,7 +780,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En vías urbanas con varios carriles delimitados para el mismo sentido, se puede circular por el que mejor convenga al destino, no abandonándolo más que para maniobras.",
-    "explanation_ru": "В городе при наличии разметки можно ехать по полосе, наиболее удобной по маршруту, меняя ее только перед маневром.",
+    "explanation_ru": "На городских дорогах с несколькими обозначенными полосами для одного направления можно двигаться по той полосе, которая лучше подходит для достижения пункта назначения, покидая ее только для маневров.",
     "trap_warning": "Если разметки НЕТ — тогда и в городе обязаны ехать по правой! Но если разметка ЕСТЬ — выбираем ту, что удобнее по маршруту.",
     "linguistic_focus": "Facultad urbana reglamentaria: 'el carril que mejor convenga a su destino'.",
     "vocabulary_hints": [
@@ -813,7 +813,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "En el carril reversible es obligatorio llevar encendida al menos la luz de corto alcance o cruce en todo momento, tanto de día como de noche.",
-    "explanation_ru": "На реверсивной полосе ближний свет обязателен ВСЕГДА, как днем, так и ночью.",
+    "explanation_ru": "На реверсивной полосе обязательно иметь включенным как минимум ближний свет в любое время, как днем, так и ночью.",
     "trap_warning": "Днем водители часто забывают включить фары — на реверсивной полосе это грубое нарушение!",
     "linguistic_focus": "Mandato temporal absoluto: 'tanto de día como de noche'.",
     "vocabulary_hints": [
@@ -881,7 +881,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La flecha verde de carril autoriza a circular por él, pero NO exime de obedecer un semáforo circular rojo ni concede prioridad en las intersecciones.",
-    "explanation_ru": "Зеленая стрелка над полосой означает лишь то, что полоса открыта, но перед круглым красным светофором на перекрестке остановка строго обязательна!",
+    "explanation_ru": "Зеленая стрелка над полосой разрешает двигаться по ней, но НЕ освобождает от подчинения круглому красному светофору и не дает преимущества на перекрестках.",
     "trap_warning": "Стрелка над полосой (квадратный светофор) не отменяет обычный круглый красный светофор на перекрестке!",
     "linguistic_focus": "Principio de no exoneración: 'no exime de la obligación de detenerse ante una luz roja circular'.",
     "vocabulary_hints": [
@@ -914,7 +914,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Se consideran vehículos para carril VAO aquellos automóviles destinados al transporte de personas cuya masa máxima autorizada no exceda de 3.500 kg.",
-    "explanation_ru": "Автомобили для полосы VAO ограничены массой до 3500 кг (кроме автобусов, которым разрешено и свыше 3500 кг).",
+    "explanation_ru": "Транспортными средствами для полосы VAO считаются автомобили с максимальной разрешенной массой не более 3 500 кг, предназначенные для перевозки людей.",
     "trap_warning": "3.500 kg — фундаментальный весовой рубеж категории B и легковых авто на VAO.",
     "linguistic_focus": "Límite cuantitativo formal: 'cuya masa máxima autorizada no exceda de 3.500 kilogramos'.",
     "vocabulary_hints": [
@@ -947,7 +947,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El carril VAO está terminantemente prohibido a los turismos con remolque, con independencia del número de ocupantes que viajen a bordo.",
-    "explanation_ru": "Легковым авто с прицепом въезд на полосу VAO СТРОГО ЗАПРЕЩЕН, даже если в салоне 5 человек!",
+    "explanation_ru": "Полоса VAO категорически запрещена для легковых автомобилей с прицепом, независимо от числа находящихся в них людей.",
     "trap_warning": "Одна из самых коварных ловушек DGT: любой прицеп мгновенно лишает права въезда на VAO!",
     "linguistic_focus": "Prohibición categórica expresa: 'está prohibida, por tanto... incluidos los turismos con remolque'.",
     "vocabulary_hints": [
@@ -980,7 +980,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los turismos que ostenten la señal oficial V-15 (discapacidad) pueden circular por el carril VAO aun cuando sólo los ocupe su conductor.",
-    "explanation_ru": "Автомобили со знаком V-15 (водитель с инвалидностью) имеют право использовать полосу VAO в одиночку (только водитель).",
+    "explanation_ru": "Легковые автомобили с официальным знаком V-15 (инвалидность) могут двигаться по полосе VAO, даже если в них находится только водитель.",
     "trap_warning": "Слово 'No, en ningún caso' здесь неверно из-за исключения для знака V-15 (инвалидность).",
     "linguistic_focus": "Excepción privilegiada individual: 'aun cuando sólo los ocupe su conductor, si el vehículo ostenta la señal V-15'.",
     "vocabulary_hints": [
@@ -1013,7 +1013,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Por el carril reservado con señal S-50 sólo pueden circular los vehículos que circulen a velocidad igual o superior a la indicada en la señal (70 km/h). Si van a menor velocidad, deben usar el derecho.",
-    "explanation_ru": "По полосам со знаком S-50 разрешено ехать только тем, чья скорость не ниже указанной на знаке (>= 70 км/ч).",
+    "explanation_ru": "По полосе, зарезервированной знаком S-50, могут двигаться только транспортные средства, движущиеся со скоростью, равной или превышающей указанную на знаке (70 км/ч). Если они едут с меньшей скоростью, они должны использовать правую полосу.",
     "trap_warning": "Если машина не тянет 70 км/ч на подъеме, она обязана оставаться в правом ряду.",
     "linguistic_focus": "Condición de umbral cinemático: 'a velocidad igual o superior a la indicada en la señal'.",
     "vocabulary_hints": [
@@ -1046,7 +1046,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Con línea discontinua en carril bus sólo se permite entrar para cambiar de dirección (girar), cediendo el paso. Está terminantemente prohibido parar, estacionar, adelantar o cambiar el sentido.",
-    "explanation_ru": "При прерывистой линии на полосу Bus можно заезжать ТОЛЬКО для поворота направо/налево. Остановка, стоянка, обгон и разворот строго запрещены!",
+    "explanation_ru": "При прерывистой линии на полосе для автобусов разрешается въезжать на нее только для смены направления (поворота), уступая дорогу. Останавливаться, парковаться, обгонять или разворачиваться категорически запрещено.",
     "trap_warning": "На полосе bus нельзя останавливаться даже 'на секундочку' (парада запрещена)!",
     "linguistic_focus": "Autorización restrictiva excepcional: 'exclusivamente para realizar alguna maniobra que no sea parar, estacionar, cambiar de sentido o adelantar'.",
     "vocabulary_hints": [
@@ -1080,7 +1080,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Por razones de fluidez, el carril en sentido contrario queda reservado EXCLUSIVAMENTE a turismos sin remolque y motocicletas. Los camiones, furgones y turismos con remolque tienen prohibido entrar.",
-    "explanation_ru": "Для разгрузки пробок (fluidez) на встречную полосу пускают ТОЛЬКО легковые авто без прицепа и мотоциклы. Прицепы и фургоны запрещены!",
+    "explanation_ru": "Из соображений плавности движения полоса встречного направления зарезервирована ИСКЛЮЧИТЕЛЬНО для легковых автомобилей без прицепа и мотоциклов. Грузовикам, фургонам и легковым автомобилям с прицепом въезд запрещен.",
     "trap_warning": "Золотое правило DGT: Por fluidez = SOLO turismos sin remolque y motos. Por obras = TODOS los autorizados.",
     "linguistic_focus": "Reserva cerrada exclusiva: 'queda limitada exclusivamente a las motocicletas y turismos sin remolque'.",
     "vocabulary_hints": [
@@ -1114,7 +1114,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Cuando se habilita por obras en la calzada, pueden utilizar el carril en sentido contrario TODOS los tipos de vehículos autorizados a circular por la vía en obras, incluidos camiones y remolques.",
-    "explanation_ru": "При дорожных работах (por obras) по встречной полосе разрешено ехать ВСЕМ типам транспорта (включая грузовики и авто с прицепом).",
+    "explanation_ru": "Когда полоса встречного направления выделяется из-за дорожных работ на проезжей части, ее могут использовать ВСЕ типы транспортных средств, которым разрешено движение по дороге в зоне дорожных работ, включая грузовики и прицепы.",
     "trap_warning": "Не путайте fluidez (только авто без прицепа и мото) и obras (все допущенные ТС)!",
     "linguistic_focus": "Extensión universal por causa de obra: 'pudiendo, en este caso, circular todos los tipos de vehículos'.",
     "vocabulary_hints": [
@@ -1147,7 +1147,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En carril en sentido contrario rige: luz de cruce obligatoria día y noche, velocidad de entre 60 km/h y 80 km/h, y prohibición absoluta de adelantar o cambiar de carril.",
-    "explanation_ru": "На полосе встречного направления: ближний свет фар круглые сутки, скорость строго 60–80 км/ч, выезд из полосы и обгон запрещены.",
+    "explanation_ru": "На полосе встречного направления действует: обязательный ближний свет днем и ночью, скорость от 60 км/ч до 80 км/ч и абсолютный запрет обгона или смены полосы.",
     "trap_warning": "Запомните формулу: 60-80 км/ч + ближний свет день/ночь + запрет обгона.",
     "linguistic_focus": "Mandato cumulativo de velocidad y alumbrado: 'velocidad máxima de 80 km/h y mínima de 60... al menos luz de cruce día y noche'.",
     "vocabulary_hints": [
@@ -1180,7 +1180,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "En el carril contiguo normal, si sólo dispone de un carril para su marcha, se debe llevar luz de cruce día y noche y la velocidad se limita también a 60-80 km/h.",
-    "explanation_ru": "Водитель соседней обычной полосы, если полоса осталась одна, также обязан включить ближний свет и ехать 60-80 км/ч.",
+    "explanation_ru": "На соседней обычной полосе, если для движения в попутном направлении осталась только одна полоса, ближний свет должен быть включен днем и ночью, а скорость также ограничена 60-80 км/ч.",
     "trap_warning": "Правила 60-80 км/ч и ближнего света действуют зеркально и для соседнего обычного ряда, если он один!",
     "linguistic_focus": "Obligación refleja: 'Llevarán encendida al menos la luz de cruce... y si disponen de un solo carril, velocidad máxima 80 y mínima 60'.",
     "vocabulary_hints": [
@@ -1213,7 +1213,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Están obligados a usar el arcén transitable: ciclos, ciclomotores, vehículos para personas de movilidad reducida, tracción animal y vehículos especiales de hasta 3.500 kg de MMA.",
-    "explanation_ru": "По обочине обязаны ехать велосипеды, мопеды, мотоколяски инвалидов, гужевой транспорт и спецтехника до 3,5 тонн.",
+    "explanation_ru": "Обязаны использовать пригодную для движения обочину: велосипеды, мопеды, транспортные средства для людей с ограниченной подвижностью, гужевой транспорт и специальные транспортные средства с MMA до 3 500 кг.",
     "trap_warning": "Легковым авто и грузовикам запрещено ехать по обочине просто так!",
     "linguistic_focus": "Sujetos vinculados por ley: 'ciclos, ciclomotores, PMR y vehículos especiales <= 3.500 kg'.",
     "vocabulary_hints": [
@@ -1247,7 +1247,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Si un automóvil de hasta 3.500 kg circula a velocidad anormalmente reducida por avería perturbando gravemente la circulación, deberá circular por el arcén derecho hasta la primera salida. (Si no perturba gravemente, seguiría por la calzada).",
-    "explanation_ru": "Если из-за аварии легковое авто едет медленнее 60 км/ч на автописте и СЕРЬЕЗНО МЕШАЕТ движению, водитель обязан съехать на правую обочину и покинуть трассу на ближайшем съезде.",
+    "explanation_ru": "Если автомобиль с массой до 3 500 кг движется с аномально сниженной скоростью из-за поломки и серьезно мешает движению, он должен двигаться по правой обочине до первого съезда. (Если он не мешает серьезно, он продолжает движение по проезжей части).",
     "trap_warning": "Ключевое условие для выезда на обочину: 'perturbando gravemente la circulación'. Если помех нет — едет по calzada!",
     "linguistic_focus": "Condición restrictiva de evacuación: 'circule a velocidad anormalmente reducida perturbando gravemente la circulación'.",
     "vocabulary_hints": [

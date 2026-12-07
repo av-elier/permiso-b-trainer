@@ -17,7 +17,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El factor humano es el responsable directo de entre el 70% y el 90% de los accidentes de tráfico. El vehículo y la vía intervienen en una proporción mucho menor.",
-    "explanation_ru": "Человеческий фактор отвечает за 70–90% всех аварий на дорогах. Поломки автомобиля (4-13%) и состояние дороги (10-35%) играют значительно меньшую роль.",
+    "explanation_ru": "Человеческий фактор является непосредственной причиной от 70% до 90% дорожно-транспортных происшествий. Транспортное средство и дорога участвуют в гораздо меньшей пропорции.",
     "trap_warning": "Водители склонны винить погоду или машину, но официальная статистика DGT возлагает вину на человеческий фактор.",
     "linguistic_focus": "Atribución causal mayoritaria: 'El factor humano es el responsable directo de entre el 70% y el 90%'.",
     "vocabulary_hints": [
@@ -50,7 +50,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los accidentes viales son la causa número uno de muerte en la población joven (entre 15 y 29 años), con especial concentración en el ocio nocturno de fin de semana.",
-    "explanation_ru": "Для возрастной категории от 15 до 29 лет аварии являются главной причиной гибели, особенно в ночные часы выходных дней.",
+    "explanation_ru": "Дорожно-транспортные происшествия являются причиной смерти номер один среди молодого населения (в возрасте от 15 до 29 лет), с особой концентрацией в ночном отдыхе в выходные дни.",
     "trap_warning": "Запомните ключевой возрастной интервал DGT для молодежи: от 15 до 29 лет.",
     "linguistic_focus": "Determinación demográfica estadística: 'principal causa de mortalidad entre la población joven (15 a 29 años)'.",
     "vocabulary_hints": [
@@ -83,7 +83,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Las personas mayores sufren más atropellos cuando van solas que cuando van con niños, ya que al acompañar a un menor extreman la precaución y el cuidado.",
-    "explanation_ru": "Пожилые пешеходы чаще попадают под машину, когда идут одни (en solitario): с ребенком они ведут себя гораздо осторожнее и собраннее.",
+    "explanation_ru": "Пожилые люди чаще попадают под колеса, когда идут одни, чем когда идут с детьми, поскольку, сопровождая ребенка, они проявляют максимальную осторожность и внимательность.",
     "trap_warning": "Ловушка интуиции: кажется, что с ребенком идти опаснее, но статистика DGT показывает обратное.",
     "linguistic_focus": "Comparativa de conducta vial: 'sufren más atropellos cuando van solos que cuando van acompañando a un menor'.",
     "vocabulary_hints": [
@@ -116,7 +116,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El tiempo medio de reacción de una persona sana se sitúa en unos 0,75 segundos, variando normalmente entre medio segundo y un segundo.",
-    "explanation_ru": "Среднее нормативное время реакции человека в тестах DGT составляет 0,75 секунды (диапазон 0,5–1 с). Оно никогда не равно нулю.",
+    "explanation_ru": "Среднее время реакции здорового человека составляет около 0,75 секунды, обычно варьируясь от половины секунды до одной секунды.",
     "trap_warning": "0,1 с — нереалистично быстро для человека; 3 с — катастрофически много.",
     "linguistic_focus": "Magnitud temporal de referencia: 'tiempo medio de reacción oscila entre 0,5 y 1 segundo (0,75 s)'.",
     "vocabulary_hints": [
@@ -149,7 +149,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El alcohol y el móvil AUMENTAN el tiempo de reacción (se tarda más segundos en frenar). Nunca lo disminuyen.",
-    "explanation_ru": "Запомните формулировку DGT: неблагоприятные факторы УВЕЛИЧИВАЮТ время реакции (aumenta el tiempo = tarda más en reaccionar).",
+    "explanation_ru": "Алкоголь и мобильный телефон УВЕЛИЧИВАЮТ время реакции (на торможение уходит больше секунд). Они никогда его не уменьшают.",
     "trap_warning": "Классическая ловушка терминов: новички путают 'увеличить время реакции' (хуже!) и 'уменьшить способность реагировать'.",
     "linguistic_focus": "Verbo de incremento temporal: 'Aumenta el tiempo de reacción (tarda más en responder)'.",
     "vocabulary_hints": [
@@ -182,7 +182,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Durante el tiempo de reacción el coche aún no frena; por tanto, los metros recorridos solo dependen de la velocidad y de cuánto tarde el conductor en reaccionar.",
-    "explanation_ru": "Пока водитель реагирует, педаль тормоза еще не нажата! Поэтому дистанция реакции зависит ТОЛЬКО от скорости и состояния человека (алкоголь, сон), но НЕ от тормозов.",
+    "explanation_ru": "Пока длится время реакции, автомобиль еще не тормозит; следовательно, пройденные метры зависят только от скорости и от того, сколько времени водителю потребуется на реакцию.",
     "trap_warning": "Тормоза, шины и мокрый асфальт влияют на дистанцию ФРЕНАДО, а не на РЕАКЦИОН!",
     "linguistic_focus": "Separación cinemática: distancia de reacción = velocidad x tiempo del conductor.",
     "vocabulary_hints": [
@@ -215,7 +215,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La distancia de frenado comienza en el momento exacto en que se pisa el freno y concluye cuando el vehículo se detiene.",
-    "explanation_ru": "Тормозной путь отсчитывается с момента физического нажатия на тормоз до момента, когда колеса полностью остановились.",
+    "explanation_ru": "Тормозной путь начинается в тот момент, когда нажимается тормоз, и завершается, когда транспортное средство останавливается.",
     "trap_warning": "Не путайте: 'до нажатия на тормоз' — это дистанция реакции; 'после нажатия' — дистанция торможения.",
     "linguistic_focus": "Definición mecánica precisa: 'desde que el conductor acciona el freno hasta que se detiene totalmente'.",
     "vocabulary_hints": [
@@ -248,7 +248,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La energía cinética depende del cuadrado de la velocidad ($E_c = 1/2 m v^2$); por ello, al duplicar la velocidad la distancia de frenado se multiplica por 4.",
-    "explanation_ru": "Тормозной путь растет квадратично: скорость x2 -> тормозной путь x4 (в 4 раза больше!). Если скорость утроить (x3), тормозной путь вырастет в 9 раз!",
+    "explanation_ru": "Кинетическая энергия зависит от квадрата скорости ($E_c = 1/2 m v^2$); поэтому при удвоении скорости тормозной путь умножается в 4 раза.",
     "trap_warning": "Ловушка линейности: многие ошибочно выбирают 'se multiplica por dos'.",
     "linguistic_focus": "Relación cuadrática de la velocidad: 'al duplicar la velocidad, la distancia de frenado se multiplica por cuatro'.",
     "vocabulary_hints": [
@@ -281,7 +281,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El agua reduce la adherencia a la mitad, por lo que la distancia de frenado puede llegar a ser el doble en mojado, y hasta 10 veces mayor con hielo o nieve.",
-    "explanation_ru": "На мокрой дороге тормозной путь увеличивается в 2 раза (el doble); на снегу и гололеде — до 10 раз (hasta diez veces).",
+    "explanation_ru": "Вода снижает сцепление вдвое, поэтому на мокрой дороге тормозной путь может быть в два раза больше, а на льду или снегу — до 10 раз больше.",
     "trap_warning": "Множители DGT: дождь/мокрый асфальт = x2; лед/снег = x10.",
     "linguistic_focus": "Multiplicadores ambientales: 'puede llegar a ser el doble en mojado y hasta por diez con hielo'.",
     "vocabulary_hints": [
@@ -314,7 +314,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Distancia de detención = Distancia de reacción (metros recorridos pensando) + Distancia de frenado (metros frenando).",
-    "explanation_ru": "Остановочный путь складывается из двух отрезков: путь за время реакции + путь торможения после нажатия на педаль.",
+    "explanation_ru": "Остановочный путь = Путь за время реакции (метры, пройденные за время обдумывания) + Тормозной путь (метры, пройденные при торможении).",
     "trap_warning": "Detención = Reacción + Frenado. Запомните это сложение.",
     "linguistic_focus": "Fórmula de síntesis: 'equivale a la suma de la distancia de reacción más la de frenado'.",
     "vocabulary_hints": [
@@ -347,7 +347,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La distancia de seguridad debe permitir detenerse sin colisionar ante una frenada brusca del líder; la regla de oro equivale a un mínimo de 2 segundos (3 o más con lluvia o noche).",
-    "explanation_ru": "Дистанция безопасности должна гарантировать остановку без удара при резком торможении впереди идущего авто: минимум 2 секунды на сухой дороге и от 3 секунд при дожде или ночью.",
+    "explanation_ru": "Дистанция безопасности должна позволять остановиться без столкновения при резком торможении идущего впереди автомобиля; золотое правило соответствует минимум 2 секундам (3 или более под дождем или ночью).",
     "trap_warning": "Дистанция не измеряется фиксированными метрами (5 м на скорости 120 км/ч приведут к мгновенной катастрофе) — она измеряется секундами хода!",
     "linguistic_focus": "Regla del intervalo temporal: 'mínimo dos segundos, debiendo aumentarse a tres o más en condiciones adversas'.",
     "vocabulary_hints": [
@@ -380,7 +380,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los microsueños duran apenas de 2 a 4 segundos, pero a 100 km/h el vehículo recorre más de 80 metros sin ningún tipo de control.",
-    "explanation_ru": "Микросон длится всего 2–4 секунды, но за это время машина на скорости 100 км/ч проезжает около 100 метров абсолютно неуправляемой.",
+    "explanation_ru": "Микросны длятся всего от 2 до 4 секунд, но на скорости 100 км/ч транспортное средство проезжает более 80 метров без какого-либо контроля.",
     "trap_warning": "Водитель не осознает, что заснул, поэтому аварии при микроснах происходят вообще без тормозного следа.",
     "linguistic_focus": "Definición de fenómeno psicofísico: 'periodos involuntarios de 2 a 4 segundos durante los cuales queda dormido sin darse cuenta'.",
     "vocabulary_hints": [
@@ -413,7 +413,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El ritmo biológico sufre dos bajadas naturales de alerta: la madrugada (3 a 5 h) y la sobremesa (14 a 16 h).",
-    "explanation_ru": "Два физиологических пика сонливости человека: ночью с 3 до 5 утра и днем после обеда с 14 до 16 часов.",
+    "explanation_ru": "Биологический ритм претерпевает два естественных спада бдительности: глубокой ночью (с 3 до 5 часов) и после обеда (с 14 до 16 часов).",
     "trap_warning": "Помните про послеобеденное время (14-16 h): риск заснуть днем так же реален, как и ночью.",
     "linguistic_focus": "Franjas horarias biológicas: 'la madrugada (3 a 5 h) y la tarde (14 a 16 h)'.",
     "vocabulary_hints": [
@@ -446,7 +446,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Los antihistamínicos modernos (3ª generación) no producen somnolencia, a diferencia de los de 1ª generación tradicionales que provocan un fuerte efecto sedante.",
-    "explanation_ru": "Препараты 3-го поколения безопасны для водителей, так как не вызывают сонливости. Старые препараты 1-го поколения вызывают сильную заторможенность.",
+    "explanation_ru": "Современные антигистаминные препараты (3-го поколения) не вызывают сонливости, в отличие от традиционных препаратов 1-го поколения, которые вызывают сильный седативный эффект.",
     "trap_warning": "Кофе не нейтрализует седативный эффект лекарств: пить за рулем антигистамины 1-го поколения опасно.",
     "linguistic_focus": "Diferenciación farmacológica: 'tercera generación sin efectos sedantes ni somnolencia'.",
     "vocabulary_hints": [
@@ -479,7 +479,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Para evitar ataques de alergia se debe mantener el habitáculo hermético con ventanillas subidas, filtro antipolen y prescripción médica sin automedicación.",
-    "explanation_ru": "Окна должны быть плотно закрыты, салонный фильтр заменен, самолечение строго исключено.",
+    "explanation_ru": "Чтобы избежать приступов аллергии, необходимо поддерживать герметичность салона с поднятыми стеклами, использовать фильтр против пыльцы и придерживаться врачебного назначения, не занимаясь самолечением.",
     "trap_warning": "Открытые окна пропускают клубы пыльцы и вызывают приступ чихания прямо во время движения.",
     "linguistic_focus": "Recomendaciones de hermeticidad: 'viajar con ventanillas cerradas y no automedicarse'.",
     "vocabulary_hints": [
@@ -512,7 +512,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los estados de estrés y depresión alteran gravemente la toma de decisiones, fomentan la hostilidad o la lentitud y provocan distracciones peligrosas.",
-    "explanation_ru": "Стресс вызывает агрессию и рискованные маневры, а депрессия — заторможенность, рассеянность и пропуск дорожных знаков.",
+    "explanation_ru": "Состояния стресса и депрессии серьезно нарушают принятие решений, способствуют враждебности или медлительности и вызывают опасные отвлечения внимания.",
     "trap_warning": "Стресс никогда не улучшает реакцию, а делает поведение нестабильным и опасным.",
     "linguistic_focus": "Alteración conductual: 'aumentan agresividad o lentitud... incrementan distracciones'.",
     "vocabulary_hints": [
@@ -545,7 +545,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Ante un deslumbramiento debe mirarse a la línea lateral derecha de la calzada para no perder la trayectoria, desacelerar y detenerse en el carril si la ceguera es total.",
-    "explanation_ru": "Смотреть на белый край справа, плавно тормозить и останавливаться прямо в полосе (не съезжая вслепую на обочину!). Ослеплять встречного в ответ категорически запрещено.",
+    "explanation_ru": "При ослеплении необходимо смотреть на правую боковую линию проезжей части, чтобы не сбиться с траектории, снизить скорость и остановиться в своей полосе, если ослепление полное.",
     "trap_warning": "Съезжать на обочину 'вслепую' смертельно опасно — там могут быть пешеходы, столбы или обрыв.",
     "linguistic_focus": "Protocolo de contingencia visual: 'desviar la vista al borde derecho... detenerse sin salir de su carril'.",
     "vocabulary_hints": [
@@ -578,7 +578,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La tasa general para conductores ordinarios y ciclistas es de 0,25 mg/l en aire (equivalente a 0,50 g/l en sangre).",
-    "explanation_ru": "Общая норма для опытных водителей и велосипедистов: 0,25 мг/л в воздухе (0,50 г/л в крови).",
+    "explanation_ru": "Общая норма для обычных водителей и велосипедистов составляет 0,25 мг/л в выдыхаемом воздухе (эквивалентно 0,50 г/л в крови).",
     "trap_warning": "Не путайте единицы измерения: 0,25 — это в ВОЗДУХЕ (mg/l aire); 0,50 — это в КРОВИ (g/l sangre).",
     "linguistic_focus": "Diferenciación métrica de sustrato: mg/l de aire espirado frente a g/l de sangre.",
     "vocabulary_hints": [
@@ -611,7 +611,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Para los noveles durante 2 años (y para conductores profesionales) la tasa máxima es de 0,15 mg/l en aire (0,30 g/l en sangre).",
-    "explanation_ru": "Для новичков (первые 2 года) и профессионалов норма снижена до 0,15 мг/л в воздухе (0,30 г/л в крови).",
+    "explanation_ru": "Для новичков в течение 2 лет (и для профессиональных водителей) максимальная норма составляет 0,15 мг/л в выдыхаемом воздухе (0,30 г/л в крови).",
     "trap_warning": "Ловушка сроков: табличка 'L' вешается на 1 ГОД, но пониженная норма алкоголя 0,15 действует ДВА ГОДА!",
     "linguistic_focus": "Régimen especial temporal novel: 'durante los dos primeros años... 0,15 mg/l en aire o 0,30 g/l en sangre'.",
     "vocabulary_hints": [
@@ -644,7 +644,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Desde la reforma de la Ley de Tráfico de 2022, los menores de 18 años tienen una tasa obligatoria de 0,0 en cualquier vehículo.",
-    "explanation_ru": "В Испании для несовершеннолетних водителей ЛЮБЫХ ТС действует абсолютная «Tasa Cero» — строго 0,0!",
+    "explanation_ru": "С момента реформы Закона о дорожном движении 2022 года лица младше 18 лет обязаны иметь нулевую норму (0,0) при управлении любым транспортным средством.",
     "trap_warning": "Не путайте со взрослым новичком (0,15): несовершеннолетним запрещена даже капля алкоголя (0,0).",
     "linguistic_focus": "Tasa Cero absoluta para menores: 'tasa en sangre superior a 0 g/l o en aire superior a 0 mg/l'.",
     "vocabulary_hints": [
@@ -677,7 +677,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La absorción no es instantánea: el alcohol va pasando al torrente sanguíneo alcanzando su máximo entre los 30 y 90 minutos posteriores.",
-    "explanation_ru": "Пик всасывания наступает через 30–90 минут после последней рюмки (кривая Видмарка).",
+    "explanation_ru": "Всасывание не происходит мгновенно: алкоголь постепенно поступает в кровоток, достигая максимума в промежутке от 30 до 90 минут после употребления.",
     "trap_warning": "Водитель может чувствовать себя трезвым сразу после застолья, но через 45 минут в пути концентрация достигнет опасного пика.",
     "linguistic_focus": "Curva farmacocinética: 'pico máximo entre 30 y 90 minutos después de la última ingesta'.",
     "vocabulary_hints": [
@@ -710,7 +710,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El estómago vacío no retiene el alcohol, y las bebidas destiladas y con gas aceleran drásticamente el vaciado gástrico hacia la sangre.",
-    "explanation_ru": "Алкоголь всасывается быстрее всего натощак (en ayunas), в виде крепких напитков (destiladas) или в смеси с газировкой.",
+    "explanation_ru": "Пустой желудок не удерживает алкоголь, а крепкие дистиллированные напитки и напитки с газом резко ускоряют перемещение содержимого желудка в кровь.",
     "trap_warning": "Еда замедляет всасывание, но на голодный желудок пик наступает моментально.",
     "linguistic_focus": "Factores de absorción acelerada: 'en ayunas + bebidas destiladas + con gas'.",
     "vocabulary_hints": [
@@ -743,7 +743,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "A los peatones solo se les puede obligar a la prueba de alcoholemia si están implicados en un accidente o si han cometido una infracción de tráfico.",
-    "explanation_ru": "Пешехода нельзя остановить для плановой проверки на алкоголь, если он ничего не нарушил. Проверка обязательна только при ДТП или нарушении им ПДД.",
+    "explanation_ru": "Пешеходов можно обязать пройти проверку на алкоголь только в том случае, если они причастны к ДТП или совершили нарушение правил дорожного движения.",
     "trap_warning": "Водителей проверяют профилактически ВСЕГДА; пешеходов — ТОЛЬКО при ДТП или нарушении.",
     "linguistic_focus": "Régimen diferencial: 'peatones obligados únicamente cuando implicados en accidente o infracción'.",
     "vocabulary_hints": [
@@ -776,7 +776,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Entre la primera y la segunda prueba debe mediar un tiempo mínimo de 10 minutos para comprobar la evolución y garantizar el derecho de defensa.",
-    "explanation_ru": "Закон требует выдержать паузу минимум 10 минут между первой и второй пробой на выдохе.",
+    "explanation_ru": "Между первой и второй пробой должно пройти не менее 10 минут, чтобы проверить динамику и гарантировать право на защиту.",
     "trap_warning": "Число 10 минут — стандарт регламента DGT при повторном тесте.",
     "linguistic_focus": "Garantía temporal procedimental: 'mediando entre ambas pruebas un tiempo mínimo de 10 minutos'.",
     "vocabulary_hints": [
@@ -809,7 +809,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Si el análisis de sangre confirma el positivo, los gastos del hospital corren a cargo del conductor. Si diese negativo, los paga la Administración.",
-    "explanation_ru": "Если анализ крови подтверждает алкоголь (positivo), расходы на забор и лабораторию оплачивает сам водитель. Если трезв (negativo) — платит полиция.",
+    "explanation_ru": "Если анализ крови подтверждает положительный результат, расходы больницы несет водитель. Если результат отрицательный, их оплачивает администрация.",
     "trap_warning": "Не думайте, что государство платит за капризы: подтвержденный положительный анализ оплачивает нарушитель из своего кармана.",
     "linguistic_focus": "Distribución de costas: 'correrá a cargo del interesado si el resultado es positivo'.",
     "vocabulary_hints": [
@@ -842,7 +842,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La negativa a soplar es un delito penal grave (art. 383 CP) que conlleva cárcel, pérdida del carnet e inmovilización inmediata del vehículo.",
-    "explanation_ru": "Отказ дышать в трубку в Испании — это УГОЛОВНОЕ преступление (тюрьма от 6 месяцев до 1 года, лишение прав до 4 лет и немедленная эвакуация авто).",
+    "explanation_ru": "Отказ дуть в трубку является серьезным уголовным преступлением (ст. 383 Уголовного кодекса), которое влечет тюремное заключение, лишение водительского удостоверения и немедленное задержание транспортного средства.",
     "trap_warning": "Отказ от теста наказывается жестче, чем само превышение нормы алкоголя.",
     "linguistic_focus": "Calificación penal y sancionadora: 'constituye un delito en el Código Penal e inmovilización'.",
     "vocabulary_hints": [
@@ -875,7 +875,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En materia de drogas la legislación española aplica tolerancia cero: la simple presencia de sustancias ilegales en el organismo constituye infracción muy grave (1.000 € y 6 puntos).",
-    "explanation_ru": "В отличие от алкоголя, для наркотиков никаких допусков нет: действует строгая нулевая толерантность (штраф 1.000 € и 6 баллов).",
+    "explanation_ru": "В вопросе наркотиков испанское законодательство применяет нулевую терпимость: само присутствие запрещенных веществ в организме является очень серьезным нарушением (1 000 € и 6 баллов).",
     "trap_warning": "Не путайте: для алкоголя есть порог (0,25 / 0,15), а для наркотиков — СТРОГО НОЛЬ.",
     "linguistic_focus": "Prohibición categórica absoluta: 'tolerancia cero: prohibido conducir con presencia de drogas'.",
     "vocabulary_hints": [
@@ -908,7 +908,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Seguridad ACTIVA = EVITAR el accidente (antes del choque). Seguridad PASIVA = REDUCIR daños (durante y después del choque).",
-    "explanation_ru": "Активная безопасность действует ДО удара и предотвращает ДТП (тормоза, шины, свет, руль). Пассивная — спасает жизнь ВО ВРЕМЯ удара (ремень, подушка, шлем).",
+    "explanation_ru": "АКТИВНАЯ безопасность = ИЗБЕЖАТЬ аварии (до столкновения). ПАССИВНАЯ безопасность = СНИЗИТЬ ущерб (во время и после столкновения).",
     "trap_warning": "Вопрос-классика DGT: активная безопасность работает ДО удара, чтобы его НЕ БЫЛО.",
     "linguistic_focus": "Distinción teleológica: 'Seguridad activa: evitar que se produzca el accidente'.",
     "vocabulary_hints": [
@@ -941,7 +941,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La presión debe medirse 1 o 2 veces al mes (y antes de viajes largos), siempre EN FRÍO, ya que al rodar el aire se calienta y daría una lectura falsamente alta.",
-    "explanation_ru": "Давление проверяют 1–2 раза в месяц, строго НА ХОЛОДНЫХ шинах. На горячих шинах воздух расширяется, стравливать его запрещено!",
+    "explanation_ru": "Давление необходимо измерять 1 или 2 раза в месяц (и перед длительными поездками), всегда НА ХОЛОДНЫХ шинах, так как при движении воздух нагревается и показание было бы ложно завышенным.",
     "trap_warning": "Никогда не спускайте воздух из горячих шин: замер производится только 'en frío'.",
     "linguistic_focus": "Pauta periódica de mantenimiento: 'una o dos veces al mes, siempre en frío'.",
     "vocabulary_hints": [
@@ -974,7 +974,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Presión BAJA = desgaste por los LATERALES (hombros), mayor consumo y riesgo de reventón. Presión ALTA = desgaste por el CENTRO.",
-    "explanation_ru": "Недокачанная шина провисает в центре и трется БОКАМИ (laterales/hombros). Перекачанная шина выгибается и стирается ЦЕНТРОМ.",
+    "explanation_ru": "НИЗКОЕ давление = износ по БОКАМ (плечам), повышенный расход и риск разрыва шины. ВЫСОКОЕ давление = износ по ЦЕНТРУ.",
     "trap_warning": "Мнемоника: Низкое давление -> стираются края (бока); Высокое давление -> стирается середина (центр).",
     "linguistic_focus": "Asimetría de desgaste según presión: 'presión inferior = desgaste por los laterales (hombros)'.",
     "vocabulary_hints": [
@@ -1007,7 +1007,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El límite legal absoluto en turismos es de 1,6 mm en las ranuras principales de la banda de rodadura (marcado por los testigos TWI).",
-    "explanation_ru": "Законный минимум глубины протектора для легковых машин в Испании и ЕС — ровно 1,6 мм. Меньше — езда 'на лысой резине' со штрафом 200 € за колесо.",
+    "explanation_ru": "Абсолютный законодательный предел для легковых автомобилей составляет 1,6 мм в основных канавках протектора (отмечается индикаторами TWI).",
     "trap_warning": "3 мм — это рекомендация безопасности при дожде, но ЗАКОННЫЙ МИНИМУМ — жестко 1,6 мм.",
     "linguistic_focus": "Cota milimétrica mínima: 'profundidad mínima de 1,6 milímetros en ranuras principales'.",
     "vocabulary_hints": [
@@ -1040,7 +1040,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La ley no fija una fecha de caducidad en el calendario, pero los fabricantes y la DGT recomiendan sustituirlos a los 5 años por la cristalización del caucho.",
-    "explanation_ru": "Закон не устанавливает точной даты 'смерти' шины, но эксперты DGT рекомендуют менять шины старше 5 лет, так как резина 'дубеет' (cristaliza) и перестает держать дорогу.",
+    "explanation_ru": "Закон не устанавливает календарного срока годности, но производители и DGT рекомендуют заменять их через 5 лет из-за кристаллизации резины.",
     "trap_warning": "Дата выпуска зашифрована в коде DOT на боковине (неделя и год).",
     "linguistic_focus": "Distinción entre obligación legal y recomendación técnica: 'no tienen caducidad legal, recomendación a los 5 años'.",
     "vocabulary_hints": [
@@ -1073,7 +1073,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La gran ventaja del ABS es que al no bloquearse las ruedas, las ruedas directrices siguen respondiendo al volante y el conductor puede esquivar el obstáculo mientras frena.",
-    "explanation_ru": "Главный плюс ABS — не столько сокращение тормозного пути, сколько сохранение управляемости: колеса не скользят юзом, и машина слушается руля даже при педали в пол!",
+    "explanation_ru": "Главное преимущество ABS состоит в том, что при неблокирующихся колесах управляемые колеса продолжают реагировать на руль, и водитель может объехать препятствие во время торможения.",
     "trap_warning": "ABS не тормозит сама (это делает система AEB) и не всегда сокращает тормозной путь на рыхлом грунте.",
     "linguistic_focus": "Finalidad primordial del ABS: 'evitar el bloqueo y mantener el control de la dirección'.",
     "vocabulary_hints": [
@@ -1106,7 +1106,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Con ABS se debe pisar el pedal a fondo y mantener la presión continua sin asustarse por el temblor o vibración del pedal, que es el síntoma de que el ABS está funcionando.",
-    "explanation_ru": "При наличии ABS — нажать педаль со всей силы до упора и держать! Вибрация и треск под ногой — это нормальная работа клапанов ABS, отпускать нельзя ни в коем случае!",
+    "explanation_ru": "С ABS необходимо нажимать педаль до упора и сохранять непрерывное давление, не пугаясь дрожания или вибрации педали, которая является признаком того, что ABS работает.",
     "trap_warning": "Качать педаль ('bombear') требовалось на 'жигулях' без ABS. С ABS это категорически запрещено!",
     "linguistic_focus": "Técnica de pisada continua: 'pisar con fuerza a fondo y no levantar el pie en ningún momento'.",
     "vocabulary_hints": [
@@ -1139,7 +1139,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Con amortiguadores gastados las ruedas rebotan en el asfalto perdiendo contacto; la distancia de frenado puede crecer hasta un 50% y el balanceo en curva es crítico.",
-    "explanation_ru": "Плохие амортизаторы заставляют колесо прыгать по кочкам, теряя контакт с дорогой: тормозной путь увеличивается до 50%, а в поворотах машину сносит с дороги.",
+    "explanation_ru": "С изношенными амортизаторами колеса подпрыгивают на асфальте, теряя контакт; тормозной путь может увеличиться до 50%, а раскачивание в повороте становится критическим.",
     "trap_warning": "Многие забывают про амортизаторы: они влияют на торможение так же сильно, как и сами тормоза.",
     "linguistic_focus": "Degradación del rendimiento dinámico: 'la distancia de frenado aumenta hasta un 50% y pierde estabilidad'.",
     "vocabulary_hints": [
@@ -1172,7 +1172,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El efecto submarino ocurre cuando el cuerpo se desliza por debajo de la cinta abdominal en un impacto; se previene colocando bien el cinturón sin cojines ni toallas.",
-    "explanation_ru": "Эффект подныривания (efecto submarino) — выскальзывание тела под ремень вниз при лобовом ударе. Чтобы его не было, нельзя подкладывать подушки на сиденье и сильно откидывать спинку назад.",
+    "explanation_ru": "Эффект подныривания возникает, когда тело соскальзывает под поясной ремень при ударе; он предотвращается правильным пристегиванием ремня без подушек и полотенец.",
     "trap_warning": "Подушка под попу на кресле водителя — частая бытовая ошибка, приводящая к тяжелейшим разрывам внутренних органов ремнем при ДТП.",
     "linguistic_focus": "Fenómeno cinemático de eyección interna: 'deslizarse el cuerpo por debajo del cinturón en un impacto'.",
     "vocabulary_hints": [
@@ -1205,7 +1205,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La distancia idónea entre el pecho y el centro del volante con airbag es de unos 25 cm para permitir su hinchado antes del impacto.",
-    "explanation_ru": "Правильное расстояние между грудью водителя и рулем — около 25 см (не ближе!), чтобы подушка успела раскрыться до удара о тело.",
+    "explanation_ru": "Оптимальное расстояние между грудью и центром руля при наличии подушки безопасности составляет около 25 см, чтобы позволить ей наполниться до удара.",
     "trap_warning": "Сидеть 'вплотную к рулю' смертельно опасно: выстрел пиропатрона подушки на скорости 300 км/ч сломает ребра и шею.",
     "linguistic_focus": "Cota ergonómica reglamentaria: 'distancia mínima de unos 25 centímetros del volante'.",
     "vocabulary_hints": [
@@ -1238,7 +1238,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El reposacabezas debe estar a la altura de la coronilla (nunca en el cuello) y a una distancia no superior a 4 cm de la cabeza.",
-    "explanation_ru": "Правильная настройка подголовника: верхний край на уровне макушки (parte superior de la cabeza), а зазор до затылка — не более 4 см.",
+    "explanation_ru": "Подголовник должен находиться на уровне макушки (никогда не на уровне шеи) и на расстоянии не более 4 см от головы.",
     "trap_warning": "Подголовник на уровне шеи при ударе сзади сработает как рычаг и сломает позвонки шеи.",
     "linguistic_focus": "Parámetros de ajuste anatómico: 'altura a nivel de la parte superior de la cabeza y separación máxima de 4 cm'.",
     "vocabulary_hints": [

@@ -170,7 +170,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El cuatriciclo ligero tiene masa en orden de marcha no superior a 425 kg, velocidad no superior a 45 km/h y se rige por el régimen legal de los ciclomotores (permiso AM, prohibición en autopistas/autovías).",
-    "explanation_ru": "Легкий квадрицикл имеет снаряженную массу до 425 кг, скорость до 45 км/ч и подчиняется правилам для мопедов (права AM, запрет на автомагистралях).",
+    "explanation_ru": "Легкий квадрицикл имеет снаряженную массу не более 425 кг, скорость не более 45 км/ч и подчиняется правовому режиму мопедов (права категории AM, запрет на автомагистралях и автострадах).",
     "trap_warning": "Ловушка внешнего вида: наличие 4 колёс и закрытого кузова не делает квадрицикл легковым автомобилем. Он приравнен к мопеду (права AM, скорость до 45 км/ч).",
     "linguistic_focus": "'Se asimila a' denota equivalencia de estatus legal y régimen de circulación.",
     "is_trap": true
@@ -214,7 +214,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El artículo 57 del RGC otorga prioridad general de paso a los vehículos que circulan sobre raíles en cualquier intersección que no esté expresamente regulada por señales en contrario, sin importar por qué lado se aproximen.",
-    "explanation_ru": "Статья 57 RGC дает общее преимущество рельсовым транспортным средствам на любых перекрестках, не отрегулированных знаками или светофорами, независимо от того, с какой стороны они приближаются.",
+    "explanation_ru": "Статья 57 Общего регламента дорожного движения дает общее преимущество транспортным средствам, движущимся по рельсам, на любом перекрестке, для которого знаками прямо не установлено иное, независимо от того, с какой стороны они приближаются.",
     "trap_warning": "Ловушка приоритета: трамвай на рельсах имеет безусловный приоритет перед безрельсовыми ТС, правило «помехи справа» против него не действует.",
     "linguistic_focus": "'Ostenta prioridad' expresa un derecho de preferencia legal otorgado por el reglamento.",
     "is_trap": false
@@ -236,7 +236,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Una motocicleta de dos ruedas es un automóvil con motor de más de 50 cm³ o que supere los 45 km/h por construcción. Basta superar uno solo de estos parámetros para que no sea ciclomotor y sea motocicleta.",
-    "explanation_ru": "Двухколесный мотоцикл — это автомобиль с двигателем более 50 см³ или со скоростью более 45 км/ч. Достаточно превысить хотя бы один параметр, чтобы выйти из категории мопедов.",
+    "explanation_ru": "Двухколесный мотоцикл — это автомобиль с двигателем рабочим объемом более 50 см³ или с конструктивной скоростью более 45 км/ч. Достаточно превысить хотя бы один из этих параметров, чтобы он перестал быть мопедом и стал мотоциклом.",
     "trap_warning": "Ловушка классификации: если скорость превышает 45 км/ч или объём больше 50 см³, ТС автоматически переходит в категорию мотоциклов (motocicleta).",
     "linguistic_focus": "'Superior a' es la clave que marca el paso inmediato a la categoría superior.",
     "is_trap": false
@@ -368,7 +368,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El vehículo mixto adaptable es especialmente versátil: permite transportar mercancías y personas (hasta 9 incluido conductor), pudiendo aumentarse las plazas abatiendo o añadiendo asientos homologados.",
-    "explanation_ru": "Vehículo mixto adaptable универсален: позволяет возить груз и людей (до 9 с водителем), трансформируя салон путем складывания или добавления сидений.",
+    "explanation_ru": "Vehículo mixto adaptable особенно универсален: позволяет перевозить грузы и людей (до 9 человек, включая водителя), при этом число мест можно увеличить, складывая или добавляя омологированные сиденья.",
     "trap_warning": "Скоростная ловушка: для смешанного адаптируемого ТС (vehículo mixto adaptable) ограничение на автостраде — 100 км/ч, а не 120 км/ч, как у легковушки!",
     "linguistic_focus": "'Simultáneo o no' autoriza a llevar a la vez carga y personas si están separadas de forma segura.",
     "is_trap": false
@@ -390,7 +390,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El turismo tiene hasta 9 plazas en total. En el momento en que un vehículo de personas tiene MÁS de 9 plazas (es decir, 10 plazas o más incluida la del conductor), se cataloga obligatoriamente como autobús o autocar.",
-    "explanation_ru": "Легковой автомобиль вмещает до 9 мест всего. Как только мест становится БОЛЕЕ 9 (то есть 10 и более с водителем), он считается автобусом.",
+    "explanation_ru": "Легковой автомобиль имеет до 9 мест включительно. Как только транспортное средство для перевозки людей имеет БОЛЕЕ 9 мест (то есть 10 и более, включая место водителя), оно обязательно классифицируется как автобус или междугородный автобус (autocar).",
     "trap_warning": "Ловушка вместимости: до 9 мест (включая водителя) — это легковой автомобиль. От 10 мест — это уже автобус (autobús).",
     "linguistic_focus": "'Más de nueve plazas' excluye el 9 e incluye a partir del 10.",
     "is_trap": false
@@ -412,7 +412,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La autocaravana es un automóvil con motor propio y habitáculo integrado para vivienda. La caravana es un remolque carente de propulsión que debe ser arrastrado por otro vehículo.",
-    "explanation_ru": "Автодом — это автомобиль с собственным мотором и жилым модулем. Караван — это прицеп без двигателя, буксируемый другим ТС.",
+    "explanation_ru": "Автодом — это автомобиль с собственным двигателем и интегрированным жилым помещением. Караван — это прицеп, не имеющий собственной тяги, который должен буксироваться другим транспортным средством.",
     "trap_warning": "Строгий запрет DGT: в прицепе-караване категорически запрещено находиться людям во время движения! В автодоме (autocaravana) можно, но только на штатных местах с ремнями.",
     "linguistic_focus": "'Autopropulsado con motor propio' define la condición de automóvil frente al remolque.",
     "is_trap": false
@@ -500,7 +500,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Los remolques ligeros (MMA ≤ 750 kg) llevan la misma placa del coche tractor y quedan cubiertos por su seguro. Los no ligeros (MMA > 750 kg) requieren matrícula propia roja con la letra R, su propia tarjeta de ITV/permiso y póliza de seguro independiente.",
-    "explanation_ru": "Легкие прицепы (до 750 кг) несут номер тягача и покрываются его страховкой. Свыше 750 кг требуется собственный красный номер с буквой R, техпаспорт и отдельный полис ОСАГО.",
+    "explanation_ru": "Легкие прицепы (MMA ≤ 750 кг) имеют тот же номерной знак, что и тягач, и покрываются его страховкой. Прицепы, не относящиеся к легким (MMA > 750 кг), требуют собственного красного номерного знака с буквой R, своей карточки ITV/разрешения и отдельного страхового полиса.",
     "trap_warning": "Ключевая граница веса: лёгкий прицеп (remolque ligero) — это строго до 750 кг MMA включительно. Свыше 750 кг — нелёгкий (no ligero).",
     "linguistic_focus": "'Matrícula roja con la letra R' identifica a los remolques pesados en España.",
     "is_trap": false
@@ -566,7 +566,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El artículo 12 del RGC prohíbe taxativamente el transporte de personas en remolques y semirremolques habitables (caravanas) durante la marcha. El habitáculo solo puede usarse con el vehículo estacionado.",
-    "explanation_ru": "Статья 12 RGC строго запрещает нахождение людей в прицепах-дачах во время движения. Жилой модуль используется только на парковке.",
+    "explanation_ru": "Статья 12 Общего регламента дорожного движения категорически запрещает перевозку людей в жилых прицепах и полуприцепах (караванах) во время движения. Жилое помещение можно использовать, только когда транспортное средство припарковано.",
     "trap_warning": "Абсолютный запрет: в жилом прицепе (caravana) перевозка людей на ходу запрещена без каких-либо исключений.",
     "linguistic_focus": "'Terminantemente prohibido' enfatiza una interdicción absoluta sin ninguna excepción legal.",
     "is_trap": false
@@ -632,7 +632,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El tren turístico es un vehículo especial para transporte de personas con fines turísticos, con velocidad máxima de 25 km/h y supeditado a una autorización de itinerario y horario expedida por la autoridad competente.",
-    "explanation_ru": "Туристический автопоезд — специальное ТС для туристов, с макс. скоростью 25 км/ч и движением строго по согласованному властями маршруту.",
+    "explanation_ru": "Туристический поезд (tren turístico) — это специальное транспортное средство для перевозки людей в туристических целях, с максимальной скоростью 25 км/ч, и его движение обусловлено разрешением на маршрут и расписание, выданным компетентным органом.",
     "trap_warning": "Ловушка маршрута: туристический автопоезд имеет право двигаться только по согласованному маршруту и никогда не допускается на автомагистрали.",
     "linguistic_focus": "'Supeditado a autorización previa' limita la libertad de circulación a un recorrido reglado.",
     "is_trap": false
@@ -654,7 +654,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La Tara es el vehículo vacío con fluidos al 90% y herramientas SIN conductor. La Masa en Orden de Marcha (MOM) es exactamente la Tara más los 75 kg estandarizados legalmente para el conductor.",
-    "explanation_ru": "Tara — это масса автомобиля с техническими жидкостями и инструментами, но БЕЗ водителя. MOM — это Tara плюс законодательно зафиксированные 75 кг веса водителя.",
+    "explanation_ru": "Tara — это масса пустого автомобиля с техническими жидкостями, заполненными на 90%, и инструментами, но БЕЗ водителя. Masa en Orden de Marcha (MOM) — это в точности Tara плюс законодательно стандартизированные 75 кг на водителя.",
     "trap_warning": "Любимый вопрос экзаменаторов: собственная масса (tara) считается БЕЗ водителя. А снаряжённая масса (masa en orden de marcha) включает водителя весом 75 кг!",
     "linguistic_focus": "'Masa estándar de 75 kg' es la convención legal de peso del conductor en la Unión Europea.",
     "is_trap": true
@@ -676,7 +676,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La MMA es el límite legal insuperable. La masa en carga (peso efectivo en báscula de vehículo + pasajeros + equipaje) jamás puede superar la MMA fijada por el fabricante y la homologación.",
-    "explanation_ru": "MMA — непреодолимый предел. Фактический вес автомобиля с людьми и багажом ни в коем случае не может превышать установленную MMA.",
+    "explanation_ru": "MMA — это непреодолимый законодательный предел. Масса в загруженном состоянии (фактический вес на весах транспортного средства + пассажиров + багажа) ни при каких обстоятельствах не может превышать MMA, установленную производителем и омологацией.",
     "trap_warning": "Ловушка категоричности: разрешённая максимальная масса (MMA) — это абсолютный предел. Превышение ведёт к штрафу и задержанию ТС.",
     "linguistic_focus": "'Jamás puede rebasar' formula una prohibición estricta e incondicional.",
     "is_trap": false
@@ -720,7 +720,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Quien conduce a pie un ciclo o ciclomotor de dos ruedas deja de ser conductor y se asimila a peatón, al igual que los ocupantes de sillas de ruedas y quienes empujan coches de niños.",
-    "explanation_ru": "Тот, кто идет пешком и везет рядом велосипед или двухколесный мопед, перестает быть водителем и приравнивается к пешеходу, как и инвалиды в колясках.",
+    "explanation_ru": "Тот, кто идет пешком, ведя рядом велосипед или двухколесный мопед, перестает быть водителем и приравнивается к пешеходу, как и люди в инвалидных колясках и те, кто везет детские коляски.",
     "trap_warning": "Ловушка статуса велосипедиста: если едет верхом — он водитель (conductor). Если спешился и катит велосипед рядом — он пешеход (peatón).",
     "linguistic_focus": "'Empuja a pie' determina el cambio instantáneo de estatus jurídico de conductor a peatón.",
     "is_trap": true
@@ -742,7 +742,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El titular registral del vehículo tiene la obligación legal ineludible de identificar al conductor que cometió la infracción; no hacerlo acarrea una sanción muy grave del doble o triple del importe de la multa.",
-    "explanation_ru": "Собственник ТС по реестру обязан достоверно сообщить данные водителя, управлявшего машиной в момент нарушения; отказ влечет штраф в двойном или тройном размере.",
+    "explanation_ru": "Зарегистрированный владелец транспортного средства несет неукоснительную юридическую обязанность идентифицировать водителя, совершившего нарушение; неисполнение этой обязанности влечет очень серьезное наказание в размере двойного или тройного размера штрафа.",
     "trap_warning": "Обязанность собственника: владелец обязан идентифицировать водителя при штрафе. Отговорка «не помню» наказывается как очень грубое нарушение (infracción muy grave).",
     "linguistic_focus": "'Identificar fehacientemente' exige aportar nombre, apellidos, DNI/permiso y domicilio verídicos.",
     "is_trap": false
@@ -764,7 +764,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Tanto autopista como autovía tienen calzadas separadas y carecen de cruces a nivel. La diferencia es que la autopista nunca permite acceso directo a fincas colindantes (está totalmente vallada y cerrada), mientras que la autovía puede presentar accesos limitados a propiedades colindantes.",
-    "explanation_ru": "Обе дороги имеют раздельные проезжие части и не имеют перекрестков в одном уровне. Но на автомагистрали прямой доступ к прилегающим участкам полностью исключен, а на автостраде могут быть ограниченные съезды.",
+    "explanation_ru": "И автомагистраль, и автострада имеют раздельные проезжие части и не имеют пересечений в одном уровне. Разница в том, что автомагистраль никогда не допускает прямого доступа к прилегающим участкам (она полностью огорожена и закрыта), тогда как автострада может иметь ограниченные выезды к прилегающим владениям.",
     "trap_warning": "Ловушка пересечений: ни автомагистраль (autopista), ни автострада (autovía) не могут иметь одноуровневых перекрёстков или пешеходных переходов.",
     "linguistic_focus": "'Sin acceso directo a propiedades colindantes' es el rasgo definitorio estricto de la autopista.",
     "is_trap": false
@@ -786,7 +786,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La vía para automóviles (señal S-3) es de una sola calzada (sin mediana física divisoria), con limitación total de accesos a fincas colindantes y reservada exclusivamente a automóviles (prohibidos ciclos, ciclomotores y peatones).",
-    "explanation_ru": "Дорога для автомобилей (знак S-3) имеет одну проезжую часть (без разделительной полосы), полный запрет прямых съездов к участкам и предназначена только для автомобилей.",
+    "explanation_ru": "Дорога для автомобилей (знак S-3) имеет одну проезжую часть (без физической разделительной полосы), с полным ограничением доступа к прилегающим участкам и предназначена исключительно для автомобилей (запрещены велосипеды, мопеды и пешеходы).",
     "trap_warning": "Ловушка дороги для автомобилей (vía para automóviles): она имеет лишь одну проезжую часть, но полностью закрыта для тихоходного транспорта, мопедов и тракторов.",
     "linguistic_focus": "'De una sola calzada' la diferencia de las autopistas y autovías de doble calzada.",
     "is_trap": false
@@ -830,7 +830,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El Anexo I de la LTSV define 'plataforma' como la zona de la carretera formada por la calzada (donde circulan ordinariamente los vehículos) y los arcenes laterales.",
-    "explanation_ru": "Приложение I к LTSV определяет «plataforma» (дорожное полотно) как общую поверхность дороги, состоящую из проезжей части (calzada) и обочин (arcenes).",
+    "explanation_ru": "Приложение I к LTSV определяет «plataforma» (дорожное полотно) как зону дороги, образованную проезжей частью (где обычно движутся транспортные средства) и боковыми обочинами.",
     "trap_warning": "Разграничение понятий: проезжая часть (calzada) — только для движения ТС; дорожное полотно (plataforma) — включает проезжую часть и обочины (arcenes).",
     "linguistic_focus": "'Plataforma = Calzada + Arcenes' es una de las identidades matemáticas clave del código de tráfico.",
     "is_trap": false

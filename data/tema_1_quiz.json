@@ -17,7 +17,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El ámbito de aplicación abarca todo el territorio nacional y obliga a titulares y usuarios de vías públicas, de uso común y privadas utilizadas por una colectividad indeterminada de usuarios (en defecto de otras normas).",
-    "explanation_ru": "Сфера применения закона охватывает всю территорию Испании: общественные дороги, территории общего пользования и частные дороги, открытые для неопределенного круга лиц (парковки ТЦ и т.д.).",
+    "explanation_ru": "Сфера применения охватывает всю национальную территорию и обязывает владельцев и пользователей общественных дорог, дорог общего пользования и частных дорог, используемых неопределенным кругом пользователей (при отсутствии иных норм).",
     "trap_warning": "Ловушка ограничительных слов: варианты со словом 'Únicamente' или 'Solo' часто исключают часть законной сферы применения.",
     "linguistic_focus": "Copulativo de extensión territorial y enumeración tripartita de vías (públicas, de uso común, privadas colectivas).",
     "vocabulary_hints": [
@@ -50,7 +50,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La ley excluye expresamente caminos, garajes y terrenos dentro de fincas privadas sustraídos al uso público y reservados al uso exclusivo de los propietarios.",
-    "explanation_ru": "Закон прямо исключает частные закрытые владения, гаражи и внутренние проезды, если они изъяты из публичного доступа и служат только хозяину.",
+    "explanation_ru": "Закон прямо исключает дороги, гаражи и территории в пределах частных владений, изъятые из общественного пользования и предназначенные для исключительного использования их собственниками.",
     "trap_warning": "Различайте 'частная территория с открытым доступом' (действуют ПДД) и 'закрытое частное владение с исключительным доступом' (ПДД не действуют).",
     "linguistic_focus": "Construcción copulativa negativa de exclusión: 'No son aplicables... sustraídos al uso público...'",
     "vocabulary_hints": [
@@ -83,7 +83,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Los usuarios deben evitar entorpecer indebidamente la circulación, no causar peligro ni molestias innecesarias y no dañar a bienes ni al medioambiente.",
-    "explanation_ru": "Главный принцип: не мешать без нужды, не создавать опасности/неудобств и беречь людей, имущество и окружающую среду.",
+    "explanation_ru": "Участники движения не должны неправомерно препятствовать движению, создавать опасность или излишние неудобства, а также наносить вред имуществу или окружающей среде.",
     "trap_warning": "Термин 'usuarios' шире, чем водители — правило в равной степени распространяется на пешеходов и пассажиров.",
     "linguistic_focus": "Subordinada consecutiva negativa en subjuntivo: 'de forma que no entorpezcan... ni causen...'",
     "vocabulary_hints": [
@@ -116,7 +116,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El conductor debe extremar la precaución para proteger a todos los ocupantes y usuarios, 'especialmente a aquellos cuyas características les hagan más vulnerables' (peatones, ciclistas, niños, ancianos).",
-    "explanation_ru": "Закон обязывает проявлять особую защиту к уязвимым категориям (vulnerables): пешеходам, детям, пожилым, велосипедистам и самокатчикам.",
+    "explanation_ru": "Водитель должен проявлять максимальную осторожность, чтобы защитить всех находящихся в транспортном средстве и всех участников движения, 'особенно тех, чьи особенности делают их более уязвимыми' (пешеходов, велосипедистов, детей, пожилых людей).",
     "trap_warning": "Слово 'especialmente' указывает на нормативный приоритет защиты уязвимых лиц в концепции нулевого травматизма DGT.",
     "linguistic_focus": "Locución adverbial intensificadora: 'especialmente a aquellos cuyas características les hagan más vulnerables'.",
     "vocabulary_hints": [
@@ -149,7 +149,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El conductor debe verificar que las placas de matrícula se encuentren limpias, legibles y totalmente despejadas de obstáculos que impidan su lectura.",
-    "explanation_ru": "Водитель обязан следить за чистотой номеров. Грязь, наклейки или рамки, закрывающие символы — штраф 200€.",
+    "explanation_ru": "Водитель должен проверять, чтобы номерные знаки были чистыми, разборчивыми и полностью свободными от препятствий, мешающих их прочтению.",
     "trap_warning": "Установка пленок, сеток или лаков против камер считается манипуляцией (штраф 6.000€ и лишение 6 баллов!).",
     "linguistic_focus": "Verbo de obligación con subordinada sustantiva: 'debe verificar que no presentan obstáculos...'",
     "vocabulary_hints": [
@@ -182,7 +182,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El Reglamento General de Circulación prohíbe de forma terminante y absoluta la conducción negligente o temeraria.",
-    "explanation_ru": "Запрет категорический (terminantemente prohibido): даже в экстренной ситуации нельзя нарушать базовые принципы безопасности.",
+    "explanation_ru": "Общий регламент дорожного движения категорически и абсолютно запрещает небрежное или безрассудное управление транспортным средством.",
     "trap_warning": "Дистракторы с 'в экстренной ситуации' часто вводят в заблуждение — чрезвычайная ситуация не дает права ехать вслепую или опасно.",
     "linguistic_focus": "Locución enfática prohibitiva absoluta: 'Queda terminantemente prohibido...'",
     "vocabulary_hints": [
@@ -215,7 +215,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La conducción negligente o temeraria tiene carácter de infracción grave o muy grave según el peligro creado.",
-    "explanation_ru": "По закону это как минимум 'infracción grave' (штраф от 200€) или 'muy grave' (500€ и до 6 баллов), вплоть до уголовной статьи 380 CP.",
+    "explanation_ru": "Небрежное или безрассудное управление транспортным средством является серьезным или очень серьезным нарушением в зависимости от созданной опасности.",
     "trap_warning": "В DGT классификация: Leve (до 100€, без баллов), Grave (200€, возможны баллы), Muy grave (500€+, снятие 6 баллов).",
     "linguistic_focus": "Pasiva refleja con valor de tipificación legal: 'se considerará infracción grave'.",
     "vocabulary_hints": [
@@ -248,7 +248,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Queda terminantemente prohibido arrojar o depositar cualquier objeto sobre la vía o sus márgenes que pueda alterar la seguridad o fluidez.",
-    "explanation_ru": "Запрещено выбрасывать, оставлять стройматериалы, мусор или предметы, которые могут помешать проезду или парковке.",
+    "explanation_ru": "Категорически запрещается выбрасывать или оставлять какие-либо предметы на дороге или ее обочинах, если они могут нарушить безопасность или плавность дорожного движения.",
     "trap_warning": "Запрет касается не только центра полосы, но и обочин (inmediaciones) и мест стоянки.",
     "linguistic_focus": "Serie verbal disyuntiva: 'arrojar, depositar o abandonar'.",
     "vocabulary_hints": [
@@ -281,7 +281,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Sin la oportuna autorización administrativa, no se puede instalar ningún obstáculo ni realizar rodajes o ensayos, aunque sean temporales.",
-    "explanation_ru": "Даже временные съемки или опросы запрещены без официального согласования, если они создают помехи транспорту.",
+    "explanation_ru": "Без соответствующего административного разрешения нельзя устанавливать какие-либо препятствия, а также проводить киносъемки или испытания, даже если они носят временный характер.",
     "trap_warning": "Оговорка 'хотя бы и временный' (aunque sea con carácter provisional) означает, что краткость не служит оправданием.",
     "linguistic_focus": "Cláusula concesiva restrictiva: 'aunque sea con carácter provisional o temporal'.",
     "vocabulary_hints": [
@@ -318,7 +318,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Quien crea un obstáculo debe retirarlo con la máxima celeridad posible y, mientras tanto, advertir eficazmente del peligro al resto del tráfico.",
-    "explanation_ru": "Создавший помеху (уронивший груз и т.д.) обязан убрать его как можно скорее, а до уборки — немедленно обозначить опасность.",
+    "explanation_ru": "Тот, кто создал препятствие, обязан убрать его с максимальной быстротой, а до тех пор — эффективно предупреждать остальных участников движения об опасности.",
     "trap_warning": "Нельзя просто уехать: оставление препятствия на дороге без обозначения — грубое нарушение с риском уголовной ответственности.",
     "linguistic_focus": "Perífrasis modal y temporal con gerundio: 'deberán hacerlo desaparecer lo antes posible, adoptando entre tanto...'",
     "vocabulary_hints": [
@@ -351,7 +351,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "No son obstáculos punibles si se ajustan a las especificaciones técnicas reglamentarias de altura, rampa y señalización, garantizando la seguridad.",
-    "explanation_ru": "'Лежачие полицейские' и шумовые полосы законны, если соответствуют нормативам Министерства развития и безопасны для двухколесных ТС.",
+    "explanation_ru": "Они не считаются наказуемыми препятствиями, если соответствуют техническим требованиям регламента по высоте, уклону и обозначению, обеспечивая безопасность.",
     "trap_warning": "Слова 'siempre que cumplan' подчеркивают: несертифицированные, слишком крутые самодельные бугры нарушают закон.",
     "linguistic_focus": "Condicional restrictiva en subjuntivo: 'siempre que cumplan la regulación básica...'",
     "vocabulary_hints": [
@@ -384,7 +384,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La obligación de señalizar cualquier peligro u obstáculo sobre la vía rige las 24 horas del día: tanto de día como de noche.",
-    "explanation_ru": "Обозначать опасность обязательно всегда — как в темное время суток, так и при ярком дневном свете.",
+    "explanation_ru": "Обязанность обозначать любую опасность или любое препятствие на дороге действует 24 часа в сутки: как днем, так и ночью.",
     "trap_warning": "Опасная ловушка DGT: многие ошибочно думают, что днем препятствие и так видно, поэтому днем знак не нужен. Это неверно!",
     "linguistic_focus": "Correlación copulativa distributiva temporal: 'tanto de día como de noche'.",
     "vocabulary_hints": [
@@ -417,7 +417,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "El vehículo inmovilizado debe señalizarse con las luces de posición (para delimitar su volumen) y la señal de emergencia (todos los intermitentes a la vez).",
-    "explanation_ru": "Включаются габаритные огни (luces de posición) и аварийка (luz de emergencia).",
+    "explanation_ru": "Вынужденно остановленное транспортное средство должно обозначаться габаритными огнями (чтобы обозначить его габариты) и аварийной световой сигнализацией (все указатели поворота одновременно).",
     "trap_warning": "Габаритные огни показывают габариты машины ночью и в туннеле, а аварийная сигнализация предупреждает об опасности остановки.",
     "linguistic_focus": "Coordinación aditiva instrumental: 'con las luces de posición y la luz de emergencia en caso de poseerse'.",
     "vocabulary_hints": [
@@ -450,7 +450,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El dispositivo oficial V-16 emite destellos color amarillo auto 360º, tiene batería autónoma, envía la ubicación por geolocalización a la plataforma DGT 3.0 y se coloca en el techo sin bajar a la calzada.",
-    "explanation_ru": "Новый маячок V-16: желтый/оранжевый свет, автономная батарейка, IoT-геолокация в сеть DGT 3.0, крепится на крышу рукой через окно.",
+    "explanation_ru": "Официальное устройство V-16 излучает проблески автожелтого цвета на 360°, имеет автономную батарею, передает местоположение посредством геолокации на платформу DGT 3.0 и устанавливается на крышу без выхода на проезжую часть.",
     "trap_warning": "Остерегайтесь старых маячков без геолокации: с 2026 года закон требует обязательную связь с сервером DGT.",
     "linguistic_focus": "Sintagma descriptivo técnico copulativo: 'amarillo auto, geolocalización y alimentación autónoma'.",
     "vocabulary_hints": [
@@ -487,7 +487,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Los servicios de auxilio deben minimizar el impacto en el tráfico, ocupar el menor espacio indispensable y acatar las órdenes de los agentes de tráfico.",
-    "explanation_ru": "Службы эвакуации и ремонта должны минимизировать заторы, занимать минимум места и подчиняться командам инспекторов DGT.",
+    "explanation_ru": "Службы помощи на дороге должны свести к минимуму воздействие на движение, занимать минимум необходимого пространства и подчиняться распоряжениям агентов дорожного движения.",
     "trap_warning": "Приоритет безопасности дорожного потока — даже машины техпомощи обязаны подчиняться распоряжениям регулировщиков.",
     "linguistic_focus": "Superlativo relativo modal: 'la menor afectación posible... ocupando el mínimo posible...'",
     "vocabulary_hints": [
@@ -520,7 +520,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La detención, parada o estacionamiento debe realizarse con la mayor precaución para no generar un peligro secundario y reduciendo al mínimo la molestia al tráfico.",
-    "explanation_ru": "Останавливать эвакуатор или машину техпомощи нужно так, чтобы не спровоцировать новое ДТП и минимально перекрывать полосы.",
+    "explanation_ru": "Кратковременная остановка (detención), остановка (parada) или стоянка (estacionamiento) должны осуществляться с максимальной осторожностью, чтобы не создавать вторичной опасности и сводя к минимуму помехи для движения.",
     "trap_warning": "Даже спецтранспорт не имеет права бросать автомобиль поперек дороги, если есть возможность встать безопаснее.",
     "linguistic_focus": "Subordinada final y consecutiva: 'de forma que no cree un nuevo peligro y donde cause menor obstáculo'.",
     "vocabulary_hints": [
@@ -553,7 +553,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "La Ley de Tráfico sanciona arrojar a la vía objetos que puedan provocar incendios o accidentes con la pérdida de 6 puntos y multa de 500€.",
-    "explanation_ru": "Выброс окурка или легковоспламеняющихся предметов наказывается снятием 6 баллов и штрафом 500€ круглый год.",
+    "explanation_ru": "Закон о дорожном движении наказывает за выбрасывание на дорогу предметов, способных вызвать пожар или дорожно-транспортное происшествие, снятием 6 баллов и штрафом в 500 €.",
     "trap_warning": "Топ-ловушка обновлений DGT: раньше за окурки снимали 4 балла, теперь — ровно 6 баллов!",
     "linguistic_focus": "Prohibición categórica: 'Se prohíbe arrojar... cualquier objeto que pueda dar lugar a la producción de incendios'.",
     "vocabulary_hints": [
@@ -586,7 +586,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Ningún vehículo puede superar los límites reglamentarios de emisión sonora, gaseosa ni electromagnética en ninguna vía pública.",
-    "explanation_ru": "Запрещено превышать установленные нормы шума (в дБ) и токсичности выхлопа в любом месте дорожной сети.",
+    "explanation_ru": "Ни одно транспортное средство не может превышать установленные регламентом пределы шумовых, газовых и электромагнитных выбросов ни на одной общественной дороге.",
     "trap_warning": "Наличие талона ITV не дает права ездить с пробитым глушителем или дымящим мотором.",
     "linguistic_focus": "Modalidad prohibitiva con límite: 'no podrán circular emitiendo... por encima de las limitaciones'.",
     "vocabulary_hints": [
@@ -619,7 +619,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Los agentes tienen la facultad legal no solo de multar al conductor, sino de aplicar la medida cautelar de inmovilización del vehículo.",
-    "explanation_ru": "Полиция имеет право не только выписать штраф, но и немедленно задержать автомобиль (inmovilizar) до устранения неисправности.",
+    "explanation_ru": "Агенты дорожного движения имеют законное полномочие не только оштрафовать водителя, но и применить превентивную меру в виде задержания транспортного средства.",
     "trap_warning": "Задержание ТС (inmovilización) — законная обеспечительная мера для предотвращения загрязнения или грохота.",
     "linguistic_focus": "Potestad sancionadora añadida: 'los agentes, además de aplicar la sanción, podrán inmovilizar el vehículo'.",
     "vocabulary_hints": [
@@ -652,7 +652,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Se prohíbe terminantemente la circulación con escape libre (sin silenciador de explosiones) a vehículos de motor y ciclomotores, tanto en ciudad como en carretera.",
-    "explanation_ru": "Прямоток запрещен везде (в городе и на трассе) и для всех — включая мопеды (ciclomotores).",
+    "explanation_ru": "Механическим транспортным средствам и мопедам категорически запрещается движение с прямоточным выхлопом (без глушителя) как в городе, так и на загородных дорогах.",
     "trap_warning": "Внимание на слово 'ciclomotores': мопеды тоже подпадают под запрет, хотя мопед формально не 'vehículo de motor'.",
     "linguistic_focus": "Ámbito subjetivo y espacial absoluto: 'Tanto en vías urbanas como interurbanas... vehículos a motor y ciclomotores'.",
     "vocabulary_hints": [
@@ -685,7 +685,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Si la detención en túnel supera los 2 minutos, es preceptivo apagar el motor para no acumular gases tóxicos, dejando las luces de posición puestas para ser visto.",
-    "explanation_ru": "Более 2 минут в тоннеле: глушим мотор (чтобы не задохнуться угарным газом), но обязательно оставляем габариты (luces de posición).",
+    "explanation_ru": "Если остановка в тоннеле длится более 2 минут, предписывается заглушить двигатель, чтобы не накапливались токсичные газы, оставив включенными габаритные огни, чтобы оставаться видимым.",
     "trap_warning": "Магическое число DGT: 'более 2 минут'. Не путайте габариты (posición) с полным выключением фар!",
     "linguistic_focus": "Condición cuantitativa temporal con obligación simultánea: 'superior a dos minutos... deberá interrumpir el motor, conservando encendido...'",
     "vocabulary_hints": [
@@ -718,7 +718,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Durante el repostaje el motor debe estar siempre apagado, sin importar el tipo de carburante.",
-    "explanation_ru": "При заправке двигатель обязан быть выключен всегда, независимо от бензина, дизеля или газа.",
+    "explanation_ru": "Во время заправки двигатель должен быть всегда выключен, независимо от вида топлива.",
     "trap_warning": "Ловушка о типе топлива: требование едино для всех видов горючего.",
     "linguistic_focus": "Mandato obligativo de estado: 'deberá estar parado'.",
     "vocabulary_hints": [
@@ -751,7 +751,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El reglamento exige cuatro elementos apagados: motor parado, luces apagadas, sistemas eléctricos (radio) apagados y dispositivos emisores (móviles) apagados.",
-    "explanation_ru": "Четыре правила АЗС: выключить двигатель, фары, радио и мобильный телефон во избежание искр и статики.",
+    "explanation_ru": "Регламент требует, чтобы были выключены четыре элемента: двигатель заглушен, огни выключены, электрические системы (радио) выключены и излучающие устройства (мобильные телефоны) выключены.",
     "trap_warning": "Частая ловушка: телефон и радио тоже должны быть выключены, а не только двигатель!",
     "linguistic_focus": "Prótasis condicional múltiple negativa: 'si no está parado el motor y apagadas las luces, radio y móviles'.",
     "vocabulary_hints": [
@@ -784,7 +784,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "En gasolineras autoservicio, la obligación de apagar motor, luces, radio y móvil recae directamente sobre la persona que realiza la carga.",
-    "explanation_ru": "При самообслуживании вся полнота ответственности переходит на самого водителя или заправляющего.",
+    "explanation_ru": "На заправочных станциях самообслуживания обязанность выключить двигатель, огни, радио и мобильный телефон лежит непосредственно на человеке, который производит заправку.",
     "trap_warning": "Отсутствие оператора не освобождает от правил пожарной безопасности.",
     "linguistic_focus": "Extensión subjetiva de la obligación: 'En ausencia de... el conductor o la persona que cargue deberá cumplir los mismos requisitos'.",
     "vocabulary_hints": [
@@ -817,7 +817,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "El conductor debe estar en condiciones de controlar su vehículo 'en todo momento', sin excepciones ni lapsos de distracción.",
-    "explanation_ru": "Водитель обязан контролировать машину всегда и непрерывно (en todo momento).",
+    "explanation_ru": "Водитель должен быть в состоянии контролировать свое транспортное средство 'в любой момент', без исключений и эпизодов отвлечения внимания.",
     "trap_warning": "Формулировка 'en todo momento' исключает любые оправдания потерей внимания даже на прямом участке пустой дороги.",
     "linguistic_focus": "Universalidad temporal deóntica: 'deberán estar en todo momento en condiciones de controlar...'",
     "vocabulary_hints": [
@@ -850,7 +850,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Ante usuarios vulnerables (niños, ancianos, invidentes) es obligatorio extremar las precauciones y moderar la velocidad para evitar atropellos.",
-    "explanation_ru": "Рядом с детьми, стариками или слепыми пешеходами водитель обязан сбавить скорость и быть готовым к неожиданным действиям пешехода.",
+    "explanation_ru": "При наличии уязвимых участников движения (детей, пожилых людей, незрячих) обязательно проявлять максимальную осторожность и умерять скорость, чтобы избежать наездов на пешеходов.",
     "trap_warning": "Подача звукового сигнала в городе запрещена, кроме предотвращения неминуемого ДТП; пугать детей и стариков клаксоном нельзя.",
     "linguistic_focus": "Construcción temporal e intensificadora: 'Al aproximarse a otros usuarios... especialmente cuando se trate de niños, ancianos...'",
     "vocabulary_hints": [
@@ -883,7 +883,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La tríada reglamentaria obligatoria del conductor comprende: libertad de movimiento, campo de visión diáfano y atención permanente.",
-    "explanation_ru": "Золотая триада водителя: свобода движений (удобная одежда/посадка), обзорность (чистые стекла/зеркала) и внимание к дороге.",
+    "explanation_ru": "Обязательная для водителя регламентная триада включает: свободу движений, ничем не загороженное поле зрения и постоянное внимание.",
     "trap_warning": "Любой фактор, сковывающий руки/ноги (шлепки, объемные пуховики) или закрывающий обзор, нарушает статью 18 RGC.",
     "linguistic_focus": "Tríada nominal objetiva deóntica: 'libertad de movimiento, el campo necesario de visión y la atención permanente'.",
     "vocabulary_hints": [
@@ -920,7 +920,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "El conductor es responsable de que nadie adopte posturas peligrosas (como pies en el salpicadero) y de que bultos y mascotas no interfieran con los mandos.",
-    "explanation_ru": "Водитель обязан следить за посадкой всех пассажиров и фиксацией животных (ремнями/сетками), исключая любые помехи рулению.",
+    "explanation_ru": "Водитель отвечает за то, чтобы никто не принимал опасных поз (например, ноги на приборной панели), и за то, чтобы багаж и домашние животные не мешали органам управления.",
     "trap_warning": "Пассажир с ногами на приборной панели или собака на коленях у водителя — прямое основание для штрафа.",
     "linguistic_focus": "Régimen verbal de vigilancia: 'Deberán cuidar especialmente de mantener la posición adecuada... y evitar interferencias'.",
     "vocabulary_hints": [
@@ -953,7 +953,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Las pantallas con TV, vídeos o Internet son incompatibles con la atención y están prohibidas. Se exceptúan taxativamente: cámara de marcha atrás, visión de puertas de autobús y GPS.",
-    "explanation_ru": "Разрешены только камеры маневрирования/заднего вида, контроль дверей автобуса и GPS-навигатор. Телевизоры и видео водителю запрещены.",
+    "explanation_ru": "Экраны с телевидением, видео или интернетом несовместимы с вниманием и запрещены. Исключения установлены исчерпывающе: камера заднего вида, обзор дверей автобуса и GPS.",
     "trap_warning": "GPS разрешен к просмотру, но программировать маршрут вручную во время движения категорически запрещено!",
     "linguistic_focus": "Cláusula atributiva de incompatibilidad y excepción taxativa: 'Se considera incompatible... Se exceptúan...'",
     "vocabulary_hints": [
@@ -986,7 +986,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Conducir con auriculares está absolutamente prohibido (incluso con uno solo). La única excepción legal es el examen práctico de moto en circuito abierto.",
-    "explanation_ru": "Наушники в ушах запрещены даже в одно ухо! Единственное исключение — практический экзамен DGT (связь экзаменатора с курсантом).",
+    "explanation_ru": "Управлять транспортным средством в наушниках абсолютно запрещено (даже в одном наушнике). Единственное законное исключение — практический экзамен на мотоцикле на открытом маршруте.",
     "trap_warning": "Ловушка: 'один наушник разрешен' — это миф! Запрещены любые наушники (multa 200€ и -3 балла).",
     "linguistic_focus": "Prohibición perentoria con excepción singular: 'Queda prohibido... excepto durante la realización de las pruebas de aptitud...'",
     "vocabulary_hints": [
@@ -1019,7 +1019,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Solo es legal el manos libres integrado o altavoz, sin usar las manos ni auriculares. Sujetar el móvil con la mano, incluso en un semáforo, resta 6 puntos.",
-    "explanation_ru": "Разрешен только настоящий Hands-Free без рук и без наушников. Держать телефон в руке (даже на светофоре) = потеря 6 баллов и 200€.",
+    "explanation_ru": "Законным является только встроенный комплект громкой связи или громкоговоритель, без использования рук и наушников. Держать мобильный телефон в руке, даже на светофоре, влечет снятие 6 баллов.",
     "trap_warning": "Остановка на красный свет — это часть дорожного движения (conducción), брать телефон в руки на светофоре категорически запрещено!",
     "linguistic_focus": "Subordinada modal privativa: 'excepto cuando tenga lugar sin emplear las manos ni usar cascos, auriculares'.",
     "vocabulary_hints": [
@@ -1052,7 +1052,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "La reforma de la Ley de Tráfico autoriza expresamente los intercomunicadores inalámbricos homologados en cascos de moto para comunicarse o escuchar el GPS.",
-    "explanation_ru": "Реформа DGT официально легализовала беспроводные гарнитуры (интеркомы) в мотошлемах при наличии омологации.",
+    "explanation_ru": "Реформа Закона о дорожном движении прямо разрешает омологированные беспроводные интеркомы в мотошлемах для связи или прослушивания GPS.",
     "trap_warning": "Устройства должны быть именно беспроводными и сертифицированными (homologados), не являясь проводами с наушниками-затычками.",
     "linguistic_focus": "Exclusión legal de prohibición: 'No se considerará dentro de la prohibición la utilización de dispositivos inalámbricos certificados...'",
     "vocabulary_hints": [
@@ -1085,7 +1085,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La ley exime únicamente a policías y fuerzas de seguridad en servicio, así como a convoyes militares con emisoras reglamentarias.",
-    "explanation_ru": "Исключение сделано только для полиции/спецслужб при исполнении служебных обязанностей и военных колонн.",
+    "explanation_ru": "Закон делает исключение только для полицейских и сил безопасности при исполнении служебных обязанностей, а также для военных колонн с регламентированными радиостанциями.",
     "trap_warning": "Таксисты, курьеры и дальнобойщики НЕ освобождаются от запрета и обязаны использовать hands-free.",
     "linguistic_focus": "Predicativo de exención institucional: 'Quedan exentos de dicha prohibición los agentes de la autoridad... y las Fuerzas Armadas'.",
     "vocabulary_hints": [
@@ -1118,7 +1118,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "Llevar un detector en el vehículo (aunque esté apagado) es infracción grave: 500€ y 3 puntos. Llevar un inhibidor (que interfiere la señal) es infracción muy grave: 6.000€ y 6 puntos.",
-    "explanation_ru": "Запрещено даже просто ВОЗИТЬ радар-детектор (500€ и 3 балла). А глушилка-антирадар (inhibidor) — 6.000€ и 6 баллов!",
+    "explanation_ru": "Наличие в транспортном средстве детектора (даже выключенного) является серьезным нарушением: 500 € и 3 балла. Наличие подавителя (который создает помехи сигналу) является очень серьезным нарушением: 6 000 € и 6 баллов.",
     "trap_warning": "С 2022 года наказуемо именно 'llevar' (возить/иметь в авто), полицейским больше не нужно доказывать, что он был включен.",
     "linguistic_focus": "Ampliación del verbo de conducta: 'instalar o llevar en los vehículos... Asimismo se prohíbe llevar'.",
     "vocabulary_hints": [
@@ -1155,7 +1155,7 @@
     ],
     "correct_index": 2,
     "explanation_es": "Los avisadores de radar (que usan la base de datos pública y oficial de la DGT vía satélite/GPS, como Google Maps o Waze) son 100% legales.",
-    "explanation_ru": "Avisadores (предупреждалки в навигаторах по открытой базе координат DGT) полностью легальны.",
+    "explanation_ru": "Оповещатели о радарах (которые используют публичную официальную базу данных DGT через спутник/GPS, как Google Maps или Waze) на 100% законны.",
     "trap_warning": "Четкая граница DGT: Avisador (GPS база) = ЛЕГАЛЬНО. Detector (ловит частоту) = ЗАПРЕЩЕНО (-3 балла). Inhibidor (глушит радар) = ЗАПРЕЩЕНО (-6 баллов).",
     "linguistic_focus": "Exclusión expresa de permisión: 'Quedan excluidos de esta prohibición los mecanismos de aviso que informan de la posición...'",
     "vocabulary_hints": [
@@ -1188,7 +1188,7 @@
     ],
     "correct_index": 1,
     "explanation_es": "La visibilidad debe ser diáfana en todo el arco visual frontal y lateral delantero, sin adhesivos ni láminas que perturben la visión.",
-    "explanation_ru": "Закон требует 'visibilidad diáfana' — кристально прозрачный, ничем не искаженный обзор дороги без тонировки спереди.",
+    "explanation_ru": "Видимость должна быть полностью ясной во всем переднем и переднем боковом секторе обзора, без наклеек и пленок, мешающих обзору.",
     "trap_warning": "Термин 'diáfana' означает полную прозрачность и отсутствие помех (на лобовом и передних боковых стеклах).",
     "linguistic_focus": "Obligación de resultado cualitativo: 'deberá permitir, en todo caso, la visibilidad diáfana...'",
     "vocabulary_hints": [
@@ -1221,7 +1221,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Si se instalan cortinillas o láminas traseras que anulan la visión por el espejo interior, es obligatorio disponer de los dos espejos retrovisores exteriores.",
-    "explanation_ru": "Задние стекла можно тонировать или завешивать шторками ТОЛЬКО при наличии обоих наружных зеркал (левого и правого).",
+    "explanation_ru": "Если установлены задние шторки или пленки, которые делают невозможным обзор через внутреннее зеркало, обязательно наличие двух наружных зеркал заднего вида.",
     "trap_warning": "Обратите внимание: слово 'Únicamente' здесь ПРАВИЛЬНОЕ, потому что наружное правое зеркало обязательно при закрытом заднем стекле!",
     "linguistic_focus": "Permisión condicional técnica estricta: 'Únicamente se permitirá... cuando el vehículo lleve dos espejos retrovisores exteriores'.",
     "vocabulary_hints": [
@@ -1254,7 +1254,7 @@
     ],
     "correct_index": 0,
     "explanation_es": "Las láminas adhesivas deben estar homologadas para poder superar la inspección técnica ITV y circular legalmente.",
-    "explanation_ru": "Пленки обязаны иметь омологацию (homologadas): специальное клеймо на стекле и сертификат мастера-установщика.",
+    "explanation_ru": "Клеящиеся пленки должны быть омологированы, чтобы можно было пройти технический осмотр ITV и двигаться на законных основаниях.",
     "trap_warning": "Самодельная тонировка без сертификата омологации — это штраф 200€ и непройденный техосмотр ITV.",
     "linguistic_focus": "Condición administrativa de homologación: 'se permitirá cuando se encuentren homologadas'.",
     "vocabulary_hints": [
