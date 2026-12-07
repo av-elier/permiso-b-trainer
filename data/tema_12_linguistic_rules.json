@@ -1,0 +1,1898 @@
+[
+  {
+    "id": "T12_S01",
+    "section_num": 1,
+    "source_text_es": "El aceite de motor tiene como misión primordial lubricar los elementos mecánicos móviles para reducir la fricción y el desgaste prematuro, disipar parte del calor generado por la combustión y limpiar las impurezas internas.",
+    "translation_ru": "Моторное масло имеет основной задачей смазку подвижных механических элементов для снижения трения и преждевременного износа, отвод части тепла, выделяемого при сгорании, и очистку от внутренних загрязнений.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('El aceite de motor') + Perífrasis con valor de finalidad ('tiene como misión primordial') + Infinitivos coordinados ('lubricar', 'reducir', 'disipar', 'limpiar')",
+      "deontic_modality": "Definición funcional y técnica imperativa",
+      "modality_markers": [
+        "misión primordial",
+        "para reducir"
+      ],
+      "target_subjects": [
+        "conductores",
+        "propietarios del vehículo"
+      ],
+      "conditions_and_exceptions": "Esencial en todo tipo de motores de combustión interna.",
+      "legal_consequences": "La falta de lubricante provoca el gripaje inmediato del motor por sobrecalentamiento y fusión de piezas metálicas.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "имеет основной задачей",
+        "для снижения"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "aceite de motor",
+        "term_ru": "моторное масло",
+        "context": "lubricante indispensable en el cárter"
+      },
+      {
+        "term_es": "lubricar",
+        "term_ru": "смазывать",
+        "context": "interponer película de aceite entre metales"
+      },
+      {
+        "term_es": "fricción / rozamiento",
+        "term_ru": "трение",
+        "context": "resistencia al deslizamiento entre piezas"
+      },
+      {
+        "term_es": "gripaje del motor",
+        "term_ru": "заклинивание двигателя",
+        "context": "fusión de componentes por calor extremo"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "1. Sistema de lubricación y niveles de aceite",
+    "section_title_ru": "1. Система смазки и проверка уровня масла"
+  },
+  {
+    "id": "T12_S02",
+    "section_num": 1,
+    "source_text_es": "La comprobación del nivel de aceite del motor debe realizarse con el vehículo situado en un terreno estrictamente horizontal, con el motor apagado y completamente frío, o tras haber reposado varios minutos después de detenerlo para que todo el lubricante descienda al cárter.",
+    "translation_ru": "Проверка уровня моторного масла должна производиться при нахождении автомобиля на строго горизонтальной площадке, с выключенным и полностью холодным двигателем (или после отстаивания в течение нескольких минут после глушения), чтобы всё масло стекло в поддон картера.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto pasivo ('La comprobación del nivel') + Perífrasis de obligación técnica ('debe realizarse') + Sintagma circunstancial de lugar ('en un terreno estrictamente horizontal') + Doble circunstancial de estado ('motor apagado y frío')",
+      "deontic_modality": "Obligación de procedimiento técnico",
+      "modality_markers": [
+        "debe realizarse",
+        "estrictamente horizontal",
+        "completamente frío"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Si se mide en pendiente o con el motor recién apagado, la lectura de la varilla será errónea y falsa.",
+      "legal_consequences": "Una medición defectuosa puede inducir a circular sin aceite o a rellenar en exceso, dañando el propulsor.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "должна производиться",
+        "строго горизонтальной",
+        "полностью холодным"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "terreno horizontal",
+        "term_ru": "горизонтальная поверхность",
+        "context": "condición obligatoria para nivelar el líquido"
+      },
+      {
+        "term_es": "motor frío y parado",
+        "term_ru": "холодный и заглушенный двигатель",
+        "context": "estado requerido para la varilla"
+      },
+      {
+        "term_es": "varilla de nivel",
+        "term_ru": "масляный щуп",
+        "context": "instrumento metálico de medición manual"
+      },
+      {
+        "term_es": "cárter",
+        "term_ru": "картер двигателя",
+        "context": "depósito inferior donde se aloja el aceite"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "1. Sistema de lubricación y niveles de aceite",
+    "section_title_ru": "1. Система смазки и проверка уровня масла"
+  },
+  {
+    "id": "T12_S03",
+    "section_num": 1,
+    "source_text_es": "El nivel de aceite en la varilla debe encontrarse necesariamente entre las marcas de mínimo (MIN) y máximo (MAX); circular con nivel inferior al mínimo causa averías catastróficas, mientras que superar la marca de máximo produce sobrepresión interna, combustión de aceite y avería del catalizador.",
+    "translation_ru": "Уровень масла на щупе должен обязательно находиться между отметками минимума (MIN) и максимума (MAX); езда с уровнем ниже минимума вызывает катастрофические поломки, тогда как превышение отметки максимума создает избыточное внутреннее давление, сгорание масла и поломку катализатора.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('El nivel de aceite') + Deóntico de necesidad ('debe encontrarse necesariamente') + Locución ('entre las marcas MIN y MAX') + Oraciones causales contrapuestas de consecuencias",
+      "deontic_modality": "Prescripción de tolerancia métrica",
+      "modality_markers": [
+        "debe encontrarse necesariamente",
+        "entre las marcas"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Nunca debe sobrepasarse la cota MAX creyendo erróneamente que 'más aceite es mejor'.",
+      "legal_consequences": "Deterioro grave del catalizador, emisión masiva de humos contaminantes y fugas por retenes de cigüeñal.",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "должен обязательно находиться",
+        "между отметками"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "marcas de MIN y MAX",
+        "term_ru": "метки минимума и максимума",
+        "context": "rango seguro en la varilla"
+      },
+      {
+        "term_es": "sobrepresión",
+        "term_ru": "избыточное давление",
+        "context": "consecuencia nociva del exceso de aceite"
+      },
+      {
+        "term_es": "catalizador",
+        "term_ru": "каталитический нейтрализатор",
+        "context": "dispositivo de escape que se arruina por quemar aceite"
+      },
+      {
+        "term_es": "humo azulado",
+        "term_ru": "сизоватый дым",
+        "context": "indicio de aceite quemándose en el cilindro"
+      }
+    ],
+    "deontic_class": "excepcion",
+    "section_title_es": "1. Sistema de lubricación y niveles de aceite",
+    "section_title_ru": "1. Система смазки и проверка уровня масла"
+  },
+  {
+    "id": "T12_S04",
+    "section_num": 1,
+    "source_text_es": "Si durante la marcha se enciende en el cuadro de mandos el testigo de color rojo de presión de aceite (símbolo de una aceitera), el conductor debe inmovilizar inmediatamente el vehículo en lugar seguro y detener el motor sin continuar circulando bajo ningún concepto.",
+    "translation_ru": "Если во время движения на приборной панели загорается красный индикатор давления масла (символ маслёнки), водитель обязан немедленно остановить автомобиль в безопасном месте и заглушить двигатель, ни в коем случае не продолжая движение.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condicional ('Si durante la marcha se enciende...') + Sujeto ('el conductor') + Deóntico imperativo ('debe inmovilizar inmediatamente... y detener el motor') + Prohibición absoluta ('sin continuar circulando bajo ningún concepto')",
+      "deontic_modality": "Mandato de detención urgente e inapelable",
+      "modality_markers": [
+        "debe inmovilizar inmediatamente",
+        "detener el motor",
+        "bajo ningún concepto"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Aplica en cuanto se detecte el testigo encendido en marcha; no se permite llegar hasta la próxima gasolinera.",
+      "legal_consequences": "Continuar la marcha con el testigo encendido provoca la destrucción irreversible del bloque motor en escasos segundos o minutos.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "обязан немедленно остановить",
+        "заглушить двигатель",
+        "ни в коем случае не продолжая"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "testigo de presión de aceite",
+        "term_ru": "индикатор давления масла",
+        "context": "luz roja con forma de aceitera"
+      },
+      {
+        "term_es": "inmovilizar inmediatamente",
+        "term_ru": "немедленно обездвижить/остановить",
+        "context": "orden de parar sin demora"
+      },
+      {
+        "term_es": "cuadro de mandos / instrumentos",
+        "term_ru": "приборная панель",
+        "context": "panel de indicadores luminosos"
+      },
+      {
+        "term_es": "bomba de aceite",
+        "term_ru": "масляный насос",
+        "context": "órgano encargado de generar presión de lubricación"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "1. Sistema de lubricación y niveles de aceite",
+    "section_title_ru": "1. Система смазки и проверка уровня масла"
+  },
+  {
+    "id": "T12_S05",
+    "section_num": 1,
+    "source_text_es": "El filtro de aceite tiene la función de retener las partículas metálicas e impurezas arrastradas por el lubricante, debiendo sustituirse periódicamente en los intervalos kilométricos o temporales recomendados por el fabricante, habitualmente coincidiendo con cada cambio de aceite.",
+    "translation_ru": "Масляный фильтр имеет функцию удержания металлических частиц и примесей, увлекаемых смазкой, и должен периодически заменяться с интервалами по пробегу или времени, рекомендованными производителем, как правило, совпадая с каждой заменой масла.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('El filtro de aceite') + Definición técnica + Perífrasis obligativa ('debiendo sustituirse') + Sintagma adverbial temporal ('periódicamente en los intervalos recomendados')",
+      "deontic_modality": "Obligación de mantenimiento preventivo",
+      "modality_markers": [
+        "debiendo sustituirse",
+        "habitualmente coincidiendo"
+      ],
+      "target_subjects": [
+        "propietarios y conductores"
+      ],
+      "conditions_and_exceptions": "No cambiar el filtro hace que el aceite nuevo se contamine al instante con las impurezas del filtro saturado.",
+      "legal_consequences": "Obstrucción del paso de aceite, apertura de válvula de derivación y circulación de aceite sucio y abrasivo.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "должен периодически заменяться",
+        "как правило, совпадая"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "filtro de aceite",
+        "term_ru": "масляный фильтр",
+        "context": "cartucho de depuración de impurezas"
+      },
+      {
+        "term_es": "impurezas metálicas",
+        "term_ru": "металлические частицы/примеси",
+        "context": "residuos microscópicos de desgaste"
+      },
+      {
+        "term_es": "intervalo de mantenimiento",
+        "term_ru": "межсервисный интервал",
+        "context": "kilometraje o tiempo pautado por la marca"
+      },
+      {
+        "term_es": "obstrucción",
+        "term_ru": "засорение/закупорка",
+        "context": "colapso del elemento filtrante"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "1. Sistema de lubricación y niveles de aceite",
+    "section_title_ru": "1. Система смазки и проверка уровня масла"
+  },
+  {
+    "id": "T12_S06",
+    "section_num": 2,
+    "source_text_es": "El sistema de refrigeración por líquido mantiene el motor en su temperatura óptima de servicio (aproximadamente entre 85 °C y 95 °C), utilizando líquido refrigerante compuesto por agua desmineralizada y aditivos que elevan el punto de ebullición y previenen la congelación y la corrosión.",
+    "translation_ru": "Жидкостная система охлаждения поддерживает двигатель при оптимальной рабочей температуре (примерно от 85 °C до 95 °C), используя охлаждающую жидкость, состоящую из деминерализованной воды и присадок, повышающих температуру кипения и предотвращающих замерзание и коррозию.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('El sistema de refrigeración') + Verbo activo ('mantiene') + Rango de valores ('entre 85 °C y 95 °C') + Construcción de gerundio instrumental ('utilizando líquido refrigerante...')",
+      "deontic_modality": "Definición técnica operativa",
+      "modality_markers": [
+        "óptima de servicio",
+        "compuesto por"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "No debe utilizarse agua corriente del grifo, ya que contiene cal y sales que obstruyen y corroen el radiador.",
+      "legal_consequences": "El uso de agua común oxida el circuito e inutiliza la bomba de agua.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "оптимальной рабочей температуре",
+        "состоящую из"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "líquido refrigerante / anticongelante",
+        "term_ru": "охлаждающая жидкость / антифриз",
+        "context": "fluido térmico del motor"
+      },
+      {
+        "term_es": "punto de ebullición",
+        "term_ru": "температура кипения",
+        "context": "umbral térmico donde el líquido pasa a vapor"
+      },
+      {
+        "term_es": "corrosión",
+        "term_ru": "коррозия",
+        "context": "oxidación de conductos de refrigeración"
+      },
+      {
+        "term_es": "radiador",
+        "term_ru": "радиатор",
+        "context": "intercambiador de calor frontal"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "2. Sistema de refrigeración del motor",
+    "section_title_ru": "2. Система охлаждения двигателя"
+  },
+  {
+    "id": "T12_S07",
+    "section_num": 2,
+    "source_text_es": "Está terminantemente prohibido y supone un grave peligro abrir el tapón del vaso de expansión del líquido refrigerante con el motor caliente, debido a que el circuito cerrado se halla presurizado y la apertura liberaría vapor y agua hirviendo a chorro provocando quemaduras severas.",
+    "translation_ru": "Категорически запрещено и представляет серьезную опасность открывать крышку расширительного бачка с охлаждающей жидкостью при горячем двигателе, поскольку замкнутый контур находится под давлением, и открытие приведет к выбросу струи кипящей воды и пара, вызвав тяжелые ожоги.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Fórmula de prohibición absoluta ('Está terminantemente prohibido y supone...') + Infinitivo ('abrir el tapón...') + Circunstancial restrictivo ('con el motor caliente') + Oración causal explicativa de riesgo ('debido a que...')",
+      "deontic_modality": "Prohibición categórica de seguridad física",
+      "modality_markers": [
+        "terminantemente prohibido",
+        "grave peligro",
+        "con el motor caliente"
+      ],
+      "target_subjects": [
+        "conductores y auxiliadores"
+      ],
+      "conditions_and_exceptions": "Solo se puede abrir cuando el motor se haya enfriado por completo.",
+      "legal_consequences": "Riesgo inminente de quemaduras de segundo y tercer grado en cara y manos.",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "категорически запрещено",
+        "представляет серьезную опасность",
+        "при горячем двигателе"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "vaso de expansión",
+        "term_ru": "расширительный бачок",
+        "context": "depósito transparente del refrigerante"
+      },
+      {
+        "term_es": "presurizado",
+        "term_ru": "находящийся под давлением",
+        "context": "estado de sobrepresión en caliente"
+      },
+      {
+        "term_es": "quemaduras por vapor",
+        "term_ru": "ожоги паром",
+        "context": "lesión física por escape violento"
+      },
+      {
+        "term_es": "tapón de llenado",
+        "term_ru": "крышка заливной горловины",
+        "context": "cierre hermético con válvula de seguridad"
+      }
+    ],
+    "deontic_class": "prohibicion",
+    "section_title_es": "2. Sistema de refrigeración del motor",
+    "section_title_ru": "2. Система охлаждения двигателя"
+  },
+  {
+    "id": "T12_S08",
+    "section_num": 2,
+    "source_text_es": "Si en una situación de emergencia en carretera el nivel de refrigerante baja por debajo del mínimo y no se dispone del producto específico, se permite excepcionalmente añadir agua limpia o destilada para poder llegar a un taller, donde se deberá sustituir el fluido completo.",
+    "translation_ru": "Если в аварийной ситуации на дороге уровень охлаждающей жидкости упал ниже минимума и нет специального состава, в виде исключения разрешается долить чистую или дистиллированную воду, чтобы доехать до мастерской, где потребуется полностью заменить жидкость.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condición hipotética ('Si en una situación de emergencia...') + Permisión excepcional ('se permite excepcionalmente añadir...') + Finalidad condicionada ('para poder llegar a un taller') + Obligación posterior ('donde se deberá sustituir')",
+      "deontic_modality": "Permisión excepcional con obligación de subsanación",
+      "modality_markers": [
+        "se permite excepcionalmente",
+        "se deberá sustituir"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Medida estrictamente provisional; en invierno el agua añadida puede congelarse y reventar el bloque motor.",
+      "legal_consequences": "Pérdida de propiedades anticongelantes si no se purga y rellena con anticongelante homologado.",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "в виде исключения разрешается долить",
+        "потребуется полностью заменить"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "situación de emergencia",
+        "term_ru": "экстренная ситуация",
+        "context": "ausencia de recambio homologado en ruta"
+      },
+      {
+        "term_es": "agua destilada",
+        "term_ru": "дистиллированная вода",
+        "context": "recurso provisional sin minerales"
+      },
+      {
+        "term_es": "reponer el fluido",
+        "term_ru": "восполнить/заменить жидкость",
+        "context": "acción en taller post-emergencia"
+      },
+      {
+        "term_es": "bloque motor",
+        "term_ru": "блок цилиндров двигателя",
+        "context": "estructura de fundición susceptible de fisura por hielo"
+      }
+    ],
+    "deontic_class": "excepcion",
+    "section_title_es": "2. Sistema de refrigeración del motor",
+    "section_title_ru": "2. Система охлаждения двигателя"
+  },
+  {
+    "id": "T12_S09",
+    "section_num": 2,
+    "source_text_es": "La rotura o pérdida de tensión de la correa auxiliar o de accesorios que acciona la bomba de agua detiene inmediatamente la circulación del refrigerante por el motor, provocando un calentamiento crítico en muy pocos minutos que exige parar el motor al instante.",
+    "translation_ru": "Обрыв или ослабление натяжения приводного ремня навесных агрегатов, приводящего в действие водяной насос (помпу), мгновенно останавливает циркуляцию охлаждающей жидкости по двигателю, вызывая критический перегрев за считанные минуты, что требует немедленной остановки двигателя.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto complejo ('La rotura o pérdida de tensión de la correa...') + Verbo transitivo ('detiene inmediatamente') + Complemento directo ('la circulación del refrigerante') + Gerundio consecutivo ('provocando un calentamiento') + Relativa obligativa ('que exige parar')",
+      "deontic_modality": "Mandato de respuesta técnica ante fallo crítico",
+      "modality_markers": [
+        "detiene inmediatamente",
+        "exige parar"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Suele alertarse por el encendido simultáneo del testigo de batería (si mueve el alternador) y el termómetro de temperatura.",
+      "legal_consequences": "Deformación de la culata, rotura de la junta de culata y destrucción del motor.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "мгновенно останавливает",
+        "требует немедленной остановки"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "correa de la bomba de agua",
+        "term_ru": "ремень водяного насоса (помпы)",
+        "context": "correa de accionamiento de refrigeración"
+      },
+      {
+        "term_es": "bomba de agua",
+        "term_ru": "водяной насос (помпа)",
+        "context": "turbina que hace circular el anticongelante"
+      },
+      {
+        "term_es": "calentamiento crítico",
+        "term_ru": "критический перегрев",
+        "context": "subida térmica extrema en la aguja de temperatura"
+      },
+      {
+        "term_es": "junta de culata",
+        "term_ru": "прокладка головки блока цилиндров (ГБЦ)",
+        "context": "sellado que se quema por sobrecalentamiento"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "2. Sistema de refrigeración del motor",
+    "section_title_ru": "2. Система охлаждения двигателя"
+  },
+  {
+    "id": "T12_S10",
+    "section_num": 3,
+    "source_text_es": "El freno de servicio (accionado mediante el pedal de pie) actúa obligatoriamente de forma simultánea sobre las cuatro ruedas del vehículo a través de un circuito hidráulico, siendo el mando principal destinado a decelerar y detener el vehículo en marcha.",
+    "translation_ru": "Рабочий тормоз (приводимый в действие ножной педалью) в обязательном порядке действует одновременно на все четыре колеса автомобиля через гидравлический контур, являясь основным органом управления для замедления и остановки движущегося автомобиля.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto explicativo ('El freno de servicio...') + Verbo con adverbio deóntico ('actúa obligatoriamente de forma simultánea') + Locución preposicional ('sobre las cuatro ruedas') + Construcción de gerundio descriptivo funcional",
+      "deontic_modality": "Prescripción reglamentaria y constructiva",
+      "modality_markers": [
+        "obligatoriamente",
+        "de forma simultánea",
+        "las cuatro ruedas"
+      ],
+      "target_subjects": [
+        "fabricantes",
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Debe repartir la fuerza de frenada entre eje delantero y trasero según la transferencia de masas.",
+      "legal_consequences": "La ITV rechaza con defecto muy grave cualquier desequilibrio de frenada superior a los límites reglamentarios.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "в обязательном порядке действует",
+        "одновременно на все четыре колеса"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "freno de servicio",
+        "term_ru": "рабочий тормоз (ножной)",
+        "context": "freno principal de pedal"
+      },
+      {
+        "term_es": "cuatro ruedas simultáneas",
+        "term_ru": "четыре колеса одновременно",
+        "context": "alcance del freno de servicio"
+      },
+      {
+        "term_es": "circuito hidráulico",
+        "term_ru": "гидравлический контур",
+        "context": "transmisión de fuerza por fluido presurizado"
+      },
+      {
+        "term_es": "repartidor de frenada",
+        "term_ru": "регулятор тормозных сил",
+        "context": "válvula que equilibra presión entre ejes"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "3. Sistema de frenos: componentes y mantenimiento",
+    "section_title_ru": "3. Тормозная система: узлы и обслуживание"
+  },
+  {
+    "id": "T12_S11",
+    "section_num": 3,
+    "source_text_es": "El freno de estacionamiento (freno de mano) actúa por regla general de forma mecánica sobre las ruedas del eje trasero, teniendo como finalidad exclusiva mantener inmovilizado el vehículo cuando está parado o estacionado, sin estar concebido para frenar en marcha.",
+    "translation_ru": "Стояночный тормоз (ручной тормоз) действует, как правило, механическим способом на колеса задней оси, имея исключительной целью удерживать автомобиль неподвижным во время стоянки или остановки, и не предназначен для торможения на ходу.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('El freno de estacionamiento') + Verbo con matiz general ('actúa por regla general de forma mecánica') + Locución limitativa ('teniendo como finalidad exclusiva mantener inmovilizado') + Exclusión funcional ('sin estar concebido')",
+      "deontic_modality": "Definición técnica y delimitación de uso",
+      "modality_markers": [
+        "por regla general",
+        "finalidad exclusiva",
+        "sin estar concebido"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "En frenadas de extrema emergencia por fallo total de pedal puede accionarse muy suavemente para no trompear.",
+      "legal_consequences": "Tirar del freno de mano bruscamente a velocidad bloquea las ruedas traseras provocando un trompo inmediato.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "как правило",
+        "имея исключительной целью",
+        "не предназначен"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "freno de estacionamiento",
+        "term_ru": "стояночный тормоз (ручник)",
+        "context": "mando de bloqueo en parada"
+      },
+      {
+        "term_es": "eje trasero",
+        "term_ru": "задняя ось",
+        "context": "ruedas sobre las que actúa habitualmente"
+      },
+      {
+        "term_es": "mando mecánico / por cable",
+        "term_ru": "механический привод (тросовый)",
+        "context": "mecanismo independiente del circuito hidráulico"
+      },
+      {
+        "term_es": "trompo",
+        "term_ru": "занос / разворот автомобиля на 180°",
+        "context": "pérdida de control por bloqueo trasero"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "3. Sistema de frenos: componentes y mantenimiento",
+    "section_title_ru": "3. Тормозная система: узлы и обслуживание"
+  },
+  {
+    "id": "T12_S12",
+    "section_num": 3,
+    "source_text_es": "Los turismos cuentan con un freno de socorro integrado en un doble circuito independiente cruzado o paralelo, de tal manera que si se produce una rotura o fuga en una canalización, el otro circuito garantiza el frenado de al menos dos ruedas.",
+    "translation_ru": "Легковые автомобили оснащаются аварийным (запасным) тормозом, встроенным в независимый двухконтурный привод (диагональный или параллельный), так что при обрыве или утечке в одной магистрали другой контур гарантирует торможение как минимум двух колес.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('Los turismos') + Verbo de dotación obligatoria ('cuentan con...') + Locución consecutiva ('de tal manera que si...') + Condicional de fallo ('si se produce una rotura...') + Garantía de seguridad mínima ('frenado de al menos dos ruedas')",
+      "deontic_modality": "Exigencia de diseño de seguridad redundante",
+      "modality_markers": [
+        "doble circuito independiente",
+        "al menos dos ruedas"
+      ],
+      "target_subjects": [
+        "fabricantes",
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Al fallar un circuito, el pedal bajará más y la distancia de frenado aumentará sustancialmente.",
+      "legal_consequences": "Permite detener el vehículo con seguridad relativa sin sufrir una pérdida total instantánea de frenos.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "независимый двухконтурный привод",
+        "как минимум двух колес"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "freno de socorro",
+        "term_ru": "аварийный / запасной тормоз",
+        "context": "redundancia por fallo del principal"
+      },
+      {
+        "term_es": "doble circuito independiente",
+        "term_ru": "двухконтурная независимая система",
+        "context": "tuberías hidráulicas separadas"
+      },
+      {
+        "term_es": "al menos dos ruedas",
+        "term_ru": "как минимум два колеса",
+        "context": "cobertura mínima residual de frenada"
+      },
+      {
+        "term_es": "fuga de líquido",
+        "term_ru": "утечка тормозной жидкости",
+        "context": "pérdida de presión en tubería"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "3. Sistema de frenos: componentes y mantenimiento",
+    "section_title_ru": "3. Тормозная система: узлы и обслуживание"
+  },
+  {
+    "id": "T12_S13",
+    "section_num": 3,
+    "source_text_es": "Un descenso acusado y repentino del nivel de líquido de frenos en el depósito no se debe a evaporación, sino que alerta invariablemente de una fuga de líquido en los conductos o bombines, o bien del desgaste pronunciado de las pastillas y zapatas de freno.",
+    "translation_ru": "Заметное и внезапное падение уровня тормозной жидкости в бачке не связано с испарением, а неизменно сигнализирует либо об утечке жидкости в трубках или тормозных цилиндрах, либо о значительном износе тормозных колодок.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('Un descenso acusado...') + Negación de falso mito ('no se debe a evaporación') + Afirmación adversativa con adverbio absoluto ('sino que alerta invariablemente de...') + Disyunción de dos causas técnicas reales",
+      "deontic_modality": "Principio diagnóstico obligatorio",
+      "modality_markers": [
+        "no se debe a evaporación",
+        "alerta invariablemente"
+      ],
+      "target_subjects": [
+        "conductores",
+        "mecánicos"
+      ],
+      "conditions_and_exceptions": "Si bajan los dos niveles al cambiar pastillas nuevas, el líquido volverá a subir a su cota normal.",
+      "legal_consequences": "Rellenar continuamente sin revisar las pastillas enmascara fugas y puede provocar fallo total de frenos.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "не связано с испарением",
+        "неизменно сигнализирует"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "líquido de frenos",
+        "term_ru": "тормозная жидкость",
+        "context": "fluido incompresible del circuito"
+      },
+      {
+        "term_es": "desgaste de pastillas",
+        "term_ru": "износ тормозных колодок",
+        "context": "causa habitual de descenso suave de nivel"
+      },
+      {
+        "term_es": "fuga en conductos",
+        "term_ru": "течь в магистралях",
+        "context": "causa grave de caída brusca de nivel"
+      },
+      {
+        "term_es": "bombines de freno",
+        "term_ru": "колесные тормозные цилиндры",
+        "context": "actuadores hidráulicos en las ruedas"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "3. Sistema de frenos: componentes y mantenimiento",
+    "section_title_ru": "3. Тормозная система: узлы и обслуживание"
+  },
+  {
+    "id": "T12_S14",
+    "section_num": 3,
+    "source_text_es": "El líquido de frenos es un elemento higroscópico que absorbe progresivamente la humedad del aire ambiente con el tiempo, lo que disminuye sensiblemente su punto de ebullición y exige su sustitución periódica completa según la pauta del fabricante (habitualmente cada dos años).",
+    "translation_ru": "Тормозная жидкость является гигроскопичным веществом, которое со временем постепенно поглощает влагу из окружающего воздуха, что значительно снижает температуру её кипения и требует полной периодической замены по графику производителя (обычно каждые два года).",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('El líquido de frenos') + Definición con propiedad física ('es un elemento higroscópico que absorbe...') + Cláusula relativa causal ('lo que disminuye... y exige su sustitución') + Intervalo de periodicidad ('habitualmente cada dos años')",
+      "deontic_modality": "Prescripción de mantenimiento obligatorio preventivo",
+      "modality_markers": [
+        "exige su sustitución",
+        "habitualmente cada dos años"
+      ],
+      "target_subjects": [
+        "conductores",
+        "titulares del vehículo"
+      ],
+      "conditions_and_exceptions": "Si no se renueva, al frenar con intensidad el agua absorbida hierve creando burbujas de vapor compresible.",
+      "legal_consequences": "Pérdida de pedal a fondo (freno esponjoso y sin presión) al bajar pendientes prolongadas.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "требует полной периодической замены",
+        "обычно каждые два года"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "higroscópico",
+        "term_ru": "гигроскопичный (впитывающий влагу)",
+        "context": "propiedad de absorber agua del aire"
+      },
+      {
+        "term_es": "humedad absorbida",
+        "term_ru": "поглощенная влага",
+        "context": "degrada el punto de ebullición del líquido"
+      },
+      {
+        "term_es": "cambio cada dos años",
+        "term_ru": "замена каждые 2 года",
+        "context": "periodicidad estándar recomendada por DGT"
+      },
+      {
+        "term_es": "burbujas de vapor (vapor lock)",
+        "term_ru": "паровые пробки",
+        "context": "gas compresible que anula el freno"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "3. Sistema de frenos: componentes y mantenimiento",
+    "section_title_ru": "3. Тормозная система: узлы и обслуживание"
+  },
+  {
+    "id": "T12_S15",
+    "section_num": 4,
+    "source_text_es": "Si al pisar el pedal de freno el conductor percibe un tacto blando y esponjoso y nota que el pedal se hunde casi hasta la chapa del suelo requiriendo bombear para ganar resistencia, denota la existencia inequívoca de aire en el circuito hidráulico, debiendo purgarse de inmediato.",
+    "translation_ru": "Если при нажатии на педаль тормоза водитель ощущает мягкость и губчатость хода, и замечает, что педаль проваливается почти до самого пола, требуя многократного накачивания для появления сопротивления, это однозначно указывает на наличие воздуха в гидравлическом контуре, требуя немедленной прокачки.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condición perceptual del síntoma ('Si al pisar el pedal...') + Verbo diagnóstico ('denota la existencia inequívoca de aire') + Obligación de subsanación inmediata ('debiendo purgarse de inmediato')",
+      "deontic_modality": "Diagnóstico técnico y mandato de reparación obligatoria",
+      "modality_markers": [
+        "tacto blando y esponjoso",
+        "existencia inequívoca",
+        "debiendo purgarse"
+      ],
+      "target_subjects": [
+        "conductores",
+        "talleres"
+      ],
+      "conditions_and_exceptions": "El aire es compresible (a diferencia del líquido que es incompresible), absorbiendo la fuerza del pie.",
+      "legal_consequences": "Grave riesgo de colisión por alcance por alargamiento desmesurado de la frenada.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "мягкость и губчатость хода",
+        "однозначно указывает",
+        "требуя немедленной прокачки"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "tacto esponjoso del pedal",
+        "term_ru": "«ватная»/губчатая педаль тормоза",
+        "context": "síntoma directo de aire en el sistema"
+      },
+      {
+        "term_es": "purgar el circuito",
+        "term_ru": "прокачать тормозной контур",
+        "context": "extraer el aire acumulado en las pinzas"
+      },
+      {
+        "term_es": "bombear el pedal",
+        "term_ru": "накачивать педаль",
+        "context": "acción provisional desesperada para ganar presión"
+      },
+      {
+        "term_es": "incompresible",
+        "term_ru": "несжимаемый",
+        "context": "propiedad exigida a los fluidos de freno"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "4. Anomalías en la frenada y sistema ABS",
+    "section_title_ru": "4. Неисправности тормозов и система ABS"
+  },
+  {
+    "id": "T12_S16",
+    "section_num": 4,
+    "source_text_es": "El calentamiento excesivo de los elementos de fricción por un uso reiterado y abusivo de los frenos en bajadas prolongadas provoca el fenómeno del 'fading' o desvanecimiento, que consiste en la merma temporal drástica de la eficacia de frenada, debiendo prevenirse utilizando marchas cortas y el freno motor.",
+    "translation_ru": "Чрезмерный перегрев фрикционных элементов из-за повторного и злоупотребительного использования тормозов на затяжных спусках вызывает явление «фейдинга» (исчезновения тормозов), заключающееся в резком временном падении эффективности торможения, что необходимо предотвращать использованием пониженных передач и торможения двигателем.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto causal ('El calentamiento excesivo...') + Verbo principal ('provoca el fenómeno del fading') + Definición técnica ('consiste en la merma temporal drástica...') + Obligación de prevención ('debiendo prevenirse utilizando marchas cortas...')",
+      "deontic_modality": "Mandato de técnica preventiva de conducción",
+      "modality_markers": [
+        "provoca el fenómeno del fading",
+        "debiendo prevenirse utilizando marchas cortas"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Afecta a todo vehículo en puertos de montaña si se abusa del pedal sin retención de motor.",
+      "legal_consequences": "Pérdida casi total de deceleración y salida de vía o colisión violenta en pendientes.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "вызывает явление «фейдинга»",
+        "необходимо предотвращать использованием пониженных передач"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "fading / desvanecimiento de frenos",
+        "term_ru": "фейдинг (усталость/отказ тормозов от перегрева)",
+        "context": "pérdida de fricción por calor extremo"
+      },
+      {
+        "term_es": "freno motor",
+        "term_ru": "торможение двигателем",
+        "context": "retención mediante marchas cortas sin tocar pedal"
+      },
+      {
+        "term_es": "marchas cortas",
+        "term_ru": "пониженные передачи",
+        "context": "relaciones 1ª, 2ª o 3ª para retener en bajada"
+      },
+      {
+        "term_es": "cristalización de pastillas",
+        "term_ru": "остекленение колодок",
+        "context": "endurecimiento de la superficie de fricción por calor"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "4. Anomalías en la frenada y sistema ABS",
+    "section_title_ru": "4. Неисправности тормозов и система ABS"
+  },
+  {
+    "id": "T12_S17",
+    "section_num": 4,
+    "source_text_es": "El sistema antibloqueo ABS (Antilock Braking System) detecta el instante en que una o varias ruedas van a bloquearse durante una frenada enérgica y modula electrónicamente la presión hidráulica, impidiendo el patinaje para permitir que el conductor mantenga en todo momento el control de la dirección.",
+    "translation_ru": "Антиблокировочная система ABS (Antilock Braking System) определяет момент, когда одно или несколько колес собираются заблокироваться при энергичном торможении, и электронно модулирует гидравлическое давление, предотвращая скольжение юзом, что позволяет водителю постоянно сохранять контроль над рулевым управлением.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto con sigla técnica ('El sistema antibloqueo ABS') + Verbos coordinados en presente ('detecta...', 'modula...', 'impide...') + Cláusula final primordial ('para permitir que el conductor mantenga... el control de la dirección')",
+      "deontic_modality": "Definición técnica funcional y ventaja de seguridad activa",
+      "modality_markers": [
+        "impide el patinaje",
+        "permite mantener en todo momento el control"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "El ABS no acorta milagrosamente la frenada en todas las superficies (en grava suelta puede alargarla), su fin clave es dirigir el vehículo.",
+      "legal_consequences": "Permite esquivar un obstáculo mientras se frena a fondo con la máxima potencia disponible.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "предотвращая скольжение юзом",
+        "позволяет водителю постоянно сохранять контроль"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "sistema ABS",
+        "term_ru": "система АБС (антиблокировочная)",
+        "context": "asistencia activa de frenado"
+      },
+      {
+        "term_es": "bloqueo de ruedas",
+        "term_ru": "блокировка колес (юз)",
+        "context": "pérdida de giro que anula la dirección"
+      },
+      {
+        "term_es": "control direccional",
+        "term_ru": "направленный контроль / управляемость",
+        "context": "capacidad de guiar el coche girando volante"
+      },
+      {
+        "term_es": "modulación de presión",
+        "term_ru": "пульсация / модуляция давления",
+        "context": "apertura y cierre de válvulas mil veces por segundo"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "4. Anomalías en la frenada y sistema ABS",
+    "section_title_ru": "4. Неисправности тормозов и система ABS"
+  },
+  {
+    "id": "T12_S18",
+    "section_num": 4,
+    "source_text_es": "Al realizar una frenada de emergencia con un vehículo dotado de ABS sobre calzada mojada o resbaladiza, el pedal de freno vibra y trepida fuertemente bajo el pie, debiendo el conductor mantener la máxima presión pisando a fondo y de forma continua sin soltar jamás el pedal ni bombear.",
+    "translation_ru": "При выполнении экстренного торможения на автомобиле с АБС на мокрой или скользкой дороге педаль тормоза сильно вибрирует и бьет под ногой; водитель обязан сохранять максимальное давление, нажимая до упора и непрерывно, ни в коем случае не отпуская педаль и не накачивая её.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Construcción temporal ('Al realizar una frenada...') + Oración principal con síntoma físico ('el pedal de freno vibra...') + Deóntico imperativo ('debiendo el conductor mantener la máxima presión pisando a fondo...') + Prohibición expresa ('sin soltar jamás el pedal ni bombear')",
+      "deontic_modality": "Mandato de técnica obligatoria ante frenada de emergencia",
+      "modality_markers": [
+        "debiendo mantener la máxima presión",
+        "pisando a fondo y de forma continua",
+        "sin soltar jamás"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "La vibración es la prueba del correcto funcionamiento del sistema, no un fallo ni rotura.",
+      "legal_consequences": "Soltar el pedal por asustarse ante la vibración alarga la frenada provocando el impacto contra el obstáculo.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "обязан сохранять максимальное давление",
+        "нажимая до упора и непрерывно",
+        "ни в коем случае не отпуская"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "vibración / trepidación en el pedal",
+        "term_ru": "вибрация / пульсация в педали",
+        "context": "reacción física normal del ABS"
+      },
+      {
+        "term_es": "frenar a fondo",
+        "term_ru": "тормозить «в пол»",
+        "context": "máxima fuerza sobre el pedal"
+      },
+      {
+        "term_es": "no bombear",
+        "term_ru": "не накачивать педаль прерывисто",
+        "context": "regla de oro con ABS: pisar firme y continuo"
+      },
+      {
+        "term_es": "frenada de emergencia",
+        "term_ru": "экстренное торможение",
+        "context": "maniobra evasiva de detención inmediata"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "4. Anomalías en la frenada y sistema ABS",
+    "section_title_ru": "4. Неисправности тормозов и система ABS"
+  },
+  {
+    "id": "T12_S19",
+    "section_num": 5,
+    "source_text_es": "Los neumáticos de los turismos y vehículos asimilados deben presentar obligatoriamente una profundidad mínima en el dibujo de las ranuras principales de la banda de rodadura de al menos 1,6 milímetros para garantizar la evacuación de agua y la adherencia legal.",
+    "translation_ru": "Шины легковых автомобилей и приравненных к ним транспортных средств в обязательном порядке должны иметь минимальную глубину рисунка в основных канавках протектора не менее 1,6 миллиметра для обеспечения отвода воды и законного сцепления.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('Los neumáticos de los turismos...') + Perífrasis de obligación legal ('deben presentar obligatoriamente') + Cifra cuantitativa exacta ('al menos 1,6 milímetros') + Complemento de finalidad técnica ('para garantizar...')",
+      "deontic_modality": "Obligación reglamentaria de cota métrica mínima",
+      "modality_markers": [
+        "deben presentar obligatoriamente",
+        "al menos 1,6 milímetros"
+      ],
+      "target_subjects": [
+        "conductores",
+        "titulares"
+      ],
+      "conditions_and_exceptions": "En vehículos pesados (camiones/autobuses > 3500 kg) el límite es que se mantenga el dibujo en toda la superficie, pero en turismos la cifra tajante es 1,6 mm.",
+      "legal_consequences": "Infracción grave sancionada con multa e inmovilización del vehículo por carecer de condiciones de seguridad.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "в обязательном порядке должны иметь",
+        "не менее 1,6 миллиметра"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "1,6 milímetros (1,6 mm)",
+        "term_ru": "1,6 миллиметра",
+        "context": "límite mínimo legal de dibujo en turismos"
+      },
+      {
+        "term_es": "banda de rodadura",
+        "term_ru": "протектор / беговая дорожка шины",
+        "context": "superficie de caucho en contacto con el suelo"
+      },
+      {
+        "term_es": "ranuras principales",
+        "term_ru": "основные канавки протектора",
+        "context": "canales longitudinales para evacuar agua"
+      },
+      {
+        "term_es": "aquaplaning",
+        "term_ru": "аквапланирование",
+        "context": "pérdida total de contacto por cuña de agua"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "5. Neumáticos: dibujo, desgaste y homologación",
+    "section_title_ru": "5. Шины: глубина рисунка, износ и допуски"
+  },
+  {
+    "id": "T12_S20",
+    "section_num": 5,
+    "source_text_es": "Los neumáticos incorporan en el fondo de sus ranuras unos tacos testigos de desgaste denominados TWI (Tread Wear Indicators); cuando la superficie de la banda de rodadura se desgasta hasta quedar enrasada y al mismo nivel que dichos resaltes, el neumático ha alcanzado el límite de 1,6 mm y debe sustituirse de inmediato.",
+    "translation_ru": "Шины содержат на дне канавок выступы-индикаторы износа, называемые TWI (Tread Wear Indicators); когда поверхность протектора изнашивается настолько, что сравнивается и оказывается на одном уровне с этими выступами, шина достигла предела 1,6 мм и подлежит немедленной замене.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto técnico ('Los neumáticos') + Verbo de dotación ('incorporan en el fondo...') + Cláusula temporal de detección ('cuando la superficie... se desgasta hasta quedar enrasada...') + Conclusión deóntica ('ha alcanzado el límite... y debe sustituirse de inmediato')",
+      "deontic_modality": "Criterio visual obligatorio de reemplazo",
+      "modality_markers": [
+        "quedar enrasada al mismo nivel",
+        "debe sustituirse de inmediato"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Suelen indicarse en el hombro del neumático con las letras 'TWI' o el logotipo de la marca.",
+      "legal_consequences": "Circular con los testigos enrasados es sancionable de forma inmediata en controles de la Guardia Civil.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "на одном уровне",
+        "подлежит немедленной замене"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "testigos de desgaste (TWI)",
+        "term_ru": "индикаторы износа протектора (TWI)",
+        "context": "tacos de 1,6 mm en el fondo de la ranura"
+      },
+      {
+        "term_es": "enrasado",
+        "term_ru": "сравнявшийся заподлицо / на одном уровне",
+        "context": "contacto visual entre taco y superficie"
+      },
+      {
+        "term_es": "sustitución inmediata",
+        "term_ru": "немедленная замена",
+        "context": "mandato tras alcanzar el límite"
+      },
+      {
+        "term_es": "inspección visual",
+        "term_ru": "визуальный осмотр",
+        "context": "método del conductor para comprobar desgaste"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "5. Neumáticos: dibujo, desgaste y homologación",
+    "section_title_ru": "5. Шины: глубина рисунка, износ и допуски"
+  },
+  {
+    "id": "T12_S21",
+    "section_num": 5,
+    "source_text_es": "Está terminantemente prohibido circular con neumáticos que presenten deformaciones anormales, abultamientos o ampollas en los flancos, roturas o grietas profundas que dejen al descubierto las capas internas o lonas de la carcasa, independientemente de que conserven suficiente profundidad de dibujo.",
+    "translation_ru": "Категорически запрещено двигаться на шинах с аномальными деформациями, вздутиями («грыжами») на боковинах, разрывами или глубокими трещинами, обнажающими внутренние слои корда каркаса, независимо от того, сохраняют ли они достаточную глубину рисунка протектора.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Fórmula prohibitiva rotunda ('Está terminantemente prohibido circular...') + Relativa de causística ('que presenten deformaciones, abultamientos o ampollas...') + Concesiva de desestimación ('independientemente de que conserven suficiente dibujo')",
+      "deontic_modality": "Prohibición categórica por riesgo estructural",
+      "modality_markers": [
+        "terminantemente prohibido",
+        "independientemente de que conserven"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Un 'huevo' o ampolla en el flanco tras un golpe contra un bordillo inutiliza la rueda al instante.",
+      "legal_consequences": "Peligro inminente de reventón violento a alta velocidad con pérdida de control y vuelco.",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "категорически запрещено двигаться",
+        "независимо от того"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "abultamiento / ampolla ('huevo')",
+        "term_ru": "вздутие / «грыжа» на боковине",
+        "context": "rotura interna de las lonas de la carcasa"
+      },
+      {
+        "term_es": "flancos laterales",
+        "term_ru": "боковины шины",
+        "context": "zona vertical entre banda y llanta"
+      },
+      {
+        "term_es": "lonas de la carcasa",
+        "term_ru": "нити корда каркаса",
+        "context": "estructura textil o metálica interna"
+      },
+      {
+        "term_es": "reventón",
+        "term_ru": "разрыв шины на ходу",
+        "context": "despresurización explosiva"
+      }
+    ],
+    "deontic_class": "prohibicion",
+    "section_title_es": "5. Neumáticos: dibujo, desgaste y homologación",
+    "section_title_ru": "5. Шины: глубина рисунка, износ и допуски"
+  },
+  {
+    "id": "T12_S22",
+    "section_num": 5,
+    "source_text_es": "En un mismo eje del vehículo es preceptivo que los dos neumáticos montados compartan idéntico tipo de estructura (ambos radiales o ambos diagonales) y las mismas dimensiones y características técnicas, no estando permitido mezclar estructuras diferentes en las ruedas de un mismo eje.",
+    "translation_ru": "На одной оси транспортного средства обязательно, чтобы обе установленные шины имели одинаковый тип конструкции (обе радиальные или обе диагональные), а также одинаковые размеры и технические характеристики; запрещается смешивать шины разной конструкции на колесах одной оси.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sintagma locativo ('En un mismo eje') + Verbo con adjetivo deóntico ('es preceptivo que los dos neumáticos montados compartan...') + Especificación técnica ('idéntico tipo de estructura, dimensiones...') + Prohibición final explícita ('no estando permitido mezclar estructuras diferentes')",
+      "deontic_modality": "Obligación de homologación simétrica por eje",
+      "modality_markers": [
+        "es preceptivo",
+        "no estando permitido mezclar"
+      ],
+      "target_subjects": [
+        "conductores",
+        "titulares"
+      ],
+      "conditions_and_exceptions": "Pueden ser de distinta marca o fecha de fabricación, pero deben coincidir estrictamente en medidas, índices de carga, velocidad y estructura radial.",
+      "legal_consequences": "Comportamiento dinámico asimétrico, rechazo directo en la ITV y riesgo de desestabilización en frenada.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "обязательно",
+        "запрещается смешивать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "mismo eje",
+        "term_ru": "одна и та же ось (передняя или задняя)",
+        "context": "ámbito de simetría obligatoria"
+      },
+      {
+        "term_es": "neumáticos radiales",
+        "term_ru": "радиальные шины",
+        "context": "estructura estándar moderna (indicada con la letra R)"
+      },
+      {
+        "term_es": "estructura del neumático",
+        "term_ru": "конструкция каркаса шины",
+        "context": "orientación de las capas de cuerda"
+      },
+      {
+        "term_es": "índice de carga y velocidad",
+        "term_ru": "индексы нагрузки и скорости",
+        "context": "parámetros técnicos obligatorios mínimos"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "5. Neumáticos: dibujo, desgaste y homologación",
+    "section_title_ru": "5. Шины: глубина рисунка, износ и допуски"
+  },
+  {
+    "id": "T12_S23",
+    "section_num": 6,
+    "source_text_es": "La presión de inflado de los neumáticos debe comprobarse periódicamente (al menos una vez al mes y antes de iniciar un viaje largo), realizándose siempre con el neumático frío o tras haber recorrido menos de 3 kilómetros a velocidad reducida.",
+    "translation_ru": "Давление в шинах необходимо проверять периодически (как минимум один раз в месяц и перед отправлением в дальнюю поездку), производя замер обязательно на холодных шинах или после пробега менее 3 километров с небольшой скоростью.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('La presión de inflado') + Perífrasis de obligación ('debe comprobarse periódicamente') + Periodicidad temporal ('al menos una vez al mes') + Circunstancial modal de condición inmutable ('realizándose siempre con el neumático frío')",
+      "deontic_modality": "Prescripción de mantenimiento periódico sistemático",
+      "modality_markers": [
+        "debe comprobarse",
+        "al menos una vez al mes",
+        "realizándose siempre en frío"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Al rodar, la fricción calienta el aire interior expandiéndolo y arrojando una cifra falsamente elevada.",
+      "legal_consequences": "Medir en caliente e interpretar erróneamente la presión conduce a circular desinflado.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "необходимо проверять",
+        "как минимум один раз в месяц",
+        "обязательно на холодных шинах"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "presión en frío",
+        "term_ru": "давление на холодную",
+        "context": "condición técnica obligatoria de medición"
+      },
+      {
+        "term_es": "una vez al mes",
+        "term_ru": "раз в месяц",
+        "context": "frecuencia recomendada de comprobación"
+      },
+      {
+        "term_es": "dilatación del aire",
+        "term_ru": "тепловое расширение воздуха",
+        "context": "fenómeno físico al calentar la goma rodando"
+      },
+      {
+        "term_es": "manómetro",
+        "term_ru": "манометр",
+        "context": "aparato de verificación de presión en bares o psi"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "6. Presión de inflado y mantenimiento de neumáticos",
+    "section_title_ru": "6. Давление в шинах и правила ухода"
+  },
+  {
+    "id": "T12_S24",
+    "section_num": 6,
+    "source_text_es": "Si por fuerza mayor se comprueba la presión con los neumáticos calientes y el manómetro marca un valor superior al recomendado por el fabricante, nunca se debe retirar aire ni desinflar el neumático, ya que ese aumento es un efecto térmico previsto y al enfriarse quedaría peligrosamente bajo de presión.",
+    "translation_ru": "Если в силу обстоятельств давление проверяется на горячих шинах и манометр показывает значение выше рекомендованного производителем, ни в коем случае нельзя спускать воздух из шины, так как это повышение является расчетным тепловым эффектом, и при остывании давление окажется опасно низким.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condición hipotética forzosa ('Si por fuerza mayor se comprueba en caliente...') + Prohibición rotunda con adverbio temporal absoluto ('nunca se debe retirar aire ni desinflar...') + Causal explicativa técnica ('ya que ese aumento es un efecto térmico previsto...')",
+      "deontic_modality": "Prohibición categórica de manipulación errónea",
+      "modality_markers": [
+        "nunca se debe retirar aire",
+        "efecto térmico previsto"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Si en caliente marca la presión recomendada en frío, en realidad el neumático está desinflado y le falta aire.",
+      "legal_consequences": "Desinflar en caliente provoca que al reposar la rueda quede desinflada, con riesgo de desllantado.",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "ни в коем случае нельзя спускать воздух",
+        "расчетным тепловым эффектом"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "neumático caliente",
+        "term_ru": "горячая шина",
+        "context": "goma tras rodar en carretera"
+      },
+      {
+        "term_es": "no retirar aire jamás",
+        "term_ru": "никогда не спускать воздух",
+        "context": "trampa clásica DGT"
+      },
+      {
+        "term_es": "presión insuficiente oculta",
+        "term_ru": "скрытое недостаточное давление",
+        "context": "consecuencia de desinflar en caliente"
+      },
+      {
+        "term_es": "bares / psi",
+        "term_ru": "бары / фунты на кв. дюйм",
+        "context": "unidades de presión de inflado"
+      }
+    ],
+    "deontic_class": "prohibicion",
+    "section_title_es": "6. Presión de inflado y mantenimiento de neumáticos",
+    "section_title_ru": "6. Давление в шинах и правила ухода"
+  },
+  {
+    "id": "T12_S25",
+    "section_num": 6,
+    "source_text_es": "Circular con una presión de inflado inferior a la recomendada por el fabricante provoca un desgaste acelerado y prematuro en los bordes u hombros exteriores de la banda de rodadura, eleva sustancialmente el consumo de carburante, incrementa el riesgo de aquaplaning y sobrecalienta la carcasa facilitando el reventón.",
+    "translation_ru": "Движение с давлением в шинах ниже рекомендованного производителем вызывает ускоренный и преждевременный износ краев (плечевых зон) протектора, существенно повышает расход топлива, увеличивает риск аквапланирования и перегревает каркас, провоцируя разрыв шины.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto sustantivado de acción ('Circular con una presión inferior...') + Verbo activo múltiple ('provoca un desgaste...', 'eleva...', 'incrementa...', 'sobrecalienta...') + Enumeración coordinada de consecuencias mecánicas y dinámicas",
+      "deontic_modality": "Advertencia técnica imperativa",
+      "modality_markers": [
+        "presión inferior a la recomendada",
+        "desgaste en los bordes u hombros"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Es el error más común y más peligroso en el mantenimiento de neumáticos.",
+      "legal_consequences": "Destrucción de la goma, mayor gasto en combustible y pérdida de estabilidad en curva.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "ниже рекомендованного производителем",
+        "износ краев (плечевых зон)"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "presión baja / insuficiente",
+        "term_ru": "низкое / недостаточное давление",
+        "context": "rueda desinflada"
+      },
+      {
+        "term_es": "hombros del neumático",
+        "term_ru": "плечевые зоны / края протектора",
+        "context": "zona donde se apoya al faltar aire"
+      },
+      {
+        "term_es": "mayor consumo de combustible",
+        "term_ru": "повышенный расход топлива",
+        "context": "mayor resistencia a la rodadura"
+      },
+      {
+        "term_es": "sobrecalentamiento de la goma",
+        "term_ru": "перегрев резины",
+        "context": "flexión excesiva que provoca desprendimiento"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "6. Presión de inflado y mantenimiento de neumáticos",
+    "section_title_ru": "6. Давление в шинах и правила ухода"
+  },
+  {
+    "id": "T12_S26",
+    "section_num": 6,
+    "source_text_es": "Circular con una presión de inflado superior a la estipulada desgasta preferentemente la franja central de la banda de rodadura, merma la superficie de contacto disminuyendo la adherencia, torna la suspensión más rígida e incómoda y hace que los neumáticos absorban con mayor aspereza las irregularidades del pavimento.",
+    "translation_ru": "Движение с давлением в шинах выше установленного изнашивает преимущественно центральную полосу протектора, уменьшает площадь пятна контакта со снижением сцепления, делает подвеску более жесткой и некомфортной и заставляет шины грубее воспринимать неровности дороги.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('Circular con una presión superior...') + Verbos de efecto ('desgasta...', 'merma...', 'torna...', 'hace...') + Localización del desgaste ('la franja central de la banda de rodadura')",
+      "deontic_modality": "Advertencia técnica sobre exceso de presión",
+      "modality_markers": [
+        "presión superior a la estipulada",
+        "desgasta la franja central",
+        "merma la adherencia"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Solo se debe subir la presión cuando el coche viaje a plena carga según la tabla del fabricante.",
+      "legal_consequences": "Pérdida de agarre en frenadas y en curvas, alargando la distancia de detención.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "выше установленного",
+        "центральную полосу"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "presión excesiva / alta",
+        "term_ru": "избыточное / высокое давление",
+        "context": "neumático sobreinflado"
+      },
+      {
+        "term_es": "centro de la banda de rodadura",
+        "term_ru": "центр беговой дорожки протектора",
+        "context": "zona de desgaste por exceso de aire"
+      },
+      {
+        "term_es": "superficie de contacto",
+        "term_ru": "пятно контакта шины с дорогой",
+        "context": "área de caucho apoyada en el asfalto"
+      },
+      {
+        "term_es": "menor adherencia",
+        "term_ru": "ухудшение сцепления",
+        "context": "consecuencia directa del abombamiento central"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "6. Presión de inflado y mantenimiento de neumáticos",
+    "section_title_ru": "6. Давление в шинах и правила ухода"
+  },
+  {
+    "id": "T12_S27",
+    "section_num": 7,
+    "source_text_es": "Los turismos están obligados a llevar como dotación reglamentaria: una rueda de repuesto completa con las herramientas para su cambio, o bien una rueda de uso temporal de emergencia ('rueda de galleta'), o bien un sistema alternativo homologado de reparación de pinchazos dotado de compresor.",
+    "translation_ru": "Легковые автомобили обязаны иметь в качестве обязательного штатного оснащения: либо полноразмерное запасное колесо с инструментом для его замены, либо колесо временного (аварийного) использования («докатку»), либо омологированную альтернативную систему ремонта проколов с компрессором.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('Los turismos') + Perífrasis obligatoria ('están obligados a llevar como dotación') + Disyunción de tres alternativas homologadas excluyentes ('o bien... o bien... o bien...')",
+      "deontic_modality": "Obligación de equipamiento con alternativas tasadas",
+      "modality_markers": [
+        "están obligados a llevar",
+        "o bien rueda completa",
+        "o bien rueda temporal",
+        "o bien sistema alternativo"
+      ],
+      "target_subjects": [
+        "conductores",
+        "titulares"
+      ],
+      "conditions_and_exceptions": "Disponer de una de las tres opciones exime de llevar las otras dos.",
+      "legal_consequences": "Circular sin ninguna de las tres alternativas reglamentarias es sancionable en carretera.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязаны иметь в качестве обязательного штатного оснащения"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "dotación reglamentaria",
+        "term_ru": "обязательное нормативное оснащение",
+        "context": "elementos que exige la ley a bordo"
+      },
+      {
+        "term_es": "rueda de repuesto completa",
+        "term_ru": "полноразмерное запасное колесо",
+        "context": "rueda normal idéntica a las puestas"
+      },
+      {
+        "term_es": "rueda de uso temporal ('galleta')",
+        "term_ru": "колесо временного использования («докатка»)",
+        "context": "neumático estrecho de emergencia"
+      },
+      {
+        "term_es": "kit antipinchazos",
+        "term_ru": "ремкомплект от проколов",
+        "context": "espuma sellante con compresor de 12V"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "7. Rueda de repuesto y dotación obligatoria",
+    "section_title_ru": "7. Запасное колесо и обязательный комплект"
+  },
+  {
+    "id": "T12_S28",
+    "section_num": 7,
+    "source_text_es": "La rueda de repuesto de uso temporal o de emergencia ('rueda de galleta') impone limitaciones técnicas estrictas: no se debe superar la velocidad máxima estampada en su lateral (habitualmente 80 km/h) y debe emplearse únicamente durante el recorrido indispensable para llegar al taller más próximo.",
+    "translation_ru": "Запасное колесо временного или аварийного использования («докатка») накладывает строгие технические ограничения: запрещается превышать максимальную скорость, нанесенную на его боковине (обычно 80 км/ч), и оно должно использоваться исключительно на протяжении минимально необходимого пути до ближайшей мастерской.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('La rueda de repuesto temporal') + Verbo activo ('impone limitaciones estrictas') + Prohibición de velocidad ('no se debe superar...') + Obligación de itinerario restrictivo ('debe emplearse únicamente durante el recorrido indispensable')",
+      "deontic_modality": "Limitación técnico-legal de uso excepcional",
+      "modality_markers": [
+        "no se debe superar",
+        "habitualmente 80 km/h",
+        "únicamente durante el recorrido indispensable"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "No está permitida para circular de forma indefinida ni para realizar viajes normales.",
+      "legal_consequences": "Superar los 80 km/h con rueda de galleta genera inestabilidad severa y peligro de desintegración.",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "накладывает строгие технические ограничения",
+        "запрещается превышать максимальную скорость",
+        "должно использоваться исключительно"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "rueda de galleta",
+        "term_ru": "«докатка» / временная запаска",
+        "context": "neumático auxiliar reducido"
+      },
+      {
+        "term_es": "límite de 80 km/h",
+        "term_ru": "лимит скорости 80 км/ч",
+        "context": "velocidad máxima permitida con galleta"
+      },
+      {
+        "term_es": "recorrido indispensable",
+        "term_ru": "необходимый пробег до сервиса",
+        "context": "distancia mínima para reparar la rueda original"
+      },
+      {
+        "term_es": "llanta estrecha",
+        "term_ru": "узкий диск",
+        "context": "menor anchura que merma la estabilidad"
+      }
+    ],
+    "deontic_class": "excepcion",
+    "section_title_es": "7. Rueda de repuesto y dotación obligatoria",
+    "section_title_ru": "7. Запасное колесо и обязательный комплект"
+  },
+  {
+    "id": "T12_S29",
+    "section_num": 7,
+    "source_text_es": "Si el automóvil va provisto de una rueda de repuesto convencional idéntica a las montadas, se aconseja mantenerla inflada a la presión más alta de las recomendadas por el fabricante para el vehículo a plena carga, ajustándola a la baja al momento de instalarla si fuera necesario.",
+    "translation_ru": "Если автомобиль укомплектован обычной полноразмерной запаской, идентичной установленным колесам, рекомендуется поддерживать в ней давление на самом высоком уровне из рекомендованных производителем для движения с полной загрузкой, при необходимости стравливая его при установке.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condición inicial ('Si el automóvil va provisto de...') + Recomendación técnica directiva ('se aconseja mantenerla inflada...') + Cota de presión óptima ('a la presión más alta recomendada para plena carga')",
+      "deontic_modality": "Recomendación técnica preventiva",
+      "modality_markers": [
+        "se aconseja mantenerla inflada",
+        "la presión más alta de las recomendadas"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Si se infla a presión baja y luego se monta con el coche cargado, faltará aire y no se podrá inflar en mitad de la vía.",
+      "legal_consequences": "Tener la rueda de repuesto desinflada inutiliza su función de auxilio ante un pinchazo.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "рекомендуется поддерживать в ней давление",
+        "на самом высоком уровне",
+        "для движения с полной загрузкой"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "presión más alta",
+        "term_ru": "наивысшее давление из таблицы",
+        "context": "nivel de inflado ideal de la rueda de repuesto"
+      },
+      {
+        "term_es": "plena carga",
+        "term_ru": "полная загрузка (все пассажиры и багаж)",
+        "context": "situación de máxima exigencia de presión"
+      },
+      {
+        "term_es": "rueda convencional",
+        "term_ru": "обычное полноразмерное колесо",
+        "context": "mismo diámetro y anchura de banda"
+      },
+      {
+        "term_es": "deshinchada / desinflada",
+        "term_ru": "спущенная",
+        "context": "inutilidad por abandono de mantenimiento"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "7. Rueda de repuesto y dotación obligatoria",
+    "section_title_ru": "7. Запасное колесо и обязательный комплект"
+  },
+  {
+    "id": "T12_S30",
+    "section_num": 8,
+    "source_text_es": "Ante el reventón súbito de un neumático a velocidad de crucero, el conductor debe sujetar firmemente el volante con ambas manos para contrarrestar la desviación y mantener la trayectoria, levantar suavemente el pie del acelerador y evitar frenar de forma brusca o violenta.",
+    "translation_ru": "При внезапном разрыве шины на крейсерской скорости водитель обязан крепко удерживать рулевое колесо обеими руками, чтобы парировать увод и сохранить прямолинейную траекторию, плавно убрать ногу с педали газа и избегать резкого или сильного торможения.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Situación crítica ('Ante el reventón súbito...') + Obligaciones de control psicomotor ('debe sujetar firmemente el volante con ambas manos...', 'levantar suavemente el pie...') + Prohibición de maniobra lesiva ('evitar frenar de forma brusca')",
+      "deontic_modality": "Mandato imperativo de maniobra de emergencia",
+      "modality_markers": [
+        "debe sujetar firmemente",
+        "ambas manos",
+        "evitar frenar de forma brusca"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Frenar a fondo con una rueda destrozada desestabiliza el eje provocando el vuelco inmediato del vehículo.",
+      "legal_consequences": "Mantener la calma y decelerar por inercia permite detener el coche en el arcén sin perder la trayectoria.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "обязан крепко удерживать",
+        "обеими руками",
+        "избегать резкого или сильного торможения"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "reventón en marcha",
+        "term_ru": "разрыв шины на ходу",
+        "context": "pérdida súbita del neumático"
+      },
+      {
+        "term_es": "sujetar con firmeza el volante",
+        "term_ru": "крепко держать руль",
+        "context": "acción inmediata con las dos manos"
+      },
+      {
+        "term_es": "no frenar bruscamente",
+        "term_ru": "не тормозить резко",
+        "context": "prohibición vital para no volcar"
+      },
+      {
+        "term_es": "decelerar por inercia / motor",
+        "term_ru": "замедление накатом / двигателем",
+        "context": "reducción segura de velocidad"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "8. Emergencias con neumáticos: reventón y cadenas",
+    "section_title_ru": "8. ЧП с шинами: прокол, разрыв и цепи"
+  },
+  {
+    "id": "T12_S31",
+    "section_num": 8,
+    "source_text_es": "Cuando por condiciones meteorológicas adversas o señalización específica (señal R-412) sea obligatorio el uso de cadenas para nieve u otros dispositivos antideslizantes autorizados, estos deben instalarse obligatoriamente al menos en las ruedas motrices del vehículo.",
+    "translation_ru": "Когда из-за неблагоприятных погодных условий или специального знака (знак R-412) обязательно использование цепей противоскольжения или других разрешенных противобуксовочных устройств, они должны в обязательном порядке устанавливаться как минимум на ведущие колеса транспортного средства.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condición normativa ('Cuando sea obligatorio...') + Sujeto ('cadenas u otros dispositivos') + Perífrasis de obligación legal ('deben instalarse obligatoriamente') + Restricción técnica de eje ('al menos en las ruedas motrices')",
+      "deontic_modality": "Obligación reglamentaria de emplazamiento técnico",
+      "modality_markers": [
+        "deben instalarse obligatoriamente",
+        "al menos en las ruedas motrices"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Si se dispone de cuatro cadenas, pueden instalarse en todas las ruedas, pero la ley exige como mínimo las motrices.",
+      "legal_consequences": "Prohibición de continuar la marcha por los agentes de tráfico si no se colocan en el eje motriz.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "должны в обязательном порядке устанавливаться",
+        "как минимум на ведущие колеса"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "ruedas motrices",
+        "term_ru": "ведущие колеса",
+        "context": "ruedas que reciben la fuerza y tracción del motor"
+      },
+      {
+        "term_es": "cadenas para nieve",
+        "term_ru": "цепи противоскольжения",
+        "context": "dispositivos metálicos o textiles para hielo y nieve"
+      },
+      {
+        "term_es": "señal R-412",
+        "term_ru": "знак R-412 (обязательные цепи)",
+        "context": "disco azul con neumático encadenado"
+      },
+      {
+        "term_es": "al menos",
+        "term_ru": "как минимум / не менее чем",
+        "context": "requisito legal mínimo"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "8. Emergencias con neumáticos: reventón y cadenas",
+    "section_title_ru": "8. ЧП с шинами: прокол, разрыв и цепи"
+  },
+  {
+    "id": "T12_S32",
+    "section_num": 8,
+    "source_text_es": "En un automóvil con configuración de tracción delantera las cadenas deben instalarse en las ruedas del eje delantero, mientras que en un vehículo con propulsión trasera deben colocarse en las ruedas del eje trasero.",
+    "translation_ru": "На автомобиле с передним приводом цепи должны устанавливаться на колеса передней оси, в то время как на автомобиле с задним приводом они должны устанавливаться на колеса задней оси.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración coordinada adversativa que distingue tracción ('En un automóvil con tracción delantera... en las ruedas delanteras') frente a propulsión ('mientras que con propulsión trasera... en las traseras')",
+      "deontic_modality": "Prescripción de correspondencia mecánica",
+      "modality_markers": [
+        "deben instalarse",
+        "deben colocarse"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "En tracción total 4x4 permanente, consultar el manual del vehículo para saber el eje preferente si solo hay un par de cadenas.",
+      "legal_consequences": "Montar las cadenas en ruedas no motrices deja al vehículo sin tracción e incapaz de avanzar en nieve.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "цепи должны устанавливаться",
+        "они должны устанавливаться"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "tracción delantera",
+        "term_ru": "передний привод",
+        "context": "motor mueve ruedas anteriores"
+      },
+      {
+        "term_es": "propulsión trasera",
+        "term_ru": "задний привод",
+        "context": "motor mueve ruedas posteriores"
+      },
+      {
+        "term_es": "tracción total (4x4)",
+        "term_ru": "полный привод (4x4)",
+        "context": "fuerza repartida a las cuatro ruedas"
+      },
+      {
+        "term_es": "eje motriz",
+        "term_ru": "ведущая ось",
+        "context": "eje receptor del par motor"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "8. Emergencias con neumáticos: reventón y cadenas",
+    "section_title_ru": "8. ЧП с шинами: прокол, разрыв и цепи"
+  },
+  {
+    "id": "T12_S33",
+    "section_num": 9,
+    "source_text_es": "La batería almacena energía química para suministrar electricidad al motor de arranque y a los sistemas auxiliares cuando el motor térmico está apagado, siendo el alternador el encargado de recargarla continuamente y abastecer la demanda eléctrica del vehículo mientras el motor permanece en marcha.",
+    "translation_ru": "Аккумуляторная батарея накапливает химическую энергию для подачи электричества на стартер и вспомогательные системы при выключенном двигателе внутреннего сгорания, тогда как генератор (альтернатор) отвечает за её непрерывную подзарядку и обеспечение всех электрических потребителей автомобиля во время работы двигателя.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('La batería') + Función ('almacena energía... para suministrar...') + Cláusula copulativa explicativa del alternador ('siendo el alternador el encargado de recargarla...')",
+      "deontic_modality": "Definición técnica y funcional",
+      "modality_markers": [
+        "el alternador es el encargado",
+        "mientras el motor permanece en marcha"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Si se enciende el testigo de batería en marcha, el alternador ha dejado de generar corriente.",
+      "legal_consequences": "El vehículo funcionará solo hasta agotar la carga residual de la batería y se detendrá.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "генератор (альтернатор) отвечает за её непрерывную подзарядку",
+        "во время работы двигателя"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "batería del vehículo",
+        "term_ru": "автомобильный аккумулятор",
+        "context": "acumulador eléctrico de 12V"
+      },
+      {
+        "term_es": "alternador",
+        "term_ru": "генератор переменного тока",
+        "context": "aparato que produce electricidad en marcha"
+      },
+      {
+        "term_es": "motor de arranque",
+        "term_ru": "стартер",
+        "context": "motor eléctrico potente para encender el motor térmico"
+      },
+      {
+        "term_es": "testigo de batería (rojo)",
+        "term_ru": "красный индикатор аккумулятора",
+        "context": "aviso de fallo del alternador"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "9. Sistema eléctrico y batería",
+    "section_title_ru": "9. Электрооборудование и аккумулятор"
+  },
+  {
+    "id": "T12_S34",
+    "section_num": 9,
+    "source_text_es": "En las baterías con mantenimiento que requieran reponer el nivel de electrolito en los vasos, se debe añadir exclusivamente agua destilada hasta cubrir las placas de plomo, no debiendo agregarse jamás ácido sulfúrico porque este no se evapora.",
+    "translation_ru": "В обслуживаемых аккумуляторах, требующих долива электролита в банки, следует добавлять исключительно дистиллированную воду до покрытия свинцовых пластин, и ни в коем случае нельзя добавлять серную кислоту, поскольку кислота не испаряется.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condición previa ('En las baterías con mantenimiento...') + Mandato de exclusividad ('se debe añadir exclusivamente agua destilada...') + Prohibición categórica absoluta ('no debiendo agregarse jamás ácido sulfúrico') + Justificación físico-química ('porque este no se evapora')",
+      "deontic_modality": "Obligación de procedimiento con prohibición rotunda",
+      "modality_markers": [
+        "exclusivamente agua destilada",
+        "no debiendo agregarse jamás"
+      ],
+      "target_subjects": [
+        "conductores",
+        "mantenimiento"
+      ],
+      "conditions_and_exceptions": "Las baterías modernas 'sin mantenimiento' van selladas y no admiten adición de líquidos.",
+      "legal_consequences": "Añadir ácido sulfúrico altera la concentración del electrolito, destruye las placas y arruina la batería.",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "исключительно дистиллированную воду",
+        "ни в коем случае нельзя добавлять"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "agua destilada",
+        "term_ru": "дистиллированная вода",
+        "context": "único líquido permitido para rellenar batería"
+      },
+      {
+        "term_es": "ácido sulfúrico",
+        "term_ru": "серная кислота",
+        "context": "componente que jamás se evapora ni debe añadirse"
+      },
+      {
+        "term_es": "placas de plomo",
+        "term_ru": "свинцовые пластины",
+        "context": "elementos activos sumergidos en electrolito"
+      },
+      {
+        "term_es": "batería sin mantenimiento",
+        "term_ru": "необслуживаемый аккумулятор",
+        "context": "batería sellada sin tapones"
+      }
+    ],
+    "deontic_class": "prohibicion",
+    "section_title_es": "9. Sistema eléctrico y batería",
+    "section_title_ru": "9. Электрооборудование и аккумулятор"
+  },
+  {
+    "id": "T12_S35",
+    "section_num": 9,
+    "source_text_es": "Los bornes metálicos de la batería deben mantenerse bien apretados, limpios de suciedad y protegidos con una ligera capa de vaselina o grasa neutra para evitar la sulfatación y asegurar un contacto eléctrico óptimo.",
+    "translation_ru": "Металлические клеммы аккумулятора должны содержаться надежно затянутыми, чистыми от грязи и защищенными тонким слоем вазелина или нейтральной смазки для предотвращения сульфатации и обеспечения надежного электрического контакта.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('Los bornes metálicos') + Deóntico ('deben mantenerse bien apretados, limpios... y protegidos...') + Finalidad preventiva ('para evitar la sulfatación y asegurar...')",
+      "deontic_modality": "Obligación de mantenimiento preventivo eléctrico",
+      "modality_markers": [
+        "deben mantenerse bien apretados",
+        "para evitar la sulfatación"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "El polvillo blanco azulado es síntoma de sulfatación y resistencia al paso de corriente.",
+      "legal_consequences": "Bornes flojos o sulfatados impiden el arranque del coche o provocan falsos fallos eléctricos.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "должны содержаться надежно затянутыми",
+        "для предотвращения сульфатации"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "bornes de la batería",
+        "term_ru": "клеммы аккумулятора (плюс и минус)",
+        "context": "polos de conexión eléctrica"
+      },
+      {
+        "term_es": "sulfatación",
+        "term_ru": "сульфатация",
+        "context": "corrosión blanca que aísla los bornes"
+      },
+      {
+        "term_es": "vaselina / grasa neutra",
+        "term_ru": "технический вазелин / нейтральная смазка",
+        "context": "protector anticorrosión para los polos"
+      },
+      {
+        "term_es": "mal contacto",
+        "term_ru": "плохой контакт",
+        "context": "causa frecuente de fallo de arranque"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "9. Sistema eléctrico y batería",
+    "section_title_ru": "9. Электрооборудование и аккумулятор"
+  },
+  {
+    "id": "T12_S36",
+    "section_num": 10,
+    "source_text_es": "La salida continua de humo espeso de color azulado o blanco-azulado por el tubo de escape con el motor a temperatura normal de régimen denota que el motor está quemando aceite lubricante en las cámaras de combustión debido al desgaste de segmentos o guías de válvula.",
+    "translation_ru": "Постоянный выход густого дыма голубоватого или сизого цвета из выхлопной трубы при прогретом до нормальной рабочей температуры двигателе указывает на то, что двигатель сжигает моторное масло в камерах сгорания из-за износа поршневых колец или направляющих клапанов.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto sintomático ('La salida continua de humo espeso azulado...') + Circunstancial de régimen térmico ('con el motor a temperatura normal') + Verbo de diagnóstico inequívoco ('denota que el motor está quemando aceite...') + Causa mecánica",
+      "deontic_modality": "Principio diagnóstico técnico",
+      "modality_markers": [
+        "salida continua de humo azulado",
+        "denota que está quemando aceite"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Un leve humo blanco en frío durante el invierno es simple condensación de vapor de agua y es completamente normal.",
+      "legal_consequences": "Emisión de partículas contaminantes graves, consumo masivo de aceite y rechazo en ITV.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "постоянный выход густого дыма голубоватого или сизого цвета",
+        "указывает на то, что двигатель сжигает моторное масло"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "humo azulado / blanco-azulado",
+        "term_ru": "сизый / синеватый дым",
+        "context": "síntoma inconfundible de quemar aceite"
+      },
+      {
+        "term_es": "tubo de escape",
+        "term_ru": "выхлопная труба",
+        "context": "conducto de salida de gases quemados"
+      },
+      {
+        "term_es": "segmentos de pistón",
+        "term_ru": "поршневые кольца",
+        "context": "aros que sellan el cilindro contra el aceite"
+      },
+      {
+        "term_es": "condensación en frío",
+        "term_ru": "конденсат на холодную",
+        "context": "vapor blanco inocuo al arrancar en invierno"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "10. Diagnosis de humos de escape y amortiguadores",
+    "section_title_ru": "10. Диагностика выхлопных газов и амортизаторы"
+  },
+  {
+    "id": "T12_S37",
+    "section_num": 10,
+    "source_text_es": "La emisión acusada de humo negro por el tubo de escape al acelerar indica una combustión incompleta del carburante originada habitualmente por una mezcla excesivamente rica o por un filtro de aire sucio u obstruido que impide la entrada de aire suficiente al motor.",
+    "translation_ru": "Заметный выброс черного дыма из выхлопной трубы при разгоне указывает на неполное сгорание топлива, вызванное обычно переобогащенной смесью или грязным/засоренным воздушным фильтром, препятствующим поступлению достаточного объема воздуха в двигатель.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('La emisión de humo negro...') + Verbo diagnóstico ('indica una combustión incompleta...') + Causa primordial ('originada habitualmente por una mezcla excesivamente rica o filtro sucio...')",
+      "deontic_modality": "Principio diagnóstico técnico de combustión",
+      "modality_markers": [
+        "humo negro al acelerar",
+        "combustión incompleta",
+        "filtro de aire sucio"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "En motores diésel suele ocurrir además por inyectores defectuosos o válvula EGR carbonizada.",
+      "legal_consequences": "Elevada contaminación por hollín, pérdida de potencia y suspensión de la ITV por opacidad de humos.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "выброс черного дыма",
+        "неполное сгорание топлива",
+        "грязным/засоренным воздушным фильтром"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "humo negro",
+        "term_ru": "черный дым",
+        "context": "exceso de combustible / falta de aire"
+      },
+      {
+        "term_es": "filtro de aire sucio",
+        "term_ru": "грязный воздушный фильтр",
+        "context": "causa común de humo negro y mayor consumo"
+      },
+      {
+        "term_es": "combustión incompleta",
+        "term_ru": "неполное сгорание",
+        "context": "falta de oxígeno para quemar el combustible"
+      },
+      {
+        "term_es": "mezcla rica",
+        "term_ru": "богатая смесь",
+        "context": "demasiada gasolina/diésel en proporción al aire"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "10. Diagnosis de humos de escape y amortiguadores",
+    "section_title_ru": "10. Диагностика выхлопных газов и амортизаторы"
+  },
+  {
+    "id": "T12_S38",
+    "section_num": 10,
+    "source_text_es": "Unos amortiguadores en mal estado o desgastados aumentan la distancia de frenado hasta en un 50%, provocan un balanceo y cabeceo peligroso de la carrocería en curvas y frenadas, deslumbran de noche a otros conductores por oscilaciones en el haz de los faros y producen un desgaste irregular a parches en la banda de rodadura de los neumáticos.",
+    "translation_ru": "Неисправные или изношенные амортизаторы увеличивают тормозной путь на величину до 50%, вызывают опасный крен и клевки кузова в поворотах и при торможении, ослепляют ночью других водителей из-за колебаний светового пучка фар и приводят к неравномерному пятнистому износу протектора шин.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('Unos amortiguadores en mal estado') + Serie de verbos lesivos coordinados ('aumentan la distancia...', 'provocan balanceo...', 'deslumbran de noche...', 'producen desgaste irregular a parches...')",
+      "deontic_modality": "Advertencia técnico-legal sobre elemento de seguridad crítica",
+      "modality_markers": [
+        "aumentan la distancia de frenado hasta un 50%",
+        "desgaste irregular a parches"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Los amortiguadores se degradan gradualmente de modo que el conductor se acostumbra a su mal estado sin percibir el grave peligro.",
+      "legal_consequences": "Pérdida de adherencia, mayor fatiga del conductor y rechazo en la ITV por defecto grave.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "увеличивают тормозной путь на величину до 50%",
+        "неравномерному пятнистому износу протектора шин"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "amortiguadores desgastados",
+        "term_ru": "изношенные амортизаторы",
+        "context": "pérdida de eficacia de la suspensión"
+      },
+      {
+        "term_es": "distancia de frenado hasta un 50% mayor",
+        "term_ru": "тормозной путь длиннее на 50%",
+        "context": "cifra clave DGT sobre amortiguadores"
+      },
+      {
+        "term_es": "desgaste irregular a parches",
+        "term_ru": "пятнистый/ступенчатый износ шин",
+        "context": "consecuencia directa del rebote de la rueda"
+      },
+      {
+        "term_es": "cabeceo y balanceo",
+        "term_ru": "клевки носом и боковая раскачка",
+        "context": "movimientos inestables de la carrocería"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "10. Diagnosis de humos de escape y amortiguadores",
+    "section_title_ru": "10. Диагностика выхлопных газов и амортизаторы"
+  }
+]

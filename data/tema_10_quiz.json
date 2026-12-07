@@ -1,0 +1,1256 @@
+[
+  {
+    "id": "quiz_t10_s01",
+    "statement_id": "T10_S01",
+    "section_num": 1,
+    "question_es": "Con el permiso de conducción de la clase B, ¿está permitido enganchar a un turismo un remolque cuya masa máxima autorizada (MMA) sea de 750 kg?",
+    "question_ru": "С водительским удостоверением категории B разрешено ли буксировать легковым автомобилем прицеп с разрешенной максимальной массой (MMA) 750 кг?",
+    "options_es": [
+      "Sí, el permiso B permite llevar un remolque ligero (≤ 750 kg de MMA).",
+      "No, para arrastrar cualquier clase de remolque se exige previamente obtener el permiso de la clase B+E.",
+      "Sí, si el turismo circula sin pasajeros atrás."
+    ],
+    "options_ru": [
+      "Да, права категории B позволяют буксировать легкий прицеп (≤ 750 кг MMA).",
+      "Нет, для буксировки любого вида прицепа требуется предварительно получить права B+E.",
+      "Да, если легковой автомобиль едет без пассажиров сзади."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El permiso B autoriza a conducir turismos de hasta 3.500 kg de MMA con un remolque ligero (hasta 750 kg) en todo caso, pudiendo el conjunto alcanzar hasta 4.250 kg.",
+    "explanation_ru": "Категория B позволяет всегда буксировать легкий прицеп (до 750 кг) без каких-либо дополнительных категорий.",
+    "trap_warning": "Легкий прицеп (до 750 кг) с правами B можно цеплять ВСЕГДА!",
+    "linguistic_focus": "Permiso B: remolque ligero (hasta 750 kg de MMA) permitido en todo caso.",
+    "vocabulary_hints": [
+      {
+        "word": "remolque ligero",
+        "ru": "легкий прицеп (до 750 кг)"
+      },
+      {
+        "word": "en todo caso",
+        "ru": "в любом случае"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s02",
+    "statement_id": "T10_S02",
+    "section_num": 1,
+    "question_es": "Un conductor titular del permiso B con cuatro años de antigüedad, ¿puede conducir una motocicleta de 125 cm³ en Francia?",
+    "question_ru": "Водитель с правами категории B со стажем вождения четыре года, может ли он управлять мотоциклом объемом 125 см³ во Франции?",
+    "options_es": [
+      "Sí, porque el permiso B de la Unión Europea convalida automáticamente las motocicletas de 125 cc en todo el territorio comunitario.",
+      "Sí, si no supera los 90 km/h en vías francesas.",
+      "No, la equivalencia A1 con tres años de permiso B solo vale en España."
+    ],
+    "options_ru": [
+      "Да, так как европейские права B автоматически признают мотоциклы 125 см³ на всей территории ЕС.",
+      "Да, если не превышать 90 км/ч на дорогах Франции.",
+      "Нет, право водить A1 с 3 годами стажа B действует только в Испании."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La equivalencia que permite conducir motos de hasta 125 cc con 3 años de permiso B es una norma nacional que solo tiene validez legal dentro de España.",
+    "explanation_ru": "Ловушка DGT: вождение 125 cc с 3 годами прав B разрешено ТОЛЬКО внутри Испании! Во Франции или Португалии это штраф за езду без категории.",
+    "trap_warning": "Вождение 125 cc с правами B разрешено ИСКЛЮЧИТЕЛЬНО в Испании!",
+    "linguistic_focus": "Permiso B de 3 años para motos A1: exclusivamente dentro del territorio nacional.",
+    "vocabulary_hints": [
+      {
+        "word": "exclusivamente en territorio nacional",
+        "ru": "исключительно на территории Испании"
+      },
+      {
+        "word": "antigüedad superior a tres años",
+        "ru": "стаж свыше трех лет"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t10_s03",
+    "statement_id": "T10_S03",
+    "section_num": 1,
+    "question_es": "¿Cuál es la edad mínima exigida con carácter general para poder obtener el permiso de conducción de la clase A (motocicletas de cualquier potencia)?",
+    "question_ru": "Каков минимальный возраст по общему правилу для получения водительского удостоверения категории A (мотоциклы любой мощности)?",
+    "options_es": [
+      "18 años cumplidos tras superar la prueba teórica y práctica de motocicleta.",
+      "21 años cumplidos, sin necesidad de contar con permiso A2 previo.",
+      "20 años y al menos dos años con permiso A2."
+    ],
+    "options_ru": [
+      "18 полных лет после сдачи теоретического и практического экзамена на мотоцикл.",
+      "21 полный год без необходимости предварительного владения категорией A2.",
+      "20 лет и минимум два года стажа с правами A2."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Para obtener el permiso A se exigen 20 años cumplidos y ser titular previo del permiso A2 con un mínimo de dos años de experiencia, además de un curso de formación.",
+    "explanation_ru": "Категорию A нельзя получить сразу в 18 лет: нужно сначала получить A2, отъездить 2 года и достичь возраста 20 лет.",
+    "trap_warning": "Категория A требует минимум 20 лет и 2 года стажа на A2!",
+    "linguistic_focus": "Permiso A: 20 años cumplidos y 2 años de experiencia previa en A2.",
+    "vocabulary_hints": [
+      {
+        "word": "antigüedad en el permiso A2",
+        "ru": "стаж с категорией A2"
+      },
+      {
+        "word": "motocicletas de cualquier potencia",
+        "ru": "мотоциклы любой мощности"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s04",
+    "statement_id": "T10_S04",
+    "section_num": 1,
+    "question_es": "¿Cuál es el período ordinario de vigencia del permiso de conducción de la clase B para un conductor menor de 65 años?",
+    "question_ru": "Каков стандартный срок действия водительского удостоверения категории B для водителя моложе 65 лет?",
+    "options_es": [
+      "Cinco años para todos los conductores, con independencia de su edad.",
+      "Diez años (pasando a cinco años desde los 65).",
+      "Quince años mientras el titular no cometa infracciones con pérdida de puntos."
+    ],
+    "options_ru": [
+      "Пять лет для всех водителей, независимо от возраста.",
+      "Десять лет (и пять лет начиная с 65 лет).",
+      "Пятнадцать лет, пока владелец не совершит нарушений со снятием баллов."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El permiso B tiene una vigencia ordinaria de 10 años hasta los 65 años; a partir de dicha edad, la renovación debe realizarse cada 5 años.",
+    "explanation_ru": "Права категории B действуют 10 лет до достижения 65 лет, после чего обновляются каждые 5 лет.",
+    "trap_warning": "Срок действия прав B — 10 лет (после 65 лет — каждые 5 лет)!",
+    "linguistic_focus": "Vigencia del permiso B: 10 años ordinarios y 5 años a partir de los 65.",
+    "vocabulary_hints": [
+      {
+        "word": "período ordinario de vigencia",
+        "ru": "стандартный срок действия"
+      },
+      {
+        "word": "a partir de los 65 años",
+        "ru": "после 65 лет"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s05",
+    "statement_id": "T10_S05",
+    "section_num": 1,
+    "question_es": "Conducir un vehículo teniendo el permiso de conducción caducado por no haber realizado la renovación médica periódica:",
+    "question_ru": "Управление транспортным средством с просроченным водительским удостоверением (не пройден вовремя медицинский осмотр):",
+    "options_es": [
+      "Es un delito penal castigado con penas de prisión de tres a seis meses.",
+      "Es una infracción administrativa grave sancionada con una multa de 200 euros, sin retirada de puntos.",
+      "No constituye ninguna infracción si no han transcurrido más de tres meses desde la fecha de caducidad."
+    ],
+    "options_ru": [
+      "Является уголовным преступлением, наказываемым тюремным сроком от 3 до 6 месяцев.",
+      "Является грубым административным правонарушением со штрафом 200 евро, без снятия баллов.",
+      "Не является нарушением, если с даты просрочки прошло менее трех месяцев."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Conducir con el permiso caducado es una infracción grave (200€) pero no penal ni detrae puntos; el delito del art. 384 CP se reserva a quien nunca ha obtenido permiso o ha sido privado judicialmente de él.",
+    "explanation_ru": "Просроченные права — это административный штраф 200 евро без потери баллов. Уголовная ответственность наступает, только если прав не было вообще.",
+    "trap_warning": "Езда с просроченными правами — штраф 200€, но НЕ тюрьма и НЕ потеря баллов!",
+    "linguistic_focus": "Permiso caducado: infracción administrativa grave (200 euros) sin pérdida de puntos.",
+    "vocabulary_hints": [
+      {
+        "word": "permiso caducado",
+        "ru": "просроченное удостоверение"
+      },
+      {
+        "word": "infracción administrativa grave",
+        "ru": "грубое административное правонарушение"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s06",
+    "statement_id": "T10_S06",
+    "section_num": 2,
+    "question_es": "¿Cuánto tiempo dura legalmente la condición de conductor novel para una persona que obtiene su primer permiso de conducción?",
+    "question_ru": "Сколько времени по закону длится статус водителя-новичка (conductor novel) для человека, впервые получившего водительские права?",
+    "options_es": [
+      "Dos años completos a contar desde la fecha de expedición del permiso.",
+      "Seis meses si supera un curso de conducción segura.",
+      "Exactamente un año a contar desde la obtención del primer permiso."
+    ],
+    "options_ru": [
+      "Два полных года, считая с даты выдачи водительского удостоверения.",
+      "Шесть месяцев, если он проходит курс безопасного вождения.",
+      "Ровно один год, считая с момента получения первого водительского удостоверения."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La condición legal de conductor novel dura exactamente un año desde la obtención del primer permiso de conducción.",
+    "explanation_ru": "Статус водителя-новичка (и обязанность носить знак L) длится ровно 1 год.",
+    "trap_warning": "Статус novél и знак L длятся ровно 1 год (не путать с алкоголем — он 2 года)!",
+    "linguistic_focus": "Conductor novel: condición legal de exactamente un año.",
+    "vocabulary_hints": [
+      {
+        "word": "conductor novel",
+        "ru": "водитель-новичок"
+      },
+      {
+        "word": "exactamente un año",
+        "ru": "ровно один год"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t10_s07",
+    "statement_id": "T10_S07",
+    "section_num": 2,
+    "question_es": "¿En qué lugar de un turismo debe colocarse obligatoriamente la placa 'L' (señal V-13) de conductor novel?",
+    "question_ru": "В каком месте легкового автомобиля обязательно должен устанавливаться знак новичка «L» (сигнал V-13)?",
+    "options_es": [
+      "En la parte delantera derecha del parabrisas, junto al distintivo de la ITV.",
+      "En la parte posterior izquierda del vehículo, en sitio bien visible.",
+      "En el centro de la luneta posterior o en cualquiera de las ventanillas laterales."
+    ],
+    "options_ru": [
+      "В правой передней части лобового стекла, рядом с наклейкой техосмотра ITV.",
+      "В левой задней части автомобиля на хорошо видимом месте.",
+      "Посередине заднего стекла либо на любом из боковых стекол."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La placa L (señal V-13) debe colocarse obligatoriamente en la parte posterior izquierda del vehículo, en sitio visible.",
+    "explanation_ru": "Знак L обязан находиться сзади СЛЕВА, чтобы его видели водители при обгоне и перестроении.",
+    "trap_warning": "Знак L крепится строго СЗАДИ СЛЕВА (parte posterior izquierda)!",
+    "linguistic_focus": "Señal V-13 (placa L): colocación obligatoria en la parte posterior izquierda.",
+    "vocabulary_hints": [
+      {
+        "word": "parte posterior izquierda",
+        "ru": "левая задняя часть"
+      },
+      {
+        "word": "sitio bien visible",
+        "ru": "хорошо видимое место"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s08",
+    "statement_id": "T10_S08",
+    "section_num": 2,
+    "question_es": "¿Cuál es la tasa máxima de alcoholemia permitida en aire espirado para un conductor durante sus dos primeros años de carné?",
+    "question_ru": "Каков максимальный допустимый уровень алкоголя в выдыхаемом воздухе для водителя в течение первых двух лет после получения прав?",
+    "options_es": [
+      "0,25 miligramos por litro de aire espirado (0,50 g/l en sangre).",
+      "0,00 miligramos por litro de aire durante los dos primeros años.",
+      "0,15 mg/l en aire (0,30 g/l en sangre)."
+    ],
+    "options_ru": [
+      "0,25 миллиграмма на литр выдыхаемого воздуха (0,50 г/л в крови).",
+      "0,00 миллиграмма на литр воздуха в течение первых двух лет.",
+      "0,15 мг/л в воздухе (0,30 г/л в крови)."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Durante los dos primeros años de permiso, la tasa máxima para noveles es de 0,15 mg/l en aire (0,30 g/l en sangre). Esta tasa reducida dura dos años.",
+    "explanation_ru": "Для новичков норма алкоголя составляет 0,15 мг/л в воздухе (0,30 г/л в крови), и это ограничение действует первые ДВА года!",
+    "trap_warning": "Пониженная норма алкоголя 0,15 мг/л действует ДВА года, а не один!",
+    "linguistic_focus": "Alcoholemia noveles: 0,15 mg/l en aire espirado durante los dos primeros años.",
+    "vocabulary_hints": [
+      {
+        "word": "0,15 mg/l en aire espirado",
+        "ru": "0,15 мг/л в воздухе"
+      },
+      {
+        "word": "dos primeros años de carné",
+        "ru": "первые два года стажа"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s09",
+    "statement_id": "T10_S09",
+    "section_num": 2,
+    "question_es": "¿A qué velocidad máxima puede circular un conductor novel con un turismo por una autopista?",
+    "question_ru": "С какой максимальной скоростью разрешено ехать водителю-новичку на легковом автомобиле по автомагистрали?",
+    "options_es": [
+      "120 km/h, el límite genérico de turismos.",
+      "100 km/h, debiendo circular preferentemente por el carril derecho.",
+      "80 km/h durante los primeros doce meses de vigencia del permiso."
+    ],
+    "options_ru": [
+      "120 км/ч, общий лимит для легковых авто.",
+      "100 км/ч с движением преимущественно по правой полосе.",
+      "80 км/ч в течение первых двенадцати месяцев действия прав."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Los conductores noveles ya no tienen un límite específico de velocidad: se aplican exactamente los mismos límites genéricos de la vía (120 km/h en autopista).",
+    "explanation_ru": "Старое правило «не более 80 км/ч для новичков» давно отменено! Новички едут с той же скоростью 120 км/ч, что и все.",
+    "trap_warning": "У новичков НЕТ отдельного ограничения скорости: на автостраде разрешено 120 км/ч!",
+    "linguistic_focus": "Velocidad para noveles: límites genéricos idénticos a los del resto de conductores.",
+    "vocabulary_hints": [
+      {
+        "word": "límites genéricos",
+        "ru": "общие скоростные лимиты"
+      },
+      {
+        "word": "120 km/h en autopista",
+        "ru": "120 км/ч на автомагистрали"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t10_s10",
+    "statement_id": "T10_S10",
+    "section_num": 3,
+    "question_es": "¿Con cuántos puntos en su permiso de conducción comienza un conductor novel tras aprobar el examen práctico?",
+    "question_ru": "С каким количеством баллов начинает водитель-новичок после успешной сдачи практического экзамена?",
+    "options_es": [
+      "Con 10 puntos, que aumentan a 12 si no comete infracciones en seis meses.",
+      "Con un saldo de 12 puntos desde el primer día.",
+      "Con un saldo inicial de 8 puntos."
+    ],
+    "options_ru": [
+      "С 10 баллами, которые возрастают до 12 при отсутствии штрафов за полгода.",
+      "С балансом 12 баллов с самого первого дня.",
+      "Со стартовым балансом 8 баллов."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Todo conductor novel parte de un saldo inicial de 8 puntos. Si pasa 2 años sin cometer infracciones con pérdida de puntos, asciende a 12.",
+    "explanation_ru": "Новичок начинает с 8 баллов. Переход на 12 баллов происходит автоматически через 2 года безаварийной езды.",
+    "trap_warning": "Начальный баланс новичка — строго 8 баллов (не 12)!",
+    "linguistic_focus": "Saldo inicial de puntos: 8 puntos para conductores noveles.",
+    "vocabulary_hints": [
+      {
+        "word": "saldo inicial",
+        "ru": "стартовый баланс"
+      },
+      {
+        "word": "8 puntos",
+        "ru": "8 баллов"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s11",
+    "statement_id": "T10_S11",
+    "section_num": 3,
+    "question_es": "¿Cuál es el número máximo absoluto de puntos que puede llegar a acumular un conductor en el sistema del permiso por puntos?",
+    "question_ru": "Каково абсолютное максимальное количество баллов, которое может накопить водитель в балльной системе Испании?",
+    "options_es": [
+      "12 puntos, al tratarse del saldo máximo inmutable del permiso español.",
+      "15 puntos mediante bonificaciones sin infracciones.",
+      "18 puntos si se realizan cursos periódicos de conducción segura y eficiente."
+    ],
+    "options_ru": [
+      "12 баллов, поскольку это неизменный потолок испанских прав.",
+      "15 баллов за счет бонусов за езду без нарушений.",
+      "18 баллов при прохождении регулярных курсов безопасного вождения."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El techo legal máximo del permiso por puntos en España es de 15 puntos (12 iniciales + 2 tras tres años sin multas + 1 tras otros tres años).",
+    "explanation_ru": "Абсолютный максимум баллов в Испании — 15 баллов. Больше 15 накопить невозможно ни при каких условиях.",
+    "trap_warning": "Абсолютный максимум баллов — 15 (не 12 и не 18)!",
+    "linguistic_focus": "Máximo legal de puntos: 15 puntos acumulables por buen comportamiento.",
+    "vocabulary_hints": [
+      {
+        "word": "máximo absoluto",
+        "ru": "абсолютный максимум"
+      },
+      {
+        "word": "15 puntos",
+        "ru": "15 баллов"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t10_s12",
+    "statement_id": "T10_S12",
+    "section_num": 3,
+    "question_es": "¿Cuáles son las únicas cantidades de puntos que la ley permite restar por la comisión de una infracción?",
+    "question_ru": "Какое количество баллов закон позволяет списывать за совершение одного правонарушения?",
+    "options_es": [
+      "Únicamente 2, 3, 4 o 6 puntos por infracción cometida.",
+      "Exclusivamente 1, 3 o 5 puntos.",
+      "Cualquier número entre 1 y 10 puntos según el criterio del agente."
+    ],
+    "options_ru": [
+      "Исключительно 2, 3, 4 или 6 баллов за совершенное правонарушение.",
+      "Исключительно 1, 3 или 5 баллов.",
+      "Любое число от 1 до 10 баллов по усмотрению сотрудника полиции."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La Ley de Tráfico solo tipifica detracciones de 2, 3, 4 o 6 puntos. No existen en la legislación española multas que resten 1 o 5 puntos.",
+    "explanation_ru": "В Испании баллы снимаются только номиналами: 2, 3, 4 или 6 баллов. Снятия 1 или 5 баллов в законе не существует!",
+    "trap_warning": "Снимаются ТОЛЬКО 2, 3, 4 или 6 баллов! 1 и 5 баллов не существует.",
+    "linguistic_focus": "Escala de detracción: únicamente 2, 3, 4 o 6 puntos por infracción.",
+    "vocabulary_hints": [
+      {
+        "word": "detracción de puntos",
+        "ru": "снятие баллов"
+      },
+      {
+        "word": "únicamente 2, 3, 4 o 6",
+        "ru": "только 2, 3, 4 или 6"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s13",
+    "statement_id": "T10_S13",
+    "section_num": 3,
+    "question_es": "¿Cuántos puntos del carné se pierden por utilizar el teléfono móvil sujetándolo con la mano mientras se conduce?",
+    "question_ru": "Сколько баллов водительского удостоверения снимается за использование мобильного телефона, удерживаемого в руке во время движения?",
+    "options_es": [
+      "3 puntos si la llamada dura menos de un minuto.",
+      "6 puntos, además de una sanción económica de 200 euros.",
+      "Ningún punto si el vehículo se encuentra parado ante un semáforo en rojo."
+    ],
+    "options_ru": [
+      "3 балла, если звонок длится менее одной минуты.",
+      "6 баллов, а также денежный штраф в размере 200 евро.",
+      "Ни одного балла, если машина стоит перед красным сигналом светофора."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La reforma de la Ley de Tráfico elevó a 6 puntos la detracción por conducir sujetando con la mano dispositivos de telefonía móvil.",
+    "explanation_ru": "По новой редакции закона держать телефон в руке за рулем наказывается списанием 6 баллов и штрафом 200€ (даже на светофоре!).",
+    "trap_warning": "Держать телефон в руке за рулем = минус 6 БАЛЛОВ!",
+    "linguistic_focus": "Móvil sujetándolo con la mano: pérdida de 6 puntos y 200 euros.",
+    "vocabulary_hints": [
+      {
+        "word": "sujetándolo con la mano",
+        "ru": "удерживая телефон в руке"
+      },
+      {
+        "word": "pérdida de 6 puntos",
+        "ru": "снятие 6 баллов"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t10_s14",
+    "statement_id": "T10_S14",
+    "section_num": 3,
+    "question_es": "¿Cuántos puntos se detraen a un conductor que no lleva abrochado el cinturón de seguridad mientras circula?",
+    "question_ru": "Сколько баллов снимается с водителя, который не пристегнут ремнем безопасности во время движения?",
+    "options_es": [
+      "2 puntos, si es la primera vez que comete la infracción.",
+      "6 puntos en cualquier vía interurbana.",
+      "4 puntos, además de una sanción económica de 200 euros."
+    ],
+    "options_ru": [
+      "2 балла, если нарушение совершено впервые.",
+      "6 баллов на любой загородной трассе.",
+      "4 балла, а также денежный штраф в размере 200 евро."
+    ],
+    "correct_index": 2,
+    "explanation_es": "No hacer uso del cinturón de seguridad, del casco de protección o de los sistemas de retención infantil (SRI) está castigado con la detracción de 4 puntos.",
+    "explanation_ru": "Непристегнутый ремень безопасности карается снятием 4 баллов и штрафом 200€ (ранее было 3 балла).",
+    "trap_warning": "Непристегнутый ремень = минус 4 балла (а не 3)!",
+    "linguistic_focus": "No usar cinturón de seguridad: detracción de 4 puntos y 200 euros.",
+    "vocabulary_hints": [
+      {
+        "word": "cinturón de seguridad",
+        "ru": "ремень безопасности"
+      },
+      {
+        "word": "detracción de 4 puntos",
+        "ru": "снятие 4 баллов"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s15",
+    "statement_id": "T10_S15",
+    "section_num": 3,
+    "question_es": "Como norma general, ¿cuál es el número máximo de puntos que puede perder un conductor en un solo día?",
+    "question_ru": "По общему правилу, каково максимальное количество баллов, которое может потерять водитель за один день?",
+    "options_es": [
+      "No existe tope diario para las infracciones graves.",
+      "8 puntos en un día, salvo que concurra alguna infracción muy grave.",
+      "4 puntos en vías urbanas y 6 puntos en autopistas."
+    ],
+    "options_ru": [
+      "Дневного лимита для грубых нарушений не существует.",
+      "8 баллов за день, кроме случаев совершения особо грубого нарушения.",
+      "4 балла в городе и 6 баллов на автомагистралях."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El tope ordinario diario de pérdida de puntos es de 8 puntos; no obstante, si se cometen infracciones muy graves (alcohol, drogas, temeraria), se pierden todos sin límite diario.",
+    "explanation_ru": "Максимальный суточный лимит списания — 8 баллов, НО при очень серьезных нарушениях (алкоголь, наркотики, антирадар) снимаются все баллы без ограничений.",
+    "trap_warning": "Суточный лимит — 8 баллов, НО при очень тяжких нарушениях сгорают ВСЕ баллы!",
+    "linguistic_focus": "Límite diario: máximo de 8 puntos al día, salvo infracciones muy graves.",
+    "vocabulary_hints": [
+      {
+        "word": "límite diario",
+        "ru": "суточный лимит"
+      },
+      {
+        "word": "salvo infracciones muy graves",
+        "ru": "кроме особо тяжких нарушений"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s16",
+    "statement_id": "T10_S16",
+    "section_num": 4,
+    "question_es": "¿Cada cuánto tiempo puede realizar un curso de sensibilización y reeducación vial para recuperación parcial de puntos un conductor no profesional?",
+    "question_ru": "Как часто может проходить курс переобучения для частичного восстановления баллов обычный водитель (не профессионал)?",
+    "options_es": [
+      "Una vez al año en cualquier momento.",
+      "Una vez cada dos años.",
+      "Cada seis meses si ha perdido más de la mitad de sus puntos."
+    ],
+    "options_ru": [
+      "Один раз в год в любое время.",
+      "Один раз в два года.",
+      "Каждые шесть месяцев, если он потерял больше половины своих баллов."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Los conductores particulares solo pueden realizar el curso de recuperación parcial (12 horas) una vez cada 2 años; los profesionales pueden hacerlo una vez al año.",
+    "explanation_ru": "Частный водитель может проходить курс частичного восстановления баллов (12 часов) не чаще чем 1 раз в 2 года.",
+    "trap_warning": "Частный водитель может проходить курс восстановления баллов только 1 раз в 2 года!",
+    "linguistic_focus": "Curso de recuperación parcial: una vez cada dos años para particulares.",
+    "vocabulary_hints": [
+      {
+        "word": "recuperación parcial",
+        "ru": "частичное восстановление"
+      },
+      {
+        "word": "una vez cada dos años",
+        "ru": "один раз в два года"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s17",
+    "statement_id": "T10_S17",
+    "section_num": 4,
+    "question_es": "¿Cuántos puntos se bonifican a un conductor por superar con éxito un curso homologado de conducción segura y eficiente?",
+    "question_ru": "Сколько баллов начисляется водителю за успешное прохождение сертифицированного курса безопасного и эффективного вождения?",
+    "options_es": [
+      "4 puntos directos sin límite máximo.",
+      "1 punto adicional por cada año de antigüedad acumulada sin sanciones firmes.",
+      "2 puntos adicionales, sin superar el máximo de 15 puntos."
+    ],
+    "options_ru": [
+      "4 балла напрямую без ограничения максимума.",
+      "1 дополнительный балл за каждый год стажа без вступивших в силу штрафов.",
+      "2 дополнительных балла без превышения потолка в 15 баллов."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Superar un curso oficial de conducción segura otorga una bonificación de 2 puntos, hasta alcanzar como máximo el techo legal de 15 puntos.",
+    "explanation_ru": "Курсы безопасного вождения премируются начислением 2 баллов в реестр водителя (но не выше 15).",
+    "trap_warning": "Курс безопасного вождения дает бонус +2 балла!",
+    "linguistic_focus": "Cursos de conducción segura: bonificación de 2 puntos hasta el tope de 15.",
+    "vocabulary_hints": [
+      {
+        "word": "conducción segura y eficiente",
+        "ru": "безопасное и эффективное вождение"
+      },
+      {
+        "word": "bonificación de dos puntos",
+        "ru": "бонус в 2 балла"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s18",
+    "statement_id": "T10_S18",
+    "section_num": 4,
+    "question_es": "¿Cuánto tiempo debe transcurrir sin cometer infracciones con pérdida de puntos para que un conductor recupere automáticamente los 12 puntos iniciales?",
+    "question_ru": "Сколько времени должно пройти без нарушений с потерей баллов, чтобы водитель автоматически вернул свои 12 исходных баллов?",
+    "options_es": [
+      "Dos años continuados sin sanciones firmes con pérdida de puntos.",
+      "Tres años continuados para cualquier infracción.",
+      "Un año para infracciones graves y tres años para infracciones muy graves."
+    ],
+    "options_ru": [
+      "Два года подряд без вступивших в силу штрафов со снятием баллов.",
+      "Три года подряд для любого нарушения.",
+      "Один год для грубых нарушений и три года для особо грубых нарушений."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Tras la reforma legal, el plazo para recuperar los 12 puntos por transcurso del tiempo quedó unificado en 2 años sin sanciones para todas las infracciones.",
+    "explanation_ru": "Срок автоматического восстановления до 12 баллов теперь ЕДИНЫЙ: ровно 2 года без нарушений для всех типов штрафов!",
+    "trap_warning": "Срок восстановления до 12 баллов — строго 2 ГОДА без штрафов!",
+    "linguistic_focus": "Recuperación por tiempo: dos años continuados sin infracciones para volver a 12 puntos.",
+    "vocabulary_hints": [
+      {
+        "word": "dos años continuados",
+        "ru": "два года подряд"
+      },
+      {
+        "word": "recuperar los 12 puntos",
+        "ru": "вернуть 12 баллов"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s19",
+    "statement_id": "T10_S19",
+    "section_num": 4,
+    "question_es": "Cuando un conductor pierde la totalidad de los puntos de su carné, ¿puede seguir conduciendo legalmente hasta que compre un coche nuevo?",
+    "question_ru": "Когда водитель теряет все баллы своего удостоверения, имеет ли он право продолжать водить автомобиль?",
+    "options_es": [
+      "Sí, dispone de tres meses de gracia para vías urbanas.",
+      "No, queda inhabilitado desde la notificación de pérdida de vigencia y debe entregar el carné.",
+      "Sí, si circula acompañado por un conductor experimentado."
+    ],
+    "options_ru": [
+      "Да, есть три месяца льготного периода для городских дорог.",
+      "Нет, он лишается права вождения с момента уведомления и обязан сдать права.",
+      "Да, если рядом едет опытный водитель."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La pérdida total de puntos declara la pérdida de vigencia del permiso; conducir a partir de la notificación formal es delito penal (art. 384 CP).",
+    "explanation_ru": "При 0 баллов водитель теряет право садиться за руль. Езда после уведомления является уголовным преступлением!",
+    "trap_warning": "При 0 баллов садиться за руль ЗАПРЕЩЕНО — это уголовное преступление!",
+    "linguistic_focus": "Pérdida de vigencia: inhabilitación absoluta para conducir y entrega física del carné.",
+    "vocabulary_hints": [
+      {
+        "word": "inhabilitado para conducir",
+        "ru": "лишен права вождения"
+      },
+      {
+        "word": "pérdida de vigencia",
+        "ru": "утрата действия прав"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s20",
+    "statement_id": "T10_S20",
+    "section_num": 4,
+    "question_es": "¿Cuánto tiempo debe esperar un conductor particular no profesional para poder obtener un nuevo permiso tras haber perdido todos los puntos por primera vez?",
+    "question_ru": "Сколько времени должен выждать обычный частный водитель, чтобы получить новые права после первой потери всех баллов?",
+    "options_es": [
+      "Seis meses desde la notificación.",
+      "Tres meses a contar desde la notificación de la pérdida de vigencia.",
+      "Un año completo para todos los conductores en cualquier primera pérdida."
+    ],
+    "options_ru": [
+      "Шесть месяцев с момента уведомления.",
+      "Три месяца с момента вручения решения об утрате силы прав.",
+      "Один полный год для всех водителей при первой потере прав."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El período de inhabilitación para conductores no profesionales es de 6 meses (3 meses para conductores profesionales) en la primera pérdida de vigencia.",
+    "explanation_ru": "Период ожидания (лишения прав) для обычного водителя составляет 6 месяцев (для профессионала — 3 месяца).",
+    "trap_warning": "Срок лишения за баллы: 6 месяцев для частников и 3 месяца для профи!",
+    "linguistic_focus": "Inhabilitación por puntos: seis meses para particulares (tres meses profesionales).",
+    "vocabulary_hints": [
+      {
+        "word": "seis meses",
+        "ru": "шесть месяцев"
+      },
+      {
+        "word": "tres meses para profesionales",
+        "ru": "три месяца для профессионалов"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s21",
+    "statement_id": "T10_S21",
+    "section_num": 4,
+    "question_es": "¿Qué requisitos formativos y de examen se exigen para recuperar el permiso tras agotar todos los puntos?",
+    "question_ru": "Какие требования по обучению и экзаменам предъявляются для восстановления прав после потери всех баллов?",
+    "options_es": [
+      "Únicamente pagar las tasas pendientes sin necesidad de ningún curso.",
+      "Repetir obligatoriamente el examen práctico de circulación por vías abiertas.",
+      "Superar un curso de 24 horas de sensibilización y aprobar un examen teórico en la Jefatura de Tráfico."
+    ],
+    "options_ru": [
+      "Исключительно оплатить госпошлину без прохождения каких-либо курсов.",
+      "Обязательно пересдать практический экзамен по вождению в городе.",
+      "Пройти 24-часовой курс переобучения и сдать теоретический экзамен в дорожной полиции DGT."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La recuperación del permiso tras perder todos los puntos exige realizar un curso de 24 horas y superar un examen teórico en Tráfico (no se repite el examen práctico).",
+    "explanation_ru": "Для возврата прав нужно отсидеть 24 часа курса и сдать теорию в DGT. Практику в городе заново сдавать НЕ нужно!",
+    "trap_warning": "Восстановление прав: курс 24 часа + ТЕОРИЯ (практику в городе сдавать НЕ нужно)!",
+    "linguistic_focus": "Recuperación tras pérdida total: curso de 24 horas y examen teórico en Tráfico.",
+    "vocabulary_hints": [
+      {
+        "word": "curso de 24 horas",
+        "ru": "курс 24 часа"
+      },
+      {
+        "word": "examen teórico en Tráfico",
+        "ru": "теоретический экзамен в DGT"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s22",
+    "statement_id": "T10_S22",
+    "section_num": 5,
+    "question_es": "¿Qué acredita y para qué sirve el permiso de circulación de un vehículo?",
+    "question_ru": "Что подтверждает и для чего служит свидетельство о регистрации автомобиля (Permiso de circulación)?",
+    "options_es": [
+      "Acredita que el vehículo cuenta con póliza de seguro a todo riesgo e inspección técnica vigente.",
+      "Acredita que el conductor ha superado el examen práctico.",
+      "Acredita la matriculación del vehículo y autoriza su circulación."
+    ],
+    "options_ru": [
+      "Подтверждает наличие полиса полного каско и действующего техосмотра.",
+      "Подтверждает сдачу практического экзамена водителем.",
+      "Подтверждает регистрацию ТС и разрешает его движение по дорогам."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El permiso de circulación es el documento que acredita la matrícula del vehículo y le autoriza legalmente a circular por las vías públicas.",
+    "explanation_ru": "Permiso de circulación — это техпаспорт автомобиля: он подтверждает регистрацию машины и дает право выезжать на дороги.",
+    "trap_warning": "Permiso de circulación относится к АВТОМОБИЛЮ (техпаспорт), а не к водителю!",
+    "linguistic_focus": "Permiso de circulación: acredita la matriculación y autoriza a circular.",
+    "vocabulary_hints": [
+      {
+        "word": "permiso de circulación",
+        "ru": "свидетельство о регистрации автомобиля"
+      },
+      {
+        "word": "acredita la matriculación",
+        "ru": "подтверждает постановку на учет"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s23",
+    "statement_id": "T10_S23",
+    "section_num": 5,
+    "question_es": "Si el titular de un vehículo cambia de domicilio, ¿en qué plazo máximo está obligado a comunicarlo a la Jefatura de Tráfico?",
+    "question_ru": "Если владелец автомобиля меняет адрес проживания, в какой максимальный срок он обязан уведомить об этом полицию Tráfico?",
+    "options_es": [
+      "En el plazo de 30 días naturales.",
+      "En el plazo de 15 días desde que se produzca el cambio de domicilio.",
+      "No está obligado a comunicarlo si el vehículo no sale de la provincia."
+    ],
+    "options_ru": [
+      "В срок 30 календарных дней.",
+      "В срок 15 дней с момента смены места жительства.",
+      "Он не обязан уведомлять, если автомобиль не выезжает за пределы провинции."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Cualquier variación en el domicilio del titular del permiso de circulación debe comunicarse a Tráfico en el plazo perentorio de 15 días.",
+    "explanation_ru": "О смене прописки владельца машины нужно уведомить дорожную полицию в течение 15 дней.",
+    "trap_warning": "Смена адреса владельца автомобиля сообщается в DGT в течение 15 ДНЕЙ!",
+    "linguistic_focus": "Cambio de domicilio del titular: plazo legal improrrogable de 15 días.",
+    "vocabulary_hints": [
+      {
+        "word": "cambio de domicilio",
+        "ru": "смена адреса / прописки"
+      },
+      {
+        "word": "plazo de 15 días",
+        "ru": "срок 15 дней"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t10_s24",
+    "statement_id": "T10_S24",
+    "section_num": 5,
+    "question_es": "Al vender un vehículo usado, ¿qué plazos tienen el vendedor y el comprador ante la Jefatura de Tráfico?",
+    "question_ru": "При продаже подержанного автомобиля какие сроки установлены для продавца и покупателя перед полицией Tráfico?",
+    "options_es": [
+      "El vendedor debe notificar la venta en 10 días y el comprador debe solicitar la transferencia a su nombre en 30 días.",
+      "El vendedor no tiene que hacer nada y el comprador dispone de un año.",
+      "Ambos disponen de un plazo idéntico de 60 días naturales."
+    ],
+    "options_ru": [
+      "Продавец обязан заявить о продаже за 10 дней, а покупатель обязан переоформить техпаспорт за 30 дней.",
+      "Продавец ничего делать не обязан, а у покупателя есть один год.",
+      "Оба имеют одинаковый срок 60 календарных дней."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En una compraventa: el vendedor dispone de 10 días para notificar la transmisión; el comprador tiene 30 días para tramitar el nuevo permiso de circulación.",
+    "explanation_ru": "Золотое правило купли-продажи DGT: продавцу дается 10 дней на уведомление о сделке, а покупателю — 30 дней на переоформление.",
+    "trap_warning": "Продажа авто: 10 дней продавцу и 30 дней покупателю!",
+    "linguistic_focus": "Transmisión de vehículo: 10 días el vendedor y 30 días el comprador.",
+    "vocabulary_hints": [
+      {
+        "word": "vendedor (10 días)",
+        "ru": "продавец (10 дней на уведомление)"
+      },
+      {
+        "word": "comprador (30 días)",
+        "ru": "покупатель (30 дней на переоформление)"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s25",
+    "statement_id": "T10_S25",
+    "section_num": 6,
+    "question_es": "Si instalamos en nuestro turismo un enganche homologado para arrastrar un remolque, ¿debemos legalizarlo en la ITV?",
+    "question_ru": "Если мы установили на наш легковой автомобиль сертифицированный фаркоп для прицепа, обязаны ли мы оформить его в ITV?",
+    "options_es": [
+      "Sí, es una reforma de importancia que debe inspeccionarse y anotarse en la tarjeta ITV.",
+      "No, si el enganche está homologado de fábrica no requiere trámite.",
+      "Sí, pero cuando el remolque supere los 1.500 kg de MMA."
+    ],
+    "options_ru": [
+      "Да, это существенное изменение, которое нужно проверить и внести в карту ITV.",
+      "Нет, если фаркоп сертифицирован с завода, оформление не требуется.",
+      "Да, но когда прицеп превышает 1500 кг MMA."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Instalar un enganche se considera reforma de importancia: es obligatorio pasar por la estación ITV para su inspección e inscripción en la tarjeta técnica.",
+    "explanation_ru": "Установка фаркопа — это reforma de importancia. Ее обязательно нужно зарегистрировать и вписать в карту ITV в течение установленного срока.",
+    "trap_warning": "Любой фаркоп требует обязательного техосмотра и записи в карте ITV!",
+    "linguistic_focus": "Reformas de importancia (enganche): homologación e inscripción obligatoria en tarjeta ITV.",
+    "vocabulary_hints": [
+      {
+        "word": "enganche de remolque",
+        "ru": "фаркоп для прицепа"
+      },
+      {
+        "word": "reforma de importancia",
+        "ru": "существенное изменение конструкции"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s26",
+    "statement_id": "T10_S26",
+    "section_num": 6,
+    "question_es": "Un turismo particular nuevo matriculado hace seis años, ¿con qué periodicidad debe pasar la inspección técnica periódica (ITV)?",
+    "question_ru": "Новый частный легковой автомобиль, зарегистрированный шесть лет назад, с какой периодичностью обязан проходить техосмотр (ITV)?",
+    "options_es": [
+      "Cada año de forma obligatoria a partir del cuarto año desde su matriculación.",
+      "Cada dos años (entre 4 y 10 años de antigüedad).",
+      "Sigue exento de pasar la ITV hasta que cumpla ocho años de antigüedad."
+    ],
+    "options_ru": [
+      "Ежегодно в обязательном порядке начиная с четвертого года после регистрации.",
+      "Каждые два года (возраст от 4 до 10 лет).",
+      "Остается освобожденным от прохождения ITV до достижения восьми лет."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Los turismos particulares pasan la ITV: hasta 4 años exentos; de 4 a 10 años cada 2 años (bienal); y con más de 10 años, anualmente.",
+    "explanation_ru": "Машине 6 лет — она попадает в интервал «от 4 до 10 лет», поэтому техосмотр проходится каждые 2 года.",
+    "trap_warning": "Возраст от 4 до 10 лет = техосмотр раз в 2 года (bienal)!",
+    "linguistic_focus": "Periodicidad ITV turismos: de 4 a 10 años de antigüedad se pasa cada 2 años.",
+    "vocabulary_hints": [
+      {
+        "word": "de 4 a 10 años",
+        "ru": "от 4 до 10 лет возраста"
+      },
+      {
+        "word": "bienal (cada dos años)",
+        "ru": "раз в два года"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s27",
+    "statement_id": "T10_S27",
+    "section_num": 6,
+    "question_es": "¿A los cuántos años de antigüedad debe pasar su primera inspección técnica periódica (ITV) un ciclomotor de dos ruedas?",
+    "question_ru": "Через сколько лет после первой регистрации обязан пройти свой первый техосмотр (ITV) двухколесный мопед?",
+    "options_es": [
+      "A los cuatro años desde su primera matriculación, igual que los turismos y motos.",
+      "A los dos años desde su matriculación.",
+      "A los tres años, pasando después cada dos años."
+    ],
+    "options_ru": [
+      "Через четыре года с момента первой регистрации, как легковые авто и мотоциклы.",
+      "Через два года с момента регистрации.",
+      "Через три года, а затем каждые два года."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Los ciclomotores están exentos de ITV durante los primeros 3 años; superados los 3 años, pasan la ITV cada 2 años de por vida.",
+    "explanation_ru": "Мопеды проходят первую ITV в возрасте 3 лет (в отличие от мотоциклов и легковых машин, у которых первая проверка в 4 года!).",
+    "trap_warning": "Мопеды проходят первую ITV через 3 года, а мотоциклы — через 4 года!",
+    "linguistic_focus": "ITV ciclomotores: exentos hasta los 3 años y luego bienal.",
+    "vocabulary_hints": [
+      {
+        "word": "ciclomotores (tres años)",
+        "ru": "мопеды (первая проверка через 3 года)"
+      },
+      {
+        "word": "bienal de por vida",
+        "ru": "каждые два года пожизненно"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s28",
+    "statement_id": "T10_S28",
+    "section_num": 6,
+    "question_es": "¿Dónde debe colocarse obligatoriamente la pegatina de la ITV (señal V-19) en un turismo?",
+    "question_ru": "Где обязательно должна быть наклеена наклейка пройденного техосмотра ITV (сигнал V-19) в легковом автомобиле?",
+    "options_es": [
+      "En el centro de la luneta posterior para que la vean los coches que nos siguen.",
+      "En el ángulo inferior izquierdo del parabrisas junto al retrovisor.",
+      "En el ángulo superior derecho del parabrisas por su cara interior."
+    ],
+    "options_ru": [
+      "Посередине заднего стекла, чтобы ее видели едущие сзади автомобили.",
+      "В левом нижнем углу лобового стекла рядом с зеркалом.",
+      "В правом верхнем углу лобового стекла с внутренней стороны."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La señal V-19 de la ITV debe colocarse en el ángulo superior derecho del parabrisas por su cara interior (visto desde dentro del coche).",
+    "explanation_ru": "Наклейка ITV клеится строго в правом верхнем углу лобового стекла изнутри салона.",
+    "trap_warning": "Наклейка ITV клеится СВЕРХУ СПРАВА изнутри лобового стекла!",
+    "linguistic_focus": "Señal V-19 (ITV): ángulo superior derecho del parabrisas por su cara interior.",
+    "vocabulary_hints": [
+      {
+        "word": "ángulo superior derecho",
+        "ru": "правый верхний угол"
+      },
+      {
+        "word": "cara interior del parabrisas",
+        "ru": "внутренняя сторона лобового стекла"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s29",
+    "statement_id": "T10_S29",
+    "section_num": 6,
+    "question_es": "Si un turismo obtiene un resultado DESFAVORABLE en la inspección técnica (ITV) por defectos graves, ¿para qué desplazamientos está autorizado?",
+    "question_ru": "Если легковой автомобиль получил НЕБЛАГОПРИЯТНЫЙ (Desfavorable) результат техосмотра из-за серьезных неисправностей, для каких поездок он допущен?",
+    "options_es": [
+      "Para ir de la estación ITV al taller y volver a la ITV en un plazo de dos meses.",
+      "Puede circular normalmente dos meses hasta obtener cita en taller.",
+      "Debe inmovilizarse y trasladarse obligatoriamente en grúa."
+    ],
+    "options_ru": [
+      "Для поездки со станции ITV в автосервис и обратно на ITV в течение двух месяцев.",
+      "Может обычно ездить два месяца до записи в автосервис.",
+      "Должен быть задержан и перевезен обязательно на эвакуаторе."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Con ITV desfavorable el vehículo solo puede circular para ir al taller y volver a la ITV en el plazo máximo de 2 meses. (La grúa obligatoria es para ITV negativa).",
+    "explanation_ru": "При ITV Desfavorable можно ехать своим ходом, но ТОЛЬКО в автосервис и обратно на техосмотр в течение 2 месяцев.",
+    "trap_warning": "ITV Desfavorable = ехать можно ТОЛЬКО в автосервис и на ITV!",
+    "linguistic_focus": "ITV Desfavorable: autorizado exclusivamente para desplazarse al taller y volver a la ITV.",
+    "vocabulary_hints": [
+      {
+        "word": "ITV desfavorable",
+        "ru": "неблагоприятный техосмотр (дефекты graves)"
+      },
+      {
+        "word": "exclusivamente al taller y a la ITV",
+        "ru": "только в сервис и на техосмотр"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s30",
+    "statement_id": "T10_S30",
+    "section_num": 6,
+    "question_es": "¿Cuál es la consecuencia directa de obtener un resultado NEGATIVO en la inspección técnica periódica (ITV)?",
+    "question_ru": "Каковы прямые последствия получения результата «ОТРИЦАТЕЛЬНЫЙ» (Negativa) при прохождении техосмотра ITV?",
+    "options_es": [
+      "Se concede un plazo de quince días para circular solo de día con las luces encendidas.",
+      "El vehículo queda inmovilizado de inmediato y su traslado al taller debe realizarse obligatoriamente mediante grúa.",
+      "El vehículo puede circular hasta el taller siempre que lo conduzca un mecánico profesional."
+    ],
+    "options_ru": [
+      "Предоставляется льготный срок 15 дней для поездок только днем с включенными фарами.",
+      "Автомобиль немедленно арестовывается на станции, а его транспортировка в сервис разрешена только на эвакуаторе.",
+      "Автомобиль может доехать до сервиса при условии, что им управляет профессиональный автомеханик."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Con resultado Negativo (defectos muy graves que suponen peligro inminente), está totalmente prohibido circular por medios propios: el traslado debe hacerse obligatoriamente en grúa.",
+    "explanation_ru": "При ITV Negativa машина признана смертельно опасной: ехать своим ходом нельзя ни метра, только на эвакуаторе!",
+    "trap_warning": "ITV Negativa = эвакуатор ОБЯЗАТЕЛЕН, своим ходом ехать запрещено!",
+    "linguistic_focus": "ITV Negativa: inmovilización inmediata y traslado obligatorio en grúa.",
+    "vocabulary_hints": [
+      {
+        "word": "ITV negativa",
+        "ru": "отрицательный техосмотр (опасность muy grave)"
+      },
+      {
+        "word": "traslado obligatorio mediante grúa",
+        "ru": "перевозка строго на эвакуаторе"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s31",
+    "statement_id": "T10_S31",
+    "section_num": 7,
+    "question_es": "Un turismo que no se utiliza nunca y que permanece siempre estacionado en el garaje privado cerrado de una vivienda, ¿está obligado a tener seguro en vigor?",
+    "question_ru": "Легковой автомобиль, который никогда не эксплуатируется и постоянно стоит в закрытом частном гараже дома, обязан ли иметь действующую страховку?",
+    "options_es": [
+      "Sí, todo vehículo matriculado requiere seguro salvo que tramite su baja temporal en Tráfico.",
+      "No, los vehículos guardados en garajes privados están exentos.",
+      "Sí, cuando el garaje tenga acceso directo a una vía pública."
+    ],
+    "options_ru": [
+      "Да, любое зарегистрированное ТС требует страховки, если не оформлена временная baja в DGT.",
+      "Нет, автомобили в частных гаражах освобождены от страховки.",
+      "Да, когда гараж имеет прямой выезд на общественную дорогу."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Todo vehículo matriculado debe mantener el seguro obligatorio de responsabilidad civil en vigor, aunque no circule y esté en garaje, salvo que se dé de baja en Tráfico.",
+    "explanation_ru": "Классическая ловушка DGT: машина в гараже ОБЯЗАНА быть застрахована, пока с нее не сняли номера (baja temporal)!",
+    "trap_warning": "Даже стоящая в гараже неисправная машина ОБЯЗАНА иметь страховку, пока не оформлена baja temporal!",
+    "linguistic_focus": "Seguro obligatorio: preceptivo para todo vehículo matriculado, incluso en garaje privado.",
+    "vocabulary_hints": [
+      {
+        "word": "estacionado en garaje privado",
+        "ru": "стоящий в частном гараже"
+      },
+      {
+        "word": "baja temporal en Tráfico",
+        "ru": "временное снятие с учета в полиции"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t10_s32",
+    "statement_id": "T10_S32",
+    "section_num": 7,
+    "question_es": "En un accidente de tráfico con culpa exclusiva de nuestro conductor, ¿cubre el Seguro Obligatorio de Responsabilidad Civil los daños corporales de dicho conductor?",
+    "question_ru": "В ДТП, произошедшем по исключительной вине нашего водителя, покрывает ли обязательная страховка (SOA) телесные повреждения самого виновного водителя?",
+    "options_es": [
+      "No, el Seguro Obligatorio excluye los daños corporales del propio conductor culpable.",
+      "Sí, cubre los gastos médicos de todos los implicados.",
+      "Sí, siempre que llevara cinturón y diera 0,0 en alcohol."
+    ],
+    "options_ru": [
+      "Нет, обязательная страховка исключает травмы самого виновного водителя.",
+      "Да, покрывает медицинские расходы всех участников аварии.",
+      "Да, если он был пристегнут и имел 0,0 промилле алкоголя."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El Seguro Obligatorio cubre a terceros perjudicados (incluidos los pasajeros de nuestro coche), pero NUNCA cubre los daños corporales ni materiales del conductor culpable.",
+    "explanation_ru": "ОСАГО (Seguro Obligatorio) защищает только третьих лиц. Сам виновный водитель выплат за свои травмы по обязательной страховке НЕ получает!",
+    "trap_warning": "Обязательная страховка НЕ оплачивает лечение виновного водителя!",
+    "linguistic_focus": "Seguro obligatorio: excluye los daños corporales del conductor culpable.",
+    "vocabulary_hints": [
+      {
+        "word": "conductor culpable",
+        "ru": "виновный водитель"
+      },
+      {
+        "word": "daños corporales excluidos",
+        "ru": "исключенные травмы (не подлежат выплате)"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s33",
+    "statement_id": "T10_S33",
+    "section_num": 7,
+    "question_es": "¿Es obligatorio llevar a bordo del vehículo el recibo en papel que justifica el pago del seguro obligatorio?",
+    "question_ru": "Обязан ли водитель возить в автомобиле бумажную квитанцию об оплате обязательной страховки?",
+    "options_es": [
+      "Sí, no llevar el recibo en papel conlleva multa de 200 euros.",
+      "Sí, cuando se circule por autopistas o vías interurbanas.",
+      "No, los agentes comprueban la vigencia telemáticamente en el fichero FIVA."
+    ],
+    "options_ru": [
+      "Да, отсутствие бумажной квитанции влечет штраф 200 евро.",
+      "Да, при движении по автомагистралям и загородным дорогам.",
+      "Нет, полиция проверяет действие полиса электронно через базу FIVA."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Ya no es obligatorio llevar el justificante bancario de pago del seguro en el coche: la Guardia Civil y policías locales comprueban telemáticamente la póliza en el FIVA.",
+    "explanation_ru": "Бумажную квитанцию об оплате страховки возить больше не требуется: полиция проверяет наличие страховки по электронной базе FIVA.",
+    "trap_warning": "Бумажная квитанция страховки в машине больше НЕ обязательна (проверяется по FIVA)!",
+    "linguistic_focus": "Recibo del seguro: no es obligatorio llevarlo físicamente por consulta telemática en FIVA.",
+    "vocabulary_hints": [
+      {
+        "word": "recibo en papel",
+        "ru": "бумажная квитанция"
+      },
+      {
+        "word": "fichero FIVA",
+        "ru": "электронная база данных застрахованных ТС (FIVA)"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s34",
+    "statement_id": "T10_S34",
+    "section_num": 7,
+    "question_es": "¿A qué sanciones se expone el propietario de un turismo que circula sin haber contratado el seguro obligatorio de responsabilidad civil?",
+    "question_ru": "Какому наказанию подвергается владелец легкового автомобиля, который ездит без оформления обязательной страховки?",
+    "options_es": [
+      "Únicamente a una advertencia verbal si no ha causado ningún accidente en el último año.",
+      "A una sanción económica de 601 a 3.005 euros y a la inmovilización cautelar inmediata del vehículo con depósito en grúa.",
+      "A la pérdida de 6 puntos del permiso de conducción sin sanción pecuniaria."
+    ],
+    "options_ru": [
+      "Исключительно к устному предупреждению, если за последний год он не совершал аварий.",
+      "К штрафу от 601 до 3005 евро и немедленному задержанию автомобиля с эвакуацией на штрафстоянку.",
+      "К снятию 6 баллов водительского удостоверения без денежного штрафа."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Circular sin seguro conlleva una multa de 601 a 3.005 euros y la inmovilización inmediata del vehículo en depósito municipal, aunque no resta puntos.",
+    "explanation_ru": "Езда без страховки карается штрафом от 601 до 3005 евро и немедленным арестом машины на штрафстоянку (баллы за это не снимаются).",
+    "trap_warning": "Езда без страховки — штраф от 601 до 3005€ и эвакуатор!",
+    "linguistic_focus": "Carecer de seguro: multa de 601 a 3.005 euros e inmovilización cautelar del vehículo.",
+    "vocabulary_hints": [
+      {
+        "word": "inmovilización cautelar",
+        "ru": "задержание (арест) автомобиля"
+      },
+      {
+        "word": "de 601 a 3.005 euros",
+        "ru": "от 601 до 3005 евро"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s35",
+    "statement_id": "T10_S35",
+    "section_num": 8,
+    "question_es": "¿Cuál es el orden cronológico correcto que debe seguir el conductor para regular los elementos del puesto de conducción antes de iniciar la marcha?",
+    "question_ru": "Каков правильный порядок действий водителя при регулировке элементов водительского места перед началом движения?",
+    "options_es": [
+      "1º Asiento (distancia y altura) -> 2º Respaldo -> 3º Apoyacabezas -> 4º Espejos retrovisores -> 5º Cinturón de seguridad.",
+      "1º Espejos retrovisores -> 2º Cinturón de seguridad -> 3º Asiento y respaldo -> 4º Apoyacabezas.",
+      "1º Cinturón de seguridad -> 2º Puesta en marcha del motor -> 3º Retrovisores durante la marcha."
+    ],
+    "options_ru": [
+      "1º Положение сиденья -> 2º Наклон спинки -> 3º Подголовник -> 4º Зеркала заднего вида -> 5º Ремень безопасности.",
+      "1º Зеркала заднего вида -> 2º Ремень безопасности -> 3º Сиденье и спинка -> 4º Подголовник.",
+      "1º Ремень безопасности -> 2º Запуск двигателя -> 3º Настройка зеркал во время движения."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Primero se ajusta la posición del cuerpo (asiento, respaldo y apoyacabezas), luego los retrovisores en función de esa postura y, finalmente, se abrocha el cinturón.",
+    "explanation_ru": "Сначала настраивается сиденье и посадка, потом под эту позу зеркала, и в самом конце пристегивается ремень безопасности.",
+    "trap_warning": "Сначала сиденье, ПОТОМ зеркала, и в конце — РЕМЕНЬ!",
+    "linguistic_focus": "Secuencia de reglaje: 1º asiento -> 2º respaldo -> 3º apoyacabezas -> 4º espejos -> 5º cinturón.",
+    "vocabulary_hints": [
+      {
+        "word": "secuencia de reglaje",
+        "ru": "последовательность настроек"
+      },
+      {
+        "word": "antes de iniciar la marcha",
+        "ru": "перед началом движения"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s36",
+    "statement_id": "T10_S36",
+    "section_num": 8,
+    "question_es": "¿Cuál debe ser la distancia máxima recomendada entre el reposacabezas y la parte posterior de la cabeza del conductor?",
+    "question_ru": "Каким должно быть максимальное рекомендованное расстояние между подголовником и затылком водителя?",
+    "options_es": [
+      "Al menos 15 centímetros para permitir la libre movilidad del cuello.",
+      "Exactamente 10 centímetros en cualquier tipo de vehículo.",
+      "La menor posible, y nunca superior a 4 centímetros."
+    ],
+    "options_ru": [
+      "Не менее 15 сантиметров, чтобы шея могла свободно двигаться.",
+      "Ровно 10 сантиметров в автомобилях любого типа.",
+      "Как можно меньшим, и ни в коем случае не более 4 сантиметров."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La distancia entre la cabeza y el reposacabezas debe ser mínima para evitar el latigazo cervical, sin superar nunca los 4 centímetros.",
+    "explanation_ru": "Зазор между затылком и подголовником должен быть минимальным — не более 4 см, чтобы голова не разогналась при ударе сзади.",
+    "trap_warning": "Расстояние до подголовника — НЕ БОЛЕЕ 4 САНТИМЕТРОВ!",
+    "linguistic_focus": "Apoyacabezas: distancia respecto a la cabeza nunca superior a 4 cm.",
+    "vocabulary_hints": [
+      {
+        "word": "distancia nunca superior a 4 cm",
+        "ru": "расстояние не более 4 см"
+      },
+      {
+        "word": "prevenir latigazo cervical",
+        "ru": "предотвратить хлыстовую травму шеи"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s37",
+    "statement_id": "T10_S37",
+    "section_num": 8,
+    "question_es": "En un turismo convencional que circula con equipaje voluminoso que tapa por completo la luneta trasera impidiendo la visibilidad por el retrovisor interior central, ¿qué retrovisores son obligatorios?",
+    "question_ru": "В легковом автомобиле крупногабаритный багаж полностью закрыл заднее стекло, сделав невозможным обзор через салонное зеркало. Какие зеркала становятся обязательными?",
+    "options_es": [
+      "Pasan a ser obligatorios los dos retrovisores exteriores (izquierdo y derecho).",
+      "Sigue siendo obligatorio el exterior izquierdo y opcional el derecho.",
+      "Está prohibido circular con la luneta trasera tapada por equipaje incluso llevando dos espejos exteriores."
+    ],
+    "options_ru": [
+      "Обязательными становятся оба наружных зеркала (левое и правое).",
+      "Обязательным остается левое наружное зеркало, а правое — добровольно.",
+      "Запрещено ехать с закрытым багажом задним стеклом даже при наличии двух наружных зеркал."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Si el retrovisor interior queda tapado o inutilizado, el espejo retrovisor exterior derecho pasa a ser estrictamente obligatorio (junto con el izquierdo).",
+    "explanation_ru": "Если салонное зеркало перекрыто вещами или прицепом, правое наружное зеркало становится СТРОГО ОБЯЗАТЕЛЬНЫМ!",
+    "trap_warning": "Если салонное зеркало закрыто — правое зеркало становится ОБЯЗАТЕЛЬНЫМ!",
+    "linguistic_focus": "Espejos retrovisores: el exterior derecho es obligatorio si el interior queda tapado.",
+    "vocabulary_hints": [
+      {
+        "word": "retrovisor interior tapado",
+        "ru": "закрытое салонное зеркало"
+      },
+      {
+        "word": "ambos retrovisores exteriores obligatorios",
+        "ru": "оба наружных зеркала обязательны"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t10_s38",
+    "statement_id": "T10_S38",
+    "section_num": 8,
+    "question_es": "Al conducir un turismo equipado con caja de cambios automática, ¿cómo debe utilizarse el pie izquierdo?",
+    "question_ru": "При управлении легковым автомобилем с автоматической коробкой передач как водитель должен задействовать левую ногу?",
+    "options_es": [
+      "Sobre el pedal de freno, dejando el pie derecho para el acelerador.",
+      "Quieto en el reposapiés, usando el pie derecho tanto para frenar como para acelerar.",
+      "Alternando entre freno y acelerador según el cansancio."
+    ],
+    "options_ru": [
+      "На педали тормоза, оставляя правую ногу для педали газа.",
+      "Неподвижно на подставке, управляя и тормозом, и газом только правой ногой.",
+      "Поочередно нажимая на тормоз и газ по мере усталости."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En un vehículo automático, el pie izquierdo nunca acciona pedales: permanece inmóvil en el reposapiés. El pie derecho acciona tanto el acelerador como el freno.",
+    "explanation_ru": "На автомате левая нога ВСЕГДА стоит на подставке для отдыха (reposapiés). Тормоз и газ нажимаются ТОЛЬКО правой ногой!",
+    "trap_warning": "На машине-автомате левая нога ВСЕГДА отдыхает на reposapiés!",
+    "linguistic_focus": "Cambio automático: pie izquierdo inmóvil en el reposapiés y pie derecho para freno y acelerador.",
+    "vocabulary_hints": [
+      {
+        "word": "cambio automático",
+        "ru": "автоматическая коробка передач"
+      },
+      {
+        "word": "reposapiés",
+        "ru": "подставка для левой ноги"
+      }
+    ],
+    "is_trap": false
+  }
+]

@@ -1,0 +1,2015 @@
+[
+  {
+    "id": "T00_S01",
+    "section_num": 1,
+    "source_text_es": "A efectos de la legislación sobre tráfico, se entiende por vehículo todo aparato apto para circular por las vías o terrenos públicos o privados aptos para el tráfico rodado, independientemente de que disponga o no de motor.",
+    "translation_ru": "В целях законодательства о дорожном движении под транспортным средством понимается любое устройство, пригодное для движения по дорогам или общественным либо частным территориям, открытым для движения, независимо от наличия или отсутствия двигателя.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Locución prepositiva de delimitación legal ('A efectos de la legislación sobre tráfico') + Pasiva refleja definitoria ('se entiende por vehículo') + Sujeto definitorio universal ('todo aparato apto para circular...') + Concesiva de independencia técnica ('independientemente de que disponga o no de motor')",
+      "deontic_modality": "Definición jurídica marco",
+      "modality_markers": [
+        "se entiende por",
+        "todo aparato apto",
+        "independientemente de que disponga o no"
+      ],
+      "target_subjects": [
+        "aparatos rodantes",
+        "usuarios de la vía"
+      ],
+      "conditions_and_exceptions": "Abarca ciclos, patinetes, vehículos de tracción animal y vehículos a motor.",
+      "legal_consequences": "Estar sometido a la Ley sobre Tráfico y al Reglamento General de Circulación.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "понимается",
+        "любое устройство, пригодное",
+        "независимо от наличия или отсутствия"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "vehículo",
+        "term_ru": "транспортное средство",
+        "context": "definición genérica de aparato rodante apto para circular"
+      },
+      {
+        "term_es": "apto para circular",
+        "term_ru": "пригодный для движения",
+        "context": "requisito funcional operativo"
+      },
+      {
+        "term_es": "tráfico rodado",
+        "term_ru": "колесное движение / дорожное движение",
+        "context": "circulación ordinaria de vehículos"
+      },
+      {
+        "term_es": "vías o terrenos públicos o privados",
+        "term_ru": "общественные или частные дороги/территории",
+        "context": "ámbito de aplicación de la ley"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "1. Conceptos básicos y personas",
+    "section_title_ru": "1. Базовые понятия и участники движения"
+  },
+  {
+    "id": "T00_S02",
+    "section_num": 1,
+    "source_text_es": "Vehículo de motor es aquel vehículo provisto de un motor para su propulsión; la ley excluye expresamente de esta consideración a los ciclomotores, los tranvías, los vehículos para personas de movilidad reducida, los ciclos de pedaleo asistido y los vehículos de movilidad personal (VMP).",
+    "translation_ru": "Механическое транспортное средство (vehículo de motor) — это транспортное средство, оснащенное двигателем для приведения его в движение; закон прямо исключает из этой категории мопеды, трамваи, ТС для лиц с ограниченной подвижностью, велосипеды с ассистентом педалирования и средства индивидуальной мобильности (VMP).",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición atributiva ('Vehículo de motor es aquel vehículo provisto de...') + Coordinada adversativa con exclusión taxativa ('la ley excluye expresamente de esta consideración a...') + Enumeración exhaustiva de exclusiones",
+      "deontic_modality": "Delimitación conceptual y exclusión taxativa deóntica",
+      "modality_markers": [
+        "provisto de un motor",
+        "excluye expresamente",
+        "de esta consideración"
+      ],
+      "target_subjects": [
+        "ciclomotores",
+        "tranvías",
+        "vehículos de movilidad reducida",
+        "VMP",
+        "bicicletas eléctricas"
+      ],
+      "conditions_and_exceptions": "Tener motor NO convierte automáticamente a un aparato en 'vehículo de motor' si la ley lo excluye.",
+      "legal_consequences": "Las señales de prohibición que rezan 'prohibido a vehículos de motor' no afectan a los ciclomotores salvo especificación.",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "оснащенное двигателем",
+        "прямо исключает",
+        "из этой категории"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "vehículo de motor",
+        "term_ru": "механическое транспортное средство",
+        "context": "concepto legal con exclusiones específicas"
+      },
+      {
+        "term_es": "propulsión",
+        "term_ru": "приведение в движение / тяга",
+        "context": "fuerza motriz para avanzar"
+      },
+      {
+        "term_es": "excluye expresamente",
+        "term_ru": "прямо исключает",
+        "context": "cláusula legal restrictiva"
+      },
+      {
+        "term_es": "ciclomotor",
+        "term_ru": "мопед",
+        "context": "vehículo con motor pero legalmente no considerado vehículo de motor"
+      }
+    ],
+    "deontic_class": "excepcion",
+    "section_title_es": "1. Conceptos básicos y personas",
+    "section_title_ru": "1. Базовые понятия и участники движения"
+  },
+  {
+    "id": "T00_S03",
+    "section_num": 1,
+    "source_text_es": "Automóvil es el vehículo de motor que sirve normalmente para el transporte de personas o cosas, o de ambas a la vez, o para la tracción de otros vehículos con aquel fin, quedando excluidos de esta definición los vehículos especiales.",
+    "translation_ru": "Автомобиль — это механическое транспортное средство, предназначенное обычно для перевозки людей или грузов, либо того и другого одновременно, или для буксировки других транспортных средств с этой целью; из этого определения исключаются специальные транспортные средства.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición nuclear ('Automóvil es el vehículo de motor que...') + Adverbio delimitador modal ('normalmente') + Finalidades disyuntivas ('para el transporte de... o la tracción...') + Cláusula absolutiva de exclusión ('quedando excluidos de esta definición los vehículos especiales')",
+      "deontic_modality": "Definición legal de categoría con exclusión reglamentaria",
+      "modality_markers": [
+        "sirve normalmente para",
+        "con aquel fin",
+        "quedando excluidos"
+      ],
+      "target_subjects": [
+        "automóviles",
+        "vehículos especiales"
+      ],
+      "conditions_and_exceptions": "Los tractores agrícolas y máquinas de obras tienen motor pero son vehículos especiales, NO automóviles.",
+      "legal_consequences": "Afecta a la tipología de permisos requeridos (B vs LVA/licencias especiales) e inspecciones ITV.",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "предназначенное обычно для",
+        "с этой целью",
+        "исключаются"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "automóvil",
+        "term_ru": "автомобиль",
+        "context": "vehículo de motor para personas/carga con exclusión de vehículos especiales"
+      },
+      {
+        "term_es": "transporte de personas o cosas",
+        "term_ru": "перевозка людей или грузов",
+        "context": "función primaria del automóvil"
+      },
+      {
+        "term_es": "tracción de otros vehículos",
+        "term_ru": "буксировка / тяга других ТС",
+        "context": "función de arrastre autorizada"
+      },
+      {
+        "term_es": "vehículos especiales",
+        "term_ru": "специальные транспортные средства",
+        "context": "maquinaria agrícola y de obras exceptuada de automóvil"
+      }
+    ],
+    "deontic_class": "excepcion",
+    "section_title_es": "1. Conceptos básicos y personas",
+    "section_title_ru": "1. Базовые понятия и участники движения"
+  },
+  {
+    "id": "T00_S04",
+    "section_num": 1,
+    "source_text_es": "Ciclo es el vehículo de dos ruedas por lo menos, accionado por el esfuerzo muscular de las personas que lo ocupan, en particular mediante pedales o manivelas; la bicicleta es un ciclo de dos ruedas accionado exclusivamente por el esfuerzo humano.",
+    "translation_ru": "Цикл (велосипедное ТС) — это транспортное средство, имеющее как минимум два колеса, приводимое в движение мускульным усилием находящихся на нем лиц, в частности с помощью педалей или рукояток; велосипед — это двухколесный цикл, приводимый в движение исключительно мускульной силой человека.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición genérica ('Ciclo es el vehículo de dos ruedas por lo menos...') + Participio modal pasivo ('accionado por el esfuerzo muscular...') + Ejemplificación instrumental ('en particular mediante pedales o manivelas') + Yuxtaposición definitoria específica ('la bicicleta es un ciclo de dos ruedas...')",
+      "deontic_modality": "Definición estructural técnica",
+      "modality_markers": [
+        "por lo menos",
+        "accionado por el esfuerzo muscular",
+        "en particular"
+      ],
+      "target_subjects": [
+        "ciclos",
+        "bicicletas"
+      ],
+      "conditions_and_exceptions": "Pueden tener más de 2 ruedas (triciclos, cuatriciclos a pedales).",
+      "legal_consequences": "Sujetos a las normas de circulación por arcén o calzada ciclista y casco obligatorio en interurbano.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "как минимум",
+        "приводимое в движение мускульным усилием",
+        "в частности",
+        "исключительно"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "ciclo",
+        "term_ru": "цикл / велосипедное транспортное средство",
+        "context": "categoría genérica de propulsión muscular"
+      },
+      {
+        "term_es": "esfuerzo muscular",
+        "term_ru": "мускульное усилие",
+        "context": "fuente de energía humana"
+      },
+      {
+        "term_es": "pedales o manivelas",
+        "term_ru": "педали или рукоятки",
+        "context": "mecanismo de transmisión"
+      },
+      {
+        "term_es": "dos ruedas por lo menos",
+        "term_ru": "минимум два колеса",
+        "context": "parámetro geométrico legal"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "1. Conceptos básicos y personas",
+    "section_title_ru": "1. Базовые понятия и участники движения"
+  },
+  {
+    "id": "T00_S05",
+    "section_num": 2,
+    "source_text_es": "La bicicleta de pedales con pedaleo asistido (EPAC) es un ciclo equipado con un motor eléctrico auxiliar cuya potencia continua nominal máxima no supera los 250 W, y cuya propulsión se interrumpe preceptivamente cuando el ciclista deja de pedalear o cuando la velocidad alcanza los 25 km/h, conservando la calificación legal de ciclo.",
+    "translation_ru": "Велосипед с ассистентом педалирования (EPAC) — это велосипед, оснащенный вспомогательным электродвигателем, максимальная номинальная длительная мощность которого не превышает 250 Вт, а подача мощности обязательно прекращается, когда велосипедист перестает крутить педали или когда скорость достигает 25 км/ч, сохраняя юридический статус велосипеда.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto específico ('La bicicleta con pedaleo asistido') + Definición técnica ('es un ciclo equipado con...') + Relativas adjetivas limitativas ('cuya potencia... no supera los 250 W', 'cuya propulsión se interrumpe preceptivamente...') + Adverbio deóntico ('preceptivamente') + Condicionales temporales de corte ('cuando deja de...', 'cuando alcanza los 25 km/h')",
+      "deontic_modality": "Requisito técnico obligatorio de homologación",
+      "modality_markers": [
+        "no supera los 250 W",
+        "se interrumpe preceptivamente",
+        "alcanza los 25 km/h",
+        "conservando la calificación legal de ciclo"
+      ],
+      "target_subjects": [
+        "bicicletas EPAC",
+        "ciclistas"
+      ],
+      "conditions_and_exceptions": "Si el motor funciona sin pedalear (acelerador libre) o supera 250 W / 25 km/h, pasa a ser ciclomotor L1e-A / L1e-B.",
+      "legal_consequences": "No requiere seguro obligatorio, matriculación ni permiso de conducción mientras cumpla estos límites.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "не превышает 250 Вт",
+        "обязательно прекращается",
+        "достигает 25 км/ч",
+        "сохраняя юридический статус велосипеда"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "pedaleo asistido (EPAC)",
+        "term_ru": "ассистирование педалированию",
+        "context": "ayuda al pedaleo sin sustituirlo"
+      },
+      {
+        "term_es": "potencia continua nominal 250 W",
+        "term_ru": "номинальная непрерывная мощность 250 Вт",
+        "context": "límite máximo legal de potencia"
+      },
+      {
+        "term_es": "corte a 25 km/h",
+        "term_ru": "отсечка мощности на 25 км/ч",
+        "context": "desconexión automática del motor"
+      },
+      {
+        "term_es": "se interrumpe preceptivamente",
+        "term_ru": "обязательно прекращается",
+        "context": "mandato legal de corte de asistencia"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "2. Vehículos sin motor y VMP",
+    "section_title_ru": "2. Безмоторные ТС и микромобильность"
+  },
+  {
+    "id": "T00_S06",
+    "section_num": 2,
+    "source_text_es": "El Vehículo de Movilidad Personal (VMP) es aquel vehículo de una o más ruedas dotado de una única plaza y propulsado exclusivamente por motores eléctricos que proporcionan una velocidad máxima por diseño comprendida entre 6 y 25 km/h; solo puede tener asiento si dispone de sistema de autoequilibrado, y tiene terminantemente prohibido circular por aceras, autopistas, autovías, vías interurbanas y túneles urbanos.",
+    "translation_ru": "Средство индивидуальной мобильности (VMP / электросамокат) — это транспортное средство с одним или несколькими колесами, рассчитанное на одно место и приводимое в движение исключительно электродвигателями, развивающими максимальную конструктивную скорость от 6 до 25 км/ч; сиденье разрешено только при наличии системы самобалансировки, а движение по тротуарам, автомагистралям, автострадам, загородным дорогам и городским туннелям категорически запрещено.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición estricta de VMP ('es aquel vehículo de una o más ruedas dotado de...') + Restricciones de ocupación ('una única plaza') y propulsión ('exclusivamente por motores eléctricos') + Rango de velocidad ('entre 6 y 25 km/h') + Condición de asiento ('solo puede... si dispone de autoequilibrado') + Prohibición expresa reforzada ('tiene terminantemente prohibido circular por...')",
+      "deontic_modality": "Definición restrictiva y régimen prohibitivo absoluto",
+      "modality_markers": [
+        "única plaza",
+        "exclusivamente por motores eléctricos",
+        "entre 6 y 25 km/h",
+        "solo puede si",
+        "terminantemente prohibido"
+      ],
+      "target_subjects": [
+        "conductores de VMP",
+        "patinetes eléctricos"
+      ],
+      "conditions_and_exceptions": "Patinetes con asiento sin autoequilibrado se catalogan como ciclomotores (requieren placa, seguro y permiso).",
+      "legal_consequences": "Infracción grave por circular por aceras o vías interurbanas sancionada con 200 euros.",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "на одно место",
+        "исключительно электродвигателями",
+        "от 6 до 25 км/ч",
+        "только при наличии",
+        "категорически запрещено"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "Vehículo de Movilidad Personal (VMP)",
+        "term_ru": "средство индивидуальной мобильности (электросамокат)",
+        "context": "vehículo monoplaza eléctrico 6-25 km/h"
+      },
+      {
+        "term_es": "única plaza",
+        "term_ru": "одно посадочное/стоячее место",
+        "context": "prohibición estricta de llevar acompañante"
+      },
+      {
+        "term_es": "autoequilibrado",
+        "term_ru": "самобалансировка",
+        "context": "condición imprescindible para llevar sillín"
+      },
+      {
+        "term_es": "prohibición en aceras y túneles",
+        "term_ru": "запрет на тротуарах и в туннелях",
+        "context": "restricción espacial obligatoria"
+      }
+    ],
+    "deontic_class": "prohibicion",
+    "section_title_es": "2. Vehículos sin motor y VMP",
+    "section_title_ru": "2. Безмоторные ТС и микромобильность"
+  },
+  {
+    "id": "T00_S07",
+    "section_num": 2,
+    "source_text_es": "El ciclomotor de dos ruedas es un vehículo provisto de un motor de combustión con cilindrada no superior a 50 cm³, o motor eléctrico con potencia no superior a 4 kW, y cuya velocidad máxima por construcción no supera los 45 km/h; legalmente no tiene la consideración de vehículo de motor.",
+    "translation_ru": "Двухколесный мопед — это транспортное средство, оснащенное двигателем внутреннего сгорания с рабочим объемом не более 50 см³ или электродвигателем мощностью не более 4 кВт, и максимальная конструктивная скорость которого не превышает 45 км/ч; по закону он не считается механическим транспортным средством.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición paramétrica ('El ciclomotor de dos ruedas es un vehículo provisto de...') + Límites técnicos disyuntivos ('cilindrada no superior a 50 cm³ o potencia no superior a 4 kW') + Límite de velocidad ('velocidad máxima... no supera los 45 km/h') + Declaración legal negativa contundente ('legalmente no tiene la consideración de vehículo de motor')",
+      "deontic_modality": "Definición técnica y estatus legal excluyente",
+      "modality_markers": [
+        "no superior a 50 cm³",
+        "no superior a 4 kW",
+        "no supera los 45 km/h",
+        "no tiene la consideración de vehículo de motor"
+      ],
+      "target_subjects": [
+        "ciclomotores de dos ruedas"
+      ],
+      "conditions_and_exceptions": "Si supera 50 cm³ o 45 km/h, pasa a ser legalmente motocicleta (vehículo de motor).",
+      "legal_consequences": "Lleva placa amarilla posterior, circula por el arcén si es transitable y requiere permiso AM.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "не более 50 см³",
+        "не более 4 кВт",
+        "не превышает 45 км/ч",
+        "не считается механическим транспортным средством"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "ciclomotor de dos ruedas",
+        "term_ru": "двухколесный мопед",
+        "context": "vehículo ligero no considerado vehículo de motor"
+      },
+      {
+        "term_es": "cilindrada ≤ 50 cm³",
+        "term_ru": "объем двигателя до 50 см³",
+        "context": "techo legal de cubicaje para térmicos"
+      },
+      {
+        "term_es": "velocidad máxima ≤ 45 km/h",
+        "term_ru": "максимальная скорость до 45 км/ч",
+        "context": "límite constructivo infranqueable"
+      },
+      {
+        "term_es": "placa amarilla posterior",
+        "term_ru": "желтый задний номерной знак",
+        "context": "distintivo identificador de ciclomotor"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "2. Vehículos sin motor y VMP",
+    "section_title_ru": "2. Безмоторные ТС и микромобильность"
+  },
+  {
+    "id": "T00_S08",
+    "section_num": 2,
+    "source_text_es": "El cuatriciclo ligero es un vehículo de cuatro ruedas con una masa en orden de marcha inferior o igual a 425 kg, velocidad máxima por construcción de hasta 45 km/h, y motor de cilindrada máxima de 50 cm³ para gasolina (o potencia máxima de 6 kW para otros motores); a efectos legales se asimila a los ciclomotores y no es vehículo de motor.",
+    "translation_ru": "Легкий квадрицикл — это четырехколесное транспортное средство с массой в снаряженном состоянии не более 425 кг, конструктивной скоростью до 45 км/ч и рабочим объемом двигателя не более 50 см³ для бензина (или мощностью до 6 кВт для других двигателей); с юридической точки зрения он приравнивается к мопедам и не является механическим транспортным средством.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición de categoría ('El cuatriciclo ligero es un vehículo de cuatro ruedas con...') + Triple limitación cuantitativa ('masa ≤ 425 kg', 'velocidad ≤ 45 km/h', 'cilindrada ≤ 50 cm³ o potencia ≤ 6 kW') + Consecuencia legal equiparativa ('a efectos legales se asimila a los ciclomotores y no es vehículo de motor')",
+      "deontic_modality": "Equiparación jurídica formal",
+      "modality_markers": [
+        "inferior o igual a 425 kg",
+        "hasta 45 km/h",
+        "se asimila a los ciclomotores",
+        "no es vehículo de motor"
+      ],
+      "target_subjects": [
+        "cuatriciclos ligeros",
+        "microcoches"
+      ],
+      "conditions_and_exceptions": "La masa de las baterías en cuatriciclos eléctricos no se computa en el límite de los 425 kg.",
+      "legal_consequences": "Se puede conducir con el permiso AM a partir de los 15 años de edad.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "не более 425 кг",
+        "до 45 км/ч",
+        "не более 50 см³",
+        "приравнивается к мопедам",
+        "не является механическим транспортным средством"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "cuatriciclo ligero",
+        "term_ru": "легкий квадрицикл / микроавтомобиль",
+        "context": "vehículo de 4 ruedas asimilado a ciclomotor"
+      },
+      {
+        "term_es": "masa en orden de marcha ≤ 425 kg",
+        "term_ru": "масса в снаряженном состоянии до 425 кг",
+        "context": "límite ponderal sin contar baterías"
+      },
+      {
+        "term_es": "potencia ≤ 6 kW",
+        "term_ru": "мощность не более 6 кВт",
+        "context": "límite de propulsión eléctrica/diésel"
+      },
+      {
+        "term_es": "se asimila a ciclomotor",
+        "term_ru": "приравнивается к мопеду",
+        "context": "estatus legal y normativo"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "2. Vehículos sin motor y VMP",
+    "section_title_ru": "2. Безмоторные ТС и микромобильность"
+  },
+  {
+    "id": "T00_S09",
+    "section_num": 2,
+    "source_text_es": "El vehículo para personas de movilidad reducida es aquel proyectado y construido específicamente para personas con disfunción o incapacidad física, cuya tara no supera los 350 kg y cuya velocidad máxima por construcción no sobrepasa los 45 km/h, careciendo de la consideración legal de vehículo de motor.",
+    "translation_ru": "Транспортное средство для лиц с ограниченной подвижностью — это ТС, спроектированное и изготовленное специально для лиц с физическими нарушениями или инвалидностью, собственная масса (tara) которого не превышает 350 кг, а максимальная конструктивная скорость не превышает 45 км/ч; оно не имеет юридического статуса механического транспортного средства.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('El vehículo para personas de movilidad reducida') + Definición teleológica ('es aquel proyectado y construido específicamente para...') + Parámetros restrictivos ('tara no supera los 350 kg', 'velocidad no sobrepasa los 45 km/h') + Cláusula legal negativa ('careciendo de la consideración legal de vehículo de motor')",
+      "deontic_modality": "Definición legal con fines asistenciales y exclusión formal",
+      "modality_markers": [
+        "específicamente para personas con disfunción",
+        "tara no supera los 350 kg",
+        "careciendo de la consideración de"
+      ],
+      "target_subjects": [
+        "vehículos de movilidad reducida"
+      ],
+      "conditions_and_exceptions": "Circulan por el arcén en vías interurbanas igual que los ciclomotores.",
+      "legal_consequences": "Exige licencia o permiso de conducción AM.",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "специально для лиц с физическими нарушениями",
+        "не превышает 350 кг",
+        "не превышает 45 км/ч",
+        "не имеет юридического статуса механического транспортного средства"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "persona de movilidad reducida",
+        "term_ru": "лицо с ограниченной подвижностью / инвалид",
+        "context": "usuario específico destinatario"
+      },
+      {
+        "term_es": "tara ≤ 350 kg",
+        "term_ru": "масса без нагрузки до 350 кг",
+        "context": "límite estricto de peso en vacío"
+      },
+      {
+        "term_es": "carencia de consideración de vehículo de motor",
+        "term_ru": "отсутствие статуса механического ТС",
+        "context": "régimen jurídico análogo a ciclomotor"
+      },
+      {
+        "term_es": "velocidad máxima 45 km/h",
+        "term_ru": "максимальная скорость 45 км/ч",
+        "context": "límite máximo de marcha"
+      }
+    ],
+    "deontic_class": "excepcion",
+    "section_title_es": "2. Vehículos sin motor y VMP",
+    "section_title_ru": "2. Безмоторные ТС и микромобильность"
+  },
+  {
+    "id": "T00_S10",
+    "section_num": 2,
+    "source_text_es": "El tranvía es el vehículo que marcha por raíles instalados en la vía pública; no se clasifica como vehículo de motor según la LTSV y ostenta prioridad de paso sobre el resto de usuarios en las intersecciones, salvo que la señalización vertical o luminosa disponga expresamente lo contrario.",
+    "translation_ru": "Трамвай — это транспортное средство, движущееся по рельсам, проложенным на дороге общего пользования; он не классифицируется как механическое ТС согласно закону LTSV и имеет преимущественное право проезда перед остальными участниками на перекрестках, если только знаки или светофоры прямо не предписывают иное.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición física operativa ('Tranvía es el vehículo que marcha por raíles...') + Exclusión jurídica explícita ('no se clasifica como vehículo de motor según la LTSV') + Concesión deóntica de privilegio de paso ('y ostenta prioridad de paso sobre el resto...') + Salvedad normativa ('salvo que la señalización... disponga expresamente lo contrario')",
+      "deontic_modality": "Definición funcional y prerrogativa de prioridad condicionada",
+      "modality_markers": [
+        "marcha por raíles",
+        "no se clasifica como vehículo de motor",
+        "ostenta prioridad de paso",
+        "salvo que disponga lo contrario"
+      ],
+      "target_subjects": [
+        "tranvías",
+        "demás conductores"
+      ],
+      "conditions_and_exceptions": "Si un semáforo o señal de stop le afecta directamente, el tranvía debe detenerse.",
+      "legal_consequences": "En intersecciones sin señalizar, el tranvía tiene siempre preferencia venga por la derecha o por la izquierda.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "движущееся по рельсам",
+        "не классифицируется как механическое ТС",
+        "имеет преимущественное право проезда",
+        "если только знаки или светофоры прямо не предписывают иное"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "tranvía",
+        "term_ru": "трамвай",
+        "context": "vehículo guiado por raíles en la vía"
+      },
+      {
+        "term_es": "marcha por raíles",
+        "term_ru": "движется по рельсам",
+        "context": "característica definitoria principal"
+      },
+      {
+        "term_es": "prioridad de paso",
+        "term_ru": "преимущество проезда",
+        "context": "preferencia general en cruces"
+      },
+      {
+        "term_es": "salvo señalización en contrario",
+        "term_ru": "если знаки не устанавливают иное",
+        "context": "cláusula de excepción prioritaria"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "2. Vehículos sin motor y VMP",
+    "section_title_ru": "2. Безмоторные ТС и микромобильность"
+  },
+  {
+    "id": "T00_S11",
+    "section_num": 3,
+    "source_text_es": "La motocicleta de dos ruedas es un automóvil provisto de un motor de combustión con cilindrada superior a 50 cm³ o una velocidad máxima por construcción superior a 45 km/h, constituyendo un vehículo de motor y automóvil a todos los efectos legales.",
+    "translation_ru": "Двухколесный мотоцикл — это автомобиль, оснащенный двигателем внутреннего сгорания с рабочим объемом более 50 см³ или имеющий конструктивную скорость более 45 км/ч, являющийся механическим транспортным средством и автомобилем в полном объеме законодательства.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición taxativa ('La motocicleta de dos ruedas es un automóvil provisto de...') + Condiciones disyuntivas de superación ('cilindrada superior a 50 cm³ o velocidad superior a 45 km/h') + Gerundio de confirmación de estatus ('constituyendo un vehículo de motor y automóvil a todos los efectos legales')",
+      "deontic_modality": "Definición positiva de categoría reglamentaria",
+      "modality_markers": [
+        "es un automóvil",
+        "superior a 50 cm³",
+        "superior a 45 km/h",
+        "a todos los efectos legales"
+      ],
+      "target_subjects": [
+        "motocicletas de dos ruedas"
+      ],
+      "conditions_and_exceptions": "Basta con superar uno de los dos límites (50 cm³ o 45 km/h) para que deje de ser ciclomotor y sea motocicleta.",
+      "legal_consequences": "Requiere permiso A1, A2 o A, matrícula ordinaria de fondo blanco y circulación por calzada general.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "более 50 см³",
+        "более 45 км/ч",
+        "в полном объеме законодательства"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "motocicleta de dos ruedas",
+        "term_ru": "двухколесный мотоцикл",
+        "context": "automóvil de dos ruedas de más de 50 cc o 45 km/h"
+      },
+      {
+        "term_es": "cilindrada superior a 50 cm³",
+        "term_ru": "объем двигателя свыше 50 см³",
+        "context": "umbral divisor entre ciclomotor y moto"
+      },
+      {
+        "term_es": "velocidad superior a 45 km/h",
+        "term_ru": "скорость свыше 45 км/ч",
+        "context": "umbral dinámico de motocicleta"
+      },
+      {
+        "term_es": "a todos los efectos legales",
+        "term_ru": "во всех юридических аспектах",
+        "context": "plena consideración de automóvil"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "3. Vehículos de dos y tres ruedas",
+    "section_title_ru": "3. Двух- и трехколесные транспортные средства"
+  },
+  {
+    "id": "T00_S12",
+    "section_num": 3,
+    "source_text_es": "La motocicleta con sidecar es un vehículo de tres ruedas asimétricas respecto a su eje medio longitudinal, provisto de un motor de cilindrada superior a 50 cm³ si es de combustión interna, o cuya velocidad máxima por construcción supera los 45 km/h.",
+    "translation_ru": "Мотоцикл с коляской (sidecar) — это транспортное средство с тремя колесами, расположенными асимметрично относительно его продольной средней оси, оснащенное двигателем с рабочим объемом более 50 см³ (для ДВС) или конструктивная скорость которого превышает 45 км/ч.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto compuesto ('La motocicleta con sidecar') + Definición morfológica ('es un vehículo de tres ruedas asimétricas respecto a su eje medio longitudinal') + Atributos mecánicos mínimos obligatorios ('cilindrada superior a 50 cm³ o velocidad superior a 45 km/h')",
+      "deontic_modality": "Definición geométrica y mecánica de homologación",
+      "modality_markers": [
+        "tres ruedas asimétricas",
+        "eje medio longitudinal",
+        "superior a 50 cm³"
+      ],
+      "target_subjects": [
+        "motocicletas con sidecar"
+      ],
+      "conditions_and_exceptions": "La asimetría de ruedas es la clave que la distingue del vehículo de tres ruedas simétricas.",
+      "legal_consequences": "Se aplican límites de velocidad idénticos a los de la motocicleta de dos ruedas.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "расположенными асимметрично",
+        "более 50 см³",
+        "превышает 45 км/ч"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "motocicleta con sidecar",
+        "term_ru": "мотоцикл с боковым прицепом / коляской",
+        "context": "moto con tres ruedas asimétricas"
+      },
+      {
+        "term_es": "ruedas asimétricas",
+        "term_ru": "асимметричные колеса",
+        "context": "disposición geométrica lateral"
+      },
+      {
+        "term_es": "eje medio longitudinal",
+        "term_ru": "продольная средняя ось",
+        "context": "línea imaginaria central del vehículo"
+      },
+      {
+        "term_es": "sidecar",
+        "term_ru": "боковая коляска",
+        "context": "habitáculo auxiliar acoplado"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "3. Vehículos de dos y tres ruedas",
+    "section_title_ru": "3. Двух- и трехколесные транспортные средства"
+  },
+  {
+    "id": "T00_S13",
+    "section_num": 3,
+    "source_text_es": "El vehículo de tres ruedas es un automóvil de tres ruedas simétricas respecto a su eje longitudinal medio, equipado con un motor de cilindrada superior a 50 cm³ si es de combustión, o una velocidad máxima superior a 45 km/h, catalogado como automóvil independiente de las motocicletas.",
+    "translation_ru": "Трехколесное транспортное средство (трицикл) — это автомобиль с тремя колесами, расположенными симметрично относительно его средней продольной оси, оснащенный двигателем с рабочим объемом более 50 см³ (при ДВС) или скоростью более 45 км/ч, классифицируемый как автомобиль отдельно от мотоциклов.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición de clase ('El vehículo de tres ruedas es un automóvil...') + Restricción geométrica esencial ('de tres ruedas simétricas respecto a su eje longitudinal medio') + Parámetros mecánicos de corte + Participio clasificatorio ('catalogado como automóvil independiente...')",
+      "deontic_modality": "Clasificación formal en catálogo de vehículos",
+      "modality_markers": [
+        "ruedas simétricas",
+        "superior a 50 cm³",
+        "catalogado como automóvil"
+      ],
+      "target_subjects": [
+        "vehículos de tres ruedas",
+        "triciclos a motor"
+      ],
+      "conditions_and_exceptions": "Deben ser simétricas; si son asimétricas es motocicleta con sidecar.",
+      "legal_consequences": "Requiere permiso de la clase B (a partir de los 21 años para potencias superiores a 15 kW) o permiso A.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "расположенными симметрично",
+        "более 50 см³",
+        "более 45 км/ч",
+        "классифицируемый как автомобиль отдельно от мотоциклов"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "vehículo de tres ruedas",
+        "term_ru": "трехколесное ТС / трицикл",
+        "context": "automóvil de 3 ruedas simétricas"
+      },
+      {
+        "term_es": "ruedas simétricas",
+        "term_ru": "симметричные колеса",
+        "context": "disposición equidistante respecto al eje"
+      },
+      {
+        "term_es": "catalogado como automóvil",
+        "term_ru": "классифицирован как автомобиль",
+        "context": "estatus legal diferenciado de ciclomotores"
+      },
+      {
+        "term_es": "límite de 15 kW",
+        "term_ru": "порог мощности 15 кВт",
+        "context": "condiciona la edad mínima a 21 años con carnet B"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "3. Vehículos de dos y tres ruedas",
+    "section_title_ru": "3. Двух- и трехколесные транспортные средства"
+  },
+  {
+    "id": "T00_S14",
+    "section_num": 3,
+    "source_text_es": "El cuatriciclo pesado (o no ligero) es un automóvil de cuatro ruedas cuya masa en orden de marcha no excede de 450 kg (o 550 kg para vehículos destinados al transporte de mercancías), con una potencia máxima neta del motor inferior o igual a 15 kW, teniendo la consideración legal de vehículo de tres ruedas a efectos de permiso B.",
+    "translation_ru": "Тяжелый (не легкий) квадрицикл — это четырехколесный автомобиль, масса которого в снаряженном состоянии не превышает 450 кг (или 550 кг для ТС, предназначенных для перевозки грузов), с максимальной полезной мощностью двигателя не более 15 кВт, имеющий юридический статус трехколесного ТС для целей водительского удостоверения категории B.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición de subclase ('El cuatriciclo pesado es un automóvil de cuatro ruedas...') + Restricción de masa dual ('cuya masa... no excede de 450 kg o 550 kg...') + Restricción de potencia ('potencia máxima neta ≤ 15 kW') + Gerundio de asimilación jurídica ('teniendo la consideración legal de vehículo de tres ruedas')",
+      "deontic_modality": "Definición reglamentaria y asimilación competencial",
+      "modality_markers": [
+        "no excede de 450 kg",
+        "550 kg para mercancías",
+        "inferior o igual a 15 kW",
+        "consideración legal de vehículo de tres ruedas"
+      ],
+      "target_subjects": [
+        "cuatriciclos pesados",
+        "quads"
+      ],
+      "conditions_and_exceptions": "No se puede conducir con permiso AM; requiere obligatoriamente permiso B.",
+      "legal_consequences": "Velocidad máxima limitada a 70 km/h en carretera salvo especificación de fabricante.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "не превышает 450 кг",
+        "550 кг для ТС, предназначенных для перевозки грузов",
+        "не более 15 кВт",
+        "юридический статус трехколесного ТС"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "cuatriciclo pesado (no ligero)",
+        "term_ru": "тяжелый квадрицикл (не легкий)",
+        "context": "automóvil de 4 ruedas hasta 15 kW"
+      },
+      {
+        "term_es": "masa en orden de marcha 450/550 kg",
+        "term_ru": "снаряженная масса 450/550 кг",
+        "context": "límite personas / mercancías"
+      },
+      {
+        "term_es": "potencia neta ≤ 15 kW",
+        "term_ru": "полезная мощность до 15 кВт",
+        "context": "límite absoluto para no ser turismo"
+      },
+      {
+        "term_es": "exige permiso B",
+        "term_ru": "требует водительские права категории B",
+        "context": "habilitación para conducir obligatoria"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "3. Vehículos de dos y tres ruedas",
+    "section_title_ru": "3. Двух- и трехколесные транспортные средства"
+  },
+  {
+    "id": "T00_S15",
+    "section_num": 4,
+    "source_text_es": "El turismo es el automóvil destinado al transporte de personas que tiene, por lo menos, cuatro ruedas y que cuenta con un máximo de nueve plazas autorizadas incluida la del conductor.",
+    "translation_ru": "Легковой автомобиль (turismo) — это автомобиль, предназначенный для перевозки людей, имеющий не менее четырех колес и рассчитанный максимум на девять разрешенных мест, включая место водителя.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición canónica ('El turismo es el automóvil destinado al...') + Finalidad primordial ('transporte de personas') + Requisitos copulativos ('que tiene por lo menos cuatro ruedas y que cuenta con un máximo de nueve plazas...') + Cómputo inclusivo ('incluida la del conductor')",
+      "deontic_modality": "Definición esencial y umbral numérico estricto",
+      "modality_markers": [
+        "por lo menos cuatro ruedas",
+        "máximo de nueve plazas",
+        "incluida la del conductor"
+      ],
+      "target_subjects": [
+        "turismos"
+      ],
+      "conditions_and_exceptions": "Si tiene más de 9 plazas (por ejemplo, 10 plazas), pasa a ser autobús o autocar.",
+      "legal_consequences": "Es el vehículo principal autorizado para la conducción con el permiso ordinario de la clase B.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "не менее четырех колес",
+        "максимум на девять разрешенных мест",
+        "включая место водителя"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "turismo",
+        "term_ru": "легковой автомобиль",
+        "context": "automóvil de personas hasta 9 plazas"
+      },
+      {
+        "term_es": "nueve plazas autorizadas",
+        "term_ru": "девять разрешенных мест",
+        "context": "límite máximo legal para carnet B"
+      },
+      {
+        "term_es": "incluida la del conductor",
+        "term_ru": "включая место водителя",
+        "context": "fórmula de cómputo reglamentaria DGT"
+      },
+      {
+        "term_es": "transporte de personas",
+        "term_ru": "перевозка людей",
+        "context": "destinación de uso exclusiva/principal"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "4. Automóviles de transporte de personas",
+    "section_title_ru": "4. Легковые автомобили и пассажирский транспорт"
+  },
+  {
+    "id": "T00_S16",
+    "section_num": 4,
+    "source_text_es": "El derivado de turismo es un automóvil destinado a servicios o a transporte exclusivo de mercancías, derivado directamente de un turismo del cual conserva enteramente la carrocería y que dispone únicamente de una sola fila de asientos delanteros.",
+    "translation_ru": "Автомобиль на базе легкового (derivado de turismo) — это автомобиль, предназначенный для сервисных служб или исключительно для перевозки грузов, созданный непосредственно на базе легкового автомобиля, от которого он полностью сохраняет кузов, и оснащенный только одним рядом передних сидений.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición técnica ('El derivado de turismo es un automóvil destinado a...') + Finalidades exclusivas ('servicios o transporte exclusivo de mercancías') + Participio de filiación constructiva ('derivado directamente de un turismo') + Relativas restrictivas ('del cual conserva enteramente la carrocería', 'dispone únicamente de una sola fila de asientos delanteros')",
+      "deontic_modality": "Definición morfológica y limitación funcional obligatoria",
+      "modality_markers": [
+        "transporte exclusivo de mercancías",
+        "conserva enteramente la carrocería",
+        "únicamente de una sola fila de asientos"
+      ],
+      "target_subjects": [
+        "derivados de turismo"
+      ],
+      "conditions_and_exceptions": "No se le pueden añadir asientos traseros; si los llevara, sería turismo o vehículo mixto.",
+      "legal_consequences": "Velocidad máxima de 100 km/h en autopistas y autovías (inferior a los 120 km/h de un turismo).",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "исключительно для перевозки грузов",
+        "полностью сохраняет кузов",
+        "только одним рядом передних сидений"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "derivado de turismo",
+        "term_ru": "автомобиль на базе легкового (коммерческий фургон)",
+        "context": "turismo adaptado solo para mercancías"
+      },
+      {
+        "term_es": "conserva la carrocería",
+        "term_ru": "сохраняет кузов",
+        "context": "identidad exterior idéntica a turismo"
+      },
+      {
+        "term_es": "una sola fila de asientos",
+        "term_ru": "один-единственный ряд сидений",
+        "context": "conductor y acompañante sin plazas traseras"
+      },
+      {
+        "term_es": "transporte exclusivo de mercancías",
+        "term_ru": "исключительная перевозка грузов",
+        "context": "prohibición de pasajeros atrás"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "4. Automóviles de transporte de personas",
+    "section_title_ru": "4. Легковые автомобили и пассажирский транспорт"
+  },
+  {
+    "id": "T00_S17",
+    "section_num": 4,
+    "source_text_es": "El vehículo mixto adaptable es el automóvil especialmente dispuesto para el transporte, simultáneo o no, de mercancías y personas hasta un máximo de nueve incluido el conductor, en el que se puede sustituir eventualmente la carga, parcial o totalmente, por personas mediante la adición o abatimiento de asientos.",
+    "translation_ru": "Грузопассажирский адаптивный автомобиль (vehículo mixto adaptable) — это автомобиль, специально приспособленный для одновременной или раздельной перевозки грузов и людей числом до девяти, включая водителя, в котором груз может временно заменяться (полностью или частично) людьми путем добавления или складывания сидений.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición compuesta ('El vehículo mixto adaptable es el automóvil especialmente dispuesto para...') + Modalidad de carga dual ('simultáneo o no, de mercancías y personas') + Límite numérico ('hasta un máximo de nueve incluido el conductor') + Oración adjetiva de flexibilidad modular ('en el que se puede sustituir eventualmente la carga...') + Instrumental ('mediante la adición o abatimiento de asientos')",
+      "deontic_modality": "Definición funcional polivalente",
+      "modality_markers": [
+        "simultáneo o no",
+        "hasta un máximo de nueve",
+        "se puede sustituir eventualmente",
+        "mediante la adición"
+      ],
+      "target_subjects": [
+        "vehículos mixtos adaptables"
+      ],
+      "conditions_and_exceptions": "Si transporta personas y carga simultáneamente, la carga debe ir adecuadamente separada por rejilla o mampara homologada.",
+      "legal_consequences": "Velocidad genérica en autopista/autovía de 100 km/h e ITV con periodicidad más estricta a partir del 2º año.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "одновременной или раздельной",
+        "числом до девяти, включая водителя",
+        "может временно заменяться",
+        "путем добавления или складывания сидений"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "vehículo mixto adaptable",
+        "term_ru": "грузопассажирский адаптивный автомобиль",
+        "context": "automóvil polivalente personas/carga"
+      },
+      {
+        "term_es": "transporte simultáneo o no",
+        "term_ru": "одновременная или раздельная перевозка",
+        "context": "flexibilidad de configuración interior"
+      },
+      {
+        "term_es": "sustituir la carga por personas",
+        "term_ru": "замена груза пассажирами",
+        "context": "modularidad mediante asientos desmontables/abatibles"
+      },
+      {
+        "term_es": "máximo nueve plazas",
+        "term_ru": "максимум девять мест",
+        "context": "límite de capacidad máxima con conductor"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "4. Automóviles de transporte de personas",
+    "section_title_ru": "4. Легковые автомобили и пассажирский транспорт"
+  },
+  {
+    "id": "T00_S18",
+    "section_num": 4,
+    "source_text_es": "El autobús o autocar es el automóvil concebido y construido para el transporte de personas que tiene más de nueve plazas autorizadas incluida la del conductor, quedando incluido en este concepto el trolebús conectado a línea aérea de tensión.",
+    "translation_ru": "Автобус или автокар — это автомобиль, спроектированный и изготовленный для перевозки людей, имеющий более девяти разрешенных мест, включая место водителя; в это понятие также включается троллейбус, подключенный к контактной воздушной электролинии.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición de transporte colectivo ('El autobús o autocar es el automóvil concebido y construido para...') + Umbral cuantitativo de plazas ('más de nueve plazas autorizadas incluida la del conductor') + Inclusión asimilada expresa ('quedando incluido en este concepto el trolebús conectado...')",
+      "deontic_modality": "Definición reglamentaria de transporte colectivo",
+      "modality_markers": [
+        "más de nueve plazas autorizadas",
+        "incluida la del conductor",
+        "quedando incluido el trolebús"
+      ],
+      "target_subjects": [
+        "autobuses",
+        "autocares",
+        "trolebuses"
+      ],
+      "conditions_and_exceptions": "Un vehículo con 9 plazas es turismo; a partir de 10 plazas es preceptivamente autobús.",
+      "legal_consequences": "Exige permiso de conducción de las clases D1 o D y tacógrafo digital en transporte público/pesado.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "более девяти разрешенных мест",
+        "включая место водителя",
+        "включается троллейбус"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "autobús o autocar",
+        "term_ru": "автобус или междугородный автобус",
+        "context": "automóvil colectivo de más de 9 plazas"
+      },
+      {
+        "term_es": "más de nueve plazas",
+        "term_ru": "более девяти мест",
+        "context": "criterio numérico divisor frente a turismo"
+      },
+      {
+        "term_es": "trolebús",
+        "term_ru": "троллейбус",
+        "context": "vehículo eléctrico sin raíles asimilado a autobús"
+      },
+      {
+        "term_es": "transporte colectivo",
+        "term_ru": "общественный/коллективный транспорт",
+        "context": "servicio de viajeros"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "4. Automóviles de transporte de personas",
+    "section_title_ru": "4. Легковые автомобили и пассажирский транспорт"
+  },
+  {
+    "id": "T00_S19",
+    "section_num": 4,
+    "source_text_es": "La autocaravana es un vehículo construido con propósito especial, que incluye un habitáculo vivienda dotado como mínimo de asientos y mesa, camas fijas o convertibles, cocina y armarios sujetos rígidamente, disponiendo de motor propio para su desplazamiento autónomo.",
+    "translation_ru": "Автодом (autocaravana) — это транспортное средство специального назначения, имеющее жилой салон, оборудованный как минимум сиденьями и столом, стационарными или трансформируемыми кроватями, кухней и жестко закрепленными шкафами, и оснащенный собственным двигателем для автономного передвижения.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('La autocaravana') + Definición clasificatoria ('es un vehículo construido con propósito especial') + Relativa de dotación mínima obligatoria ('que incluye un habitáculo vivienda dotado como mínimo de...') + Enumeración de equipamiento rígidamente fijado + Gerundio de autopropulsión ('disponiendo de motor propio...')",
+      "deontic_modality": "Definición técnica de equipamiento mínimo de habitabilidad",
+      "modality_markers": [
+        "propósito especial",
+        "como mínimo de",
+        "sujetos rígidamente",
+        "motor propio"
+      ],
+      "target_subjects": [
+        "autocaravanas"
+      ],
+      "conditions_and_exceptions": "Se diferencia de la caravana en que la autocaravana tiene motor propio y es un automóvil autopropulsado.",
+      "legal_consequences": "Puede conducirse con carnet B si su MMA no excede de 3.500 kg.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "специального назначения",
+        "как минимум",
+        "жестко закрепленными",
+        "собственным двигателем"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "autocaravana",
+        "term_ru": "автодом / кемпер",
+        "context": "vehículo autopropulsado con vivienda integrada"
+      },
+      {
+        "term_es": "habitáculo vivienda",
+        "term_ru": "жилой модуль",
+        "context": "espacio acondicionado para pernoctar"
+      },
+      {
+        "term_es": "equipamiento fijado rígidamente",
+        "term_ru": "жестко закрепленное оборудование",
+        "context": "requisito de seguridad estructural"
+      },
+      {
+        "term_es": "motor propio",
+        "term_ru": "собственный двигатель",
+        "context": "diferencia clave frente al remolque-caravana"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "4. Automóviles de transporte de personas",
+    "section_title_ru": "4. Легковые автомобили и пассажирский транспорт"
+  },
+  {
+    "id": "T00_S20",
+    "section_num": 5,
+    "source_text_es": "El camión es el automóvil con cuatro ruedas o más, concebido y construido para el transporte exclusivo de mercancías, cuya cabina no está integrada en el resto de la carrocería.",
+    "translation_ru": "Грузовой автомобиль (camión) — это автомобиль с четырьмя и более колесами, спроектированный и изготовленный исключительно для перевозки грузов, кабина которого не интегрирована в остальную часть кузова.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición estructural ('El camión es el automóvil con cuatro ruedas o más...') + Finalidad funcional ('para el transporte exclusivo de mercancías') + Cláusula adjetiva delimitadora de arquitectura vehicular ('cuya cabina no está integrada en el resto de la carrocería')",
+      "deontic_modality": "Definición arquitectónica vehicular estricta",
+      "modality_markers": [
+        "cuatro ruedas o más",
+        "transporte exclusivo de mercancías",
+        "cabina no está integrada"
+      ],
+      "target_subjects": [
+        "camiones"
+      ],
+      "conditions_and_exceptions": "Si la cabina estuviera integrada en la carrocería formando un solo volumen, pasaría a ser legalmente un furgón.",
+      "legal_consequences": "Diferencia de catalogación en la tarjeta ITV y en los límites de velocidad según tramos.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "с четырьмя и более колесами",
+        "исключительно для перевозки грузов",
+        "не интегрирована"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "camión",
+        "term_ru": "грузовой автомобиль / грузовик",
+        "context": "automóvil de carga con cabina separada"
+      },
+      {
+        "term_es": "cabina no integrada",
+        "term_ru": "кабина, не интегрированная в кузов",
+        "context": "separación física entre habitáculo y caja"
+      },
+      {
+        "term_es": "transporte de mercancías",
+        "term_ru": "перевозка грузов",
+        "context": "destinación comercial exclusiva"
+      },
+      {
+        "term_es": "carrocería independiente",
+        "term_ru": "независимый кузов",
+        "context": "estructura modular sobre chasis"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "5. Vehículos de transporte de mercancías",
+    "section_title_ru": "5. Грузовые автомобили и автопоезда"
+  },
+  {
+    "id": "T00_S21",
+    "section_num": 5,
+    "source_text_es": "El furgón o furgoneta es el automóvil con cuatro ruedas o más, concebido y construido para el transporte de mercancías, cuya cabina está integrada en el resto de la carrocería formando un único volumen continuo.",
+    "translation_ru": "Фургон или автофургон (furgón / furgoneta) — это автомобиль с четырьмя и более колесами, спроектированный и изготовленный для перевозки грузов, кабина которого интегрирована в остальную часть кузова, образуя единый непрерывный объем.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto disyuntivo ('El furgón o furgoneta') + Definición técnica ('es el automóvil con cuatro ruedas o más...') + Finalidad comercial ('para el transporte de mercancías') + Característica morfológica diferenciadora ('cuya cabina está integrada en el resto de la carrocería formando un único volumen')",
+      "deontic_modality": "Definición morfológica distintiva",
+      "modality_markers": [
+        "cabina está integrada",
+        "formando un único volumen",
+        "transporte de mercancías"
+      ],
+      "target_subjects": [
+        "furgones",
+        "furgonetas"
+      ],
+      "conditions_and_exceptions": "La integración de la cabina es la única diferencia estructural entre el furgón y el camión.",
+      "legal_consequences": "Velocidad máxima permitida en autopistas y autovías de 90 km/h si su MMA es de hasta 3.500 kg.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "интегрирована",
+        "образуя единый непрерывный объем",
+        "для перевозки грузов"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "furgón / furgoneta",
+        "term_ru": "фургон / малотоннажный фургон",
+        "context": "automóvil de carga con cabina integrada"
+      },
+      {
+        "term_es": "cabina integrada",
+        "term_ru": "интегрированная кабина",
+        "context": "habitáculo de conducción unido a la zona de carga"
+      },
+      {
+        "term_es": "único volumen continuo",
+        "term_ru": "единый монообъем кузова",
+        "context": "cuerpo cerrado de chapa continuo"
+      },
+      {
+        "term_es": "zona de carga",
+        "term_ru": "грузовой отсек",
+        "context": "espacio para mercancías"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "5. Vehículos de transporte de mercancías",
+    "section_title_ru": "5. Грузовые автомобили и автопоезда"
+  },
+  {
+    "id": "T00_S22",
+    "section_num": 5,
+    "source_text_es": "El tractocamión es el automóvil concebido y construido para realizar principalmente el arrastre de un semirremolque, apoyando este sobre su quinta rueda y careciendo por sí mismo de caja propia para transportar carga directa.",
+    "translation_ru": "Седельный тягач (tractocamión) — это автомобиль, спроектированный и изготовленный главным образом для буксировки полуприцепа, который опирается на его опорно-сцепное устройство («седло»), и не имеющий собственной грузовой платформы для непосредственной перевозки груза.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición funcional ('El tractocamión es el automóvil concebido y construido para...') + Adverbio de enfoque primario ('principalmente el arrastre de un semirremolque') + Gerundios de acoplamiento y carencia ('apoyando este sobre su quinta rueda y careciendo por sí mismo de caja propia...')",
+      "deontic_modality": "Definición de tracción y diseño vehicular",
+      "modality_markers": [
+        "realizar principalmente el arrastre",
+        "arrastre de un semirremolque",
+        "careciendo de caja propia"
+      ],
+      "target_subjects": [
+        "tractocamiones"
+      ],
+      "conditions_and_exceptions": "No debe confundirse con el tractor agrícola (vehículo especial) ni con el camión ordinario (que lleva caja).",
+      "legal_consequences": "Al unirse al semirremolque forma legalmente una unidad denominada 'vehículo articulado'.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "главным образом для буксировки полуприцепа",
+        "не имеющий собственной грузовой платформы"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "tractocamión",
+        "term_ru": "седельный тягач",
+        "context": "automóvil de tracción para semirremolques"
+      },
+      {
+        "term_es": "arrastre de semirremolque",
+        "term_ru": "буксировка полуприцепа",
+        "context": "finalidad técnica prioritaria"
+      },
+      {
+        "term_es": "quinta rueda",
+        "term_ru": "седельно-сцепное устройство («седло»)",
+        "context": "plato de enganche donde apoya el semirremolque"
+      },
+      {
+        "term_es": "carente de caja de carga",
+        "term_ru": "без грузовой платформы",
+        "context": "ausencia de espacio de carga autónomo"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "5. Vehículos de transporte de mercancías",
+    "section_title_ru": "5. Грузовые автомобили и автопоезда"
+  },
+  {
+    "id": "T00_S23",
+    "section_num": 5,
+    "source_text_es": "El remolque es un vehículo no autopropulsado diseñado para ser arrastrado; se clasifica en remolque ligero (Masa Máxima Autorizada no superior a 750 kg, que lleva la misma matrícula del vehículo tractor) y remolque no ligero (Masa Máxima Autorizada superior a 750 kg, que exige matrícula roja propia con la letra R, permiso de circulación y seguro independiente).",
+    "translation_ru": "Прицеп (remolque) — это несамоходное транспортное средство, предназначенное для буксировки; он подразделяется на легкий прицеп (максимально разрешенная масса MMA не более 750 кг, имеет тот же номерной знак, что и тягач) и нелегкий прицеп (MMA более 750 кг, требует собственный красный номерной знак с буквой R, техпаспорт и отдельную страховку).",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición genérica ('El remolque es un vehículo no autopropulsado diseñado para...') + Clasificación dicotómica obligatoria ('ligero MMA ≤ 750 kg' vs 'no ligero MMA > 750 kg') + Especificaciones legales contrastadas de matriculación y seguro",
+      "deontic_modality": "Clasificación normativa imperativa y régimen registral",
+      "modality_markers": [
+        "vehículo no autopropulsado",
+        "ligero no superior a 750 kg",
+        "superior a 750 kg exige matrícula roja",
+        "seguro independiente"
+      ],
+      "target_subjects": [
+        "remolques",
+        "conductores con remolque"
+      ],
+      "conditions_and_exceptions": "Todo remolque no ligero debe contar además con sistema de frenado continuo o por inercia obligatorio.",
+      "legal_consequences": "Circular con remolque no ligero sin matrícula propia o sin seguro constituye infracción grave o muy grave.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "несамоходное транспортное средство",
+        "не более 750 кг",
+        "более 750 кг, требует",
+        "отдельную страховку"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "remolque ligero",
+        "term_ru": "легкий прицеп (до 750 кг MMA)",
+        "context": "no requiere matrícula roja ni seguro propio"
+      },
+      {
+        "term_es": "remolque no ligero",
+        "term_ru": "тяжелый прицеп (более 750 кг MMA)",
+        "context": "exige placa roja con R, seguro e ITV propia"
+      },
+      {
+        "term_es": "no autopropulsado",
+        "term_ru": "несамоходный",
+        "context": "carece de motor propulsor propio"
+      },
+      {
+        "term_es": "matrícula roja con letra R",
+        "term_ru": "красный номерной знак с буквой R",
+        "context": "distintivo legal de remolques pesados"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "5. Vehículos de transporte de mercancías",
+    "section_title_ru": "5. Грузовые автомобили и автопоезда"
+  },
+  {
+    "id": "T00_S24",
+    "section_num": 5,
+    "source_text_es": "El semirremolque es un vehículo no autopropulsado diseñado y concebido para ser acoplado a un automóvil tractocamión, sobre el cual reposa directamente una parte del mismo, transfiriéndole una parte sustancial de su propia masa.",
+    "translation_ru": "Полуприцеп (semirremolque) — это несамоходное транспортное средство, спроектированное и изготовленное для сцепки с седельным тягачом, на который непосредственно опирается его часть, передавая ему значительную долю собственной массы.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('El semirremolque') + Definición técnica funcional ('es un vehículo no autopropulsado diseñado y concebido para ser acoplado a...') + Oración adjetiva de apoyo dinámico ('sobre el cual reposa directamente una parte del mismo') + Gerundio de transferencia de carga ('transfiriéndole una parte sustancial de su propia masa')",
+      "deontic_modality": "Definición mecánica estricta de acoplamiento",
+      "modality_markers": [
+        "diseñado para ser acoplado",
+        "reposa directamente sobre",
+        "transfiriéndole una parte sustancial"
+      ],
+      "target_subjects": [
+        "semirremolques"
+      ],
+      "conditions_and_exceptions": "A diferencia del remolque ordinario (que apoya toda su masa en sus propios ejes), el semirremolque transfiere peso al tractor.",
+      "legal_consequences": "Solo puede ser arrastrado por tractocamiones equipados con plato de enganche homologado.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "спроектированное и изготовленное для сцепки",
+        "непосредственно опирается",
+        "передавая ему значительную долю"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "semirremolque",
+        "term_ru": "полуприцеп",
+        "context": "vehículo acoplable que transfiere masa al tractor"
+      },
+      {
+        "term_es": "transferir masa sustancial",
+        "term_ru": "передавать значительную часть массы",
+        "context": "diferencia física básica frente al remolque"
+      },
+      {
+        "term_es": "reposar directamente",
+        "term_ru": "непосредственно опираться",
+        "context": "contacto gravitatorio sobre el pivote del тягача"
+      },
+      {
+        "term_es": "vehículo tractor",
+        "term_ru": "тягач",
+        "context": "unidad motriz que soporta y arrastra"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "5. Vehículos de transporte de mercancías",
+    "section_title_ru": "5. Грузовые автомобили и автопоезда"
+  },
+  {
+    "id": "T00_S25",
+    "section_num": 5,
+    "source_text_es": "Un vehículo articulado es el conjunto de vehículos constituido por un vehículo de motor acoplado a un semirremolque (tractocamión más semirremolque), a diferencia del tren de carretera, que es el conjunto formado por un vehículo de motor rígido acoplado a uno o más remolques independientes.",
+    "translation_ru": "Сочлененное транспортное средство (vehículo articulado / автопоезд-тягач) — это состав транспортных средств, состоящий из тягача, сцепленного с полуприцепом; в отличие от автопоезда (tren de carretera), который представляет собой состав из одиночного механического ТС, сцепленного с одним или несколькими независимыми прицепами.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición del primer término ('Un vehículo articulado es el conjunto de vehículos constituido por...') + Composición técnica ('tractocamión más semirremolque') + Nexo de contraposición definitoria ('a diferencia del tren de carretera, que es...') + Definición del segundo término con componentes estructurales",
+      "deontic_modality": "Distinción clasificatoria taxativa",
+      "modality_markers": [
+        "conjunto de vehículos",
+        "acoplado a un semirremolque",
+        "a diferencia de",
+        "vehículo rígido más remolque"
+      ],
+      "target_subjects": [
+        "vehículos articulados",
+        "trenes de carretera"
+      ],
+      "conditions_and_exceptions": "Popularmente a ambos se les llama 'tráiler' o 'camión con remolque', pero jurídicamente son categorías distintas.",
+      "legal_consequences": "Afecta a límites de longitud máxima (16,50 m para articulados vs 18,75 m para trenes de carretera ordinarios).",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "состав транспортных средств",
+        "сцепленного с полуприцепом",
+        "в отличие от"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "vehículo articulado",
+        "term_ru": "сочлененное ТС (седельный автопоезд)",
+        "context": "tractocamión + semirremolque (máx 16,50 m)"
+      },
+      {
+        "term_es": "tren de carretera",
+        "term_ru": "автопоезд с прицепом (грузовик + прицеп)",
+        "context": "vehículo de motor + remolque (máx 18,75 m)"
+      },
+      {
+        "term_es": "conjunto de vehículos",
+        "term_ru": "состав транспортных средств",
+        "context": "unión de vehículo tractor y arrastrado"
+      },
+      {
+        "term_es": "longitud máxima autorizada",
+        "term_ru": "максимально разрешенная длина",
+        "context": "límite dimensional en circulación"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "5. Vehículos de transporte de mercancías",
+    "section_title_ru": "5. Грузовые автомобили и автопоезда"
+  },
+  {
+    "id": "T00_S26",
+    "section_num": 5,
+    "source_text_es": "La caravana es un remolque o semirremolque concebido y acondicionado para ser utilizado como vivienda móvil, permitiéndose el uso de su habitáculo únicamente cuando el vehículo se encuentre totalmente estacionado, quedando terminantemente prohibido transportar pasajeros en su interior mientras esté en movimiento.",
+    "translation_ru": "Караван (прицеп-дача) — это прицеп или полуприцеп, спроектированный и оборудованный для использования в качестве мобильного жилья, причем использование его жилого пространства разрешено исключительно тогда, когда транспортное средство полностью припарковано; перевозка пассажиров внутри каравана во время движения категорически запрещена.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición de caravana ('La caravana es un remolque concebido y acondicionado...') + Finalidad residencial móvil + Permisión restrictiva con adverbio enfático ('permitiéndose el uso... únicamente cuando se encuentre totalmente estacionado') + Prohibición absoluta coordinada con gerundio ('quedando terminantemente prohibido transportar pasajeros...')",
+      "deontic_modality": "Autorización de uso restringida a estacionamiento y prohibición absoluta en marcha",
+      "modality_markers": [
+        "únicamente cuando se encuentre totalmente estacionado",
+        "quedando terminantemente prohibido",
+        "mientras esté en movimiento"
+      ],
+      "target_subjects": [
+        "conductores y usuarios de caravanas"
+      ],
+      "conditions_and_exceptions": "En las autocaravanas los pasajeros pueden viajar dentro en marcha, pero ÚNICAMENTE en las plazas homologadas con cinturón.",
+      "legal_consequences": "Transportar personas en el interior de una caravana en movimiento es una infracción grave con sanción económica de 200 euros.",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "разрешено исключительно тогда, когда транспортное средство полностью припарковано",
+        "категорически запрещена",
+        "во время движения"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "caravana",
+        "term_ru": "прицеп-дача / караван",
+        "context": "remolque vivienda sin motor"
+      },
+      {
+        "term_es": "únicamente estacionado",
+        "term_ru": "исключительно на стоянке",
+        "context": "condición temporal de habitabilidad legal"
+      },
+      {
+        "term_es": "prohibido pasajeros en movimiento",
+        "term_ru": "запрещена перевозка пассажиров в движении",
+        "context": "mandato taxativo de seguridad vial"
+      },
+      {
+        "term_es": "vivienda móvil",
+        "term_ru": "мобильное жилье",
+        "context": "acondicionamiento interior residencial"
+      }
+    ],
+    "deontic_class": "prohibicion",
+    "section_title_es": "5. Vehículos de transporte de mercancías",
+    "section_title_ru": "5. Грузовые автомобили и автопоезда"
+  },
+  {
+    "id": "T00_S27",
+    "section_num": 6,
+    "source_text_es": "El vehículo especial es aquel vehículo, autopropulsado o remolcado, concebido y construido para realizar obras o servicios determinados y que, por sus características constructivas, está exceptuado de cumplir alguna condición técnica reglamentaria o sobrepasa permanentemente los límites de masas o dimensiones, identificándose con matrícula blanca con caracteres rojos precedidos de la letra E.",
+    "translation_ru": "Специальное транспортное средство (vehículo especial) — это самоходное или буксируемое ТС, спроектированное и изготовленное для выполнения определенных работ или услуг, которое по своим конструктивным характеристикам освобождено от соблюдения некоторых технических условий либо постоянно превышает установленные лимиты массы или габаритов; оно идентифицируется белым номерным знаком с красными символами, начинающимся с буквы E.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición sustantiva ('El vehículo especial es aquel vehículo, autopropulsado o remolcado...') + Finalidad específica de diseño ('concebido y construido para realizar obras o servicios determinados') + Subordinadas adjetivas causales de excepcionalidad técnica ('está exceptuado de cumplir... o sobrepasa permanentemente...') + Gerundio modal de identificación reglamentaria ('identificándose con matrícula blanca con caracteres rojos...')",
+      "deontic_modality": "Definición técnica excepcional y régimen distintivo de matrícula",
+      "modality_markers": [
+        "obras o servicios determinados",
+        "está exceptuado de cumplir",
+        "sobrepasa permanentemente",
+        "matrícula blanca con caracteres rojos precedidos de la letra E"
+      ],
+      "target_subjects": [
+        "vehículos especiales agrícolas y de obras"
+      ],
+      "conditions_and_exceptions": "No son automóviles aunque dispongan de motor.",
+      "legal_consequences": "Límite de velocidad genérico de 40 km/h (o 25 km/h si carecen de frenado o son motocultores).",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "для выполнения определенных работ или услуг",
+        "освобождено от соблюдения",
+        "постоянно превышает",
+        "белым номерным знаком с красными символами, начинающимся с буквы E"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "vehículo especial",
+        "term_ru": "специальное транспортное средство",
+        "context": "maquinaria de obras, servicios o agrícola"
+      },
+      {
+        "term_es": "obras o servicios determinados",
+        "term_ru": "определенные работы или услуги",
+        "context": "objeto funcional del vehículo"
+      },
+      {
+        "term_es": "matrícula blanca con letras rojas 'E'",
+        "term_ru": "белый номер с красными буквами 'E'",
+        "context": "placa oficial distintiva de VE"
+      },
+      {
+        "term_es": "exceptuado de condiciones técnicas",
+        "term_ru": "освобожден от общих техтребований",
+        "context": "régimen de masas y dimensiones especiales"
+      }
+    ],
+    "deontic_class": "excepcion",
+    "section_title_es": "6. Vehículos especiales",
+    "section_title_ru": "6. Специальные транспортные средства"
+  },
+  {
+    "id": "T00_S28",
+    "section_num": 6,
+    "source_text_es": "El tractor agrícola es un vehículo especial autopropulsado, de dos o más ejes, concebido y construido para arrastrar, empujar o accionar aperos y maquinaria agrícola; a diferencia del motocultor, que es un vehículo especial de un solo eje, dirigible por manceras por un conductor que marcha a pie.",
+    "translation_ru": "Сельскохозяйственный трактор — это самоходное специальное ТС с двумя или более осями, спроектированное для буксировки, толкания или приведения в действие сельскохозяйственных орудий и машин; в отличие от мотоблока (motocultor), который является специальным ТС с одной осью, управляемым с помощью рукояток идущим пешком водителем.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición de tractor agrícola ('El tractor agrícola es un vehículo especial autopropulsado de dos o más ejes...') + Funcionalidades mecánicas ('arrastrar, empujar o accionar aperos...') + Contraste definitorio ('a diferencia del motocultor, que es...') + Elementos característicos del motocultor ('un solo eje', 'dirigible por manceras a pie')",
+      "deontic_modality": "Diferenciación técnica morfológica de vehículos agrícolas",
+      "modality_markers": [
+        "de dos o más ejes",
+        "aperos y maquinaria agrícola",
+        "a diferencia de",
+        "un solo eje, dirigible por manceras"
+      ],
+      "target_subjects": [
+        "tractores agrícolas",
+        "motocultores"
+      ],
+      "conditions_and_exceptions": "El motocultor que pueda ser acoplado a un remolque con asiento pasa a considerarse motocultor con asiento y su velocidad máxima es 25 km/h.",
+      "legal_consequences": "Los tractores agrícolas pueden conducirse con permiso de la clase B (hasta ciertos límites) o con licencia de conducción LVA.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "с двумя или более осями",
+        "в отличие от",
+        "с одной осью, управляемым"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "tractor agrícola",
+        "term_ru": "сельскохозяйственный трактор",
+        "context": "vehículo especial autopropulsado de 2 o más ejes"
+      },
+      {
+        "term_es": "motocultor",
+        "term_ru": "мотоблок",
+        "context": "vehículo especial de 1 eje guiado a pie por manceras"
+      },
+      {
+        "term_es": "manceras",
+        "term_ru": "рукоятки управления мотоблоком",
+        "context": "barras de sujeción para conductor a pie"
+      },
+      {
+        "term_es": "aperos agrícolas",
+        "term_ru": "сельскохозяйственные орудия / навесное оборудование",
+        "context": "arados, sembradoras, cosechadoras"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "6. Vehículos especiales",
+    "section_title_ru": "6. Специальные транспортные средства"
+  },
+  {
+    "id": "T00_S29",
+    "section_num": 6,
+    "source_text_es": "El tren turístico es un vehículo especial constituido por un vehículo tractor y uno o varios remolques, concebido y construido expresamente para el transporte de personas con fines turísticos, a velocidad reducida y por itinerarios previamente autorizados por la autoridad competente.",
+    "translation_ru": "Туристический автопоезд — это специальное транспортное средство, состоящее из тягача и одного или нескольких прицепов, спроектированное исключительно для перевозки людей в туристических целях с пониженной скоростью и по маршрутам, предварительно согласованным компетентным органом.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición de vehículo especial ('El tren turístico es un vehículo especial constituido por...') + Elementos constitutivos ('un vehículo tractor y uno o varios remolques') + Adverbio de finalidad ('expresamente para el transporte de personas con fines turísticos') + Condiciones restrictivas de circulación ('a velocidad reducida y por itinerarios autorizados')",
+      "deontic_modality": "Definición especial y sujeción a itinerario reglado",
+      "modality_markers": [
+        "vehículo especial",
+        "fines turísticos",
+        "velocidad reducida",
+        "itinerarios previamente autorizados"
+      ],
+      "target_subjects": [
+        "trenes turísticos"
+      ],
+      "conditions_and_exceptions": "Velocidad máxima reglamentaria de 25 km/h.",
+      "legal_consequences": "No puede circular libremente fuera del itinerario y horario expresamente autorizado en su permiso municipal o autonómico.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "исключительно для перевозки людей",
+        "в туристических целях",
+        "с пониженной скоростью",
+        "предварительно согласованным"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "tren turístico",
+        "term_ru": "туристический автопоезд",
+        "context": "vehículo especial compuesto con remolques para turistas"
+      },
+      {
+        "term_es": "fines turísticos",
+        "term_ru": "туристические цели",
+        "context": "destino funcional recreativo"
+      },
+      {
+        "term_es": "itinerario previamente autorizado",
+        "term_ru": "предварительно согласованный маршрут",
+        "context": "restricción de recorrido legal"
+      },
+      {
+        "term_es": "velocidad máxima 25 km/h",
+        "term_ru": "максимальная скорость 25 км/ч",
+        "context": "tope dinámico por seguridad"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "6. Vehículos especiales",
+    "section_title_ru": "6. Специальные транспортные средства"
+  },
+  {
+    "id": "T00_S30",
+    "section_num": 7,
+    "source_text_es": "La Tara es la masa del vehículo con su equipo fijo autorizado, sin conductor, pasajeros ni carga, y con su dotación de agua, combustible (al 90%), lubricante y herramientas; mientras que la Masa en Orden de Marcha (MOM) resulta de añadir a la tara una masa estándar legal de 75 kg correspondiente al conductor.",
+    "translation_ru": "Собственная масса (Tara) — это масса транспортного средства с его штатным стационарным оборудованием, без водителя, пассажиров и груза, но с полной заправкой водой, топливом (на 90%), смазкой и инструментами; тогда как масса в снаряженном состоянии (MOM) получается путем добавления к таре нормативной стандартной массы водителя в 75 кг.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición técnica de Tara ('La Tara es la masa del vehículo con...') + Exclusiones taxativas ('sin conductor, pasajeros ni carga') + Inclusiones obligatorias de fluidos ('con su dotación de agua, combustible al 90%...') + Conector adversativo explicativo ('mientras que la Masa en Orden de Marcha resulta de añadir...') + Cuantificación fija de masa ('masa estándar de 75 kg del conductor')",
+      "deontic_modality": "Definición metrológica y estandarización reglamentaria",
+      "modality_markers": [
+        "sin conductor, pasajeros ni carga",
+        "con su dotación de combustible al 90%",
+        "resulta de añadir a la tara 75 kg"
+      ],
+      "target_subjects": [
+        "vehículos",
+        "fichas técnicas ITV"
+      ],
+      "conditions_and_exceptions": "En autobuses, la MOM incluye además el peso reglamentario del acompañante si lo hubiera (75 kg adicionales).",
+      "legal_consequences": "Base matemática para homologar la capacidad de carga neta del vehículo.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "без водителя, пассажиров и груза",
+        "на 90%",
+        "путем добавления к таре нормативной стандартной массы водителя в 75 кг"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "Tara",
+        "term_ru": "собственная масса / вес тары",
+        "context": "peso en vacío con fluidos pero SIN conductor"
+      },
+      {
+        "term_es": "Masa en Orden de Marcha (MOM)",
+        "term_ru": "масса в снаряженном состоянии",
+        "context": "tara + 75 kg reglamentarios del conductor"
+      },
+      {
+        "term_es": "75 kg del conductor",
+        "term_ru": "нормативные 75 кг веса водителя",
+        "context": "estándar legal de masa corporal en DGT/UE"
+      },
+      {
+        "term_es": "equipo fijo autorizado",
+        "term_ru": "разрешенное стационарное оборудование",
+        "context": "dotación fija del fabricante"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "7. Masas, dimensiones y distintivos ambientales",
+    "section_title_ru": "7. Массы, габариты и экологические маркировки"
+  },
+  {
+    "id": "T00_S31",
+    "section_num": 7,
+    "source_text_es": "La Masa en Carga es la masa efectiva real que el vehículo y su carga (incluidos ocupantes y equipaje) transmiten al suelo en un momento determinado, la cual no puede superar bajo ningún concepto la Masa Máxima Autorizada (MMA), que es la masa máxima legal permitida para circular por las vías públicas.",
+    "translation_ru": "Фактическая масса с нагрузкой (Masa en Carga) — это реальная масса, которую автомобиль и его груз (включая пассажиров и багаж) передают на дорогу в данный конкретный момент, и которая ни при каких обстоятельствах не может превышать максимально разрешенную массу (MMA) — установленный законом предел для движения по дорогам общего пользования.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición dinámica ('La Masa en Carga es la masa efectiva real que...') + Transmisión física al suelo ('transmiten al suelo en un momento determinado') + Mandato prohibitivo imperativo absoluto ('la cual no puede superar bajo ningún concepto...') + Definición estática del límite legal ('la Masa Máxima Autorizada, que es la masa máxima legal permitida...')",
+      "deontic_modality": "Mandato prohibitivo absoluto e inderogable",
+      "modality_markers": [
+        "masa efectiva real",
+        "no puede superar bajo ningún concepto",
+        "Masa Máxima Autorizada (MMA)",
+        "límite legal permitido"
+      ],
+      "target_subjects": [
+        "conductores",
+        "transportistas"
+      ],
+      "conditions_and_exceptions": "Superar la MMA está tipificado como exceso de peso con inmovilización inmediata del vehículo.",
+      "legal_consequences": "Infracción grave o muy grave con multas de hasta 4.000 euros en transporte profesional e inmovilización.",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "реальная масса",
+        "ни при каких обстоятельствах не может превышать",
+        "установленный законом предел"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "Masa en Carga",
+        "term_ru": "фактическая масса с нагрузкой",
+        "context": "peso real en báscula en un instante dado"
+      },
+      {
+        "term_es": "Masa Máxima Autorizada (MMA)",
+        "term_ru": "максимально разрешенная масса (MMA)",
+        "context": "techo legal insuperable de peso"
+      },
+      {
+        "term_es": "no superar bajo ningún concepto",
+        "term_ru": "ни при каких обстоятельствах не превышать",
+        "context": "prohibición tajante de sobrepeso"
+      },
+      {
+        "term_es": "inmovilización del vehículo",
+        "term_ru": "задержание / блокировка ТС",
+        "context": "medida cautelar ante sobrepeso"
+      }
+    ],
+    "deontic_class": "prohibicion",
+    "section_title_es": "7. Masas, dimensiones y distintivos ambientales",
+    "section_title_ru": "7. Массы, габариты и экологические маркировки"
+  },
+  {
+    "id": "T00_S32",
+    "section_num": 7,
+    "source_text_es": "Conductor es la persona que maneja el mecanismo de la dirección o va al mando de un vehículo; en los vehículos en función de aprendizaje de la conducción, se considera legalmente conductor a la persona que está a cargo de los mandos adicionales (el profesor de autoescuela), y a pie, a quien guía cabezas de ganado.",
+    "translation_ru": "Водитель — это лицо, управляющее рулевым механизмом или распоряжающееся управлением транспортного средства; в учебных автомобилях при обучении вождению водителем юридически считается лицо, управляющее дополнительными педалями (инструктор автошколы), а при движении пешком — лицо, ведущее скот.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición general ('Conductor es la persona que maneja el mecanismo de la dirección...') + Supuesto especial 1 de aprendizaje ('en los vehículos en función de aprendizaje... se considera conductor a la persona a cargo de los mandos adicionales') + Supuesto especial 2 agropecuario ('y a pie, a quien guía cabezas de ganado')",
+      "deontic_modality": "Definición jurídica y asignación de responsabilidad legal",
+      "modality_markers": [
+        "maneja el mecanismo de la dirección",
+        "va al mando de un vehículo",
+        "se considera legalmente conductor",
+        "mandos adicionales"
+      ],
+      "target_subjects": [
+        "conductores",
+        "profesores de autoescuela",
+        "pastores/ganaderos"
+      ],
+      "conditions_and_exceptions": "El alumno que va al volante en clase práctica comete maniobras pero la responsabilidad legal de conductor recae en el profesor.",
+      "legal_consequences": "Las pruebas de alcoholemia, seguro y puntos por infracción en aprendizaje se imputan legalmente al profesor.",
+      "deontic_class": "sancion",
+      "modality_markers_ru": [
+        "управляющее рулевым механизмом",
+        "распоряжающееся управлением",
+        "юридически считается",
+        "дополнительными педалями"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "conductor",
+        "term_ru": "водитель",
+        "context": "persona al mando del vehículo o mandos adicionales"
+      },
+      {
+        "term_es": "mecanismo de la dirección",
+        "term_ru": "рулевой механизм",
+        "context": "órgano de control de trayectoria"
+      },
+      {
+        "term_es": "mandos adicionales (doble mando)",
+        "term_ru": "дополнительные педали / органы управления",
+        "context": "sistema pedagógico del profesor"
+      },
+      {
+        "term_es": "quien guía cabezas de ganado",
+        "term_ru": "погонщик скота",
+        "context": "consideración legal de conductor a pie"
+      }
+    ],
+    "deontic_class": "sancion",
+    "section_title_es": "7. Masas, dimensiones y distintivos ambientales",
+    "section_title_ru": "7. Массы, габариты и экологические маркировки"
+  },
+  {
+    "id": "T00_S33",
+    "section_num": 7,
+    "source_text_es": "Peatón es la persona que transita a pie por las vías públicas; asimismo, se consideran legalmente peatones quienes empujan un coche de niño o de impedido, quienes empujan o arrastran a pie un ciclo o ciclomotor de dos ruedas, y las personas con discapacidad que circulan en silla de ruedas con o sin motor al paso.",
+    "translation_ru": "Пешеход — это лицо, передвигающееся пешком по дорогам общего пользования; кроме того, юридически пешеходами считаются лица, толкающие детскую или инвалидную коляску, лица, везущие или катящие рядом с собой велосипед либо двухколесный мопед, а также лица с инвалидностью, передвигающиеся в инвалидной коляске (с двигателем или без него) со скоростью пешехода.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición primaria ('Peatón es la persona que transita a pie...') + Adverbio aditivo equiparativo ('asimismo, se consideran legalmente peatones...') + Tríada de equiparaciones taxativas: 1) coches de niños/impedidos, 2) quienes empujan a pie ciclos o ciclomotores, 3) usuarios de sillas de ruedas al paso",
+      "deontic_modality": "Asimilación jurídica de colectivos protegidos",
+      "modality_markers": [
+        "transita a pie",
+        "se consideran legalmente peatones",
+        "empujan a pie un ciclo o ciclomotor",
+        "silla de ruedas con o sin motor"
+      ],
+      "target_subjects": [
+        "peatones",
+        "ciclistas a pie",
+        "usuarios de sillas de ruedas"
+      ],
+      "conditions_and_exceptions": "Si la persona va MONTADA en la bicicleta o ciclomotor, es conductor, no peatón.",
+      "legal_consequences": "Tienen prioridad absoluta en pasos de peatones y deben circular por las aceras o por la izquierda en calzada interurbana.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "передвигающееся пешком",
+        "юридически пешеходами считаются",
+        "с двигателем или без него"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "peatón",
+        "term_ru": "пешеход",
+        "context": "usuario que transita a pie o asimilado"
+      },
+      {
+        "term_es": "empujar a pie ciclo o ciclomotor",
+        "term_ru": "катить рядом велосипед или мопед",
+        "context": "conversión legal de ciclista a peatón"
+      },
+      {
+        "term_es": "silla de ruedas con o sin motor",
+        "term_ru": "инвалидная коляска с мотором или без",
+        "context": "usuario considerado peatón si va al paso"
+      },
+      {
+        "term_es": "coche de niño o de impedido",
+        "term_ru": "детская или инвалидная коляска",
+        "context": "vehículo manual asimilado a peatón"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "7. Masas, dimensiones y distintivos ambientales",
+    "section_title_ru": "7. Массы, габариты и экологические маркировки"
+  },
+  {
+    "id": "T00_S34",
+    "section_num": 7,
+    "source_text_es": "El titular del vehículo es la persona a cuyo nombre figura inscrito el vehículo en el Registro de Vehículos de la DGT, sobre quien recae la obligación legal de identificar fehacientemente al conductor infractor cuando sea requerido; mientras que el tomador del seguro es quien suscribe el contrato de seguro obligatorio con la compañía aseguradora.",
+    "translation_ru": "Собственник (титуляр) транспортного средства — это лицо, на имя которого автомобиль зарегистрирован в Реестре транспортных средств DGT, и на которого возлагается установленная законом обязанность достоверно идентифицировать водителя-нарушителя по официальному требованию; тогда как страхователь — это лицо, заключившее договор обязательного страхования со страховой компанией.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición de Titular ('El titular es la persona a cuyo nombre figura inscrito...') + Obligación jurídica instrumental deóntica ('sobre quien recae la obligación legal de identificar fehacientemente al conductor infractor...') + Conector de contraste funcional ('mientras que el tomador del seguro es quien suscribe el contrato...')",
+      "deontic_modality": "Obligación de identificación e imputación registral",
+      "modality_markers": [
+        "figura inscrito en el Registro",
+        "obligación legal de identificar fehacientemente",
+        "tomador suscribe el contrato"
+      ],
+      "target_subjects": [
+        "titulares registrales",
+        "tomadores de seguros"
+      ],
+      "conditions_and_exceptions": "El titular y el tomador pueden ser la misma persona o personas distintas.",
+      "legal_consequences": "No identificar al conductor tras un requerimiento de la DGT es infracción muy grave castigada con el doble o triple de la multa original.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "зарегистрирован в Реестре",
+        "установленная законом обязанность достоверно идентифицировать",
+        "заключившее договор обязательного страхования"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "titular del vehículo",
+        "term_ru": "собственник / титульный владелец ТС",
+        "context": "titular oficial según permiso de circulación"
+      },
+      {
+        "term_es": "identificar fehacientemente al conductor",
+        "term_ru": "достоверно идентифицировать водителя",
+        "context": "deber legal ineludible del titular"
+      },
+      {
+        "term_es": "tomador del seguro",
+        "term_ru": "страхователь по полису",
+        "context": "persona que contrata la póliza obligatoria"
+      },
+      {
+        "term_es": "Registro de Vehículos de la DGT",
+        "term_ru": "Реестр транспортных средств DGT",
+        "context": "censo público oficial de titularidad"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "7. Masas, dimensiones y distintivos ambientales",
+    "section_title_ru": "7. Массы, габариты и экологические маркировки"
+  },
+  {
+    "id": "T00_S35",
+    "section_num": 8,
+    "source_text_es": "La autopista es una carretera proyectada y construida para la exclusiva circulación de automóviles, con calzadas separadas para cada sentido mediante mediana, sin cruces a nivel y sin acceso directo a las propiedades colindantes; la autovía comparte estas características esenciales, salvo que no reúne todos los requisitos técnicos de la autopista y admite ciertas limitaciones de acceso a fincas colindantes sin prohibición absoluta.",
+    "translation_ru": "Автомагистраль (autopista) — это дорога, спроектированная и построенная исключительно для движения автомобилей, с проезжими частями для каждого направления, разделенными разделительной полосой, без одноуровневых перекрестков и без прямого доступа к прилегающим территориям; автострада (autovía) разделяет эти базовые характеристики, за исключением того, что она не отвечает всем техническим требованиям магистрали и допускает ограниченный доступ к прилегающим участкам без абсолютного запрета.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición de autopista ('La autopista es una carretera proyectada para la exclusiva circulación de automóviles...') + Cuádruple rasgo definitorio: 1) exclusiva de automóviles, 2) calzadas separadas por mediana, 3) sin cruces a nivel, 4) sin acceso directo colindante + Coordinada adversativa contrastando autovía con salvedad de accesos",
+      "deontic_modality": "Definición técnica de infraestructura de alta capacidad",
+      "modality_markers": [
+        "exclusiva circulación de automóviles",
+        "calzadas separadas por mediana",
+        "sin cruces a nivel",
+        "sin acceso directo a propiedades colindantes"
+      ],
+      "target_subjects": [
+        "usuarios de vías de alta capacidad"
+      ],
+      "conditions_and_exceptions": "En autopistas está terminantemente prohibido el acceso a peatones, ciclomotores y bicicletas. En autovías los ciclistas mayores de 14 años pueden circular por el arcén salvo prohibición expresa mediante señal.",
+      "legal_consequences": "Velocidad máxima genérica de 120 km/h y mínima de 60 km/h para turismos.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "исключительно для движения автомобилей",
+        "разделенными разделительной полосой",
+        "без одноуровневых перекрестков",
+        "без прямого доступа к прилегающим территориям",
+        "за исключением того, что"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "autopista",
+        "term_ru": "автомагистраль",
+        "context": "vía de alta capacidad con exclusión total de accesos directos"
+      },
+      {
+        "term_es": "autovía",
+        "term_ru": "автострада / скоростная дорога",
+        "context": "vía dividida con accesos limitados a propiedades"
+      },
+      {
+        "term_es": "calzadas separadas",
+        "term_ru": "раздельные проезжие части",
+        "context": "independencia física de sentidos opuestos"
+      },
+      {
+        "term_es": "sin cruces a nivel",
+        "term_ru": "без одноуровневых пересечений",
+        "context": "todos los enlaces son a distinto nivel"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "8. Clasificación de las vías y sus partes",
+    "section_title_ru": "8. Классификация дорог и их элементы"
+  },
+  {
+    "id": "T00_S36",
+    "section_num": 8,
+    "source_text_es": "La vía para automóviles es aquella vía reservada exclusivamente a la circulación de automóviles, de una sola calzada y con limitación total de acceso a propiedades colindantes; mientras que carretera convencional es toda vía pública interurbana que no reúne los requisitos para ser autopista, autovía ni vía para automóviles.",
+    "translation_ru": "Дорога для автомобилей (vía para automóviles) — это дорога, предназначенная исключительно для движения автомобилей, имеющая одну проезжую часть и полное ограничение доступа к прилегающим владениям; тогда как обычная автомобильная дорога (carretera convencional) — это любая загородная дорога общего пользования, которая не отвечает признакам автомагистрали, автострады или дороги для автомобилей.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición de vía para automóviles ('La vía para automóviles es aquella vía reservada exclusivamente...') + Doble restricción morfológica ('de una sola calzada', 'con limitación total de accesos') + Conector comparativo ('mientras que carretera convencional es...') + Definición por exclusión residual ('toda vía interurbana que no reúne los requisitos para ser...')",
+      "deontic_modality": "Definición por reserva exclusiva y definición residual de vía",
+      "modality_markers": [
+        "reservada exclusivamente a la circulación de automóviles",
+        "una sola calzada",
+        "limitación total de acceso",
+        "que no reúne los requisitos"
+      ],
+      "target_subjects": [
+        "automóviles",
+        "demás usuarios excluidos"
+      ],
+      "conditions_and_exceptions": "En vías para automóviles está prohibida la entrada a ciclomotores, ciclos y peatones.",
+      "legal_consequences": "Velocidad máxima genérica de 90 km/h en carreteras convencionales para turismos y motocicletas.",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "исключительно для движения автомобилей",
+        "одну проезжую часть",
+        "полное ограничение доступа",
+        "не отвечает признакам"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "vía para automóviles",
+        "term_ru": "дорога для автомобилей",
+        "context": "vía de una calzada cerrada solo a automóviles (señal S-3)"
+      },
+      {
+        "term_es": "carretera convencional",
+        "term_ru": "обычная дорога (загородная трасса)",
+        "context": "definición residual de carretera ordinaria"
+      },
+      {
+        "term_es": "una sola calzada",
+        "term_ru": "одна проезжая часть",
+        "context": "sin mediana divisoria física"
+      },
+      {
+        "term_es": "limitación total de acceso",
+        "term_ru": "полное ограничение доступа к прилегающим зонам",
+        "context": "fincas colindantes sin salida directa a la vía"
+      }
+    ],
+    "deontic_class": "excepcion",
+    "section_title_es": "8. Clasificación de las vías y sus partes",
+    "section_title_ru": "8. Классификация дорог и их элементы"
+  },
+  {
+    "id": "T00_S37",
+    "section_num": 8,
+    "source_text_es": "La travesía es el tramo de carretera convencional que discurre por poblado o delimitado por las señales de entrada y salida de poblado, rigiéndose por las normas de circulación aplicables a las vías urbanas (incluidas las velocidades genéricas de 20, 30 o 50 km/h); mientras que vía urbana es toda vía pública situada dentro de poblado excepto las travesías.",
+    "translation_ru": "Травесия (travesía) — это участок обычной загородной дороги, проходящий через населенный пункт или ограниченный знаками въезда и выезда из населенного пункта, подчиняющийся правилам движения, действующим на городских дорогах (включая общие лимиты скорости 20, 30 или 50 км/ч); тогда как городская улица (vía urbana) — это любая дорога общего пользования в черте населенного пункта, кроме травесий.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición híbrida de travesía ('La travesía es el tramo de carretera que discurre por poblado...') + Delimitación geográfica formal por señalética ('delimitado por las señales de entrada y salida de poblado') + Cláusula modal subordinada de sometimiento normativo ('rigiéndose por las normas aplicables a vías urbanas...') + Conector contrastivo con vía urbana ('mientras que vía urbana es toda vía situada dentro de poblado excepto las travesías')",
+      "deontic_modality": "Sometimiento normativo urbano sobre tramo carretero y excepción clasificatoria",
+      "modality_markers": [
+        "discurre por poblado",
+        "señales de entrada y salida",
+        "rigiéndose por las normas aplicables a vías urbanas",
+        "excepto las travesías"
+      ],
+      "target_subjects": [
+        "conductores en poblado"
+      ],
+      "conditions_and_exceptions": "En travesías, aunque sea una carretera nacional o comarcal, la velocidad genérica máxima es de 50 km/h (o 30 km/h en un solo carril por sentido).",
+      "legal_consequences": "Los pasos de peatones, semáforos e iluminación se rigen por normativa municipal.",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "проходящий через населенный пункт",
+        "знаками въезда и выезда",
+        "подчиняющийся правилам движения",
+        "кроме травесий"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "travesía",
+        "term_ru": "травесия (участок трассы в черте поселка/города)",
+        "context": "carretera que atraviesa casco urbano"
+      },
+      {
+        "term_es": "vía urbana",
+        "term_ru": "городская дорога / улица",
+        "context": "vía dentro de poblado distinta de travesía"
+      },
+      {
+        "term_es": "discurre por poblado",
+        "term_ru": "проходит через населенный пункт",
+        "context": "criterio espacial de aplicación urbana"
+      },
+      {
+        "term_es": "normas de vías urbanas",
+        "term_ru": "правила движения по городским дорогам",
+        "context": "prioridad a peatones y velocidades reducidas"
+      }
+    ],
+    "deontic_class": "excepcion",
+    "section_title_es": "8. Clasificación de las vías y sus partes",
+    "section_title_ru": "8. Классификация дорог и их элементы"
+  },
+  {
+    "id": "T00_S38",
+    "section_num": 8,
+    "source_text_es": "En la estructura física de la vía, la plataforma es la superficie total formada por la calzada y los arcenes; la calzada es la parte dedicada a la circulación de vehículos; el carril es cada una de las bandas longitudinales de anchura suficiente para una fila de automóviles que no sean motocicletas; el arcén es la franja lateral contigua a la calzada no destinada al uso ordinario; y la mediana es la franja longitudinal no transitable que separa calzadas opuestas.",
+    "translation_ru": "В физической структуре дороги дорожное полотно (plataforma) — это общая поверхность, образованная проезжей частью и обочинами; проезжая часть (calzada) — это часть, предназначенная для движения транспортных средств; полоса движения (carril) — это каждая из продольных полос достаточной ширины для одного ряда автомобилей (кроме мотоциклов); обочина (arcén) — это боковая полоса, примыкающая к проезжей части, не предназначенная для обычного движения; а разделительная полоса (mediana) — это непроезжая продольная полоса, разделяющая противоположные проезжие части.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Estructura arquitectónica integral de la vía + Quíntuple definición encadenada por puntos y comas: 1) Plataforma = Calzada + Arcenes, 2) Calzada = superficie de tráfico vehicular, 3) Carril = banda longitudinal para fila de automóviles, 4) Arcén = franja lateral contigua no ordinaria, 5) Mediana = franja no transitable separadora de calzadas",
+      "deontic_modality": "Definición anatómica estructural de la infraestructura vial",
+      "modality_markers": [
+        "formada por la calzada y los arcenes",
+        "anchura suficiente para una fila de automóviles",
+        "franja no destinada al uso ordinario",
+        "franja longitudinal no transitable"
+      ],
+      "target_subjects": [
+        "todos los usuarios de la vía"
+      ],
+      "conditions_and_exceptions": "Las marcas viales no son imprescindibles para la existencia de carriles si la calzada tiene anchura suficiente.",
+      "legal_consequences": "Determina las posiciones reglamentarias en la calzada, el uso obligatorio del arcén y la prohibición de pisar medianas.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "образованная проезжей частью и обочинами",
+        "достаточной ширины для одного ряда автомобилей",
+        "не предназначенная для обычного движения",
+        "непроезжая продольная полоса"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "plataforma",
+        "term_ru": "дорожное полотно (проезжая часть + обочины)",
+        "context": "conjunto de calzada más arcenes"
+      },
+      {
+        "term_es": "calzada",
+        "term_ru": "проезжая часть",
+        "context": "zona de rodadura ordinaria de vehículos"
+      },
+      {
+        "term_es": "carril",
+        "term_ru": "полоса движения",
+        "context": "espacio longitudinal para una fila de automóviles"
+      },
+      {
+        "term_es": "arcén",
+        "term_ru": "обочина",
+        "context": "zona lateral de seguridad y emergencias"
+      },
+      {
+        "term_es": "mediana",
+        "term_ru": "разделительная полоса",
+        "context": "elemento físico/pintado separador de sentidos"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "8. Clasificación de las vías y sus partes",
+    "section_title_ru": "8. Классификация дорог и их элементы"
+  }
+]

@@ -1,0 +1,1916 @@
+[
+  {
+    "id": "T13_S01",
+    "section_num": 1,
+    "source_text_es": "La conducción preventiva (o defensiva) es una técnica activa que capacita al conductor para anticipar situaciones de peligro inminente, reaccionar con margen temporal suficiente y evitar el siniestro vial adaptando permanentemente su comportamiento a las circunstancias del tráfico y de la vía.",
+    "translation_ru": "Защитное (или превентивное) вождение — это активная техника, которая позволяет водителю заблаговременно предвидеть опасные ситуации, реагировать с достаточным запасом времени и избегать дорожно-транспортных происшествий, постоянно адаптируя свое поведение к дорожным условиям.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('La conducción preventiva') + Definición con oración subordinada adjetiva ('es una técnica activa que capacita...') + Finalidades en infinitivo ('para anticipar...', 'reaccionar...', 'evitar el siniestro') + Gerundio modal instrumental ('adaptando permanentemente...')",
+      "deontic_modality": "Definición metodológica y principio rector de seguridad",
+      "modality_markers": [
+        "conducción preventiva",
+        "anticipar situaciones de peligro",
+        "adaptando permanentemente"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Aplica en todo momento y tipo de vía sin excepción.",
+      "legal_consequences": "Reduce la siniestralidad vial en más de un 80% al neutralizar el factor sorpresa.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "защитное (или превентивное) вождение",
+        "заблаговременно предвидеть опасные ситуации",
+        "постоянно адаптируя"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "conducción preventiva / defensiva",
+        "term_ru": "защитное / превентивное вождение",
+        "context": "método proactivo de anticipación"
+      },
+      {
+        "term_es": "anticipar peligros",
+        "term_ru": "предвидеть опасности",
+        "context": "detectar riesgos antes de que se materialicen"
+      },
+      {
+        "term_es": "margen temporal",
+        "term_ru": "запас времени",
+        "context": "segundos de reacción disponibles"
+      },
+      {
+        "term_es": "factor sorpresa",
+        "term_ru": "фактор внезапности",
+        "context": "causa primaria de colisión evitable"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "1. Principios de la conducción preventiva",
+    "section_title_ru": "1. Принципы защитного (превентивного) вождения"
+  },
+  {
+    "id": "T13_S02",
+    "section_num": 1,
+    "source_text_es": "La técnica de visión en la conducción preventiva exige mirar a lo lejos (hacia donde estará el vehículo en los próximos 15 a 20 segundos) y no limitar la mirada únicamente a la parte trasera del automóvil que nos precede, garantizando una anticipación panorámica.",
+    "translation_ru": "Техника обзора в защитном вождении требует смотреть вдаль (туда, где автомобиль окажется в ближайшие 15–20 секунд) и не ограничивать взгляд только задней частью впереди идущего автомобиля, обеспечивая панорамное предвидение обстановки.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('La técnica de visión') + Verbo de exigencia deóntica ('exige mirar a lo lejos') + Proyección temporal ('los próximos 15 a 20 segundos') + Exclusión restrictiva ('y no limitar la mirada únicamente...') + Gerundio de resultado",
+      "deontic_modality": "Mandato metodológico de exploración visual",
+      "modality_markers": [
+        "exige mirar a lo lejos",
+        "no limitar únicamente",
+        "próximos 15 a 20 segundos"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Mirar solo al coche de delante reduce el tiempo de reacción ante frenazos en cadena.",
+      "legal_consequences": "Permite decelerar con suavidad mucho antes de que el peligro se acerque.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "требует смотреть вдаль",
+        "не ограничивать взгляд только",
+        "ближайшие 15–20 секунд"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "mirar a lo lejos",
+        "term_ru": "смотреть вдаль",
+        "context": "focalización a larga distancia"
+      },
+      {
+        "term_es": "15 a 20 segundos",
+        "term_ru": "15–20 секунд вперед",
+        "context": "horizonte visual temporal recomendado por DGT"
+      },
+      {
+        "term_es": "visión panorámica",
+        "term_ru": "панорамный обзор",
+        "context": "percepción periférica completa"
+      },
+      {
+        "term_es": "vehículo que precede",
+        "term_ru": "впереди идущее ТС",
+        "context": "coche inmediatamente delante"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "1. Principios de la conducción preventiva",
+    "section_title_ru": "1. Принципы защитного (превентивного) вождения"
+  },
+  {
+    "id": "T13_S03",
+    "section_num": 1,
+    "source_text_es": "El conductor debe consultar con regularidad los espejos retrovisores: en tráfico urbano denso cada 5 a 10 segundos, y en autopistas o vías interurbanas cada 10 a 15 segundos, además de hacerlo preceptivamente con anterioridad a cualquier frenada, maniobra o cambio de carril.",
+    "translation_ru": "Водитель обязан регулярно контролировать зеркала заднего вида: в плотном городском потоке каждые 5–10 секунд, а на автомагистралях или загородных дорогах каждые 10–15 секунд, а также в обязательном порядке перед любым торможением, маневром или перестроением.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('El conductor') + Perífrasis deóntica obligativa ('debe consultar con regularidad') + Complemento directo ('los espejos retrovisores') + Cifras de cadencia temporal diferenciadas por entorno ('cada 5 a 10 s en ciudad', 'cada 10 a 15 s en autopista') + Adverbio deóntico ('preceptivamente con anterioridad')",
+      "deontic_modality": "Obligación de vigilancia periódica y previa a maniobras",
+      "modality_markers": [
+        "debe consultar con regularidad",
+        "preceptivamente con anterioridad",
+        "cada 5 a 10 segundos"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "En ciudad la frecuencia debe ser mayor debido a la presencia constante de motos, bicis y patinetes.",
+      "legal_consequences": "Omitir mirar el retrovisor antes de frenar o cambiar de carril provoca colisiones por alcance y rozamientos laterales.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязан регулярно контролировать",
+        "каждые 5–10 секунд",
+        "в обязательном порядке перед любым"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "espejos retrovisores",
+        "term_ru": "зеркала заднего вида",
+        "context": "elementos de visión indirecta"
+      },
+      {
+        "term_es": "cada 5 a 10 segundos",
+        "term_ru": "каждые 5–10 секунд",
+        "context": "frecuencia de retrovisores en ciudad"
+      },
+      {
+        "term_es": "cada 10 a 15 segundos",
+        "term_ru": "каждые 10–15 секунд",
+        "context": "frecuencia de retrovisores en autopista"
+      },
+      {
+        "term_es": "antes de frenar",
+        "term_ru": "перед торможением",
+        "context": "regla de oro de verificación trasera"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "1. Principios de la conducción preventiva",
+    "section_title_ru": "1. Принципы защитного (превентивного) вождения"
+  },
+  {
+    "id": "T13_S04",
+    "section_num": 1,
+    "source_text_es": "Al aproximarse a una intersección, paso para peatones o zona de visibilidad reducida, el conductor debe efectuar un barrido visual activo explorando los laterales de la vía de izquierda a derecha antes de alcanzar el cruce para cerciorarse de la presencia de otros usuarios.",
+    "translation_ru": "При приближении к перекрестку, пешеходному переходу или зоне ограниченной видимости водитель обязан выполнить активное визуальное сканирование, осматривая стороны дороги слева направо до выезда на пересечение, чтобы убедиться в отсутствии других участников движения.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Circunstancial temporal ('Al aproximarse a una intersección...') + Sujeto ('el conductor') + Deóntico ('debe efectuar un barrido visual activo') + Gerundio ('explorando los laterales de izquierda a derecha...') + Finalidad",
+      "deontic_modality": "Mandato de técnica de exploración visual activa",
+      "modality_markers": [
+        "debe efectuar un barrido visual",
+        "de izquierda a derecha",
+        "antes de alcanzar el cruce"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Se mira primero a la izquierda por ser el tráfico con el que nos cruzaremos en primer lugar.",
+      "legal_consequences": "Previene atropellos en pasos de cebra e impactos en cruces por desatención lateral.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "обязан выполнить активное визуальное сканирование",
+        "слева направо",
+        "до выезда на пересечение"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "barrido visual",
+        "term_ru": "визуальное сканирование / осмотр",
+        "context": "movimiento amplio de ojos y cabeza"
+      },
+      {
+        "term_es": "de izquierda a derecha",
+        "term_ru": "слева направо",
+        "context": "orden cronológico de mirada en cruces"
+      },
+      {
+        "term_es": "visibilidad reducida",
+        "term_ru": "ограниченная видимость",
+        "context": "entorno que exige aminorar"
+      },
+      {
+        "term_es": "usuarios vulnerables",
+        "term_ru": "уязвимые участники движения",
+        "context": "peatones, ciclistas, VMP"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "1. Principios de la conducción preventiva",
+    "section_title_ru": "1. Принципы защитного (превентивного) вождения"
+  },
+  {
+    "id": "T13_S05",
+    "section_num": 1,
+    "source_text_es": "El efecto túnel estrecha peligrosamente el campo visual periférico del conductor a medida que aumenta la velocidad, por lo que a velocidades elevadas o bajo estados de fatiga y estrés se debe forzar activamente el movimiento de los ojos para conservar una percepción visual global del entorno.",
+    "translation_ru": "Эффект туннельного зрения опасно сужает периферическое поле зрения водителя по мере роста скорости, поэтому на высоких скоростях или в состоянии усталости и стресса необходимо активно перемещать взгляд, чтобы сохранить целостное восприятие окружающей обстановки.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Exposición del fenómeno físico-psicológico ('El efecto túnel estrecha...') + Conector ilativo de consecuencia ('por lo que a velocidades elevadas...') + Deóntico pasivo ('se debe forzar activamente el movimiento de los ojos...') + Finalidad de conservación",
+      "deontic_modality": "Prescripción psicofisiológica compensatoria",
+      "modality_markers": [
+        "efecto túnel",
+        "se debe forzar activamente"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "A 130 km/h el ángulo de visión se reduce a apenas 30º frente a los 110º en reposo.",
+      "legal_consequences": "La incapacidad de percibir señales laterales o peatones en bordes de calzada por efecto túnel causa accidentes severos.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "эффект туннельного зрения",
+        "необходимо активно перемещать взгляд"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "efecto túnel",
+        "term_ru": "эффект туннельного зрения",
+        "context": "estrechamiento del campo visual por velocidad"
+      },
+      {
+        "term_es": "campo visual periférico",
+        "term_ru": "периферическое поле зрения",
+        "context": "visión lateral involuntaria"
+      },
+      {
+        "term_es": "visión global",
+        "term_ru": "панорамный охват",
+        "context": "control visual del entorno total"
+      },
+      {
+        "term_es": "movimiento de ojos",
+        "term_ru": "перемещение взгляда",
+        "context": "antídoto contra la mirada fija"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "1. Principios de la conducción preventiva",
+    "section_title_ru": "1. Принципы защитного (превентивного) вождения"
+  },
+  {
+    "id": "T13_S06",
+    "section_num": 2,
+    "source_text_es": "El principio de desconfianza en la conducción preventiva presupone que los demás usuarios de la vía pueden cometer errores o infracciones imprevistas en cualquier instante (no ceder el paso, cruzar sin mirar, abrir una puerta), por lo que el conductor debe prever de antemano una vía de escape.",
+    "translation_ru": "Принцип здорового недоверия в защитном вождении предполагает, что другие участники движения могут совершить ошибку или непредвиденное нарушение в любой момент (не уступить дорогу, перебежать не глядя, открыть дверь), поэтому водитель обязан заранее предусматривать путь для безопасного маневра уклонения.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto doctrinal ('El principio de desconfianza...') + Verbo presuposicional ('presupone que los demás usuarios pueden cometer errores...') + Consecuencia obligatoria ('por lo que el conductor debe prever de antemano una vía de escape')",
+      "deontic_modality": "Principio rector de actitud defensiva",
+      "modality_markers": [
+        "principio de desconfianza",
+        "debe prever de antemano",
+        "vía de escape"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "No se trata de circular con miedo, sino de no asumir ciegamente que todos respetarán las normas.",
+      "legal_consequences": "Neutraliza colisiones cuando un tercero comete un error grosero en una intersección.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "принцип здорового недоверия",
+        "обязан заранее предусматривать",
+        "путь для безопасного маневра уклонения"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "principio de desconfianza",
+        "term_ru": "принцип здорового недоверия",
+        "context": "pilar de la conducción defensiva"
+      },
+      {
+        "term_es": "vía de escape",
+        "term_ru": "путь уклонения / путь отхода",
+        "context": "espacio libre previsto para esquivar"
+      },
+      {
+        "term_es": "error ajeno",
+        "term_ru": "чужая ошибка",
+        "context": "fallo de otro conductor o peatón"
+      },
+      {
+        "term_es": "prever de antemano",
+        "term_ru": "предвидеть заранее",
+        "context": "acción proactiva antes de que ocurra"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "2. Gestión del espacio y anticipación",
+    "section_title_ru": "2. Управление пространством и прогнозирование"
+  },
+  {
+    "id": "T13_S07",
+    "section_num": 2,
+    "source_text_es": "Para permitir que los demás conductores anticipen nuestras maniobras y puedan reaccionar con seguridad, es preceptivo advertir con suficiente antelación cualquier desplazamiento lateral, giro, parada o deceleración utilizando los intermitentes y las luces de freno.",
+    "translation_ru": "Чтобы позволить другим водителям предугадать наши маневры и безопасно среагировать, обязательно заранее предупреждать о любом перестроении, повороте, остановке или замедлении с помощью указателей поворота и стоп-сигналов.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Cláusula de finalidad colaborativa ('Para permitir que los demás conductores anticipen...') + Predicado deóntico ('es preceptivo advertir con suficiente antelación...') + Enumeración de maniobras + Instrumental lumínico",
+      "deontic_modality": "Obligación de comunicación óptica anticipada",
+      "modality_markers": [
+        "es preceptivo advertir",
+        "con suficiente antelación"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Señalizar no otorga preferencia de paso, solo avisa de la intención.",
+      "legal_consequences": "Girar o frenar sin señalizar constituye infracción grave y causa colisiones por alcance lateral.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязательно заранее предупреждать",
+        "безопасно среагировать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "comunicación óptica",
+        "term_ru": "световая сигнализация",
+        "context": "uso de intermitentes y luces"
+      },
+      {
+        "term_es": "suficiente antelación",
+        "term_ru": "достаточная заблаговременность",
+        "context": "tiempo previo necesario para avisar"
+      },
+      {
+        "term_es": "indicadores de dirección (intermitentes)",
+        "term_ru": "указатели поворота",
+        "context": "luces ámbar de aviso"
+      },
+      {
+        "term_es": "desplazamiento lateral",
+        "term_ru": "боковое смещение / перестроение",
+        "context": "cambio de posición en la vía"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "2. Gestión del espacio y anticipación",
+    "section_title_ru": "2. Управление пространством и прогнозирование"
+  },
+  {
+    "id": "T13_S08",
+    "section_num": 2,
+    "source_text_es": "Ante la presencia de niños, ancianos, personas con movilidad reducida o animales en las proximidades de la calzada, el conductor debe moderar preventivamente la velocidad y retirar el pie del acelerador colocándolo suspendido sobre el pedal de freno para suprimir el tiempo de reacción mecánica.",
+    "translation_ru": "При наличии детей, пожилых людей, лиц с ограниченной мобильностью или животных вблизи проезжей части водитель обязан превентивно снизить скорость и убрать ногу с педали газа, перенеся её на педаль тормоза, чтобы исключить механическое время переноса ноги.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condición situacional de vulnerabilidad ('Ante la presencia de niños, ancianos...') + Sujeto ('el conductor') + Deónticos coordinados ('debe moderar preventivamente la velocidad y retirar el pie... colocándolo sobre el freno') + Finalidad biomecánica ('para suprimir el tiempo de reacción')",
+      "deontic_modality": "Obligación de alerta preventiva ante usuarios vulnerables",
+      "modality_markers": [
+        "debe moderar preventivamente",
+        "pie sobre el pedal de freno",
+        "suprimir tiempo de reacción"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Colocar el pie sobre el pedal no significa frenar en seco, sino estar listo para hacerlo al instante.",
+      "legal_consequences": "Ahorra entre 0,5 y 0,75 segundos de traslado del pie, equivalentes a 10-15 metros a velocidad urbana.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязан превентивно снизить скорость",
+        "перенеся её на педаль тормоза",
+        "исключить механическое время переноса ноги"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "pie suspendido sobre el freno",
+        "term_ru": "нога занесена над педалью тормоза",
+        "context": "posición de guardia preventiva"
+      },
+      {
+        "term_es": "usuarios vulnerables",
+        "term_ru": "уязвимые участники движения",
+        "context": "colectivos de alto riesgo de atropello"
+      },
+      {
+        "term_es": "tiempo de reacción biomecánico",
+        "term_ru": "время переноса ноги",
+        "context": "tiempo que tarda el pie en alcanzar el pedal"
+      },
+      {
+        "term_es": "distancia ganada",
+        "term_ru": "выигранные метры тормозного пути",
+        "context": "espacio ahorrado al anticipar la frenada"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "2. Gestión del espacio y anticipación",
+    "section_title_ru": "2. Управление пространством и прогнозирование"
+  },
+  {
+    "id": "T13_S09",
+    "section_num": 2,
+    "source_text_es": "Si un vehículo en sentido contrario invade parcialmente nuestro carril o inicia un adelantamiento antirreglamentario, el conductor debe ceñirse al borde derecho de su calzada, desacelerar de forma progresiva y advertir del peligro inminente mediante ráfagas luminosas o señales acústicas.",
+    "translation_ru": "Если встречное транспортное средство частично выезжает на нашу полосу или начинает обгон с нарушением правил, водитель обязан прижаться как можно правее к правому краю своей проезжей части, плавно замедлиться и предупредить об опасности кратковременным переключением фар или звуковым сигналом.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condicional crítica ('Si un vehículo en sentido contrario invade...') + Deónticos de maniobra evasiva coordinados ('debe ceñirse al borde derecho...', 'desacelerar de forma progresiva...', 'y advertir mediante ráfagas o claxon')",
+      "deontic_modality": "Mandato de maniobra evasiva de autoprotección",
+      "modality_markers": [
+        "debe ceñirse al borde derecho",
+        "desacelerar progresivamente",
+        "advertir del peligro"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Nunca debe invadirse el carril contrario creyendo que el infractor volverá a su carril.",
+      "legal_consequences": "Evita la colisión frontal, que es el tipo de accidente más letal en carretera convencional.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "обязан прижаться как можно правее",
+        "плавно замедлиться",
+        "предупредить об опасности"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "colisión frontal",
+        "term_ru": "лобовое столкновение",
+        "context": "choque de máxima lesividad"
+      },
+      {
+        "term_es": "ceñirse al borde derecho",
+        "term_ru": "прижаться к правому краю",
+        "context": "maniobra para maximizar espacio libre"
+      },
+      {
+        "term_es": "ráfagas luminosas",
+        "term_ru": "мигание дальним светом",
+        "context": "aviso óptico de emergencia de día o noche"
+      },
+      {
+        "term_es": "adelantamiento antirreglamentario ajeno",
+        "term_ru": "чужой обгон с нарушением ПДД",
+        "context": "situación de máximo peligro en sentido contrario"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "2. Gestión del espacio y anticipación",
+    "section_title_ru": "2. Управление пространством и прогнозирование"
+  },
+  {
+    "id": "T13_S10",
+    "section_num": 3,
+    "source_text_es": "La regla de los dos segundos establece la distancia frontal mínima de seguridad en condiciones óptimas de circulación, consistente en mantener un intervalo de tiempo de al menos dos segundos completos respecto al vehículo que nos precede, tomando como referencia un punto fijo en la vía.",
+    "translation_ru": "Правило двух секунд устанавливает минимальную безопасную дистанцию до впереди идущего автомобиля в идеальных условиях движения, заключаясь в поддержании временного интервала не менее двух полных секунд от неподвижного ориентира на дороге.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto técnico ('La regla de los dos segundos') + Verbo prescriptivo ('establece la distancia frontal mínima...') + Construcción modal ('consistente en mantener un intervalo de al menos dos segundos completos...') + Complemento circunstancial de método",
+      "deontic_modality": "Prescripción métrica práctica de seguridad vial",
+      "modality_markers": [
+        "regla de los dos segundos",
+        "al menos dos segundos completos",
+        "en condiciones óptimas"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Aplica en asfalto seco, con buena visibilidad y sin fatiga; en malas condiciones debe aumentarse.",
+      "legal_consequences": "Garantiza detener el vehículo sin colisionar en caso de frenazo imprevisto del precedente.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "правило двух секунд",
+        "минимальную безопасную дистанцию",
+        "не менее двух полных секунд"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "regla de los dos segundos",
+        "term_ru": "правило двух секунд",
+        "context": "método práctico de cálculo de distancia de seguridad"
+      },
+      {
+        "term_es": "punto fijo de referencia",
+        "term_ru": "неподвижный ориентир (столб, знак)",
+        "context": "hito visual para iniciar la cuenta 1001, 1002"
+      },
+      {
+        "term_es": "intervalo de tiempo",
+        "term_ru": "временной интервал",
+        "context": "tiempo que separa a dos vehículos sucesivos"
+      },
+      {
+        "term_es": "colisión por alcance",
+        "term_ru": "попутное столкновение (въезд сзади)",
+        "context": "accidente típico por no respetar la distancia"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "3. Distancia de seguridad frontal",
+    "section_title_ru": "3. Безопасная фронтальная дистанция"
+  },
+  {
+    "id": "T13_S11",
+    "section_num": 3,
+    "source_text_es": "Cuando las condiciones de la vía o meteorológicas sean desfavorables (pavimento mojado, lluvia intensa, nieve, hielo o niebla), o cuando el conductor se encuentre fatigado o disminuido, la distancia frontal de seguridad debe incrementarse obligatoriamente al menos a tres o cuatro segundos.",
+    "translation_ru": "Когда дорожные или погодные условия неблагоприятны (мокрый асфальт, сильный дождь, снег, лед или туман), или когда водитель утомлен, безопасная дистанция должна быть в обязательном порядке увеличена как минимум до трех или четырех секунд.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condición climática o psicofísica adversa ('Cuando las condiciones... sean desfavorables...') + Sujeto ('la distancia frontal de seguridad') + Perífrasis de obligación legal ('debe incrementarse obligatoriamente') + Cantidad deóntica mínima ('al menos a tres o cuatro segundos')",
+      "deontic_modality": "Obligación de ampliación de margen de seguridad",
+      "modality_markers": [
+        "debe incrementarse obligatoriamente",
+        "al menos a tres o cuatro segundos"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "En hielo o nieve extrema puede ser necesario multiplicar la distancia por 5 o 10 veces.",
+      "legal_consequences": "Compensa el aumento sustancial de la distancia de frenado por pérdida de adherencia.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "в обязательном порядке увеличена",
+        "как минимум до трех или четырех секунд"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "tres o cuatro segundos",
+        "term_ru": "три или четыре секунды",
+        "context": "distancia obligatoria en mojado o fatiga"
+      },
+      {
+        "term_es": "pavimento mojado",
+        "term_ru": "мокрый асфальт",
+        "context": "condición que duplica la distancia de frenado"
+      },
+      {
+        "term_es": "pérdida de adherencia",
+        "term_ru": "потеря сцепления",
+        "context": "menor rozamiento neumático-suelo"
+      },
+      {
+        "term_es": "condiciones desfavorables",
+        "term_ru": "неблагоприятные условия",
+        "context": "lluvia, hielo, niebla, nieve"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "3. Distancia de seguridad frontal",
+    "section_title_ru": "3. Безопасная фронтальная дистанция"
+  },
+  {
+    "id": "T13_S12",
+    "section_num": 3,
+    "source_text_es": "Si un vehículo que circula detrás lo hace excesivamente pegado a nuestra parte trasera ('acoso por alcance'), queda taxativamente prohibido frenar de golpe para asustarle; el conductor debe aumentar la distancia frontal respecto al vehículo de delante para disponer de margen para frenar suavemente y facilitar el adelantamiento.",
+    "translation_ru": "Если сзади идущий автомобиль прижимается вплотную к нашему бамперу («давление сзади»), категорически запрещается резко тормозить, чтобы проучить его; водитель обязан увеличить дистанцию до впереди идущего автомобиля, чтобы иметь запас для плавного торможения и облегчить обгон сзади идущему.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condición de acoso trasero ('Si un vehículo... circula pegado...') + Prohibición categórica ('queda taxativamente prohibido frenar de golpe...') + Obligación estratégica de espacio ('el conductor debe aumentar la distancia frontal...') + Doble finalidad preventiva ('para disponer de margen... y facilitar el adelantamiento')",
+      "deontic_modality": "Prohibición de represalia y obligación de ampliación de espacio frontal",
+      "modality_markers": [
+        "taxativamente prohibido frenar de golpe",
+        "debe aumentar la distancia frontal"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Frenar en seco para 'dar un susto' es una temeridad sancionada penalmente.",
+      "legal_consequences": "Aumentar el espacio delantero permite decelerar de forma progresiva sin ser embestido por detrás.",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "категорически запрещается резко тормозить",
+        "обязан увеличить дистанцию",
+        "облегчить обгон"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "acoso por alcance / vehículo pegado",
+        "term_ru": "«висение на хвосте» / несоблюдение дистанции сзади",
+        "context": "presión indebida del coche de atrás"
+      },
+      {
+        "term_es": "no frenar de golpe",
+        "term_ru": "не тормозить резко в пол",
+        "context": "prohibición estricta de represalia"
+      },
+      {
+        "term_es": "aumentar distancia delantera",
+        "term_ru": "увеличить дистанцию спереди",
+        "context": "maniobra preventiva correcta recomendada por DGT"
+      },
+      {
+        "term_es": "facilitar el adelantamiento",
+        "term_ru": "облегчить обгон",
+        "context": "permitir que el infractor nos rebase"
+      }
+    ],
+    "deontic_class": "prohibicion",
+    "section_title_es": "3. Distancia de seguridad frontal",
+    "section_title_ru": "3. Безопасная фронтальная дистанция"
+  },
+  {
+    "id": "T13_S13",
+    "section_num": 3,
+    "source_text_es": "Al detenerse en una caravana, retención o ante un semáforo rojo detrás de otro vehículo, el conductor debe guardar una distancia de seguridad suficiente que le permita ver apoyadas sobre el pavimento las ruedas traseras del automóvil precedente (aproximadamente 2 a 3 metros).",
+    "translation_ru": "При остановке в заторе, тянучке или перед красным сигналом светофора позади другого автомобиля водитель обязан выдерживать достаточную дистанцию, позволяющую видеть задние колеса впереди стоящего автомобиля, стоящими на асфальте (примерно 2–3 метра).",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Circunstancial temporal de detención en tráfico ('Al detenerse en una caravana...') + Sujeto ('el conductor') + Perífrasis de obligación ('debe guardar una distancia suficiente') + Cláusula relativa de comprobación visual ('que le permita ver apoyadas las ruedas traseras...') + Cifra métrica aproximada ('2 a 3 metros')",
+      "deontic_modality": "Prescripción de referencia visual en detención",
+      "modality_markers": [
+        "debe guardar una distancia",
+        "ver apoyadas las ruedas traseras"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Permite maniobrar para salir del carril si el coche de delante sufre una avería, y evita choques en cadena si nos golpean por detrás.",
+      "legal_consequences": "Estar demasiado pegado impide maniobrar y empuja nuestro coche contra el de delante ante un golpe trasero.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязан выдерживать достаточную дистанцию",
+        "позволяющую видеть",
+        "примерно 2–3 метра"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "ver las ruedas traseras apoyadas",
+        "term_ru": "видеть задние колеса на асфальте",
+        "context": "regla visual de oro en detención"
+      },
+      {
+        "term_es": "retención de tráfico",
+        "term_ru": "затор / пробка",
+        "context": "fila de coches parados"
+      },
+      {
+        "term_es": "margen de maniobra",
+        "term_ru": "запас для маневра",
+        "context": "espacio para esquivar sin dar marcha atrás"
+      },
+      {
+        "term_es": "choque en cadena",
+        "term_ru": "цепная авария",
+        "context": "impactos sucesivos por falta de separación"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "3. Distancia de seguridad frontal",
+    "section_title_ru": "3. Безопасная фронтальная дистанция"
+  },
+  {
+    "id": "T13_S14",
+    "section_num": 4,
+    "source_text_es": "La distancia total de detención o parada técnica es el espacio que recorre el vehículo desde que el conductor percibe el estímulo u obstáculo hasta que el vehículo queda completamente detenido, componiéndose de la suma estricta de la distancia de reacción más la distancia de frenado.",
+    "translation_ru": "Полный остановочный путь — это расстояние, которое проходит автомобиль с момента, когда водитель замечает препятствие, до полной остановки автомобиля, состоящее из строгой суммы времени реакции (пути реакции) и пути чистого торможения.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición conceptual ('La distancia de detención es el espacio que recorre...') + Intervalo temporal origen-fin ('desde que percibe... hasta que queda detenido') + Fórmula aditiva constitutiva ('componiéndose de la suma estricta de distancia de reacción + distancia de frenado')",
+      "deontic_modality": "Definición física y técnica obligatoria",
+      "modality_markers": [
+        "distancia de detención",
+        "suma estricta de reacción y frenado"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "La distancia de reacción depende del conductor; la de frenado depende del vehículo, la velocidad y la vía.",
+      "legal_consequences": "Comprender la fórmula evita colisiones al adecuar la velocidad a la visibilidad disponible.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "полный остановочный путь",
+        "до полной остановки автомобиля",
+        "состоящее из строгой суммы"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "distancia de detención / parada técnica",
+        "term_ru": "остановочный путь",
+        "context": "distancia total (reacción + frenado)"
+      },
+      {
+        "term_es": "distancia de reacción",
+        "term_ru": "путь за время реакции",
+        "context": "espacio recorrido durante el tiempo de reacción (aprox. 0,75 s)"
+      },
+      {
+        "term_es": "distancia de frenado",
+        "term_ru": "тормозной путь",
+        "context": "espacio recorrido desde que se pisa el freno hasta parar"
+      },
+      {
+        "term_es": "tiempo de reacción",
+        "term_ru": "время реакции водителя",
+        "context": "lapso psicofisiológico medio de 0,75 segundos"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "4. Distancia de detención y parada técnica",
+    "section_title_ru": "4. Дистанция остановки и тормозной путь"
+  },
+  {
+    "id": "T13_S15",
+    "section_num": 4,
+    "source_text_es": "El concepto de 'colchón de seguridad' en la conducción preventiva exige mantener permanentemente un espacio libre de vehículos u obstáculos alrededor de todo el perímetro del automóvil (delante, detrás y a ambos costados), de modo que siempre exista una zona de escape utilizable ante imprevistos.",
+    "translation_ru": "Понятие «подушки безопасности» (пространственного буфера) в защитном вождении требует постоянного поддержания свободного от автомобилей и препятствий пространства по всему периметру машины (спереди, сзади и по бокам), чтобы всегда существовала доступная зона для маневра уклонения в случае неожиданности.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto temático ('El concepto de colchón de seguridad') + Verbo prescriptivo ('exige mantener permanentemente...') + Perímetro envolvente ('alrededor de todo el perímetro: delante, detrás y a ambos costados') + Cláusula consecutiva de garantía ('de modo que siempre exista una zona de escape')",
+      "deontic_modality": "Mandato de gestión espacial envolvente",
+      "modality_markers": [
+        "exige mantener permanentemente",
+        "alrededor de todo el perímetro",
+        "zona de escape"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "En tráfico denso puede reducirse, pero el conductor debe buscar activamente huecos protectores.",
+      "legal_consequences": "Minimiza la probabilidad de accidentes múltiples al disponer siempre de una salida libre.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "требует постоянного поддержания",
+        "по всему периметру машины",
+        "всегда существовала доступная зона для маневра уклонения"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "colchón de seguridad",
+        "term_ru": "пространственная подушка безопасности",
+        "context": "espacio libre perimetral alrededor del coche"
+      },
+      {
+        "term_es": "perímetro del vehículo",
+        "term_ru": "периметр автомобиля",
+        "context": "frente, trasera y laterales"
+      },
+      {
+        "term_es": "zona de escape",
+        "term_ru": "зона для маневра уклонения",
+        "context": "hueco libre donde esquivar un peligro"
+      },
+      {
+        "term_es": "gestión del espacio",
+        "term_ru": "управление пространством",
+        "context": "tercer pilar de la conducción preventiva"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "4. Distancia de detención y parada técnica",
+    "section_title_ru": "4. Дистанция остановки и тормозной путь"
+  },
+  {
+    "id": "T13_S16",
+    "section_num": 4,
+    "source_text_es": "En vías dotadas de varios carriles para el mismo sentido, se debe evitar deliberadamente circular en paralelo prolongado junto a otros vehículos situados en ángulos muertos laterales, acelerando o decelerando de manera suave para despejar los flancos.",
+    "translation_ru": "На дорогах с несколькими полосами в одном направлении следует сознательно избегать длительного параллельного движения рядом с другими автомобилями в слепых (мертвых) зонах их зеркал, плавно ускоряясь или замедляясь для освобождения боковых интервалов.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Circunstancial locativo ('En vías dotadas de varios carriles...') + Deóntico pasivo de evitación ('se debe evitar deliberadamente circular en paralelo prolongado...') + Causal técnica ('situados en ángulos muertos laterales') + Gerundios de acción correctora ('acelerando o decelerando suavemente')",
+      "deontic_modality": "Prescripción de posicionamiento dinámico preventivo",
+      "modality_markers": [
+        "se debe evitar deliberadamente",
+        "en paralelo prolongado",
+        "ángulos muertos"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Circular en el ángulo muerto de un camión o autobús es especialmente peligroso por su nula visibilidad.",
+      "legal_consequences": "Previene que el otro conductor cambie de carril bruscamente e impacte contra nuestro lateral.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "следует сознательно избегать",
+        "слепых (мертвых) зонах"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "circular en paralelo",
+        "term_ru": "ехать параллельно бок о бок",
+        "context": "situación de riesgo en vías multicarril"
+      },
+      {
+        "term_es": "ángulos muertos",
+        "term_ru": "слепые / мертвые зоны",
+        "context": "sectores no visibles por los retrovisores"
+      },
+      {
+        "term_es": "despejar los flancos",
+        "term_ru": "освободить боковые интервалы",
+        "context": "salir de la zona ciega de otros coches"
+      },
+      {
+        "term_es": "posicionamiento dinámico",
+        "term_ru": "динамическое позиционирование",
+        "context": "buscar el lugar más seguro en el carril"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "4. Distancia de detención y parada técnica",
+    "section_title_ru": "4. Дистанция остановки и тормозной путь"
+  },
+  {
+    "id": "T13_S17",
+    "section_num": 4,
+    "source_text_es": "Al rebasar a una hilera de vehículos estacionados en una calle urbana, se debe guardar un margen lateral de seguridad prudencial (al menos un metro) y moderar la velocidad previendo la apertura intempestiva de una puerta o la irrupción súbita de un peatón entre coches.",
+    "translation_ru": "При опережении ряда припаркованных автомобилей на городской улице необходимо выдерживать разумный боковой интервал безопасности (не менее одного метра) и снижать скорость, предвидя внезапное открытие двери или неожиданный выход пешехода из-за машин.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Circunstancial temporal ('Al rebasar a una hilera de vehículos...') + Deónticos de cautela ('se debe guardar un margen lateral... y moderar la velocidad') + Cifra orientativa ('al menos un metro') + Gerundio anticipatorio ('previendo la apertura intempestiva o irrupción')",
+      "deontic_modality": "Obligación de separación lateral y velocidad moderada",
+      "modality_markers": [
+        "se debe guardar un margen lateral",
+        "al menos un metro",
+        "previendo la apertura intempestiva"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Especial atención a niños que persiguen pelotas o personas descargando maleteros.",
+      "legal_consequences": "Arrancar una puerta o atropellar a un peatón que sale entre coches se evita con esta distancia de guardia.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "необходимо выдерживать разумный боковой интервал безопасности",
+        "не менее одного метра",
+        "предвидя внезапное открытие"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "margen lateral de un metro",
+        "term_ru": "боковой интервал не менее 1 метра",
+        "context": "distancia de seguridad ante coches aparcados"
+      },
+      {
+        "term_es": "apertura intempestiva de puertas",
+        "term_ru": "внезапное открытие двери",
+        "context": "riesgo clásico en ciudad"
+      },
+      {
+        "term_es": "irrupción de peatones",
+        "term_ru": "внезапный выход пешеходов",
+        "context": "cruce inesperado entre coches aparcados"
+      },
+      {
+        "term_es": "vehículos estacionados",
+        "term_ru": "припаркованные автомобили",
+        "context": "fuente constante de obstáculos imprevistos"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "4. Distancia de detención y parada técnica",
+    "section_title_ru": "4. Дистанция остановки и тормозной путь"
+  },
+  {
+    "id": "T13_S18",
+    "section_num": 5,
+    "source_text_es": "La conducción eficiente es un estilo de manejo inteligente que permite reducir el consumo medio de carburante entre un 15% y un 20%, recortar las emisiones de gases contaminantes y de efecto invernadero, atenuar la contaminación acústica y rebajar el estrés del conductor y el desgaste mecánico.",
+    "translation_ru": "Экологичное (эффективное) вождение — это разумный стиль управления автомобилем, позволяющий снизить средний расход топлива на 15–20%, сократить выбросы вредных газов и парникового эффекта, уменьшить шумовое загрязнение, а также снизить стресс водителя и износ узлов автомобиля.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición técnica de conducción eficiente + Serie de infinitivos coordinados de beneficio ambiental y económico ('reducir el consumo...', 'recortar emisiones...', 'atenuar contaminación acústica...', 'rebajar el estrés y desgaste')",
+      "deontic_modality": "Definición de beneficios y parámetros de eficiencia",
+      "modality_markers": [
+        "conducción eficiente",
+        "reducir el consumo entre un 15% y un 20%"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "No implica circular a velocidades anormalmente lentas, sino optimizar la energía del motor.",
+      "legal_consequences": "Ahorro económico notable en combustible y menor probabilidad de averías en embrague y frenos.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "экологичное (эффективное) вождение",
+        "снизить средний расход топлива на 15–20%"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "conducción eficiente / ecológica",
+        "term_ru": "экологичное / эффективное вождение",
+        "context": "conducción económica y limpia"
+      },
+      {
+        "term_es": "ahorro de 15% a 20%",
+        "term_ru": "экономия от 15% до 20%",
+        "context": "cifra oficial DGT de ahorro de combustible"
+      },
+      {
+        "term_es": "emisiones contaminantes",
+        "term_ru": "вредные выбросы",
+        "context": "gases CO2 y NOx"
+      },
+      {
+        "term_es": "desgaste mecánico reducido",
+        "term_ru": "сниженный износ деталей",
+        "context": "mayor vida útil de frenos y embrague"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "5. Conducción eficiente: fundamentos y arranque",
+    "section_title_ru": "5. Эко-вождение: основы и запуск двигателя"
+  },
+  {
+    "id": "T13_S19",
+    "section_num": 5,
+    "source_text_es": "En los automóviles modernos equipados con inyección electrónica, el arranque del motor debe realizarse sin pisar jamás el pedal del acelerador, debiendo la centralita electrónica dosificar de forma automática e instantánea la mezcla óptima de combustible y aire.",
+    "translation_ru": "В современных автомобилях с электронной системой впрыска запуск двигателя должен производиться ни в коем случае не нажимая педаль газа; электронный блок управления автоматически и мгновенно дозирует оптимальную топливовоздушную смесь.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sintagma inicial de especificación técnica ('En los automóviles modernos...') + Deóntico categórico de prohibición ('el arranque debe realizarse sin pisar jamás el acelerador') + Obligación pasiva de la centralita ('debiendo la centralita dosificar de forma automática...')",
+      "deontic_modality": "Mandato imperativo de técnica de arranque",
+      "modality_markers": [
+        "debe realizarse sin pisar jamás el acelerador",
+        "dosificar de forma automática"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Pisar el acelerador al arrancar es una costumbre obsoleta de los motores de carburador que hoy solo malgasta gasolina.",
+      "legal_consequences": "Pisar el acelerador ahoga la inyección, dispara la emisión de hidrocarburos no quemados y fatiga el motor de arranque.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "должен производиться ни в коем случае не нажимая педаль газа",
+        "автоматически и мгновенно дозирует"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "arrancar sin pisar el acelerador",
+        "term_ru": "заводить не нажимая на газ",
+        "context": "regla básica de arranque eficiente"
+      },
+      {
+        "term_es": "inyección electrónica",
+        "term_ru": "электронный впрыск топлива",
+        "context": "sistema moderno dosificador automático"
+      },
+      {
+        "term_es": "centralita electrónica (ECU)",
+        "term_ru": "электронный блок управления двигателем",
+        "context": "ordenador que regula la mezcla"
+      },
+      {
+        "term_es": "costumbre obsoleta",
+        "term_ru": "устаревшая привычка",
+        "context": "error heredado de los coches con carburador"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "5. Conducción eficiente: fundamentos y arranque",
+    "section_title_ru": "5. Эко-вождение: основы и запуск двигателя"
+  },
+  {
+    "id": "T13_S20",
+    "section_num": 5,
+    "source_text_es": "Tras el arranque de un motor de gasolina se debe iniciar la marcha de manera inmediata y suave; por el contrario, en los motores diésel sobrealimentados se aconseja esperar unos segundos (aproximadamente entre 3 y 5 segundos) al ralentí antes de acelerar para permitir que el aceite alcance el turbocompresor.",
+    "translation_ru": "После запуска бензинового двигателя следует начинать движение немедленно и плавно; напротив, на дизельных двигателях с турбонаддувом рекомендуется подождать несколько секунд (примерно 3–5 секунд) на холостом ходу перед нажатием на газ, чтобы масло успело смазать турбокомпрессор.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración coordinada adversativa que contrapone gasolina ('Tras el arranque de motor de gasolina se debe iniciar de manera inmediata...') frente a diésel ('en motores diésel se aconseja esperar unos segundos al ralentí...') + Justificación de lubricación ('para permitir que el aceite alcance el turbocompresor')",
+      "deontic_modality": "Prescripción diferenciada por tipo de combustible",
+      "modality_markers": [
+        "se debe iniciar de manera inmediata",
+        "se aconseja esperar 3 y 5 segundos"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Calentar el coche parado al ralentí durante minutos está totalmente desaconsejado: calienta mal y gasta combustible inútilmente.",
+      "legal_consequences": "Acelerar bruscamente en frío en un motor diésel rompe los rodamientos del turbo por falta de engrase.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "следует начинать движение немедленно",
+        "рекомендуется подождать несколько секунд (примерно 3–5 секунд)"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "inicio inmediato en gasolina",
+        "term_ru": "немедленное начало движения на бензине",
+        "context": "avanzar sin esperar tras arrancar"
+      },
+      {
+        "term_es": "esperar 3 a 5 segundos en diésel",
+        "term_ru": "подождать 3–5 секунд на дизеле",
+        "context": "tiempo mínimo para engrasar el turbo"
+      },
+      {
+        "term_es": "turbocompresor (turbo)",
+        "term_ru": "турбокомпрессор (турбина)",
+        "context": "elemento sensible que requiere lubricación inmediata"
+      },
+      {
+        "term_es": "no calentar al ralentí",
+        "term_ru": "не греть машину на холостых минутами",
+        "context": "recomendación de eficiencia DGT"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "5. Conducción eficiente: fundamentos y arranque",
+    "section_title_ru": "5. Эко-вождение: основы и запуск двигателя"
+  },
+  {
+    "id": "T13_S21",
+    "section_num": 5,
+    "source_text_es": "La primera velocidad debe utilizarse exclusivamente para vencer la inercia e iniciar el movimiento del vehículo, debiendo cambiarse a segunda relación de forma casi inmediata, transcurridos aproximadamente dos segundos o tras haber rodado apenas unos 5 o 6 metros.",
+    "translation_ru": "Первая передача должна использоваться исключительно для преодоления инерции покоя и начала движения автомобиля; переключаться на вторую передачу следует практически сразу — примерно через две секунды или проехав всего около 5–6 метров.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('La primera velocidad') + Deóntico restrictivo ('debe utilizarse exclusivamente para vencer la inercia...') + Deóntico de cambio inmediato ('debiendo cambiarse a segunda relación de forma casi inmediata...') + Parámetros de tiempo y distancia ('2 segundos o 5-6 metros')",
+      "deontic_modality": "Mandato de brevedad en el uso de la primera marcha",
+      "modality_markers": [
+        "debe utilizarse exclusivamente",
+        "cambiarse de forma casi inmediata",
+        "dos segundos o 5 o 6 metros"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Solo se mantiene la 1ª en rampas muy pronunciadas de garaje o situaciones de fuerza extrema.",
+      "legal_consequences": "La primera marcha es la que más combustible consume por metro recorrido y la que más revoluciona el motor.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "должна использоваться исключительно",
+        "следует практически сразу",
+        "две секунды или проехав всего около 5–6 метров"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "primera velocidad",
+        "term_ru": "первая передача",
+        "context": "marcha de inicio de movimiento"
+      },
+      {
+        "term_es": "dos segundos o 5-6 metros",
+        "term_ru": "2 секунды или 5–6 метров",
+        "context": "parámetro DGT para pasar a segunda"
+      },
+      {
+        "term_es": "vencer la inercia",
+        "term_ru": "преодолеть инерцию покоя",
+        "context": "única misión de la 1ª marcha"
+      },
+      {
+        "term_es": "marcha de gran consumo",
+        "term_ru": "передача с наибольшим расходом топлива",
+        "context": "desperdicio energético si se alarga"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "5. Conducción eficiente: fundamentos y arranque",
+    "section_title_ru": "5. Эко-вождение: основы и запуск двигателя"
+  },
+  {
+    "id": "T13_S22",
+    "section_num": 6,
+    "source_text_es": "La pauta fundamental de la conducción eficiente reside en circular el mayor tiempo posible en las marchas más largas posibles (4ª, 5ª o 6ª velocidad) con el motor girando a bajas revoluciones, realizando aceleraciones suaves, progresivas y continuas sin pisar a fondo el pedal.",
+    "translation_ru": "Главное правило экологичного вождения заключается в том, чтобы двигаться как можно дольше на максимально высоких передачах (4-я, 5-я или 6-я скорость) при низких оборотах двигателя, выполняя плавные, прогрессивные и равномерные ускорения без нажатия педали газа в пол.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto doctrinal ('La pauta fundamental de la conducción eficiente') + Verbo de localización ('reside en circular el mayor tiempo posible...') + Sintagma preposicional de marcha ('en las marchas más largas posibles...') + Complemento modal de aceleración ('realizando aceleraciones suaves sin pisar a fondo')",
+      "deontic_modality": "Regla de oro de la técnica de cambio y aceleración",
+      "modality_markers": [
+        "pauta fundamental",
+        "el mayor tiempo posible en marchas más largas",
+        "bajas revoluciones"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Siempre que el motor responda con suavidad sin dar tirones ni vibrar excesivamente.",
+      "legal_consequences": "Reduce drásticamente el consumo, pues el motor trabaja con menor fricción interna por minuto.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "главное правило",
+        "как можно дольше на максимально высоких передачах",
+        "при низких оборотах двигателя"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "marchas largas",
+        "term_ru": "высокие передачи (4-я, 5-я, 6-я)",
+        "context": "relaciones de transmisión multiplicadoras"
+      },
+      {
+        "term_es": "bajas revoluciones",
+        "term_ru": "низкие обороты двигателя",
+        "context": "régimen de bajo consumo de combustible"
+      },
+      {
+        "term_es": "aceleración progresiva",
+        "term_ru": "плавный разгон",
+        "context": "apertura suave de la mariposa de gases"
+      },
+      {
+        "term_es": "no pisar a fondo",
+        "term_ru": "не выжимать газ до упора",
+        "context": "evitar sobreinyección de enriquecimiento"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "6. Selección de marchas y aceleración eficiente",
+    "section_title_ru": "6. Выбор передач и плавный разгон"
+  },
+  {
+    "id": "T13_S23",
+    "section_num": 6,
+    "source_text_es": "En los vehículos impulsados por motor de gasolina, el régimen óptimo de giro para efectuar el cambio hacia una marcha superior se sitúa generalmente entre las 2.000 y las 2.500 revoluciones por minuto (rpm).",
+    "translation_ru": "В автомобилях с бензиновым двигателем оптимальный диапазон оборотов для переключения на более высокую передачу обычно находится в пределах от 2000 до 2500 оборотов в минуту (об/мин).",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sintagma inicial de combustible ('En los vehículos con motor de gasolina...') + Sujeto ('el régimen óptimo de giro...') + Rango numérico estricto ('entre 2.000 y 2.500 rpm')",
+      "deontic_modality": "Parámetro técnico de referencia DGT para gasolina",
+      "modality_markers": [
+        "régimen óptimo",
+        "entre 2.000 y 2.500 rpm"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "En pendientes ascendentes puede ser necesario apurar ligeramente hasta 2.500-3.000 rpm para no ahogar el motor.",
+      "legal_consequences": "Cambiar antes de 2.500 rpm mantiene el consumo en cifras mínimas homologadas.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "оптимальный диапазон оборотов",
+        "в пределах от 2000 до 2500 оборотов в минуту (об/мин)"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "motor de gasolina",
+        "term_ru": "бензиновый двигатель",
+        "context": "motor de ciclo Otto"
+      },
+      {
+        "term_es": "2.000 a 2.500 rpm",
+        "term_ru": "от 2000 до 2500 об/мин",
+        "context": "horquilla de cambio en motores de gasolina"
+      },
+      {
+        "term_es": "marcha superior",
+        "term_ru": "повышенная передача",
+        "context": "subir de relación en la caja de cambios"
+      },
+      {
+        "term_es": "cuentarrevoluciones (tacómetro)",
+        "term_ru": "тахометр",
+        "context": "reloj que marca las rpm del motor"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "6. Selección de marchas y aceleración eficiente",
+    "section_title_ru": "6. Выбор передач и плавный разгон"
+  },
+  {
+    "id": "T13_S24",
+    "section_num": 6,
+    "source_text_es": "En los automóviles dotados de motor diésel, el cambio hacia una relación de marcha más larga debe anticiparse a un régimen más bajo, situándose la franja óptima recomendada entre las 1.500 y las 2.000 revoluciones por minuto (rpm) gracias a su elevado par motor a bajas vueltas.",
+    "translation_ru": "В автомобилях с дизельным двигателем переключение на более высокую передачу должно производиться при еще более низких оборотах: рекомендуемый оптимальный диапазон составляет от 1500 до 2000 оборотов в минуту (об/мин) благодаря высокому крутящему моменту на низах.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sintagma diésel ('En los automóviles dotados de motor diésel...') + Deóntico ('debe anticiparse a un régimen más bajo...') + Rango métrico ('entre 1.500 y 2.000 rpm') + Justificación mecánica ('gracias a su elevado par motor a bajas vueltas')",
+      "deontic_modality": "Parámetro técnico de referencia DGT para diésel",
+      "modality_markers": [
+        "debe anticiparse a un régimen más bajo",
+        "entre 1.500 y 2.000 rpm"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Los motores diésel entregan su fuerza máxima a regímenes muy reducidos, no requiriendo estirar marchas.",
+      "legal_consequences": "Superar las 2.000 rpm en diésel de forma habitual dispara el consumo y la emisión de óxidos de nitrógeno (NOx).",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "должно производиться при еще более низких оборотах",
+        "составляет от 1500 до 2000 оборотов в минуту (об/мин)"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "motor diésel",
+        "term_ru": "дизельный двигатель",
+        "context": "motor de encendido por compresión"
+      },
+      {
+        "term_es": "1.500 a 2.000 rpm",
+        "term_ru": "от 1500 до 2000 об/мин",
+        "context": "horquilla de cambio en motores diésel"
+      },
+      {
+        "term_es": "par motor",
+        "term_ru": "крутящий момент",
+        "context": "fuerza de empuje del propulsor"
+      },
+      {
+        "term_es": "bajas vueltas",
+        "term_ru": "«низы» / низкие обороты",
+        "context": "zona baja del tacómetro"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "6. Selección de marchas y aceleración eficiente",
+    "section_title_ru": "6. Выбор передач и плавный разгон"
+  },
+  {
+    "id": "T13_S25",
+    "section_num": 6,
+    "source_text_es": "Al soltar por completo el pie del pedal del acelerador manteniendo una marcha engranada (sin pisar el embrague ni pasar a punto muerto), la centralita electrónica interrumpe por completo la inyección de combustible, siendo el consumo instantáneo estrictamente de 0,0 litros / 100 km.",
+    "translation_ru": "При полном снятии ноги с педали газа при включенной передаче (не нажимая сцепление и не переходя на нейтраль) электронный блок управления полностью перекрывает подачу топлива, так что мгновенный расход составляет строго 0,0 литра на 100 км.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condición operativa ('Al soltar por completo el pie del acelerador...') + Cláusulas negativas concomitantes ('sin pisar el embrague ni pasar a punto muerto') + Acción de corte electrónico ('la centralita interrumpe por completo la inyección') + Dato cuantitativo exacto ('consumo instantáneo estrictamente 0,0 l/100 km')",
+      "deontic_modality": "Principio técnico fundamental de consumo nulo",
+      "modality_markers": [
+        "sin pisar embrague ni punto muerto",
+        "interrumpe por completo",
+        "estrictamente 0,0 l/100 km"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Aplica mientras las ruedas hagan girar el motor por inercia por encima de las 1.000-1.200 rpm.",
+      "legal_consequences": "Aprovechar la retención del motor ahorra litros de combustible en cada deceleración y bajada.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "не нажимая сцепление и не переходя на нейтраль",
+        "полностью перекрывает",
+        "строго 0,0 литра на 100 км"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "consumo cero (0,0 l/100 km)",
+        "term_ru": "нулевой расход топлива (0.0 л/100 км)",
+        "context": "corte total de inyección al retener marcha"
+      },
+      {
+        "term_es": "corte de inyección (cut-off)",
+        "term_ru": "отсечка подачи топлива (cut-off)",
+        "context": "función electrónica en deceleración"
+      },
+      {
+        "term_es": "marcha engranada",
+        "term_ru": "включенная передача",
+        "context": "conexión rígida motor-ruedas"
+      },
+      {
+        "term_es": "freno motor retenedor",
+        "term_ru": "торможение двигателем",
+        "context": "resistencia por compresión sin combustible"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "6. Selección de marchas y aceleración eficiente",
+    "section_title_ru": "6. Выбор передач и плавный разгон"
+  },
+  {
+    "id": "T13_S26",
+    "section_num": 6,
+    "source_text_es": "Descender una pendiente prolongada en punto muerto (o manteniendo el embrague pisado) es una práctica sumamente peligrosa e ineficiente: desactiva el freno motor sobrecalentando los frenos de servicio y consume carburante al obligar al motor a mantenerse encendido al ralentí (entre 0,5 y 1,0 litros/hora).",
+    "translation_ru": "Спуск по затяжному уклону на нейтральной передаче (или с выжатым сцеплением) — крайне опасная и неэффективная практика: она отключает торможение двигателем, перегревая рабочие тормоза, и расходует топливо на поддержание работы мотора на холостом ходу (от 0,5 до 1,0 л/час).",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto sustantivado de error ('Descender una pendiente en punto muerto...') + Juicio de valor técnico-legal ('es una práctica sumamente peligrosa e ineficiente') + Doble consecuencia lesiva coordinada ('desactiva el freno motor sobrecalentando frenos... y consume carburante al ralentí')",
+      "deontic_modality": "Prohibición técnica categórica por riesgo y derroche",
+      "modality_markers": [
+        "sumamente peligrosa e ineficiente",
+        "desactiva el freno motor",
+        "consume carburante al ralentí"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Bajar en punto muerto NUNCA ahorra combustible: gasta más que bajar con una marcha metida.",
+      "legal_consequences": "Pérdida de frenos por 'fading' y riesgo extremo de salida de vía o colisión en bajadas.",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "крайне опасная и неэффективная практика",
+        "отключает торможение двигателем",
+        "расходует топливо на поддержание работы мотора на холостом ходу"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "bajar en punto muerto",
+        "term_ru": "спуск на нейтралке",
+        "context": "falso mito peligroso y derrochador"
+      },
+      {
+        "term_es": "consumo al ralentí",
+        "term_ru": "расход на холостом ходу (0,5–1,0 л/ч)",
+        "context": "gasto inútil de combustible en punto muerto"
+      },
+      {
+        "term_es": "sobrecalentamiento de frenos",
+        "term_ru": "перегрев тормозов",
+        "context": "consecuencia directa de no usar freno motor"
+      },
+      {
+        "term_es": "pérdida de control",
+        "term_ru": "потеря контроля",
+        "context": "coche suelto sin tracción ni retención"
+      }
+    ],
+    "deontic_class": "prohibicion",
+    "section_title_es": "6. Selección de marchas y aceleración eficiente",
+    "section_title_ru": "6. Выбор передач и плавный разгон"
+  },
+  {
+    "id": "T13_S27",
+    "section_num": 7,
+    "source_text_es": "Al aproximarse a una detención prevista (semáforo en rojo, glorieta o intersección), se debe levantar con antelación el pie del acelerador aprovechando la inercia del vehículo en la marcha que se lleva, frenando con suavidad y postergando la reducción de marchas hasta el último instante antes de detenerse.",
+    "translation_ru": "При приближении к запланированной остановке (красный сигнал светофора, круговое движение или перекресток) необходимо заблаговременно убрать ногу с педали газа, используя инерцию автомобиля на текущей передаче, плавно притормаживая и откладывая переключение на пониженные передачи до самого последнего момента перед остановкой.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Circunstancial temporal de aproximación a parada ('Al aproximarse a una detención prevista...') + Deónticos coordinados ('se debe levantar con antelación el pie...', 'aprovechando la inercia...', 'frenando con suavidad y postergando la reducción de marchas hasta el último instante')",
+      "deontic_modality": "Técnica obligatoria de deceleración eficiente",
+      "modality_markers": [
+        "se debe levantar con antelación",
+        "aprovechando la inercia",
+        "postergando la reducción hasta el final"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "No es necesario reducir 5ª-4ª-3ª-2ª en detenciones normales; basta rodar en la marcha larga hasta casi parar y pisar embrague.",
+      "legal_consequences": "Maximiza los metros recorridos con consumo 0,0 y reduce el desgaste del disco de embrague.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "необходимо заблаговременно убрать ногу с педали газа",
+        "используя инерцию автомобиля на текущей передаче",
+        "откладывая переключение на пониженные передачи"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "detención prevista",
+        "term_ru": "запланированная остановка",
+        "context": "semáforo rojo o ceda visible a distancia"
+      },
+      {
+        "term_es": "aprovechar la inercia",
+        "term_ru": "использовать накат на передаче",
+        "context": "rodar sin acelerar a coste cero"
+      },
+      {
+        "term_es": "postergar la reducción",
+        "term_ru": "отложить переключение вниз",
+        "context": "no bajar marchas una a una innecesariamente"
+      },
+      {
+        "term_es": "frenar con suavidad",
+        "term_ru": "плавное торможение",
+        "context": "deceleración uniforme y progresiva"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "7. Técnicas de desaceleración y frenado motor",
+    "section_title_ru": "7. Техника замедления и торможение двигателем"
+  },
+  {
+    "id": "T13_S28",
+    "section_num": 7,
+    "source_text_es": "En detenciones del vehículo que vayan a prolongarse previsiblemente por encima de los 60 segundos (retenciones kilométricas, pasos a nivel cerrados o atascos parados), se debe apagar el motor térmico para suprimir el consumo innecesario de combustible y las emisiones de gases nocivos.",
+    "translation_ru": "При остановках автомобиля, которые предположительно продлятся более 60 секунд (многокилометровые пробки, закрытые железнодорожные переезды или глухие заторы), необходимо выключать двигатель для устранения бесполезного расхода топлива и вредных выбросов.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Circunstancial temporal con umbral numérico ('En detenciones que vayan a prolongarse por encima de los 60 segundos...') + Deóntico ('se debe apagar el motor térmico') + Finalidad de ahorro y ecología ('para suprimir el consumo y las emisiones')",
+      "deontic_modality": "Prescripción de parada de motor por umbral temporal",
+      "modality_markers": [
+        "por encima de los 60 segundos",
+        "se debe apagar el motor"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "El consumo del arranque de un motor caliente equivale a unos 10-15 segundos al ralentí; por encima de 60 s el ahorro es contundente.",
+      "legal_consequences": "Ahorra combustible y evita acumulación de monóxido de carbono y humos tóxicos en la calzada.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "продлятся более 60 секунд",
+        "необходимо выключать двигатель",
+        "для устранения бесполезного расхода"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "detenciones de más de 60 segundos",
+        "term_ru": "остановки более 60 секунд",
+        "context": "umbral DGT para apagar el motor"
+      },
+      {
+        "term_es": "apagar el motor",
+        "term_ru": "глушить двигатель",
+        "context": "acción recomendada en paradas largas"
+      },
+      {
+        "term_es": "sistema Start-Stop",
+        "term_ru": "система «старт-стоп»",
+        "context": "automatismo que apaga el motor en semáforos"
+      },
+      {
+        "term_es": "paso a nivel cerrado",
+        "term_ru": "закрытый ж/д переезд",
+        "context": "caso típico de detención prolongada"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "7. Técnicas de desaceleración y frenado motor",
+    "section_title_ru": "7. Техника замедления и торможение двигателем"
+  },
+  {
+    "id": "T13_S29",
+    "section_num": 7,
+    "source_text_es": "Mantener una velocidad constante y uniforme constituye uno de los pilares del ahorro de carburante, ya que las fluctuaciones continuas de ritmo con aceleraciones bruscas y frenazos innecesarios son las responsables directas de disparar el consumo medio hasta en un 30%.",
+    "translation_ru": "Поддержание постоянной и равномерной скорости является одним из столпов экономии топлива, так как непрерывные колебания темпа с резкими разгонами и неоправданными торможениями напрямую ответственны за скачок среднего расхода топлива вплоть до 30%.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto sustantivado ('Mantener una velocidad constante y uniforme') + Afirmación copulativa ('constituye uno de los pilares del ahorro...') + Causal técnica explicativa ('ya que las fluctuaciones continuas con aceleraciones bruscas... son responsables de disparar el consumo hasta un 30%')",
+      "deontic_modality": "Principio de uniformidad de marcha",
+      "modality_markers": [
+        "velocidad constante y uniforme",
+        "disparar el consumo hasta en un 30%"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "En autopista, el uso del control de crucero en llano ayuda a mantener esta velocidad fija.",
+      "legal_consequences": "Conducción más segura, menor desgaste de frenos y neumáticos y notable ahorro económico.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "является одним из столпов",
+        "напрямую ответственны",
+        "вплоть до 30%"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "velocidad constante y uniforme",
+        "term_ru": "постоянная и равномерная скорость",
+        "context": "ritmo de marcha sin tirones"
+      },
+      {
+        "term_es": "fluctuaciones de velocidad",
+        "term_ru": "колебания скорости",
+        "context": "acelerones y frenazos continuos"
+      },
+      {
+        "term_es": "aumento de consumo hasta un 30%",
+        "term_ru": "рост расхода топлива до 30%",
+        "context": "penalización del estilo agresivo"
+      },
+      {
+        "term_es": "control de crucero (tempomat)",
+        "term_ru": "круиз-контроль",
+        "context": "asistente para fijar velocidad en viaje"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "7. Técnicas de desaceleración y frenado motor",
+    "section_title_ru": "7. Техника замедления и торможение двигателем"
+  },
+  {
+    "id": "T13_S30",
+    "section_num": 8,
+    "source_text_es": "El funcionamiento del sistema de aire acondicionado o climatizador incrementa el consumo de combustible del automóvil entre un 5% y un 20%, recomendándose regular el termostato a una temperatura templada confortable (en torno a 21 °C - 23 °C) para no sobrecargar el compresor.",
+    "translation_ru": "Работа системы кондиционирования или климат-контроля увеличивает расход топлива автомобиля на 5–20%; рекомендуется выставлять термостат на комфортную умеренную температуру (около 21–23 °C), чтобы не перегружать компрессор кондиционера.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('El funcionamiento del aire acondicionado') + Verbo transitivo cuantificado ('incrementa el consumo entre un 5% y un 20%') + Recomendación deóntica ('recomendándose regular el termostato a una temperatura templada en torno a 21-23 °C')",
+      "deontic_modality": "Recomendación técnica de uso de accesorios de confort",
+      "modality_markers": [
+        "incrementa el consumo entre un 5% y un 20%",
+        "regular en torno a 21 °C - 23 °C"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Poner el aire a 18 ºC dispara el consumo y puede causar somnolencia o resfriados.",
+      "legal_consequences": "El compresor resta entre 2 y 5 CV de potencia al motor mientras está acoplado.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "увеличивает расход топлива",
+        "на 5–20%",
+        "рекомендуется выставлять термостат",
+        "около 21–23 °C"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "aire acondicionado / climatizador",
+        "term_ru": "кондиционер / климат-контроль",
+        "context": "sistema de refrigeración del habitáculo"
+      },
+      {
+        "term_es": "aumento de consumo (5% a 20%)",
+        "term_ru": "рост расхода от 5% до 20%",
+        "context": "impacto energético del climatizador"
+      },
+      {
+        "term_es": "temperatura recomendada (21-23 °C)",
+        "term_ru": "рекомендованная температура 21–23 °C",
+        "context": "climatización óptima DGT"
+      },
+      {
+        "term_es": "compresor de aire",
+        "term_ru": "компрессор кондиционера",
+        "context": "órgano mecánico movido por correa del motor"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "8. Climatización y consumo energético",
+    "section_title_ru": "8. Климат-контроль и расход энергии"
+  },
+  {
+    "id": "T13_S31",
+    "section_num": 8,
+    "source_text_es": "Al circular a alta velocidad por carretera, autovía o autopista (más de 80-90 km/h), resulta más eficiente y económico desde el punto de vista aerodinámico conectar el aire acondicionado con las ventanillas cerradas que viajar con las ventanillas bajadas, ya que el aire que penetra genera un fuerte freno aerodinámico.",
+    "translation_ru": "При движении с высокой скоростью по шоссе, автостраде или автомагистрали (более 80–90 км/ч) с аэродинамической точки зрения экономичнее и эффективнее включить кондиционер с закрытыми окнами, чем ехать с открытыми окнами, так как врывающийся воздух создает мощное аэродинамическое сопротивление.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Circunstancial de velocidad elevada ('Al circular a más de 80-90 km/h...') + Juicio comparativo de eficiencia ('resulta más eficiente conectar el aire con ventanillas cerradas que viajar con ventanillas bajadas...') + Causal aerodinámica ('ya que el aire que penetra genera un fuerte freno aerodinámico')",
+      "deontic_modality": "Comparativa técnica obligatoria de eficiencia aerodinámica",
+      "modality_markers": [
+        "más de 80-90 km/h",
+        "más eficiente aire acondicionado con ventanillas cerradas"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "A velocidades bajas urbanas (< 50 km/h) sí es más eficiente bajar ventanillas que conectar el aire.",
+      "legal_consequences": "Las ventanillas abiertas a 120 km/h pueden elevar el consumo más de un 15% por pura resistencia al avance.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "более 80–90 км/ч",
+        "экономичнее и эффективнее включить кондиционер с закрытыми окнами"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "ventanillas bajadas a alta velocidad",
+        "term_ru": "открытые окна на высокой скорости",
+        "context": "ruina aerodinámica en carretera"
+      },
+      {
+        "term_es": "freno aerodinámico",
+        "term_ru": "аэродинамическое сопротивление / торможение",
+        "context": "fuerza del viento opuesta al avance"
+      },
+      {
+        "term_es": "ventanillas cerradas con aire",
+        "term_ru": "закрытые окна с кондиционером",
+        "context": "opción más eficiente a más de 80-90 km/h"
+      },
+      {
+        "term_es": "velocidad de corte (80-90 km/h)",
+        "term_ru": "порог скорости 80–90 км/ч",
+        "context": "frontera entre uso de ventanillas y aire"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "8. Climatización y consumo energético",
+    "section_title_ru": "8. Климат-контроль и расход энергии"
+  },
+  {
+    "id": "T13_S32",
+    "section_num": 8,
+    "source_text_es": "Circular con una baca o portaequipajes en el techo del vehículo (incluso vacía y sin bultos) empeora sustancialmente el coeficiente aerodinámico y puede incrementar el consumo de carburante entre un 10% y un 25%, debiendo desmontarse de inmediato cuando no se utilice.",
+    "translation_ru": "Езда с багажником на крыше (даже пустым, без груза) существенно ухудшает аэродинамический коэффициент и может повысить расход топлива на 10–25%, поэтому его необходимо сразу демонтировать, когда он не используется.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto sustantivado ('Circular con una baca en el techo, incluso vacía...') + Verbos de impacto ('empeora el coeficiente aerodinámico y puede incrementar el consumo entre un 10% y un 25%') + Obligación de desmontaje ('debiendo desmontarse de inmediato cuando no se utilice')",
+      "deontic_modality": "Obligación de retirada de accesorio parasitario aerodinámico",
+      "modality_markers": [
+        "incluso vacía y sin bultos",
+        "incrementar el consumo entre un 10% y un 25%",
+        "debiendo desmontarse de inmediato"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Afecta más cuanto mayor sea la velocidad en autopista.",
+      "legal_consequences": "Desperdicio económico y generación innecesaria de ruidos y turbulencias en el habitáculo.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "даже пустым, без груза",
+        "повысить расход топлива на 10–25%",
+        "необходимо сразу демонтировать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "baca en el techo / barras portaequipajes",
+        "term_ru": "багажник на крыше / поперечины",
+        "context": "accesorio exterior de transporte"
+      },
+      {
+        "term_es": "incluso vacía",
+        "term_ru": "даже пустой",
+        "context": "trampa clásica DGT: vacía también gasta más"
+      },
+      {
+        "term_es": "aumento de consumo (10% a 25%)",
+        "term_ru": "рост расхода от 10% до 25%",
+        "context": "penalización aerodinámica"
+      },
+      {
+        "term_es": "desmontar cuando no se use",
+        "term_ru": "демонтировать, когда не используется",
+        "context": "mandato de eficiencia"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "8. Climatización y consumo energético",
+    "section_title_ru": "8. Климат-контроль и расход энергии"
+  },
+  {
+    "id": "T13_S33",
+    "section_num": 9,
+    "source_text_es": "La carga debe transportarse preferentemente en el interior del maletero antes que en el techo, debiendo colocarse los bultos más pesados en el fondo y lo más pegados posible al respaldo de los asientos traseros para no elevar el centro de gravedad ni desestabilizar la trayectoria.",
+    "translation_ru": "Груз должен перевозиться преимущественно внутри багажника, а не на крыше; при этом самые тяжелые вещи следует размещать на дне и как можно ближе к спинке задних сидений, чтобы не поднимать центр тяжести и не дестабилизировать траекторию.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Deóntico de preferencia ('La carga debe transportarse preferentemente en el interior del maletero...') + Deóntico de colocación física ('debiendo colocarse los bultos más pesados en el fondo y pegados al respaldo...') + Finalidad dinámica protectora ('para no elevar el centro de gravedad ni desestabilizar')",
+      "deontic_modality": "Obligación de estiba y centrado de masas",
+      "modality_markers": [
+        "debe transportarse preferentemente en el maletero",
+        "bultos más pesados en el fondo",
+        "pegados al respaldo"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "En caso de colisión, los bultos sueltos salen disparados como proyectiles multiplicando su masa por 30-50 veces.",
+      "legal_consequences": "Llevar la carga mal estibada o sobre el techo eleva el centro de gravedad favoreciendo el vuelco en curvas.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "должен перевозиться преимущественно внутри багажника",
+        "самые тяжелые вещи следует размещать на дне",
+        "как можно ближе к спинке задних сидений"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "carga en el maletero",
+        "term_ru": "груз в багажнике",
+        "context": "ubicación preferente de bultos"
+      },
+      {
+        "term_es": "bultos más pesados en el fondo",
+        "term_ru": "самые тяжелые вещи на дно",
+        "context": "regla de colocación de equipaje"
+      },
+      {
+        "term_es": "centro de gravedad",
+        "term_ru": "центр тяжести автомобиля",
+        "context": "punto de equilibrio de la masa"
+      },
+      {
+        "term_es": "estiba de la carga",
+        "term_ru": "размещение и крепление груза",
+        "context": "aseguramiento físico de objetos"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "9. Aerodinámica, ventanillas y bacas de techo",
+    "section_title_ru": "9. Аэродинамика, окна и верхний багажник"
+  },
+  {
+    "id": "T13_S34",
+    "section_num": 9,
+    "source_text_es": "Los sistemas avanzados de ayuda a la conducción (ADAS, Advanced Driver Assistance Systems) tienen como misión primordial asistir al conductor para mitigar el error humano y prevenir siniestros viales mediante cámaras, radares y sensores que intervienen activamente en el frenado, dirección o aviso.",
+    "translation_ru": "Передовые системы помощи водителю (ADAS, Advanced Driver Assistance Systems) имеют основной задачей помощь водителю для минимизации человеческой ошибки и предотвращения ДТП с помощью камер, радаров и датчиков, активно вмешивающихся в торможение, рулевое управление или предупреждение.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto técnico con acrónimo ('Los sistemas avanzados de ayuda ADAS') + Misión primordial ('tienen como misión primordial asistir al conductor para mitigar el error humano...') + Medios tecnológicos y actuaciones",
+      "deontic_modality": "Definición técnica funcional de sistemas de seguridad activa",
+      "modality_markers": [
+        "sistemas ADAS",
+        "mitigar el error humano",
+        "prevenir siniestros viales"
+      ],
+      "target_subjects": [
+        "conductores",
+        "fabricantes"
+      ],
+      "conditions_and_exceptions": "Son obligatorios de serie en todos los vehículos nuevos matriculados en la UE a partir de julio de 2024.",
+      "legal_consequences": "Reducen significativamente la gravedad de los alcances y salidas de vía.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "имеют основной задачей",
+        "минимизации человеческой ошибки",
+        "предотвращения ДТП"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "sistemas ADAS",
+        "term_ru": "системы помощи водителю ADAS",
+        "context": "asistentes electrónicos activos"
+      },
+      {
+        "term_es": "mitigar el error humano",
+        "term_ru": "смягчить человеческую ошибку",
+        "context": "compensar distracciones del conductor"
+      },
+      {
+        "term_es": "radares y cámaras",
+        "term_ru": "радары и камеры",
+        "context": "sensores de percepción del entorno"
+      },
+      {
+        "term_es": "seguridad activa",
+        "term_ru": "активная безопасность",
+        "context": "sistemas que actúan para evitar el accidente"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "9. Aerodinámica, ventanillas y bacas de techo",
+    "section_title_ru": "9. Аэродинамика, окна и верхний багажник"
+  },
+  {
+    "id": "T13_S35",
+    "section_num": 9,
+    "source_text_es": "La presencia e intervención de los sistemas de asistencia a la conducción ADAS en ningún caso exime al conductor de su responsabilidad legal, recayendo en todo momento sobre la persona al volante el deber exclusivo de mantener el control permanente del vehículo y la atención a la vía.",
+    "translation_ru": "Наличие и срабатывание систем помощи водителю ADAS ни в коем случае не освобождает водителя от юридической ответственности; на человеке за рулем в любой момент лежит исключительная обязанность сохранять постоянный контроль над автомобилем и внимание к дороге.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('La presencia de los sistemas ADAS') + Fórmula de exclusión absoluta de exención ('en ningún caso exime al conductor de su responsabilidad legal') + Asignación de responsabilidad indelegable ('recayendo en todo momento sobre la persona al volante el deber exclusivo de mantener el control')",
+      "deontic_modality": "Principio de responsabilidad legal indelegable",
+      "modality_markers": [
+        "en ningún caso exime",
+        "responsabilidad legal",
+        "deber exclusivo de mantener el control"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Ningún sistema ADAS actual convierte al vehículo en autónomo; son simples asistentes de apoyo.",
+      "legal_consequences": "Si el coche choca mientras funcionaba el control de carril o el control de crucero, la culpa y la sanción son 100% del conductor.",
+      "deontic_class": "sancion",
+      "modality_markers_ru": [
+        "ни в коем случае не освобождает",
+        "юридической ответственности",
+        "исключительная обязанность сохранять"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "responsabilidad legal del conductor",
+        "term_ru": "юридическая ответственность водителя",
+        "context": "la culpa nunca es del sistema ADAS"
+      },
+      {
+        "term_es": "en ningún caso exime",
+        "term_ru": "ни в коем случае не освобождает",
+        "context": "principio jurídico estricto DGT"
+      },
+      {
+        "term_es": "control permanente del vehículo",
+        "term_ru": "постоянный контроль над ТС",
+        "context": "deber inexcusable de conducir"
+      },
+      {
+        "term_es": "asistente de apoyo",
+        "term_ru": "вспомогательный ассистент",
+        "context": "sistema que no sustituye al humano"
+      }
+    ],
+    "deontic_class": "sancion",
+    "section_title_es": "9. Aerodinámica, ventanillas y bacas de techo",
+    "section_title_ru": "9. Аэродинамика, окна и верхний багажник"
+  },
+  {
+    "id": "T13_S36",
+    "section_num": 10,
+    "source_text_es": "El sistema de Frenado Autónomo de Emergencia (AEB, Autonomous Emergency Braking) monitoriza la distancia y velocidad de aproximación con el vehículo u obstáculo delantero, emitiendo una alerta al conductor y aplicando de forma autónoma la frenada a fondo si este no reacciona ante una colisión inminente.",
+    "translation_ru": "Система автоматического экстренного торможения (AEB, Autonomous Emergency Braking) отслеживает дистанцию и скорость сближения с впереди идущим автомобилем или препятствием, подавая предупреждение водителю и самостоятельно задействуя торможение «в пол», если водитель не реагирует на угрозу неминуемого столкновения.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto técnico ('El sistema de Frenado Autónomo AEB') + Verbo activo de monitorización ('monitoriza la distancia y velocidad...') + Acciones secuenciales ('emitiendo una alerta al conductor y aplicando de forma autónoma la frenada a fondo...') + Condición de emergencia ('si este no reacciona ante colisión inminente')",
+      "deontic_modality": "Definición operativa de sistema salvavidas obligatorio",
+      "modality_markers": [
+        "frenado autónomo",
+        "aplicando de forma autónoma frenada a fondo",
+        "colisión inminente"
+      ],
+      "target_subjects": [
+        "conductores",
+        "vehículos nuevos"
+      ],
+      "conditions_and_exceptions": "Detecta vehículos, y en versiones modernas también peatones y ciclistas.",
+      "legal_consequences": "Evita el alcance o reduce drásticamente la energía del impacto salvando vidas.",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "самостоятельно задействуя торможение «в пол»",
+        "неминуемого столкновения"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "Frenado Autónomo de Emergencia (AEB)",
+        "term_ru": "автоматическое экстренное торможение (AEB)",
+        "context": "sistema ADAS de frenada automática"
+      },
+      {
+        "term_es": "frenada a fondo autónoma",
+        "term_ru": "самостоятельное торможение в пол",
+        "context": "frenada de máxima potencia sin pisar el pedal"
+      },
+      {
+        "term_es": "colisión inminente",
+        "term_ru": "неминуемое столкновение",
+        "context": "choque seguro si no se frena"
+      },
+      {
+        "term_es": "alerta acústica y visual",
+        "term_ru": "звуковой и световой сигнал тревоги",
+        "context": "primer aviso al conductor"
+      }
+    ],
+    "deontic_class": "obligacion",
+    "section_title_es": "10. Sistemas avanzados de asistencia ADAS",
+    "section_title_ru": "10. Системы помощи водителю ADAS"
+  },
+  {
+    "id": "T13_S37",
+    "section_num": 10,
+    "source_text_es": "El Asistente Inteligente de Velocidad (ISA, Intelligent Speed Assistance) reconoce las señales de limitación de velocidad mediante cámaras frontales y mapas de navegación GPS, advirtiendo al conductor si sobrepasa el límite legal de la vía y regulando suavemente la potencia del acelerador.",
+    "translation_ru": "Интеллектуальный ассистент контроля скорости (ISA, Intelligent Speed Assistance) распознает знаки ограничения скорости с помощью фронтальных камер и карт GPS, предупреждая водителя о превышении разрешенного лимита дороги и мягко ограничивая подачу мощности акселератором.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('El Asistente Inteligente de Velocidad ISA') + Medios de captación ('reconoce señales mediante cámaras y mapas GPS...') + Acciones directas ('advirtiendo al conductor si sobrepasa el límite... y regulando suavemente la potencia del acelerador')",
+      "deontic_modality": "Definición técnica de asistente de cumplimiento de velocidad",
+      "modality_markers": [
+        "asistente inteligente de velocidad ISA",
+        "advirtiendo si sobrepasa el límite"
+      ],
+      "target_subjects": [
+        "conductores",
+        "vehículos"
+      ],
+      "conditions_and_exceptions": "El conductor siempre puede anular o sobrepasar el sistema pisando con decisión el acelerador.",
+      "legal_consequences": "Evita multas por despiste y adecua automáticamente la velocidad a los tramos de la carretera.",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "интеллектуальный ассистент контроля скорости",
+        "предупреждая водителя о превышении разрешенного лимита"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "Asistente Inteligente de Velocidad (ISA)",
+        "term_ru": "интеллектуальный ассистент скорости (ISA)",
+        "context": "sistema ADAS de lectura de señales"
+      },
+      {
+        "term_es": "cámaras de reconocimiento",
+        "term_ru": "камеры распознавания знаков",
+        "context": "sensores ópticos del parabrisas"
+      },
+      {
+        "term_es": "límite legal vigente",
+        "term_ru": "действующий законный скоростной режим",
+        "context": "velocidad máxima de la vía"
+      },
+      {
+        "term_es": "desactivación por aceleración",
+        "term_ru": "пересиливание нажатием на газ",
+        "context": "posibilidad del conductor de superar el límite"
+      }
+    ],
+    "deontic_class": "definicion",
+    "section_title_es": "10. Sistemas avanzados de asistencia ADAS",
+    "section_title_ru": "10. Системы помощи водителю ADAS"
+  },
+  {
+    "id": "T13_S38",
+    "section_num": 10,
+    "source_text_es": "El Detector de Fatiga y Somnolencia evalúa de forma continuada los patrones de dirección, las correcciones bruscas de volante y el parpadeo del conductor, mostrando en el cuadro de instrumentos el icono de una taza de café humeante y emitiendo una señal sonora para instar a realizar una pausa inmediata.",
+    "translation_ru": "Детектор усталости и сонливости непрерывно оценивает паттерны руления, резкие подруливания и частоту моргания глаз водителя, выводя на приборную панель значок чашки дымящегося кофе и подавая звуковой сигнал с рекомендацией немедленно сделать перерыв на отдых.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Sujeto ('El Detector de Fatiga y Somnolencia') + Verbo evaluador ('evalúa de forma continuada los patrones de dirección, correcciones y parpadeo...') + Acciones de advertencia ('mostrando en el cuadro el icono de una taza de café y emitiendo señal sonora...') + Finalidad de descanso",
+      "deontic_modality": "Definición del sistema ADAS de detección del estado psicofísico",
+      "modality_markers": [
+        "evalúa de forma continuada",
+        "icono de una taza de café",
+        "instar a realizar una pausa"
+      ],
+      "target_subjects": [
+        "conductores"
+      ],
+      "conditions_and_exceptions": "Suele alertar también automáticamente cuando se superan dos horas consecutivas de conducción sin parar.",
+      "legal_consequences": "Previene la causa de hasta un 30% de los accidentes mortales en autopista debidos a somnolencia.",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "непрерывно оценивает",
+        "значок чашки дымящегося кофе",
+        "рекомендацией немедленно сделать перерыв на отдых"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term_es": "detector de fatiga",
+        "term_ru": "детектор усталости и сонливости",
+        "context": "sistema ADAS de alerta de cansancio"
+      },
+      {
+        "term_es": "icono de taza de café",
+        "term_ru": "пиктограмма чашки кофе",
+        "context": "símbolo universal de aviso de descanso"
+      },
+      {
+        "term_es": "patrones de dirección",
+        "term_ru": "паттерны движений руля",
+        "context": "análisis de microcorrecciones anómalas"
+      },
+      {
+        "term_es": "pausa obligada cada 2 horas",
+        "term_ru": "перерыв каждые 2 часа",
+        "context": "regla de descanso recomendada por DGT"
+      }
+    ],
+    "deontic_class": "dato",
+    "section_title_es": "10. Sistemas avanzados de asistencia ADAS",
+    "section_title_ru": "10. Системы помощи водителю ADAS"
+  }
+]

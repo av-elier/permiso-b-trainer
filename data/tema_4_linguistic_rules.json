@@ -1,0 +1,1827 @@
+[
+  {
+    "id": "T04_S01",
+    "section_num": 1,
+    "section_title_es": "1. Vía urbana y vía interurbana",
+    "section_title_ru": "1. Городская улица и загородная дорога",
+    "source_text_es": "La vía es el camino terrestre por donde se circula y transita. Se distingue la vía interurbana, que es toda vía pública situada fuera de poblado, y la vía urbana, que es toda vía pública situada dentro de poblado, excepto las travesías.",
+    "translation_ru": "Дорога — это наземный путь, по которому осуществляется движение и проезд. Различают загородную дорогу (vía interurbana), являющуюся любой дорогой общего пользования вне населенного пункта, и городскую улицу (vía urbana), являющуюся любой дорогой общего пользования внутри населенного пункта, за исключением сквозных проездов (травесий).",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración compuesta copulativa y adversativa con cláusula exceptiva estricta ('excepto las travesías').",
+      "deontic_modality": "DEFINICIÓN NORMATIVA TAXATIVA",
+      "modality_marker": "se distingue, es toda vía pública situada..., excepto",
+      "subject_target": "Todos los conductores y usuarios de la vía",
+      "scope_categories": [
+        "Conceptos generales de vías",
+        "Ámbito territorial urbano e interurbano"
+      ],
+      "action_predicate": "Delimitación conceptual y jurídica del espacio público de circulación",
+      "conditions_exceptions": "Las travesías transcurren por poblado pero conservan carácter interurbano especial",
+      "legal_consequences": "Aplicación diferenciada del régimen de velocidades, alumbrado y preferencia según el tipo de vía",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "Различают",
+        "за исключением"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "vía interurbana",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "загородная дорога",
+        "note": "Всякая дорога общего пользования вне населенного пункта"
+      },
+      {
+        "term": "vía urbana",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "городская улица",
+        "note": "Дорога в черте города, за исключением травесий"
+      },
+      {
+        "term": "poblado",
+        "pos": "sustantivo",
+        "translation_ru": "населенный пункт",
+        "note": "Пространство между въездным и выездным знаками города"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T04_S02",
+    "section_num": 1,
+    "section_title_es": "1. Travesía y variante de población",
+    "section_title_ru": "1. Травесия и объездная дорога",
+    "source_text_es": "Travesía es el tramo de carretera que discurre por poblado. No tendrán la consideración de travesías aquellos tramos que dispongan de una alternativa viaria o variante a la cual tiene acceso.",
+    "translation_ru": "Травесия (travesía) — это участок загородной дороги, проходящий через территорию населенного пункта. Участки дороги, имеющие объездную альтернативу или вариант объезда (variante) с доступом к нему, не считаются травесией.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración con definición legal principal y condición resolutoria/negativa de exclusión ('No tendrán la consideración...').",
+      "deontic_modality": "DEFINICIÓN / EXCLUSIÓN NORMATIVA",
+      "modality_marker": "es el tramo de carretera, no tendrán la consideración",
+      "subject_target": "Conductores y administraciones públicas",
+      "scope_categories": [
+        "Clasificación de carreteras",
+        "Tramos urbanos especiales"
+      ],
+      "action_predicate": "Calificación jurídica del tramo de carretera en función de la existencia de circunvalación o variante",
+      "conditions_exceptions": "Si existe una variante practicable que absorbe el tráfico de paso, el tramo pierde la condición legal de travesía",
+      "legal_consequences": "En travesía rigen límites generales de poblado (50 km/h) pero reglas de uso de carril interurbanas",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "это участок загородной дороги",
+        "не считаются"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "travesía",
+        "pos": "sustantivo",
+        "translation_ru": "травесия (сквозной проезд трассы через город)",
+        "note": "Участок загородной дороги в пределах городской черты"
+      },
+      {
+        "term": "variante de población",
+        "pos": "sustantivo + locución",
+        "translation_ru": "обход населенного пункта",
+        "note": "Объездная дорога, исключающая движение транзита через центр"
+      },
+      {
+        "term": "alternativa viaria",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "альтернативный объездной путь",
+        "note": "Маршрут в объезд жилой зоны"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T04_S03",
+    "section_num": 1,
+    "section_title_es": "1. Autopista y sus características exclusivas",
+    "section_title_ru": "1. Автомагистраль и ее исключительные характеристики",
+    "source_text_es": "Autopista es la carretera especialmente proyectada, construida y señalizada como tal para la exclusiva circulación de automóviles, que no tiene acceso a las propiedades colindantes, no cruza a nivel ninguna otra vía o línea de ferrocarril, y consta de distintas calzadas para cada sentido separadas por una franja no destinada a la circulación.",
+    "translation_ru": "Автомагистраль (autopista) — это дорога, специально спроектированная, построенная и обозначенная для исключительного движения автомобилей, которая не имеет прямого доступа к прилегающим территориям, не пересекается на одном уровне с другими путями или ж/д линиями и состоит из раздельных проезжих частей для каждого направления, разделенных полосой, не предназначенной для движения.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración compleja con predicación de exclusividad ('exclusiva circulación') y enumeración cumulativa negativa de condiciones técnicas ('no tiene acceso...', 'no cruza a nivel...').",
+      "deontic_modality": "DEFINICIÓN CON RESERVA EXCLUSIVA Y PROHIBICIÓN ESTRUCTURAL",
+      "modality_marker": "para la exclusiva circulación, no tiene acceso a las propiedades, no cruza a nivel",
+      "subject_target": "Automóviles y usuarios de la red de alta capacidad",
+      "scope_categories": [
+        "Red de carreteras de alta capacidad",
+        "Autopistas"
+      ],
+      "action_predicate": "Reserva absoluta para vehículos automóviles y blindaje ante accesos directos o cruces a nivel",
+      "conditions_exceptions": "Prohibido a peatones, ciclos, ciclomotores, vehículos agrícolas y de tracción animal",
+      "legal_consequences": "Velocidad genérica 120 km/h y prohibición radical de cambio de sentido en calzada o marcha atrás",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "для исключительного движения",
+        "не имеет прямого доступа",
+        "не пересекается на одном уровне"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "autopista",
+        "pos": "sustantivo",
+        "translation_ru": "автомагистраль",
+        "note": "Знак S-1, отсутствие прямого доступа к участкам, физическая медиана"
+      },
+      {
+        "term": "propiedades colindantes",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "прилегающие земельные участки / владения",
+        "note": "Участки вдоль дороги, к которым у автописты нет прямого съезда"
+      },
+      {
+        "term": "cruce a nivel",
+        "pos": "sustantivo + locución",
+        "translation_ru": "пересечение в одном уровне",
+        "note": "Категорически запрещено и конструктивно исключено на автопистах"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T04_S04",
+    "section_num": 1,
+    "section_title_es": "1. Autovía y distinción con la autopista",
+    "section_title_ru": "1. Автовия и отличие от автомагистрали",
+    "source_text_es": "Autovía es la carretera especialmente proyectada, construida y señalizada como tal que consta de distintas calzadas para cada sentido separadas entre sí, no cruza a nivel ninguna otra vía de comunicación o servidumbre, y tiene acceso limitado a las propiedades colindantes.",
+    "translation_ru": "Скоростная трасса (autovía) — это дорога, специально спроектированная, построенная и обозначенная, которая состоит из раздельных проезжих частей для каждого направления движения, не имеет пересечений в одном уровне с другими путями и имеет ограниченный доступ к прилегающим территориям.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración técnica descriptiva con cláusula de restricción graduada ('acceso limitado a las propiedades colindantes').",
+      "deontic_modality": "DEFINICIÓN TÉCNICO-JURÍDICA DIFERENCIAL",
+      "modality_marker": "consta de distintas calzadas, tiene acceso limitado",
+      "subject_target": "Conductores de la red viaria",
+      "scope_categories": [
+        "Vías de alta capacidad",
+        "Autovías"
+      ],
+      "action_predicate": "Establecimiento de estándares de alta capacidad con acceso colindante limitado",
+      "conditions_exceptions": "Diferencia clave con la autopista: la autopista NO tiene ningún acceso colindante; la autovía tiene acceso LIMITADO",
+      "legal_consequences": "Los ciclistas mayores de 14 años pueden circular por el arcén de las autovías salvo prohibición expresa por señal",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "не имеет пересечений в одном уровне",
+        "имеет ограниченный доступ"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "autovía",
+        "pos": "sustantivo",
+        "translation_ru": "скоростная дорога (автовия)",
+        "note": "Знак S-1a, раздельные проезжие части, доступ к участкам ограничен"
+      },
+      {
+        "term": "acceso limitado",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "ограниченный доступ",
+        "note": "Главное отличие от автописты (где доступа нет вовсе)"
+      },
+      {
+        "term": "servidumbre de paso",
+        "pos": "sustantivo + locución",
+        "translation_ru": "сервитут проезда / проход",
+        "note": "Право прохода через чужую территорию, исключенное на трассе"
+      }
+    ],
+    "deontic_class": "definicion"
+  },
+  {
+    "id": "T04_S05",
+    "section_num": 1,
+    "section_title_es": "1. Vía para automóviles y carretera convencional",
+    "section_title_ru": "1. Дорога для автомобилей и обычная дорога",
+    "source_text_es": "Vía para automóviles es la carretera reservada exclusivamente a la circulación de automóviles, con una sola calzada y limitación total de accesos a propiedades colindantes (señal S-3); carretera convencional es toda aquella vía pública pavimentada fuera de poblado que no reúne las características de autopista, autovía o vía para automóviles.",
+    "translation_ru": "Дорога для автомобилей (vía para automóviles) — это дорога, предназначенная исключительно для движения автомобилей, с единой проезжей частью и полным ограничением доступа к прилегающим территориям (знак S-3); обычная дорога (carretera convencional) — это любая загородная дорога с твердым покрытием, не отвечающая характеристикам автомагистрали, автовии или дороги для автомобилей.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración yuxtapuesta binaria con definición positiva de categoría específica y definición residual por exclusión ('toda aquella que no reúne...').",
+      "deontic_modality": "DEFINICIÓN Y CLASIFICACIÓN RESIDUAL",
+      "modality_marker": "reservada exclusivamente, con una sola calzada, no reúne las características",
+      "subject_target": "Todos los vehículos y usuarios",
+      "scope_categories": [
+        "Clasificación de carreteras",
+        "Red convencional"
+      ],
+      "action_predicate": "Identificación de vías de calzada única de tráfico exclusivo frente a la red convencional general",
+      "conditions_exceptions": "En vías para automóviles está prohibido el tráfico no motorizado y vehículos no automóviles (ciclos, ciclomotores)",
+      "legal_consequences": "Velocidad genérica en carretera convencional y vía para automóviles: 90 km/h para turismos",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "предназначенная исключительно для",
+        "не отвечающая характеристикам"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "vía para automóviles",
+        "pos": "sustantivo + locución",
+        "translation_ru": "дорога для автомобилей",
+        "note": "Знак S-3, только для автомобилей, одна проезжая часть без медианы"
+      },
+      {
+        "term": "carretera convencional",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "обычная загородная дорога",
+        "note": "Всякая трасса, не являющаяся autopista, autovía или vía para automóviles"
+      },
+      {
+        "term": "calzada única",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "единая проезжая часть",
+        "note": "Оба встречных направления делят одно асфальтовое полотно"
+      }
+    ],
+    "deontic_class": "definicion"
+  },
+  {
+    "id": "T04_S06",
+    "section_num": 1,
+    "section_title_es": "1. Vía de servicio, circunvalación y red arterial",
+    "section_title_ru": "1. Служебная дорога, окружная дорога и артериальная сеть",
+    "source_text_es": "La vía o calzada de servicio es un camino sensiblemente paralelo a una carretera, respecto de la cual tiene carácter secundario y sirve a las propiedades contiguas; la carretera de circunvalación es la que rodea total o parcialmente una población enlazando las vías que afluyen a ella.",
+    "translation_ru": "Сервисная или служебная дорога (vía de servicio) — это путь, параллельный основной дороге, носящий по отношению к ней второстепенный характер и обслуживающий прилегающие объекты; окружная дорога (carretera de circunvalación) — это дорога, огибающая населенный пункт полностью или частично и связывающая примыкающие к нему магистрали.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración coordinada copulativa que establece definiciones funcionales de infraestructuras auxiliares.",
+      "deontic_modality": "DEFINICIÓN FUNCIONAL DE INFRAESTRUCTURAS",
+      "modality_marker": "es un camino sensiblemente paralelo, tiene carácter secundario, rodea total o parcialmente",
+      "subject_target": "Conductores en accesos urbanos e interurbanos",
+      "scope_categories": [
+        "Elementos viarios auxiliares",
+        "Distribución de tráfico"
+      ],
+      "action_predicate": "Canalización de tráficos locales y derivación de tráficos de paso periféricos",
+      "conditions_exceptions": "En vías de servicio la velocidad está supeditada al tramo y los accesos a la calzada principal deben realizarse por carriles de aceleración",
+      "legal_consequences": "Prohíbe la incorporación indebida o directa fuera de los ramales habilitados",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "второстепенный характер",
+        "полностью или частично"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "vía de servicio",
+        "pos": "sustantivo + locución",
+        "translation_ru": "сервисная/боковая дорога",
+        "note": "Второстепенная полоса обслуживания придорожных заправок, гостиниц и ферм"
+      },
+      {
+        "term": "carretera de circunvalación",
+        "pos": "sustantivo + locución",
+        "translation_ru": "окружная/кольцевая дорога",
+        "note": "Дорога вокруг города, соединяющая лучевые трассы"
+      },
+      {
+        "term": "carácter secundario",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "второстепенный характер",
+        "note": "Подчиненность основной магистрали"
+      }
+    ],
+    "deontic_class": "definicion"
+  },
+  {
+    "id": "T04_S07",
+    "section_num": 2,
+    "section_title_es": "2. Plataforma, calzada, mediana, arcén y berma",
+    "section_title_ru": "2. Платформа, проезжая часть, медиана, обочина и берма",
+    "source_text_es": "La plataforma es la zona de la carretera dedicada al uso de vehículos formada por la calzada y los arcenes; la mediana es la franja longitudinal entre dos plataformas separadas no destinada a la circulación; el arcén es la franja longitudinal afirmada contigua a la calzada no destinada al uso ordinario de automóviles; la berma es la franja comprendida entre el borde exterior del arcén y la cuneta o talud.",
+    "translation_ru": "Платформа (plataforma) — это зона дороги для транспортных средств, состоящая из проезжей части и обочин; медиана (mediana) — разделительная полоса между платформами, не предназначенная для движения; обочина (arcén) — укрепленная полоса вдоль проезжей части, не предназначенная для обычного движения автомобилей; берма (berma) — полоса между внешней границей обочины и кюветом/откосом.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Estructura encadenada copulativa de definiciones anatómicas de la sección transversal de la carretera.",
+      "deontic_modality": "DEFINICIÓN ESTRUCTURAL DE ELEMENTOS VIARIOS",
+      "modality_marker": "dedicada al uso, no destinada a la circulación, no destinada al uso ordinario",
+      "subject_target": "Todos los conductores y usuarios",
+      "scope_categories": [
+        "Anatomía de la vía pública",
+        "Partes de la carretera"
+      ],
+      "action_predicate": "Delimitación espacial y funcional de los componentes de la sección transversal",
+      "conditions_exceptions": "En la mediana está terminantemente prohibido circular, parar o estacionar en cualquier circunstancia",
+      "legal_consequences": "Circular indebidamente por la mediana o el arcén constituye infracción grave",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "не предназначенная для движения",
+        "не предназначенная для обычного движения"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "plataforma",
+        "pos": "sustantivo",
+        "translation_ru": "платформа (земляное полотно)",
+        "note": "Calzada + arcenes (проезжая часть плюс обочины)"
+      },
+      {
+        "term": "calzada",
+        "pos": "sustantivo",
+        "translation_ru": "проезжая часть",
+        "note": "Часть дороги, предназначенная непосредственно для движения ТС"
+      },
+      {
+        "term": "mediana",
+        "pos": "sustantivo",
+        "translation_ru": "разделительная полоса (медиана)",
+        "note": "Полоса земли или бетона между встречными проезжими частями"
+      },
+      {
+        "term": "arcén",
+        "pos": "sustantivo",
+        "translation_ru": "обочина",
+        "note": "Укрепленная полоса сбоку проезжей части для аварийных ситуаций и спецтранспорта"
+      },
+      {
+        "term": "berma",
+        "pos": "sustantivo",
+        "translation_ru": "берма",
+        "note": "Полоса от внешнего края обочины до водоотводной канавы (cuneta)"
+      }
+    ],
+    "deontic_class": "definicion"
+  },
+  {
+    "id": "T04_S08",
+    "section_num": 2,
+    "section_title_es": "2. Definición técnico-jurídica de carril",
+    "section_title_ru": "2. Понятие полосы движения",
+    "source_text_es": "Se define como carril la banda longitudinal en que puede estar subdividida la calzada, esté o no delimitada por marcas viales longitudinales, siempre que tenga una anchura suficiente para permitir la circulación de una fila de automóviles que no sean motocicletas.",
+    "translation_ru": "Полосой движения (carril) признается продольная полоса, на которую может быть разделена проезжая часть, независимо от наличия продольной разметки, при условии, что ее ширина достаточна для движения в один ряд автомобилей, не являющихся мотоциклами.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración condicional restrictiva ('siempre que tenga...') con cláusula concesiva de señalización ('esté o no delimitada').",
+      "deontic_modality": "DEFINICIÓN TÉCNICO-JURÍDICA CONDICIONAL",
+      "modality_marker": "esté o no delimitada, siempre que tenga una anchura suficiente",
+      "subject_target": "Todos los conductores",
+      "scope_categories": [
+        "Subdivisión de la calzada",
+        "Concepto normativo de carril"
+      ],
+      "action_predicate": "Establecimiento de la existencia jurídica de un carril por su dimensión física operativa",
+      "conditions_exceptions": "Dos motocicletas pueden compartir un carril en paralelo, pero la anchura del carril se mide por un turismo",
+      "legal_consequences": "La ausencia de líneas pintadas no anula la existencia de carriles si la anchura permite filas de automóviles",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "независимо от наличия",
+        "при условии, что ее ширина достаточна"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "carril",
+        "pos": "sustantivo",
+        "translation_ru": "полоса движения",
+        "note": "Полоса шириной для движения одного ряда легковых авто (не мотоциклов)"
+      },
+      {
+        "term": "marcas viales longitudinales",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "продольная дорожная разметка",
+        "note": "Линии разметки, делящие дорогу на полосы"
+      },
+      {
+        "term": "fila de automóviles",
+        "pos": "sustantivo + locución",
+        "translation_ru": "ряд автомобилей",
+        "note": "Движение друг за другом в одной струе"
+      }
+    ],
+    "deontic_class": "definicion"
+  },
+  {
+    "id": "T04_S09",
+    "section_num": 3,
+    "section_title_es": "3. Glorieta frente a glorieta partida",
+    "section_title_ru": "3. Круговой перекресток и «разрезанный круг»",
+    "source_text_es": "La glorieta es una intersección en la que los tramos confluyentes se comunican a través de un anillo en el que se establece una circulación rotatoria alrededor de una isleta central; no tienen la consideración de glorietas las denominadas glorietas partidas en las que dos tramos opuestos se conectan directamente atravesando la isleta central sin rodearla.",
+    "translation_ru": "Круговой перекресток (glorieta) — это перекресток, где примыкающие дороги соединяются кольцом с круговым движением вокруг центрального островка; перекрестки с разрезанным кругом (glorietas partidas), где встречные потоки пересекают центральный островок напрямую без объезда кольца, не считаются круговыми перекрестками.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración distributiva con contraste excluyente taxativo ('no tienen la consideración de glorietas...').",
+      "deontic_modality": "DEFINICIÓN Y DISTINCIÓN NORMATIVA TAXATIVA",
+      "modality_marker": "circulación rotatoria alrededor de una isleta central, no tienen la consideración",
+      "subject_target": "Todos los conductores en intersecciones",
+      "scope_categories": [
+        "Intersecciones giratorias",
+        "Nudos viarios"
+      ],
+      "action_predicate": "Diferenciación reglamentaria entre anillos rotatorios puros y cruces canalizados partidos",
+      "conditions_exceptions": "En la glorieta partida la prioridad se rige por señales verticales o semáforos, no por la regla general de rotondas",
+      "legal_consequences": "En glorieta pura quien circula por el anillo tiene prioridad sobre quien accede; en glorieta partida no aplica automáticamente",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "с круговым движением вокруг центрального островка",
+        "не считаются"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "glorieta",
+        "pos": "sustantivo",
+        "translation_ru": "круговой перекресток (ротонда)",
+        "note": "Круговое движение по кольцу вокруг цельного островка"
+      },
+      {
+        "term": "glorieta partida",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "перекресток с разрезанным кругом",
+        "note": "Прямой сквозной проезд через центральный островок; не является ротондой"
+      },
+      {
+        "term": "isleta central",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "центральный островок",
+        "note": "Возвышение или зона в центре кругового перекрестка"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T04_S10",
+    "section_num": 4,
+    "section_title_es": "4. Vías ciclistas y sendas ciclopeatonales",
+    "section_title_ru": "4. Велосипедные пути и велопешеходные дорожки",
+    "source_text_es": "La vía ciclista es la vía acondicionada para bicicletas; se subdivide en carril-bici (adosado a la calzada), carril-bici protegido (con elementos físicos de separación), acera-bici (sobre la acera), pista-bici (segregada del tráfico con trazado independiente) y senda ciclopeatonal (para peatones y ciclos en espacios abiertos donde los ciclos deben reducir la velocidad ante peatones).",
+    "translation_ru": "Велосипедная дорожка (vía ciclista) — это путь, обустроенный для велосипедов; подразделяется на carril-bici (примыкает к проезжей части), carril-bici protegido (с физическими барьерами), acera-bici (на тротуаре), pista-bici (полностью изолированная с независимой трассировкой) и senda ciclopeatonal (совмещенная для пешеходов и велосипедов в парках, где велосипедисты обязаны снижать скорость при наличии пешеходов).",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración enumerativa jerárquica con cláusula modal subordinada de convivencia obligatoria ('deben reducir la velocidad').",
+      "deontic_modality": "CLASIFICACIÓN ESTRUCTURAL Y OBLIGACIÓN CONDUCTUAL",
+      "modality_marker": "se subdivide en, adosado a la calzada, deben reducir la velocidad",
+      "subject_target": "Ciclistas, conductores de VMP y peatones",
+      "scope_categories": [
+        "Movilidad ciclista",
+        "Infraestructura ciclopeatonal"
+      ],
+      "action_predicate": "Tipificación de los espacios ciclistas y subordinación de velocidad en zonas compartidas",
+      "conditions_exceptions": "En sendas ciclopeatonales los peatones tienen preferencia y los ciclistas deben moderar la marcha",
+      "legal_consequences": "Los vehículos automóviles tienen prohibido invadir o circular por cualquier tipo de vía ciclista",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "подразделяется на",
+        "обязаны снижать скорость"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "carril-bici",
+        "pos": "sustantivo",
+        "translation_ru": "велополоса на проезжей части",
+        "note": "Выделенная полоса на проезжей части в одном или двух направлениях"
+      },
+      {
+        "term": "carril-bici protegido",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "защищенная велополоса",
+        "note": "Имеет физические резиновые или металлические разделители"
+      },
+      {
+        "term": "acera-bici",
+        "pos": "sustantivo",
+        "translation_ru": "велодорожка на тротуаре",
+        "note": "Размечена непосредственно на пешеходном тротуаре"
+      },
+      {
+        "term": "pista-bici",
+        "pos": "sustantivo",
+        "translation_ru": "изолированная велотрасса",
+        "note": "Обособленная трасса вдали от автодорог"
+      },
+      {
+        "term": "senda ciclopeatonal",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "велопешеходная дорожка",
+        "note": "Общая парковая дорожка, где велосипеды обязаны замедляться перед пешеходами"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T04_S11",
+    "section_num": 5,
+    "section_title_es": "5. Posición en la calzada: regla general",
+    "section_title_ru": "5. Положение на проезжей части: общее правило",
+    "source_text_es": "Como norma general, se debe circular por la derecha de la calzada y lo más cerca posible de su borde derecho, especialmente en las curvas y cambios de rasante de reducida visibilidad, dejando completamente libre la mitad de la calzada que corresponda al sentido contrario.",
+    "translation_ru": "По общему правилу движение осуществляется по правой стороне проезжей части и как можно ближе к правому краю, особенно на поворотах и переломах продольного профиля дороги с ограниченной видимостью, оставляя полностью свободной левую половину проезжей части для встречного движения.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Mandato general imperativo ('se debe circular por la derecha') reforzado con circunstancial enfático de riesgo ('especialmente en las curvas...').",
+      "deontic_modality": "OBLIGACIÓN GENERAL PRIMARIA",
+      "modality_marker": "como norma general, se debe circular por la derecha, lo más cerca posible",
+      "subject_target": "Todos los conductores de vehículos",
+      "scope_categories": [
+        "Sentido de la circulación",
+        "Posicionamiento preventivo"
+      ],
+      "action_predicate": "Ocupación de la mitad derecha y aproximación al borde en tramos críticos",
+      "conditions_exceptions": "Incluso en calzadas sin líneas divisorias pintadas rige la obligación estricta de dejar libre la mitad izquierda",
+      "legal_consequences": "Circular invadiendo el sentido contrario en tramos de visibilidad reducida constituye falta muy grave y delito",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "По общему правилу",
+        "как можно ближе к правому краю"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "borde derecho",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "правый край проезжей части",
+        "note": "Место, к которому следует держаться ближе всего"
+      },
+      {
+        "term": "cambio de rasante",
+        "pos": "sustantivo + locución",
+        "translation_ru": "перелом продольного профиля дороги",
+        "note": "Участок смены подъема на спуск, где скрывается встречный транспорт"
+      },
+      {
+        "term": "reducida visibilidad",
+        "pos": "adjetivo + sustantivo",
+        "translation_ru": "ограниченная видимость",
+        "note": "Условия, когда видимость дороги вперед недостаточна для безопасного маневра"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T04_S12",
+    "section_num": 5,
+    "section_title_es": "5. Refugios, isletas y dispositivos de guía",
+    "section_title_ru": "5. Островки безопасности и направляющие устройства",
+    "source_text_es": "Cuando en la vía existan refugios, isletas o dispositivos de guía, se circulará por la parte de la calzada que quede a la derecha de éstos en el sentido de la marcha, salvo cuando estén situados en una vía de sentido único o dentro de una calzada de un solo sentido, en cuyo caso se podrá circular por cualquiera de los dos lados.",
+    "translation_ru": "При наличии на дороге островков безопасности (refugios), направляющих островков (isletas) или разделительных устройств, движение осуществляется справа от них по ходу движения, за исключением случаев, когда они расположены на дороге с односторонним движением, где разрешается объезжать их с любой из двух сторон.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración condicional reglamentaria con excepción explícita introducida por locución adversativa ('salvo cuando estén situados...').",
+      "deontic_modality": "OBLIGACIÓN CON EXCEPCIÓN PERMISIVA",
+      "modality_marker": "se circulará por la parte... a la derecha, salvo cuando, se podrá circular por cualquiera",
+      "subject_target": "Todos los conductores",
+      "scope_categories": [
+        "Dispositivos de canalización de tráfico",
+        "Direccionalidad"
+      ],
+      "action_predicate": "Dejar el refugio o isleta a la izquierda en doble sentido; libre elección en sentido único",
+      "conditions_exceptions": "En doble sentido es obligatorio rebasarlo por la derecha; rebasarlo por la izquierda implica invadir sentido contrario",
+      "legal_consequences": "Pasar un refugio por la izquierda en vía de doble sentido supone infracción muy grave",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "за исключением случаев",
+        "разрешается объезжать их с любой из двух сторон"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "refugio",
+        "pos": "sustantivo",
+        "translation_ru": "островок безопасности",
+        "note": "Зона на проезжей части, защищающая пешеходов при переходе"
+      },
+      {
+        "term": "isleta",
+        "pos": "sustantivo",
+        "translation_ru": "направляющий островок",
+        "note": "Элемент разметки или конструкции, разделяющий транспортные потоки"
+      },
+      {
+        "term": "vía de sentido único",
+        "pos": "sustantivo + locución",
+        "translation_ru": "дорога с односторонним движением",
+        "note": "Дорога, где разрешен объезд препятствий с обеих сторон"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T04_S13",
+    "section_num": 5,
+    "section_title_es": "5. Circulación en plazas y glorietas",
+    "section_title_ru": "5. Движение по площадям и кольцам",
+    "source_text_es": "En las plazas, glorietas y encuentros de vías, los vehículos deberán circular dejando a su izquierda el centro de aquéllas, girando en sentido contrario a las agujas del reloj.",
+    "translation_ru": "На площадях, круговых перекрестках и слияниях дорог транспортные средства обязаны двигаться, оставляя их центр слева от себя, то есть вращаясь против часовой стрелки.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Precepto imperativo directo con verbo modalizador ('deberán circular dejando a su izquierda...').",
+      "deontic_modality": "OBLIGACIÓN CINEMÁTICA ESTRICTA",
+      "modality_marker": "deberán circular dejando a su izquierda",
+      "subject_target": "Todos los conductores",
+      "scope_categories": [
+        "Intersecciones giratorias",
+        "Sentido de giro"
+      ],
+      "action_predicate": "Circulación rotatoria antihoraria obligatoria",
+      "conditions_exceptions": "No se permite en ningún caso girar en sentido horario (dejando el centro a la derecha)",
+      "legal_consequences": "Girar en sentido contrario en una glorieta se sanciona como conducción temeraria en sentido contrario",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязаны двигаться",
+        "оставляя их центр слева от себя"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "encuentro de vías",
+        "pos": "sustantivo + locución",
+        "translation_ru": "слияние/перекресток дорог",
+        "note": "Узел, где соединяются несколько дорог"
+      },
+      {
+        "term": "dejando a su izquierda",
+        "pos": "locución verbal",
+        "translation_ru": "оставляя слева от себя",
+        "note": "Золотое правило движения по кругу в Испании"
+      },
+      {
+        "term": "sentido antihorario",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "направление против часовой стрелки",
+        "note": "Единственно разрешенное направление вращения"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T04_S14",
+    "section_num": 5,
+    "section_title_es": "5. Progresión normal del tráfico",
+    "section_title_ru": "5. Движение в транспортном потоке",
+    "source_text_es": "Se entiende por progresión normal el circular dentro de la corriente del tráfico adaptándose a ella sin alterar injustificadamente la posición en la calzada, manteniendo la debida separación, velocidad adecuada y observación constante por delante, por detrás y por los costados.",
+    "translation_ru": "Под обычным движением в потоке (progresión normal) понимается езда в общем транспортном потоке с адаптацией к его условиям без необоснованной смены положения на полосе, с соблюдением дистанции, безопасной скорости и непрерывным наблюдением спереди, сзади и по бокам.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición sustantiva con predicación de principios de seguridad vial coordinados por gerundios y frases preposicionales.",
+      "deontic_modality": "DEFINICIÓN DOCTRINAL Y OBLIGACIÓN PREVENTIVA",
+      "modality_marker": "sin alterar injustificadamente, manteniendo la debida separación",
+      "subject_target": "Todos los conductores en circulación continua",
+      "scope_categories": [
+        "Conducción fluida y segura",
+        "Comportamiento en flujo continuo"
+      ],
+      "action_predicate": "Adaptación armónica a la corriente circulatoria con estabilidad posicional",
+      "conditions_exceptions": "Los zigzags o cambios de carril continuos injustificados están prohibidos",
+      "legal_consequences": "El cambio reiterado de carril sin causa entorpeciendo el tráfico acarrea sanción por conducción negligente",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "без необоснованной смены",
+        "с соблюдением дистанции"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "progresión normal",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "движение в общем потоке",
+        "note": "Плавное движение без резких маневров и перестроений"
+      },
+      {
+        "term": "corriente del tráfico",
+        "pos": "sustantivo + locución",
+        "translation_ru": "транспортный поток",
+        "note": "Общая масса движущихся по дороге ТС"
+      },
+      {
+        "term": "observación constante",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "постоянный круговой обзор",
+        "note": "Контроль зеркал, мертвых зон и дороги впереди"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T04_S15",
+    "section_num": 6,
+    "section_title_es": "6. Peatones en poblado frente a fuera de poblado",
+    "section_title_ru": "6. Пешеходы в городе и вне населенного пункта",
+    "source_text_es": "En vías urbanas, los peatones transitarán por las zonas peatonales o por la acera y, si deben usar la calzada, lo harán por la derecha o por la izquierda según convenga; fuera de poblado y en travesías, los peatones están obligados a circular por la izquierda para ver aproximarse de frente a los vehículos.",
+    "translation_ru": "В населенных пунктах пешеходы двигаются по пешеходным зонам или тротуарам, а при необходимости выхода на проезжую часть — справа или слева по обстановке; вне населенных пунктов и на травесиях пешеходы обязаны двигаться по левой стороне (обочине или краю), чтобы видеть приближающиеся навстречу автомобили.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Antítesis regulatoria urbano vs interurbano con cláusula teleológica explicativa ('para ver aproximarse de frente').",
+      "deontic_modality": "OBLIGACIÓN DE SENTIDO DE MARCHA PEATONAL",
+      "modality_marker": "transitarán por, si deben usar..., están obligados a circular por la izquierda",
+      "subject_target": "Peatones que circulan por vías públicas",
+      "scope_categories": [
+        "Seguridad peatonal",
+        "Ubicación en la vía según zona"
+      ],
+      "action_predicate": "Obligación de marchar de cara al tráfico fuera de poblado para anticipar peligros",
+      "conditions_exceptions": "Se permite excepcionalmente ir por la derecha si por razones de visibilidad o seguridad fuera más aconsejable",
+      "legal_consequences": "Caminar por la derecha en carretera interurbana sin causa justificada supone sanción económica",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязаны двигаться по левой стороне"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "circular por la izquierda",
+        "pos": "locución verbal",
+        "translation_ru": "двигаться по левой стороне",
+        "note": "Обязанность пешехода за городом — идти лицом к встречному потоку"
+      },
+      {
+        "term": "ver de frente",
+        "pos": "locución verbal",
+        "translation_ru": "видеть приближающиеся спереди авто",
+        "note": "Главная цель правила: зрительный контакт с приближающимся водителем"
+      },
+      {
+        "term": "zona peatonal",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "пешеходная зона",
+        "note": "Тротуар, пешеходная улица, аллея"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T04_S16",
+    "section_num": 6,
+    "section_title_es": "6. Excepciones a la marcha peatonal por la izquierda fuera de poblado",
+    "section_title_ru": "6. Исключения из движения пешеходов слева за городом",
+    "source_text_es": "Fuera de poblado, deberán circular obligatoriamente por la derecha: quienes empujen o arrastren un ciclo o ciclomotor de dos ruedas, carros de mano o similares, las personas que se desplacen en silla de ruedas, y los grupos de peatones que formen un cortejo.",
+    "translation_ru": "Вне населенного пункта обязаны двигаться по правой стороне: лица, толкающие или везущие двухколесный велосипед или мопед, ручные тележки; лица в инвалидных колясках; а также группы пешеходов или организованные колонны/шествия.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración directiva preceptiva con lista cerrada y taxativa de sujetos exceptuados de la regla general de la izquierda.",
+      "deontic_modality": "OBLIGACIÓN EXCEPCIONAL TAXATIVA",
+      "modality_marker": "deberán circular obligatoriamente por la derecha",
+      "subject_target": "Peatones con elementos rodantes, sillas de ruedas y comitivas",
+      "scope_categories": [
+        "Excepciones de circulación peatonal",
+        "Grupos vulnerables"
+      ],
+      "action_predicate": "Desplazamiento por el arcén o borde derecho para no colisionar de frente con ciclistas o coches",
+      "conditions_exceptions": "Los ciclos montados van por la calzada/arcén derecho; si se empujan a pie, también van por la derecha",
+      "legal_consequences": "Circular por la izquierda empujando un ciclomotor en carretera es antirreglamentario y peligroso",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "обязаны двигаться по правой стороне"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "empujar un ciclo o ciclomotor",
+        "pos": "verbo + sustantivo",
+        "translation_ru": "катить велосипед или мопед",
+        "note": "Пешеход с велосипедом/мопедом обязан идти СПРАВА"
+      },
+      {
+        "term": "silla de ruedas",
+        "pos": "sustantivo + locución",
+        "translation_ru": "инвалидная коляска",
+        "note": "Лица в колясках за городом двигаются СПРАВА"
+      },
+      {
+        "term": "cortejo",
+        "pos": "sustantivo",
+        "translation_ru": "организованная колонна / процессия",
+        "note": "Группа людей в шествии идет СПРАВА"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T04_S17",
+    "section_num": 6,
+    "section_title_es": "6. Visibilidad nocturna de peatones (150 metros)",
+    "section_title_ru": "6. Видимость пешеходов ночью (150 метров)",
+    "source_text_es": "Fuera de poblado, entre el ocaso y la salida del sol o bajo condiciones que disminuyan la visibilidad, los peatones que circulen por la calzada o el arcén deberán llevar un elemento luminoso o retrorreflectante homologado que sea visible a una distancia mínima de 150 metros.",
+    "translation_ru": "Вне населенного пункта в период между заходом и восходом солнца или при неблагоприятных погодных условиях пешеходы, идущие по проезжей части или обочине, обязаны иметь световой или световозвращающий сертифицированный элемент, видимый на расстоянии не менее 150 метров.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Prescripción legal temporal y meteorológica ('entre el ocaso y la salida del sol') con umbral métrico vinculante ('mínima de 150 metros').",
+      "deontic_modality": "OBLIGACIÓN DE VISIBILIDAD PASIVA CON UMBRAL MÉTRICO",
+      "modality_marker": "deberán llevar, visible a una distancia mínima de 150 metros",
+      "subject_target": "Peatones en vías interurbanas en horario nocturno",
+      "scope_categories": [
+        "Alumbrado pasivo de peatones",
+        "Prevención de atropellos"
+      ],
+      "action_predicate": "Porte de elementos reflectantes homologados de alta visibilidad",
+      "conditions_exceptions": "Los grupos de peatones deben llevar además luces blancas/amarillas delante y rojas detrás",
+      "legal_consequences": "Caminar de noche sin reflectante es motivo de sanción económica inmediata",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "обязаны иметь",
+        "не менее 150 метров"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "ocaso",
+        "pos": "sustantivo",
+        "translation_ru": "закат / заход солнца",
+        "note": "Момент начала действия требования ночного освещения и жилетов"
+      },
+      {
+        "term": "retrorreflectante homologado",
+        "pos": "adjetivo + participio",
+        "translation_ru": "сертифицированный световозвращатель",
+        "note": "Отражающий свет фар элемент (жилет, браслет)"
+      },
+      {
+        "term": "distancia mínima de 150 metros",
+        "pos": "sustantivo + locución",
+        "translation_ru": "минимальная дистанция 150 метров",
+        "note": "Стандартный норматив DGT для видимости пешехода на трассе"
+      }
+    ],
+    "deontic_class": "dato"
+  },
+  {
+    "id": "T04_S18",
+    "section_num": 6,
+    "section_title_es": "6. Tránsito de animales y prohibición en vías rápidas",
+    "section_title_ru": "6. Прогон животных и запрет на скоростных трассах",
+    "source_text_es": "El tránsito de animales sólo se permitirá si no existe vía pecuaria practicable, custodiados por persona mayor de 18 años, por el arcén derecho; se prohíbe terminantemente la circulación de animales y vehículos de tracción animal por autopistas y autovías.",
+    "translation_ru": "Прогон животных допускается только при отсутствии альтернативной скотопрогонной дороги (vía pecuaria), под присмотром лица не моложе 18 лет, по правой обочине; движение животных и гужевого транспорта по автомагистралям и скоростным дорогам категорически запрещено.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Cláusula restrictiva habilitante supeditada a mayoría de edad ('mayor de 18 años') con interdicción absoluta en vías de alta capacidad.",
+      "deontic_modality": "PROHIBICIÓN ABSOLUTA EN VÍAS RÁPIDAS Y PERMISIÓN CONDICIONAL",
+      "modality_marker": "sólo se permitirá si no existe, custodiados por persona mayor de 18 años, se prohíbe terminantemente",
+      "subject_target": "Pastores, conductores de ganado y carruajes de tracción animal",
+      "scope_categories": [
+        "Tránsito pecuario",
+        "Prohibiciones de acceso"
+      ],
+      "action_predicate": "Conducción pegada al borde derecho en carreteras secundarias y exclusión de autopistas",
+      "conditions_exceptions": "Los rebaños no deben ocupar más de la mitad derecha de la calzada e ir divididos en grupos moderados",
+      "legal_consequences": "Introducir animales en autopista o autovía constituye delito contra la seguridad vial",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "допускается только при отсутствии",
+        "не моложе 18 лет",
+        "категорически запрещено"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "vía pecuaria",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "скотопрогонная тропа/дорога",
+        "note": "Традиционные пути перегона скота (cañadas, veredas)"
+      },
+      {
+        "term": "custodiados por persona mayor de 18 años",
+        "pos": "frase participial",
+        "translation_ru": "под присмотром совершеннолетнего лица",
+        "note": "Обязательное условие: погонщику должно быть не менее 18 лет"
+      },
+      {
+        "term": "vehículos de tracción animal",
+        "pos": "sustantivo + locución",
+        "translation_ru": "гужевой транспорт (повозки)",
+        "note": "Категорически запрещены на автомагистралях и автовиях"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T04_S19",
+    "section_num": 7,
+    "section_title_es": "7. Prohibición general de circular por el arcén para automóviles",
+    "section_title_ru": "7. Общий запрет движения по обочине для автомобилей",
+    "source_text_es": "El conductor de un automóvil o de un vehículo especial con masa máxima autorizada superior a 3.500 kilogramos circulará por la calzada y nunca por el arcén, salvo por razones estrictas de emergencia o avería grave.",
+    "translation_ru": "Водитель автомобиля или специального транспортного средства с разрешенной максимальной массой более 3500 кг обязан двигаться по проезжей части и ни в коем случае не по обочине, за исключением экстренных ситуаций или вынужденной остановки из-за поломки.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Mandato prohibitivo general con excepción taxativa ('salvo por razones estrictas de emergencia').",
+      "deontic_modality": "PROHIBICIÓN CON EXCEPCIÓN VINCULADA A EMERGENCIA",
+      "modality_marker": "circulará por la calzada y nunca por el arcén, salvo por razones estrictas",
+      "subject_target": "Conductores de turismos, camiones, autobuses y maquinaria pesada",
+      "scope_categories": [
+        "Utilización de la calzada",
+        "Protección del arcén"
+      ],
+      "action_predicate": "Confinamiento obligatorio del tráfico motorizado pesado y ordinario dentro de la calzada",
+      "conditions_exceptions": "Los automóviles sólo pueden ocupar el arcén si sufren una avería a velocidad anormalmente reducida",
+      "legal_consequences": "Circular por el arcén para adelantar o evitar atascos acarrea multa de 200 euros",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "обязан двигаться по проезжей части",
+        "ни в коем случае не по обочине",
+        "за исключением"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "nunca por el arcén",
+        "pos": "adverbio + locución",
+        "translation_ru": "никогда по обочине",
+        "note": "Категорический запрет для легковых авто и грузовиков"
+      },
+      {
+        "term": "vehículo especial",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "специальное транспортное средство",
+        "note": "Тракторы, комбайны; свыше 3500 кг обязаны ехать по calzada"
+      },
+      {
+        "term": "razones estrictas de emergencia",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "строгие причины экстренной аварии",
+        "note": "Единственное оправдание для съезда на обочину"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T04_S20",
+    "section_num": 7,
+    "section_title_es": "7. Calzada de doble sentido y dos carriles",
+    "section_title_ru": "7. Дорога с двусторонним движением и двумя полосами",
+    "source_text_es": "En las calzadas con doble sentido de circulación y dos carriles, separados o no por marcas viales longitudinales, los vehículos circularán siempre por el carril situado a su derecha.",
+    "translation_ru": "На дорогах с двусторонним движением и двумя полосами (по одной в каждом направлении), независимо от наличия продольной разметки, транспортные средства обязаны двигаться исключительно по правой полосе.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Regla binaria de asignación unívoca del espacio viario ('circularán siempre por el carril situado a su derecha').",
+      "deontic_modality": "OBLIGACIÓN ESTRICTA DE SENTIDO",
+      "modality_marker": "circularán siempre por el carril situado a su derecha",
+      "subject_target": "Todos los conductores",
+      "scope_categories": [
+        "Calzadas convencionales de dos carriles",
+        "Asignación de carril"
+      ],
+      "action_predicate": "Uso continuo del carril derecho para circulación ordinaria",
+      "conditions_exceptions": "El carril izquierdo sólo se puede ocupar transitoriamente para adelantar con línea discontinua",
+      "legal_consequences": "Circular de forma continuada por el carril izquierdo en calzada de doble sentido supone infracción muy grave",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "независимо от наличия",
+        "обязаны двигаться исключительно по правой полосе"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "doble sentido de circulación",
+        "pos": "sustantivo + locución",
+        "translation_ru": "двустороннее движение",
+        "note": "Два встречных потока на одной дороге"
+      },
+      {
+        "term": "carril situado a su derecha",
+        "pos": "sustantivo + locución",
+        "translation_ru": "полоса, расположенная справа",
+        "note": "Единственная полоса для движения вперед"
+      },
+      {
+        "term": "separados o no por marcas",
+        "pos": "locución participial",
+        "translation_ru": "разделенные или не разделенные разметкой",
+        "note": "Правило правой стороны действует даже при отсутствии разметки"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T04_S21",
+    "section_num": 7,
+    "section_title_es": "7. Calzada de doble sentido y tres carriles con marcas discontinuas",
+    "section_title_ru": "7. Дорога с двусторонним движением и тремя полосами",
+    "source_text_es": "En calzadas con doble sentido de circulación y tres carriles separados por marcas discontinuas, se circulará por el de la derecha; el carril central se utilizará EXCLUSIVAMENTE para adelantar y cambiar de dirección a la izquierda, estando TERMINANTEMENTE PROHIBIDO circular por el carril situado más a la izquierda.",
+    "translation_ru": "На дорогах с двусторонним движением и тремя полосами, разделенными прерывистой разметкой, движение осуществляется по правой полосе; средняя полоса используется ИСКЛЮЧИТЕЛЬНО для обгона и поворота налево, а движение по крайней левой полосе КАТЕГОРИЧЕСКИ ЗАПРЕЩЕНО в любых ситуациях.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración modal mixta con permisión condicional exclusiva del carril intermedio y prohibición absoluta del carril opuesto.",
+      "deontic_modality": "PROHIBICIÓN RADICAL Y PERMISIÓN EXCLUSIVA SUBORDINADA",
+      "modality_marker": "se utilizará exclusivamente para, terminantemente prohibido circular por el carril más a la izquierda",
+      "subject_target": "Todos los conductores en calzadas de tres carriles compartidos",
+      "scope_categories": [
+        "Sección especial de tres carriles",
+        "Maniobras en carril central"
+      ],
+      "action_predicate": "Uso compartido del carril central para adelantar y virar a la izquierda con prohibición del tercer carril",
+      "conditions_exceptions": "En el carril central ambos sentidos pueden converger para adelantar, requiriendo máxima precaución",
+      "legal_consequences": "Invadir el carril izquierdo equivale a circular en sentido contrario con sanción penal y retirada de 6 puntos",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "ИСКЛЮЧИТЕЛЬНО для обгона и поворота налево",
+        "КАТЕГОРИЧЕСКИ ЗАПРЕЩЕНО"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "carril central",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "средняя полоса",
+        "note": "Используется ТОЛЬКО для обгона и поворота налево в обоих направлениях"
+      },
+      {
+        "term": "terminantemente prohibido",
+        "pos": "adverbio + participio",
+        "translation_ru": "категорически запрещено",
+        "note": "Выезд на крайнюю левую полосу абсолютно недопустим"
+      },
+      {
+        "term": "cambiar de dirección a la izquierda",
+        "pos": "locución verbal",
+        "translation_ru": "поворот налево",
+        "note": "Разрешенный маневр со средней полосы"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T04_S22",
+    "section_num": 7,
+    "section_title_es": "7. Carriles fuera de poblado con varios carriles en el mismo sentido",
+    "section_title_ru": "7. Движение за городом при нескольких попутных полосах",
+    "source_text_es": "En calzadas fuera de poblado con más de un carril para su sentido de marcha, se circulará normalmente por el situado más a la derecha, pudiendo utilizar el resto cuando las circunstancias del tráfico o de la vía lo aconsejen, a condición de no entorpecer la marcha de otro vehículo que le siga.",
+    "translation_ru": "На загородных дорогах с двумя и более полосами в одном направлении движение обычно осуществляется по крайней правой полосе; левые полосы разрешено использовать только тогда, когда это целесообразно по условиям движения или дороги, при условии не создавать помех попутным транспортным средствам.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Mandato preferencial imperativo atenuado por autorización condicional subordinada ('a condición de no entorpecer').",
+      "deontic_modality": "OBLIGACIÓN PRINCIPAL CON AUTORIZACIÓN SUBORDINADA",
+      "modality_marker": "se circulará normalmente por el situado más a la derecha, pudiendo utilizar el resto... a condición de",
+      "subject_target": "Todos los conductores fuera de poblado",
+      "scope_categories": [
+        "Uso de carriles en autopistas y autovías",
+        "Disciplina de carril"
+      ],
+      "action_predicate": "Retorno sistemático a la derecha tras efectuar adelantamientos",
+      "conditions_exceptions": "No está permitido quedarse 'instalado' indefinidamente en el carril izquierdo o central si el derecho está libre",
+      "legal_consequences": "Conducir por el carril central o izquierdo entorpeciendo es sancionado como 'síndrome del carril izquierdo' (200 €)",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "обычно осуществляется по крайней правой полосе",
+        "при условии не создавать помех"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "carril situado más a la derecha",
+        "pos": "sustantivo + locución",
+        "translation_ru": "крайняя правая полоса",
+        "note": "Основная полоса для движения за городом"
+      },
+      {
+        "term": "a condición de no entorpecer",
+        "pos": "locución condicional",
+        "translation_ru": "при условии не создавать помех",
+        "note": "Обязательное условие использования левых полос"
+      },
+      {
+        "term": "circunstancias del tráfico",
+        "pos": "sustantivo + locución",
+        "translation_ru": "обстоятельства движения (трафик)",
+        "note": "Обгоны, плотный поток"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T04_S23",
+    "section_num": 8,
+    "section_title_es": "8. Restricción de tercer carril fuera de poblado para vehículos pesados y largos",
+    "section_title_ru": "8. Запрет третьей полосы за городом для тяжелых и длинных ТС",
+    "source_text_es": "Fuera de poblado, en calzadas con tres o más carriles para el mismo sentido, los camiones con MMA superior a 3.500 kg, vehículos especiales no obligados a ir por el arcén y conjuntos de vehículos de más de 7 metros de longitud deben circular por la derecha y sólo pueden usar el carril contiguo (segundo), quedándoles prohibido el tercer carril y sucesivos.",
+    "translation_ru": "За городом на дорогах с 3 и более полосами в одном направлении грузовикам с массой более 3500 кг, спецтехнике и автопоездам длиной более 7 метров разрешено двигаться только по правой полосе и для обгона использовать только соседнюю вторую полосу; выезд на третью и последующие полосы им строго запрещен.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Prescripción limitativa dirigida a vehículos pesados y largos con doble umbral técnico (MMA > 3.500 kg o longitud > 7 metros) y clausura del carril izquierdo.",
+      "deontic_modality": "PROHIBICIÓN TAXATIVA POR CONDICIÓN TÉCNICA",
+      "modality_marker": "deben circular por la derecha y sólo pueden usar el inmediato, quedándoles prohibido el tercer carril",
+      "subject_target": "Camiones > 3.500 kg, vehículos especiales pesados y conjuntos de vehículos > 7 metros",
+      "scope_categories": [
+        "Limitaciones específicas de carril",
+        "Vehículos pesados y de gran longitud"
+      ],
+      "action_predicate": "Confinamiento en los carriles 1 y 2 con veto absoluto a los carriles 3, 4 y superiores",
+      "conditions_exceptions": "Los autobuses (incluso con MMA > 3.500 kg o > 7 m) NO tienen esta prohibición y pueden usar el tercer carril",
+      "legal_consequences": "La invasión del tercer carril por un camión o conjunto largo acarrea sanción grave",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "разрешено двигаться только по правой полосе",
+        "строго запрещен"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "camiones con MMA superior a 3.500 kg",
+        "pos": "sustantivo + locución",
+        "translation_ru": "грузовики с массой более 3500 кг",
+        "note": "Ограничены только 1-й и 2-й полосами"
+      },
+      {
+        "term": "conjuntos de vehículos de más de 7 metros",
+        "pos": "sustantivo + locución",
+        "translation_ru": "автопоезда длиной более 7 метров",
+        "note": "Авто с прицепом > 7 м не имеют права выезжать на 3-й ряд"
+      },
+      {
+        "term": "carril contiguo inmediato",
+        "pos": "sustantivo + adjetivos",
+        "translation_ru": "соседняя (вторая) полоса",
+        "note": "Единственная полоса, которую им разрешено использовать для обгона"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T04_S24",
+    "section_num": 9,
+    "section_title_es": "9. Utilización de carriles en poblado: delimitados frente a no delimitados",
+    "section_title_ru": "9. Использование полос в городе: с разметкой и без",
+    "source_text_es": "En vías urbanas y travesías con al menos dos carriles reservados para el mismo sentido y delimitados por marcas longitudinales, se podrá utilizar el carril que mejor convenga al destino, no abandonándolo más que para maniobras; si los carriles no están delimitados, es obligatorio circular por la derecha.",
+    "translation_ru": "В населенных пунктах и на травесиях с двумя и более полосами в одном направлении, разграниченными разметкой, разрешается двигаться по полосе, наиболее удобной по маршруту, меняя ее только для маневров; если же разметки нет, водитель обязан ехать строго по правой стороне.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Estructura condicional binaria contrapuesta (carriles delimitados con libertad de carril vs calzada no marcada con subordinación a la derecha).",
+      "deontic_modality": "FACULTAD CONDICIONADA A MARCAS VIALES VS OBLIGACIÓN A LA DERECHA",
+      "modality_marker": "se podrá utilizar el carril que mejor convenga, no abandonándolo más que para..., es obligatorio circular por la derecha",
+      "subject_target": "Conductores de automóviles y vehículos especiales en zona urbana",
+      "scope_categories": [
+        "Tráfico urbano",
+        "Elección de carril en ciudad"
+      ],
+      "action_predicate": "Uso estratégico de carril según dirección prevista supeditado a existencia de líneas divisorias",
+      "conditions_exceptions": "Si los carriles no tienen líneas pintadas, se debe circular siempre por la derecha aunque sea poblado",
+      "legal_consequences": "Zigzaguear entre carriles en poblado sin motivo de maniobra es infracción grave",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "разрешается двигаться по полосе, наиболее удобной по маршруту",
+        "меняя ее только для маневров",
+        "обязан ехать строго по правой стороне"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "carril que mejor convenga a su destino",
+        "pos": "sustantivo + locución",
+        "translation_ru": "полоса, наиболее удобная по направлению",
+        "note": "Правило выбора полосы в городе при наличии разметки"
+      },
+      {
+        "term": "carriles delimitados",
+        "pos": "sustantivo + participio",
+        "translation_ru": "размеченные полосы",
+        "note": "Условие, открывающее право выбора любого ряда в городе"
+      },
+      {
+        "term": "no abandonándolo más que para maniobras",
+        "pos": "frase restrictiva",
+        "translation_ru": "не покидая ее, кроме как для маневров",
+        "note": "Запрет беспорядочных перестроений в городе"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T04_S25",
+    "section_num": 10,
+    "section_title_es": "10. Carril reversible: delimitación y alumbrado obligatorio",
+    "section_title_ru": "10. Реверсивная полоса: разметка и обязательный свет",
+    "source_text_es": "El carril reversible está delimitado por marcas dobles discontinuas en ambos lados; los conductores que circulen por él están obligados a llevar encendida la luz de corto alcance o cruce tanto de día como de noche.",
+    "translation_ru": "Реверсивная полоса (carril reversible) обозначается двойными прерывистыми линиями с обеих сторон; водители, движущиеся по ней, обязаны включать ближний свет фар (luz de cruce) как днем, так и ночью.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición señalética descriptiva con mandato prescriptivo de alumbrado sin excepción horaria ('tanto de día como de noche').",
+      "deontic_modality": "OBLIGACIÓN INSTRUMENTAL DE ALUMBRADO INDEPENDIENTE DE LA HORA",
+      "modality_marker": "delimitado por marcas dobles discontinuas, obligados a llevar encendida la luz de cruce tanto de día como de noche",
+      "subject_target": "Todos los conductores autorizados que circulen por carril reversible",
+      "scope_categories": [
+        "Carriles especiales",
+        "Carril reversible",
+        "Obligaciones de alumbrado"
+      ],
+      "action_predicate": "Encendido imperativo de proyectores de cruce durante toda la permanencia en el carril",
+      "conditions_exceptions": "La velocidad en carril reversible es la genérica de la vía (a menos que haya señal específica)",
+      "legal_consequences": "Circular por carril reversible sin encender la luz de cruce conlleva sanción económica de 200 €",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязаны включать ближний свет фар",
+        "как днем, так и ночью"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "carril reversible",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "реверсивная полоса",
+        "note": "Полоса со сменой направления движения"
+      },
+      {
+        "term": "marcas dobles discontinuas",
+        "pos": "sustantivo + adjetivos",
+        "translation_ru": "двойные прерывистые линии",
+        "note": "Разметка, выделяющая реверсивную полосу с двух сторон"
+      },
+      {
+        "term": "luz de cruce tanto de día como de noche",
+        "pos": "sustantivo + locución",
+        "translation_ru": "ближний свет как днем, так и ночью",
+        "note": "Строго обязателен на всем протяжении реверсивной полосы"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T04_S26",
+    "section_num": 10,
+    "section_title_es": "10. Semáforos de carril en carril reversible",
+    "section_title_ru": "10. Светофоры над реверсивной полосой",
+    "source_text_es": "En el carril reversible, una luz roja en forma de aspa prohíbe ocupar el carril y obliga a abandonarlo de inmediato; una luz verde en forma de flecha hacia abajo autoriza a circular por él; una flecha oblicua blanca o amarilla indica la obligación de incorporarse de forma segura al carril contiguo hacia el que apunta.",
+    "translation_ru": "На реверсивной полосе красный крест (aspa roja) запрещает движение и обязывает немедленно покинуть полосу; зеленая стрелка вниз разрешает движение; наклонная белая или желтая стрелка указывает на необходимость перестроиться на соседнюю полосу, куда она направлена.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Periodo tripartito taxativo de interpretación semiótica de señales luminosas de carril.",
+      "deontic_modality": "PROHIBICIÓN / AUTORIZACIÓN / OBLIGACIÓN DE INCORPORACIÓN",
+      "modality_marker": "luz roja en aspa prohíbe y obliga a abandonar, luz verde autoriza, flecha oblicua indica la obligación",
+      "subject_target": "Conductores que se aproximan o circulan bajo pórticos de carril",
+      "scope_categories": [
+        "Señalización luminosa de carril",
+        "Semáforos cuadrados"
+      ],
+      "action_predicate": "Acatamiento inmediato del estado operativo del carril indicado por el semáforo cenital",
+      "conditions_exceptions": "Si se enciende el aspa roja mientras se circula por el carril, se debe abandonarlo en el menor tiempo posible",
+      "legal_consequences": "Continuar bajo un aspa roja equivale a circular en sentido prohibido",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "запрещает движение и обязывает немедленно покинуть полосу",
+        "разрешает движение",
+        "указывает на необходимость перестроиться"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "luz roja en forma de aspa",
+        "pos": "sustantivo + locución",
+        "translation_ru": "красный свет в виде косого креста",
+        "note": "Категорический запрет въезда и требование немедленно покинуть полосу"
+      },
+      {
+        "term": "luz verde en forma de flecha",
+        "pos": "sustantivo + locución",
+        "translation_ru": "зеленая стрелка вниз",
+        "note": "Разрешает движение по данной полосе"
+      },
+      {
+        "term": "flecha oblicua blanca o amarilla",
+        "pos": "sustantivo + adjetivos",
+        "translation_ru": "наклонная стрелка перестроения",
+        "note": "Предписывает безопасное перестроение на соседнюю полосу"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T04_S27",
+    "section_num": 10,
+    "section_title_es": "10. Subordinación de semáforos de carril a señales generales",
+    "section_title_ru": "10. Подчиненность реверсивных светофоров общим знакам",
+    "source_text_es": "La autorización de circular por un carril mediante flecha verde encendida no exime de la obligación de detenerse ante una luz roja circular o de obedecer cualquier señal de STOP, ceda el paso o normas generales de prioridad.",
+    "translation_ru": "Зеленая стрелка на реверсивной полосе разрешает лишь движение по самой полосе, но не дает приоритета на перекрестках и не освобождает от обязанности останавливаться на круглый красный сигнал светофора или выполнять требования знаков STOP и «Уступи дорогу».",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Cláusula de no exoneración jurídica estricta ('no exime de la obligación de detenerse...').",
+      "deontic_modality": "OBLIGACIÓN SUBORDINADA Y PRELACIÓN DE SEÑALES",
+      "modality_marker": "no exime de la obligación de detenerse, obedecer cualquier señal de STOP",
+      "subject_target": "Todos los conductores bajo semáforos de carril",
+      "scope_categories": [
+        "Jerarquía y alcance de señales",
+        "Intersecciones"
+      ],
+      "action_predicate": "Mantenimiento de la vigencia plena de la señalización vertical y semafórica general",
+      "conditions_exceptions": "El semáforo de carril sólo regula la ocupación longitudinal del carril, NO el cruce en intersecciones",
+      "legal_consequences": "Saltarse un semáforo circular rojo alegando flecha verde de carril acarrea 4 puntos y 200 €",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "не дает приоритета",
+        "не освобождает от обязанности останавливаться",
+        "выполнять требования"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "no exime de la obligación",
+        "pos": "locución verbal",
+        "translation_ru": "не освобождает от обязанности",
+        "note": "Ключевая формулировка DGT о подчиненности сигналов"
+      },
+      {
+        "term": "semáforo circular",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "круглый светофор",
+        "note": "Регулирует проезд перекрестка, имеет приоритет перед стрелкой полосы"
+      },
+      {
+        "term": "prioridad de paso",
+        "pos": "sustantivo + locución",
+        "translation_ru": "право преимущественного проезда",
+        "note": "Не дается стрелкой полосы"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T04_S28",
+    "section_num": 11,
+    "section_title_es": "11. Definición y concepto del carril VAO",
+    "section_title_ru": "11. Понятие полосы VAO (для многоместных авто)",
+    "source_text_es": "El carril para Vehículos de Alta Ocupación (VAO) está destinado exclusivamente a automóviles dedicados al transporte de personas con masa máxima autorizada no superior a 3.500 kg y ocupados por el número mínimo de personas fijado para cada tramo.",
+    "translation_ru": "Полоса для многоместных автомобилей (VAO) предназначена исключительно для легкового транспорта, предназначенного для перевозки людей, с разрешенной максимальной массой не более 3500 кг, занятых установленным минимальным числом пассажиров.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Definición limitativa tripartita condicionada por fin del vehículo, tonelaje (MMA <= 3.500 kg) y umbral cuantitativo de ocupación.",
+      "deontic_modality": "DEFINICIÓN HABILITANTE CON CONDICIONANTES ACUMULATIVOS",
+      "modality_marker": "destinado exclusivamente, con MMA no superior a 3.500 kg, ocupados por el número mínimo",
+      "subject_target": "Usuarios de automóviles de transporte de personas",
+      "scope_categories": [
+        "Carriles especiales",
+        "Carril VAO",
+        "Fomento del transporte compartido"
+      ],
+      "action_predicate": "Reserva de capacidad para flujos con ocupación optimizada",
+      "conditions_exceptions": "El número mínimo suele ser 2 o 3 ocupantes según fije la Jefatura de Tráfico en paneles luminosos",
+      "legal_consequences": "Entrar al carril VAO sin el número preceptivo de ocupantes constituye infracción grave (200 €)",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "предназначена исключительно для",
+        "не более 3500 кг",
+        "минимальным числом пассажиров"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "carril VAO",
+        "pos": "sustantivo",
+        "translation_ru": "полоса VAO (HOV carpool lane)",
+        "note": "Полоса для авто с несколькими пассажирами"
+      },
+      {
+        "term": "alta ocupación",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "высокая заполненность пассажирами",
+        "note": "Минимум пассажиров, установленный знаком (обычно 2+)"
+      },
+      {
+        "term": "transporte de personas",
+        "pos": "sustantivo + locución",
+        "translation_ru": "перевозка людей",
+        "note": "Только пассажирский транспорт, не грузовой"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T04_S29",
+    "section_num": 11,
+    "section_title_es": "11. Vehículos autorizados y expresamente prohibidos en carril VAO",
+    "section_title_ru": "11. Разрешенные и запрещенные ТС на полосе VAO",
+    "source_text_es": "El carril VAO puede ser utilizado exclusivamente por motocicletas, turismos y vehículos mixtos adaptables con el número de ocupantes exigido; está expresamente prohibido al resto de vehículos, incluyendo turismos con remolque, camiones, furgones, ciclos y ciclomotores.",
+    "translation_ru": "Полоса VAO может использоваться исключительно мотоциклами, легковыми автомобилями и универсальными авто (mixtos adaptables) с нужным числом людей; она категорически запрещена для остальных ТС, включая легковые авто с прицепом, грузовики, фургоны, велосипеды и мопеды.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Doble regla simétrica de admisión numerus clausus y prohibición expresa de composiciones con remolque e industriales.",
+      "deontic_modality": "AUTORIZACIÓN RESTRINGIDA Y PROHIBICIÓN FORMAL TAXATIVA",
+      "modality_marker": "puede ser utilizado exclusivamente por, está expresamente prohibido al resto, incluidos turismos con remolque",
+      "subject_target": "Todos los conductores",
+      "scope_categories": [
+        "Condiciones de admisión en carril VAO",
+        "Veto a remolques"
+      ],
+      "action_predicate": "Filtrado estricto tipológico de vehículos autorizados",
+      "conditions_exceptions": "Un turismo que cumpla el número de personas pero lleve remolque tiene TERMINANTEMENTE PROHIBIDO entrar al VAO",
+      "legal_consequences": "Acceder al VAO con remolque o camión se sanciona con 200 euros",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "может использоваться исключительно",
+        "категорически запрещена"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "turismo con remolque",
+        "pos": "sustantivo + locución",
+        "translation_ru": "легковой автомобиль с прицепом",
+        "note": "Категорически ЗАПРЕЩЕН на полосе VAO даже при наличии пассажиров!"
+      },
+      {
+        "term": "vehículo mixto adaptable",
+        "pos": "sustantivo + adjetivos",
+        "translation_ru": "грузопассажирский автомобиль",
+        "note": "Разрешен на VAO только если везет нужное число людей"
+      },
+      {
+        "term": "expresamente prohibido",
+        "pos": "adverbio + participio",
+        "translation_ru": "прямо запрещено",
+        "note": "Юридический запрет без права исключения"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T04_S30",
+    "section_num": 11,
+    "section_title_es": "11. Excepciones especiales en carril VAO: señal V-15, autobuses y emergencias",
+    "section_title_ru": "11. Исключения на полосе VAO: знак V-15, автобусы и спецслужбы",
+    "source_text_es": "Podrán utilizar el carril VAO con un único ocupante (sólo el conductor) los turismos que ostenten la señal V-15 de persona con discapacidad; asimismo podrán usarlo los autobuses con MMA superior a 3.500 kg con independencia de su número de ocupantes, y los servicios de urgencia y mantenimiento.",
+    "translation_ru": "Использовать полосу VAO только с одним водителем (без пассажиров) разрешено автомобилям со знаком V-15 (водитель-инвалид); также полосу могут использовать автобусы с массой более 3500 кг независимо от числа пассажиров, а также машины оперативных служб и дорожного обслуживания.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Régimen de excepciones privilegiadas que derogan el requisito numérico de ocupación para colectivos tutelados.",
+      "deontic_modality": "EXCEPCIÓN NORMATIVA PRIVILEGIADA",
+      "modality_marker": "podrán utilizar... con un único ocupante, con independencia de su número de ocupantes",
+      "subject_target": "Conductores con señal V-15, conductores de autobús y vehículos de emergencia",
+      "scope_categories": [
+        "Exenciones de ocupación VAO",
+        "Inclusión de conductores con movilidad reducida"
+      ],
+      "action_predicate": "Dispensación legal del umbral mínimo de pasajeros",
+      "conditions_exceptions": "Los autobuses pueden circular por el VAO incluso vacíos (sólo el conductor)",
+      "legal_consequences": "Los vehículos con etiqueta ECO o CERO pueden tener acceso según fije la ordenanza local",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "только с одним водителем",
+        "разрешено",
+        "независимо от числа пассажиров"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "señal V-15",
+        "pos": "sustantivo",
+        "translation_ru": "знак V-15 (водитель с инвалидностью)",
+        "note": "Дает право ехать по VAO водителю в одиночку"
+      },
+      {
+        "term": "autobús de más de 3.500 kg",
+        "pos": "sustantivo + locución",
+        "translation_ru": "автобус более 3500 кг",
+        "note": "Может использовать VAO с любым количеством людей (даже пустой)"
+      },
+      {
+        "term": "único ocupante",
+        "pos": "adjetivo + sustantivo",
+        "translation_ru": "единственный человек в авто (водитель)",
+        "note": "Исключение из правила многоместности"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T04_S31",
+    "section_num": 12,
+    "section_title_es": "12. Carril reservado en función de la velocidad (señal S-50)",
+    "section_title_ru": "12. Полоса по скоростному режиму (знак S-50)",
+    "source_text_es": "En calzadas con carril reservado en función de la velocidad (señal S-50), el carril derecho puede ser utilizado por todos los vehículos; los carriles contiguos a la izquierda sólo podrán ser utilizados por aquellos que circulen a una velocidad igual o superior a la indicada en la señal, debiendo volver a la derecha cuando sea posible.",
+    "translation_ru": "На дорогах с полосой, выделенной по скоростному режиму (знак S-50), крайняя правая полоса открыта для всех ТС; по соседним полосам слева разрешено ехать только тем, кто движется со скоростью не ниже указанной на знаке, с обязанностью возвращаться в правый ряд при свободной дороге.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Estructura preceptiva escalonada con umbral cinemático mínimo condicionante para los carriles de la izquierda.",
+      "deontic_modality": "FACULTAD CONDICIONADA A VELOCIDAD MÍNIMA OBLIGATORIA",
+      "modality_marker": "sólo podrán ser utilizados por aquellos que circulen a velocidad igual o superior, debiendo volver a la derecha",
+      "subject_target": "Todos los conductores en pendientes ascendentes señalizadas",
+      "scope_categories": [
+        "Señal S-50",
+        "Carriles para tráfico lento y rápido en rampas"
+      ],
+      "action_predicate": "Restricción de acceso a carriles izquierdos para vehículos lentos que no alcancen el límite mínimo",
+      "conditions_exceptions": "Aunque se circule a velocidad superior a la de la señal, si el carril derecho está libre, se DEBE circular por la derecha",
+      "legal_consequences": "Ocupar el carril reservado circulando por debajo de la velocidad mínima indicada acarrea multa",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "разрешено ехать только тем",
+        "не ниже указанной на знаке",
+        "с обязанностью возвращаться"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "señal S-50",
+        "pos": "sustantivo",
+        "translation_ru": "знак S-50 (полоса с минимальной скоростью)",
+        "note": "Указывает минимальную скорость на левых полосах подъема (например, 70 км/ч)"
+      },
+      {
+        "term": "velocidad igual o superior",
+        "pos": "sustantivo + adjetivos",
+        "translation_ru": "скорость равная или большая",
+        "note": "Условие допуска на левую полосу"
+      },
+      {
+        "term": "debiendo volver a la derecha",
+        "pos": "gerundio modal",
+        "translation_ru": "с обязанностью вернуться вправо",
+        "note": "Правило правой полосы продолжает действовать"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T04_S32",
+    "section_num": 12,
+    "section_title_es": "12. Carril reservado para autobús y taxi (señal S-51)",
+    "section_title_ru": "12. Выделенная полоса для автобусов и такси (знак S-51)",
+    "source_text_es": "El carril bus/taxi (señal S-51) está reservado exclusivamente al transporte colectivo y taxis si consta; cuando la línea delimitadora sea discontinua, otros vehículos pueden utilizarlo únicamente para maniobras de cambio de dirección hacia ese lado, estando tajantemente prohibido parar, estacionar, adelantar o cambiar de sentido, cediendo siempre el paso.",
+    "translation_ru": "Полоса Bus/Taxi (знак S-51) предназначена только для маршрутного транспорта и такси (если указано); при прерывистой линии разметки другим ТС разрешается заезжать на нее исключительно для поворота в сторону полосы, при этом категорически запрещено останавливаться, стоять, обгонять или разворачиваться, всегда уступая автобусу.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Prohibición general con habilitación modal estricta para giros laterales y prohibición taxativa de parada, estacionamiento y adelantamiento.",
+      "deontic_modality": "PROHIBICIÓN CON PERMISIÓN RESTRINGIDA SUBORDINADA",
+      "modality_marker": "reservado exclusivamente, únicamente para maniobras que no sean parar, estacionar, adelantar o cambiar de sentido",
+      "subject_target": "Conductores ordinarios frente al transporte público colectivo",
+      "scope_categories": [
+        "Carril reservado para autobús",
+        "Señal S-51",
+        "Marcas longitudinales discontinuas"
+      ],
+      "action_predicate": "Permisión puntual de invasión para giro a condición de línea discontinua y cesión de paso",
+      "conditions_exceptions": "Si la línea que separa el carril bus es continua, está terminantemente prohibido cruzarla para cualquier maniobra",
+      "legal_consequences": "Estacionar o parar en carril bus acarrea 200 euros de multa y retirada por grúa",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "предназначена только для",
+        "исключительно для поворота",
+        "категорически запрещено",
+        "всегда уступая"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "carril bus-taxi",
+        "pos": "sustantivo",
+        "translation_ru": "выделенная полоса для автобусов и такси",
+        "note": "Обозначается знаком S-51 и широкой надписью BUS"
+      },
+      {
+        "term": "línea discontinua",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "прерывистая линия",
+        "note": "Только она разрешает заезд для поворота (сплошную пересекать нельзя)"
+      },
+      {
+        "term": "prohibido parar o estacionar",
+        "pos": "participio + verbos",
+        "translation_ru": "запрещены остановка и стоянка",
+        "note": "Ни на секунду нельзя останавливаться на полосе bus"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T04_S33",
+    "section_num": 13,
+    "section_title_es": "13. Carril en sentido contrario al habitual por motivos de fluidez",
+    "section_title_ru": "13. Встречная полоса для разгрузки пробок (по соображениям fluidez)",
+    "source_text_es": "Cuando se habilita un carril en sentido contrario al habitual por razones de fluidez del tráfico, su utilización queda limitada EXCLUSIVAMENTE a turismos sin remolque y motocicletas; queda terminantemente prohibido a camiones, furgones, vehículos mixtos y turismos con remolque.",
+    "translation_ru": "Когда полоса встречного направления выделяется для разгрузки пробок (по соображениям fluidez), ее разрешено использовать ИСКЛЮЧИТЕЛЬНО легковым автомобилям без прицепа и мотоциклам; въезд грузовикам, фургонам, авто с прицепом и грузопассажирским авто строго запрещен.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Habilitación restrictiva numerus clausus por motivo de fluidez viaria con exclusión absoluta de vehículos industriales y remolques.",
+      "deontic_modality": "AUTORIZACIÓN EXCLUSIVA Y PROHIBICIÓN EXPRESA POR RAZÓN DE FLUIDEZ",
+      "modality_marker": "queda limitada exclusivamente a turismos sin remolque y motocicletas, queda terminantemente prohibido",
+      "subject_target": "Conductores de turismos sin remolque y motos",
+      "scope_categories": [
+        "Carriles en sentido contrario al habitual",
+        "Gestión de tráfico por fluidez"
+      ],
+      "action_predicate": "Apertura selectiva de carril en sentido contrario para descongestionar el tráfico",
+      "conditions_exceptions": "Si el turismo lleva remolque, aunque sea ligero, NO PUEDE acceder a este carril por fluidez",
+      "legal_consequences": "Circular indebidamente por carril en sentido contrario por fluidez acarrea multa grave de 200 €",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "разрешено использовать ИСКЛЮЧИТЕЛЬНО",
+        "строго запрещен"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "por razones de fluidez",
+        "pos": "locución adverbial",
+        "translation_ru": "для разгрузки трафика (по соображениям текучести)",
+        "note": "Причина: пробки в пиковые часы или выходные"
+      },
+      {
+        "term": "turismos sin remolque y motocicletas",
+        "pos": "sustantivos + locución",
+        "translation_ru": "легковые авто без прицепа и мотоциклы",
+        "note": "ЕДИНСТВЕННЫЕ, кому разрешен въезд по fluidez"
+      },
+      {
+        "term": "prohibido a turismos con remolque",
+        "pos": "participio + locución",
+        "translation_ru": "запрещено авто с прицепом",
+        "note": "Ловушка №1 на экзамене DGT!"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T04_S34",
+    "section_num": 13,
+    "section_title_es": "13. Carril en sentido contrario al habitual por motivos de obras",
+    "section_title_ru": "13. Встречная полоса из-за дорожных работ (por obras)",
+    "source_text_es": "Cuando la autoridad habilita un carril en sentido contrario al habitual por motivos de obras o trabajos en la calzada, podrán utilizarlo TODOS los tipos de vehículos que estén autorizados a circular por la vía en obras, salvo prohibición expresa.",
+    "translation_ru": "Когда полоса встречного направления открывается из-за дорожных работ или ремонта полотна (por obras), по ней разрешено двигаться ВСЕМ типам транспортных средств, допущенным к проезду по данной дороге, если нет специального запрещающего знака.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Mandato habilitante universal de suplencia por obras en contraposición directa con el régimen restringido de fluidez.",
+      "deontic_modality": "PERMISIÓN GENERAL POR RAZÓN DE TRABAJOS EN LA CALZADA",
+      "modality_marker": "por motivos de obras... podrán utilizarlo todos los tipos de vehículos, salvo prohibición expresa",
+      "subject_target": "Todos los conductores autorizados en la vía en obras",
+      "scope_categories": [
+        "Desvíos por obras",
+        "Carriles provisionales en sentido contrario"
+      ],
+      "action_predicate": "Canalización obligada de todo el flujo circulatorio a través de la calzada contraria",
+      "conditions_exceptions": "En caso de obras SÍ pueden circular camiones, autobuses, turismos con remolque y vehículos mixtos",
+      "legal_consequences": "La desobediencia a la señalización provisional de obras acarrea sanción agravada",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "разрешено двигаться ВСЕМ",
+        "если нет специального запрещающего знака"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "por motivos de obras",
+        "pos": "locución adverbial",
+        "translation_ru": "по причине дорожных работ",
+        "note": "Разрешает проезд ВСЕМ ТС (в отличие от fluidez)"
+      },
+      {
+        "term": "todos los tipos de vehículos",
+        "pos": "sustantivo + cuantificador",
+        "translation_ru": "все типы транспортных средств",
+        "note": "Включая грузовики, автобусы и авто с прицепом"
+      },
+      {
+        "term": "salvo prohibición expresa",
+        "pos": "locución exceptiva",
+        "translation_ru": "если нет прямого запрещающего знака",
+        "note": "Например, ограничение по весу или габариту"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T04_S35",
+    "section_num": 13,
+    "section_title_es": "13. Normas de circulación en el carril en sentido contrario al habitual",
+    "section_title_ru": "13. Правила движения по встречной выделенной полосе",
+    "source_text_es": "Los conductores que circulen por un carril en sentido contrario al habitual deben llevar encendida la luz de cruce o corto alcance día y noche, circular a velocidad entre 60 km/h (mínima) y 80 km/h (máxima) o inferior si está señalizada, y tienen prohibido desplazarse lateralmente o adelantar.",
+    "translation_ru": "Водители, движущиеся по полосе встречного направления, обязаны включить ближний свет фар днем и ночью, соблюдать скорость от 60 км/ч (минимум) до 80 км/ч (максимум) или ниже по знакам, и им строго запрещено перестраиваться или выезжать из полосы для обгона.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Conjunto imperativo cumulativo con prescripción de luces, banda de velocidad vinculante (60-80 km/h) e interdicción de maniobras laterales.",
+      "deontic_modality": "OBLIGACIÓN TRIPLE CUMULATIVA CON PROHIBICIÓN DE ADELANTAR",
+      "modality_marker": "deben llevar encendida la luz de cruce día y noche, circular entre 60 y 80 km/h, tienen prohibido desplazarse lateralmente",
+      "subject_target": "Usuarios que circulan por carril en sentido contrario al habitual",
+      "scope_categories": [
+        "Régimen de circulación en sentido contrario",
+        "Velocidad y alumbrado vinculantes"
+      ],
+      "action_predicate": "Cumplimiento simultáneo de los requisitos de seguridad de 60-80 km/h, luces de cruce y no rebasar conos",
+      "conditions_exceptions": "No se puede adelantar ni siquiera a un vehículo que circule a 20 km/h si para ello hay que cruzar la línea de conos",
+      "legal_consequences": "Cruzar o alterar los conos delimitadores constituye falta muy grave",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "обязаны включить ближний свет фар днем и ночью",
+        "соблюдать скорость от 60 км/ч (минимум) до 80 км/ч (максимум)",
+        "строго запрещено"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "velocidad máxima 80 y mínima 60 km/h",
+        "pos": "sustantivo + locución",
+        "translation_ru": "скорость максимум 80 и минимум 60 км/ч",
+        "note": "Обязательный скоростной коридор на полосе sentido contrario"
+      },
+      {
+        "term": "luz de cruce día y noche",
+        "pos": "sustantivo + locución",
+        "translation_ru": "ближний свет фар днем и ночью",
+        "note": "Обязателен независимо от погоды и времени суток"
+      },
+      {
+        "term": "prohibido desplazarse lateralmente",
+        "pos": "participio + locución",
+        "translation_ru": "запрещено перестроение и обгон",
+        "note": "Нельзя пересекать линию ограждающих конусов"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T04_S36",
+    "section_num": 13,
+    "section_title_es": "13. Normas para el carril contiguo normal al habilitado en sentido contrario",
+    "section_title_ru": "13. Правила для соседней обычной полосы рядом со встречной",
+    "source_text_es": "Los conductores que circulen por el carril normal contiguo al habilitado en sentido contrario deben llevar encendida la luz de cruce día y noche; además, si disponen de un solo carril en su sentido, su velocidad estará limitada a un máximo de 80 km/h y un mínimo de 60 km/h.",
+    "translation_ru": "Водители, движущиеся по обычной полосе, соседствующей с открытой встречной полосой, обязаны включить ближний свет фар днем и ночью; кроме того, если для их направления осталась всего одна полоса, их скорость также ограничивается коридором 60-80 км/ч.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Prescripción simétrica de seguridad preventiva impuesta al flujo ordinario contiguo con condicionante de carril único.",
+      "deontic_modality": "OBLIGACIÓN CONDICIONAL DE ALUMBRADO Y VELOCIDAD",
+      "modality_marker": "deben llevar encendida la luz de cruce día y noche, si disponen de un solo carril... velocidad máxima 80 y mínima 60",
+      "subject_target": "Conductores que marchan en el sentido normal en el carril contiguo",
+      "scope_categories": [
+        "Seguridad pasiva en carriles limítrofes",
+        "Protección del carril en sentido contrario"
+      ],
+      "action_predicate": "Igualación de medidas preventivas para evitar colisiones frontolaterales",
+      "conditions_exceptions": "Si en el sentido normal hay dos o más carriles, la velocidad máxima es la genérica de la vía (ej. 120 km/h en autopista)",
+      "legal_consequences": "No encender el alumbrado de cruce en el carril contiguo se sanciona con 200 €",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязаны включить ближний свет фар днем и ночью",
+        "ограничивается коридором 60-80 км/ч"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "carril normal contiguo",
+        "pos": "sustantivo + adjetivos",
+        "translation_ru": "соседняя обычная полоса",
+        "note": "Полоса нормального направления, примыкающая к конусам"
+      },
+      {
+        "term": "un solo carril en su sentido",
+        "pos": "sustantivo + locución",
+        "translation_ru": "единственная полоса в данном направлении",
+        "note": "Условие, при котором скорость снижается до 60-80 км/ч"
+      },
+      {
+        "term": "elementos de balizamiento (conos)",
+        "pos": "sustantivo + locución",
+        "translation_ru": "сигнальные конусы ограждения",
+        "note": "Физическая граница между противоположными потоками"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T04_S37",
+    "section_num": 14,
+    "section_title_es": "14. Vehículos obligados a circular por el arcén en vías interurbanas",
+    "section_title_ru": "14. Транспортные средства, обязанные двигаться по обочине",
+    "source_text_es": "En vías interurbanas, están obligados a circular por el arcén derecho si es transitable y suficiente: ciclos, ciclomotores, vehículos de tracción animal, vehículos para personas de movilidad reducida y vehículos especiales con MMA no superior a 3.500 kg.",
+    "translation_ru": "На загородных дорогах обязаны двигаться по правой обочине (если она пригодна и достаточна): велосипеды, мопеды, гужевой транспорт, инвалидные коляски с мотором и спецтехника с разрешенной максимальной массой не более 3500 кг.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Precepto atributivo cerrado con cláusula de transitabilidad ('si es transitable y suficiente') y enumeración cerrada de categorías vulnerables/lentas.",
+      "deontic_modality": "OBLIGACIÓN DE USO EXCLUSIVO DEL ARCÉN",
+      "modality_marker": "están obligados a circular por el arcén derecho si es transitable y suficiente",
+      "subject_target": "Ciclistas, ciclomotoristas, vehículos especiales <= 3.500 kg y vehículos PMR",
+      "scope_categories": [
+        "Circulación por el arcén",
+        "Segregación de tráfico lento"
+      ],
+      "action_predicate": "Evacuación de la calzada principal hacia el arcén para no obstaculizar",
+      "conditions_exceptions": "Si el arcén no es transitable o no existe, circularán por la parte imprescindible de la calzada a la derecha",
+      "legal_consequences": "Circular por la calzada en un ciclomotor existiendo arcén transitable es infracción sancionable",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "обязаны двигаться по правой обочине",
+        "если она пригодна и достаточна",
+        "не более 3500 кг"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "arcén transitable y suficiente",
+        "pos": "sustantivo + adjetivos",
+        "translation_ru": "пригодная и достаточная по ширине обочина",
+        "note": "Условие обязательного съезда на обочину"
+      },
+      {
+        "term": "vehículo para personas de movilidad reducida",
+        "pos": "sustantivo + locución",
+        "translation_ru": "транспорт для лиц с инвалидностью (коляски с мотором)",
+        "note": "Обязаны ехать по обочине"
+      },
+      {
+        "term": "vehículos especiales de hasta 3.500 kg",
+        "pos": "sustantivo + locución",
+        "translation_ru": "легкая спецтехника до 3500 кг",
+        "note": "Тракторы до 3,5 тонн обязаны двигаться по обочине"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T04_S38",
+    "section_num": 14,
+    "section_title_es": "14. Circulación por el arcén en caso de emergencia a velocidad anormalmente reducida",
+    "section_title_ru": "14. Движение по обочине при аварии на аномально низкой скорости",
+    "source_text_es": "El conductor de un automóvil de hasta 3.500 kg de MMA que por avería o emergencia circule a velocidad anormalmente reducida perturbando gravemente la circulación, deberá circular por el arcén derecho; si no perturba gravemente el tráfico, deberá continuar por la calzada hasta la primera salida.",
+    "translation_ru": "Водитель легкового авто массой до 3500 кг, который из-за неисправности движется с аномально низкой скоростью, создавая серьезные помехи движению, обязан съехать на правую обочину; если же серьезных помех движению нет, он обязан оставаться на проезжей части до ближайшего съезда.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Mandato biforcado condicionado al criterio de perturbación grave de la circulación ('perturbando gravemente la circulación').",
+      "deontic_modality": "OBLIGACIÓN DISYUNTIVA CONDICIONADA A PERTURBACIÓN GRAVE",
+      "modality_marker": "perturbando gravemente la circulación deberá circular por el arcén, si no perturba gravemente... por la calzada",
+      "subject_target": "Conductores de turismos y vehículos ligeros en emergencia mecánica",
+      "scope_categories": [
+        "Emergencias mecánicas en ruta",
+        "Velocidad anormalmente reducida"
+      ],
+      "action_predicate": "Uso del arcén exclusivamente cuando se genera peligro y congestión grave",
+      "conditions_exceptions": "Los vehículos de más de 3.500 kg NUNCA pueden circular por el arcén en marcha por avería; sólo inmovilizarse en él",
+      "legal_consequences": "Circular por el arcén sin perturbar gravemente o sin velocidad anormalmente reducida acarrea sanción de 200 €",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "создавая серьезные помехи движению",
+        "обязан съехать на правую обочину",
+        "обязан оставаться на проезжей части"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "velocidad anormalmente reducida",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "аномально низкая скорость",
+        "note": "Скорость ниже минимально разрешенной для данной дороги (напр. ниже 60 на автомагистрали)"
+      },
+      {
+        "term": "perturbando gravemente la circulación",
+        "pos": "gerundio + adverbio",
+        "translation_ru": "создавая серьезные опасные помехи движению",
+        "note": "Решающий критерий для выезда на обочину"
+      },
+      {
+        "term": "primera salida",
+        "pos": "sustantivo + numeral",
+        "translation_ru": "ближайший съезд с трассы",
+        "note": "Место, где неисправное ТС обязано покинуть магистраль"
+      }
+    ],
+    "deontic_class": "obligacion"
+  }
+]

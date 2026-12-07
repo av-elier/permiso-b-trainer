@@ -1,0 +1,1272 @@
+[
+  {
+    "id": "quiz_t1_s01",
+    "statement_id": "T01_S01",
+    "section_num": 1,
+    "question_es": "Las normas de la legislación sobre tráfico y seguridad vial son aplicables...",
+    "question_ru": "Нормы законодательства о дорожном движении и безопасности движения применимы...",
+    "options_es": [
+      "En vías públicas interurbanas y urbanas de titularidad estatal, excluyendo caminos privados.",
+      "En todo el territorio nacional: vías públicas, de uso común y privadas de uso colectivo.",
+      "A los vehículos a motor en vías pavimentadas, quedando fuera peatones, animales y vehículos sin motor."
+    ],
+    "options_ru": [
+      "На загородных и городских дорогах государственной собственности, исключая частные дороги.",
+      "На всей национальной территории: общественные дороги, общего пользования и частные для неопределенного круга лиц.",
+      "К моторным ТС на асфальтированных дорогах, исключая пешеходов, животных и безмоторные ТС."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El ámbito de aplicación abarca todo el territorio nacional y obliga a titulares y usuarios de vías públicas, de uso común y privadas utilizadas por una colectividad indeterminada de usuarios (en defecto de otras normas).",
+    "explanation_ru": "Сфера применения закона охватывает всю территорию Испании: общественные дороги, территории общего пользования и частные дороги, открытые для неопределенного круга лиц (парковки ТЦ и т.д.).",
+    "trap_warning": "Ловушка ограничительных слов: варианты со словом 'Únicamente' или 'Solo' часто исключают часть законной сферы применения.",
+    "linguistic_focus": "Copulativo de extensión territorial y enumeración tripartita de vías (públicas, de uso común, privadas colectivas).",
+    "vocabulary_hints": [
+      {
+        "word": "territorio nacional",
+        "ru": "национальная территория"
+      },
+      {
+        "word": "colectividad indeterminada",
+        "ru": "неопределенный круг лиц / пользователей"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s02",
+    "statement_id": "T01_S02",
+    "section_num": 1,
+    "question_es": "¿Son aplicables los preceptos de la Ley de Tráfico a los garajes construidos dentro de una finca privada destinados al uso exclusivo de su dueño?",
+    "question_ru": "Применяются ли нормы Закона о дорожном движении к гаражам, построенным внутри частного владения и предназначенным для исключительного использования владельцем?",
+    "options_es": [
+      "Sí, la ley de tráfico se aplica a cualquier recinto cerrado donde circulen vehículos de motor.",
+      "No, quedan excluidos los recintos privados de uso exclusivo de propietarios.",
+      "Sí, pero cuando se produce un siniestro con heridos."
+    ],
+    "options_ru": [
+      "Да, закон о дорожном движении действует на любой закрытой территории с моторными ТС.",
+      "Нет, частные территории исключительного пользования владельцев исключены.",
+      "Да, но при наступлении ДТП с пострадавшими."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La ley excluye expresamente caminos, garajes y terrenos dentro de fincas privadas sustraídos al uso público y reservados al uso exclusivo de los propietarios.",
+    "explanation_ru": "Закон прямо исключает частные закрытые владения, гаражи и внутренние проезды, если они изъяты из публичного доступа и служат только хозяину.",
+    "trap_warning": "Различайте 'частная территория с открытым доступом' (действуют ПДД) и 'закрытое частное владение с исключительным доступом' (ПДД не действуют).",
+    "linguistic_focus": "Construcción copulativa negativa de exclusión: 'No son aplicables... sustraídos al uso público...'",
+    "vocabulary_hints": [
+      {
+        "word": "fincas privadas",
+        "ru": "частные владения / закрытые участки"
+      },
+      {
+        "word": "sustraídos al uso público",
+        "ru": "изъятые из публичного доступа"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t1_s03",
+    "statement_id": "T01_S03",
+    "section_num": 2,
+    "question_es": "Como norma general, ¿cómo están obligados a comportarse los usuarios de la vía pública?",
+    "question_ru": "Каково общее правило поведения участников дорожного движения на дорогах общего пользования?",
+    "options_es": [
+      "De forma que no entorpezcan indebidamente la circulación ni causen peligro, perjuicios o molestias innecesarias a personas o al medioambiente.",
+      "Dando siempre prioridad absoluta a los vehículos de transporte colectivo, independientemente de la señalización.",
+      "Evitando únicamente los daños a otros vehículos, no siendo responsables del medioambiente."
+    ],
+    "options_ru": [
+      "Таким образом, чтобы не создавать необоснованных помех движению и не причинять опасности, вреда или излишних неудобств людям или окружающей среде.",
+      "Всегда уступая безусловный приоритет общественному транспорту, независимо от знаков.",
+      "Избегая лишь повреждения других ТС, не неся ответственности за окружающую среду."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Los usuarios deben evitar entorpecer indebidamente la circulación, no causar peligro ni molestias innecesarias y no dañar a bienes ni al medioambiente.",
+    "explanation_ru": "Главный принцип: не мешать без нужды, не создавать опасности/неудобств и беречь людей, имущество и окружающую среду.",
+    "trap_warning": "Термин 'usuarios' шире, чем водители — правило в равной степени распространяется на пешеходов и пассажиров.",
+    "linguistic_focus": "Subordinada consecutiva negativa en subjuntivo: 'de forma que no entorpezcan... ni causen...'",
+    "vocabulary_hints": [
+      {
+        "word": "entorpezcan indebidamente",
+        "ru": "неправомерно создают помехи"
+      },
+      {
+        "word": "molestias innecesarias",
+        "ru": "излишние неудобства"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s04",
+    "statement_id": "T01_S04",
+    "section_num": 3,
+    "question_es": "¿Hacia quiénes debe tener el conductor un especial cuidado y consideración para evitar daños?",
+    "question_ru": "По отношению к кому водитель обязан проявлять особую осторожность и внимание во избежание причинения вреда?",
+    "options_es": [
+      "Hacia los vehículos pesados y articulados por su mayor inercia y distancia de frenado.",
+      "Especialmente hacia los usuarios más vulnerables.",
+      "Hacia los agentes de tráfico y vehículos prioritarios cuando lleven señal luminosa."
+    ],
+    "options_ru": [
+      "К тяжелым и сочлененным автомобилям из-за их большей инерции и тормозного пути.",
+      "Особенно к наиболее уязвимым участникам движения.",
+      "К полицейским и машинам экстренных служб при включенном световом сигнале."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El conductor debe extremar la precaución para proteger a todos los ocupantes y usuarios, 'especialmente a aquellos cuyas características les hagan más vulnerables' (peatones, ciclistas, niños, ancianos).",
+    "explanation_ru": "Закон обязывает проявлять особую защиту к уязвимым категориям (vulnerables): пешеходам, детям, пожилым, велосипедистам и самокатчикам.",
+    "trap_warning": "Слово 'especialmente' указывает на нормативный приоритет защиты уязвимых лиц в концепции нулевого травматизма DGT.",
+    "linguistic_focus": "Locución adverbial intensificadora: 'especialmente a aquellos cuyas características les hagan más vulnerables'.",
+    "vocabulary_hints": [
+      {
+        "word": "usuarios vulnerables",
+        "ru": "уязвимые участники движения"
+      },
+      {
+        "word": "diligencia y precaución",
+        "ru": "осмотрительность и предосторожность"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s05",
+    "statement_id": "T01_S05",
+    "section_num": 3,
+    "question_es": "Respecto a las placas de matrícula del vehículo, ¿cuál es la obligación del conductor antes de iniciar la marcha?",
+    "question_ru": "Какова обязанность водителя в отношении номерных знаков ТС перед началом поездки?",
+    "options_es": [
+      "Verificar que no presentan obstáculos que impidan o dificulten su lectura.",
+      "Comprobar una vez al mes que coincidan con el permiso de circulación.",
+      "Instalar protectores de plástico transparente o ahumado para protegerlas de la suciedad y el barro."
+    ],
+    "options_ru": [
+      "Убедиться, что на них нет препятствий, мешающих или затрудняющих их чтение.",
+      "Проверять раз в месяц, что они совпадают со свидетельством о регистрации.",
+      "Установить защитные прозрачные или затемненные пластиковые накладки для защиты от грязи."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El conductor debe verificar que las placas de matrícula se encuentren limpias, legibles y totalmente despejadas de obstáculos que impidan su lectura.",
+    "explanation_ru": "Водитель обязан следить за чистотой номеров. Грязь, наклейки или рамки, закрывающие символы — штраф 200€.",
+    "trap_warning": "Установка пленок, сеток или лаков против камер считается манипуляцией (штраф 6.000€ и лишение 6 баллов!).",
+    "linguistic_focus": "Verbo de obligación con subordinada sustantiva: 'debe verificar que no presentan obstáculos...'",
+    "vocabulary_hints": [
+      {
+        "word": "placas de matrícula",
+        "ru": "номерные знаки"
+      },
+      {
+        "word": "dificulten su lectura",
+        "ru": "затрудняют их считывание"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s06",
+    "statement_id": "T01_S06",
+    "section_num": 3,
+    "question_es": "¿Está permitido en alguna circunstancia conducir de modo negligente o temerario?",
+    "question_ru": "Разрешено ли при каких-либо обстоятельствах управлять ТС небрежно или безрассудно (опасно)?",
+    "options_es": [
+      "No, está prohibido conducir de modo negligente o temerario.",
+      "Sí, en situaciones de urgencia médica haciendo sonar el claxon y encendiendo la emergencia.",
+      "Sí, cuando la vía esté despejada y no existan otros usuarios que puedan correr peligro."
+    ],
+    "options_ru": [
+      "Нет, запрещено управлять небрежно или безрассудно.",
+      "Да, в экстренной медицинской ситуации с подачей звукового сигнала и включенной аварийкой.",
+      "Да, если дорога пуста и нет других участников, которым могла бы угрожать опасность."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El Reglamento General de Circulación prohíbe de forma terminante y absoluta la conducción negligente o temeraria.",
+    "explanation_ru": "Запрет категорический (terminantemente prohibido): даже в экстренной ситуации нельзя нарушать базовые принципы безопасности.",
+    "trap_warning": "Дистракторы с 'в экстренной ситуации' часто вводят в заблуждение — чрезвычайная ситуация не дает права ехать вслепую или опасно.",
+    "linguistic_focus": "Locución enfática prohibitiva absoluta: 'Queda terminantemente prohibido...'",
+    "vocabulary_hints": [
+      {
+        "word": "terminantemente prohibido",
+        "ru": "категорически запрещено"
+      },
+      {
+        "word": "negligente o temerario",
+        "ru": "небрежный или безрассудный"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s07",
+    "statement_id": "T01_S07",
+    "section_num": 3,
+    "question_es": "¿Cómo está calificada legalmente la infracción por conducción negligente o temeraria?",
+    "question_ru": "Как юридически квалифицируется правонарушение за небрежное или безрассудное вождение?",
+    "options_es": [
+      "Como infracción leve con multa de hasta 100 euros y sin pérdida de puntos del permiso.",
+      "Infracción grave (o muy grave / delito si es manifiesta).",
+      "Como infracción administrativa sin sanción económica si no se ocasionan daños a terceros."
+    ],
+    "options_ru": [
+      "Как легкое правонарушение со штрафом до 100 евро и без снятия баллов с прав.",
+      "Грубое нарушение (либо особо грубое / преступление при явном безрассудстве).",
+      "Как административный проступок без денежного штрафа, если нет ущерба третьим лицам."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La conducción negligente o temeraria tiene carácter de infracción grave o muy grave según el peligro creado.",
+    "explanation_ru": "По закону это как минимум 'infracción grave' (штраф от 200€) или 'muy grave' (500€ и до 6 баллов), вплоть до уголовной статьи 380 CP.",
+    "trap_warning": "В DGT классификация: Leve (до 100€, без баллов), Grave (200€, возможны баллы), Muy grave (500€+, снятие 6 баллов).",
+    "linguistic_focus": "Pasiva refleja con valor de tipificación legal: 'se considerará infracción grave'.",
+    "vocabulary_hints": [
+      {
+        "word": "infracción grave",
+        "ru": "грубое правонарушение"
+      },
+      {
+        "word": "delito penal",
+        "ru": "уголовное преступление"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s08",
+    "statement_id": "T01_S08",
+    "section_num": 3,
+    "question_es": "¿Se permite depositar o abandonar sobre la vía pública objetos o materias?",
+    "question_ru": "Разрешается ли складывать или оставлять на дороге общего пользования предметы или материалы?",
+    "options_es": [
+      "No, se prohíbe arrojar, depositar o abandonar materias que entorpezcan o alteren la vía.",
+      "Sí, si se señalizan con balizas y no ocupan más de medio arcén.",
+      "Sí, en vías urbanas de noche durante tareas de carga y descarga."
+    ],
+    "options_ru": [
+      "Нет, запрещено выбрасывать, складировать или оставлять предметы, мешающие движению или меняющие дорогу.",
+      "Да, если они обозначены маячками и занимают не более половины обочины.",
+      "Да, на городских улицах ночью во время погрузки и разгрузки."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Queda terminantemente prohibido arrojar o depositar cualquier objeto sobre la vía o sus márgenes que pueda alterar la seguridad o fluidez.",
+    "explanation_ru": "Запрещено выбрасывать, оставлять стройматериалы, мусор или предметы, которые могут помешать проезду или парковке.",
+    "trap_warning": "Запрет касается не только центра полосы, но и обочин (inmediaciones) и мест стоянки.",
+    "linguistic_focus": "Serie verbal disyuntiva: 'arrojar, depositar o abandonar'.",
+    "vocabulary_hints": [
+      {
+        "word": "depositar o abandonar",
+        "ru": "складировать или бросать"
+      },
+      {
+        "word": "modificar las condiciones",
+        "ru": "изменять условия безопасности"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s09",
+    "statement_id": "T01_S09",
+    "section_num": 3,
+    "question_es": "¿Está permitido realizar rodajes de películas, encuestas o ensayos en la vía pública si tienen carácter provisional?",
+    "question_ru": "Разрешается ли проводить видеосъемки, опросы или испытания на дорогах общего пользования, если они носят временный характер?",
+    "options_es": [
+      "Sí, si duran menos de dos horas y no cortan el tráfico.",
+      "No, se prohíben actividades o construcciones que entorpezcan la circulación, aun provisionales.",
+      "Sí, si los participantes llevan chalecos reflectantes homologados."
+    ],
+    "options_ru": [
+      "Да, если они длятся менее двух часов и не перекрывают движение.",
+      "Нет, запрещены мероприятия или сооружения, мешающие движению, даже временные.",
+      "Да, если участники носят сертифицированные светоотражающие жилеты."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Sin la oportuna autorización administrativa, no se puede instalar ningún obstáculo ni realizar rodajes o ensayos, aunque sean temporales.",
+    "explanation_ru": "Даже временные съемки или опросы запрещены без официального согласования, если они создают помехи транспорту.",
+    "trap_warning": "Оговорка 'хотя бы и временный' (aunque sea con carácter provisional) означает, что краткость не служит оправданием.",
+    "linguistic_focus": "Cláusula concesiva restrictiva: 'aunque sea con carácter provisional o temporal'.",
+    "vocabulary_hints": [
+      {
+        "word": "rodajes",
+        "ru": "кино/видеосъемки"
+      },
+      {
+        "word": "encuestas",
+        "ru": "опросы водителей/пешеходов"
+      },
+      {
+        "word": "carácter provisional",
+        "ru": "временный характер"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s10",
+    "statement_id": "T01_S10",
+    "section_num": 4,
+    "question_es": "Si un usuario crea un obstáculo o peligro en la calzada de forma sobrevenida, ¿cuál es su primera obligación?",
+    "question_ru": "Если участник движения непреднамеренно создал препятствие или опасность на проезжей части, в чем его первая обязанность?",
+    "options_es": [
+      "Hacerlo desaparecer lo antes posible y advertirlo entre tanto a los demás.",
+      "Continuar la marcha y avisar a la aseguradora desde el destino.",
+      "Permanecer dentro del vehículo con las luces de emergencia encendidas hasta la llegada de la grúa."
+    ],
+    "options_ru": [
+      "Устранить его как можно скорее и тем временем предупредить остальных участников.",
+      "Продолжить движение и сообщить в страховую компанию из пункта назначения.",
+      "Оставаться внутри автомобиля с включенной аварийной сигнализацией до прибытия эвакуатора."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Quien crea un obstáculo debe retirarlo con la máxima celeridad posible y, mientras tanto, advertir eficazmente del peligro al resto del tráfico.",
+    "explanation_ru": "Создавший помеху (уронивший груз и т.д.) обязан убрать его как можно скорее, а до уборки — немедленно обозначить опасность.",
+    "trap_warning": "Нельзя просто уехать: оставление препятствия на дороге без обозначения — грубое нарушение с риском уголовной ответственности.",
+    "linguistic_focus": "Perífrasis modal y temporal con gerundio: 'deberán hacerlo desaparecer lo antes posible, adoptando entre tanto...'",
+    "vocabulary_hints": [
+      {
+        "word": "hacer desaparecer",
+        "ru": "ликвидировать / устранить"
+      },
+      {
+        "word": "entre tanto",
+        "ru": "тем временем / до устранения"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s11",
+    "statement_id": "T01_S11",
+    "section_num": 4,
+    "question_es": "¿Se consideran legalmente 'obstáculos' en la calzada los resaltos en pasos para peatones y las bandas transversales?",
+    "question_ru": "Считаются ли юридически 'препятствиями' на проезжей части искусственные неровности на пешеходных переходах и поперечные шумовые полосы?",
+    "options_es": [
+      "Sí, y por ello están prohibidos en carreteras convencionales.",
+      "Sí, cuando se instalan fuera de poblado o en travesías.",
+      "No, siempre que cumplan la regulación técnica y garanticen la seguridad, en particular de ciclistas."
+    ],
+    "options_ru": [
+      "Да, и поэтому они запрещены на обычных дорогах.",
+      "Да, когда они установлены вне населенных пунктов или на транзитных участках.",
+      "Нет, при условии соответствия техрегламенту и обеспечения безопасности, в частности велосипедистов."
+    ],
+    "correct_index": 2,
+    "explanation_es": "No son obstáculos punibles si se ajustan a las especificaciones técnicas reglamentarias de altura, rampa y señalización, garantizando la seguridad.",
+    "explanation_ru": "'Лежачие полицейские' и шумовые полосы законны, если соответствуют нормативам Министерства развития и безопасны для двухколесных ТС.",
+    "trap_warning": "Слова 'siempre que cumplan' подчеркивают: несертифицированные, слишком крутые самодельные бугры нарушают закон.",
+    "linguistic_focus": "Condicional restrictiva en subjuntivo: 'siempre que cumplan la regulación básica...'",
+    "vocabulary_hints": [
+      {
+        "word": "resaltos",
+        "ru": "искусственные неровности (лежачие полицейские)"
+      },
+      {
+        "word": "bandas transversales",
+        "ru": "поперечные шумовые/замедляющие полосы"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s12",
+    "statement_id": "T01_S12",
+    "section_num": 4,
+    "question_es": "¿En qué momento debe el causante de un obstáculo en la vía señalizarlo de forma eficaz?",
+    "question_ru": "В какое время суток лицо, создавшее препятствие на дороге, обязано эффективно его обозначить?",
+    "options_es": [
+      "Únicamente entre la puesta y la salida del sol (de noche).",
+      "Tanto de día como de noche.",
+      "Solo cuando la visibilidad meteorológica sea inferior a 100 metros."
+    ],
+    "options_ru": [
+      "Исключительно между заходом и восходом солнца (ночью).",
+      "Как днем, так и ночью.",
+      "Только при метеорологической видимости менее 100 метров."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La obligación de señalizar cualquier peligro u obstáculo sobre la vía rige las 24 horas del día: tanto de día como de noche.",
+    "explanation_ru": "Обозначать опасность обязательно всегда — как в темное время суток, так и при ярком дневном свете.",
+    "trap_warning": "Опасная ловушка DGT: многие ошибочно думают, что днем препятствие и так видно, поэтому днем знак не нужен. Это неверно!",
+    "linguistic_focus": "Correlación copulativa distributiva temporal: 'tanto de día como de noche'.",
+    "vocabulary_hints": [
+      {
+        "word": "tanto de día como de noche",
+        "ru": "как днем, так и ночью (круглосуточно)"
+      },
+      {
+        "word": "señalizar de forma eficaz",
+        "ru": "эффективно обозначить"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s13",
+    "statement_id": "T01_S13",
+    "section_num": 4,
+    "question_es": "Si un vehículo queda inmovilizado en la calzada por avería o caída de la carga, ¿con qué alumbrado deberá advertirlo?",
+    "question_ru": "Если автомобиль вынужденно остановился на проезжей части из-за поломки или падения груза, какими световыми приборами он должен это обозначить?",
+    "options_es": [
+      "Únicamente con las luces de largo alcance conectadas de forma intermitente.",
+      "Con las luces de posición y la luz de emergencia en caso de poseerse.",
+      "Con la luz antiniebla trasera exclusivamente."
+    ],
+    "options_ru": [
+      "Исключительно мигающим дальним светом фар.",
+      "Габаритными огнями и аварийной световой сигнализацией (при ее наличии).",
+      "Исключительно задним противотуманным фонарем."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El vehículo inmovilizado debe señalizarse con las luces de posición (para delimitar su volumen) y la señal de emergencia (todos los intermitentes a la vez).",
+    "explanation_ru": "Включаются габаритные огни (luces de posición) и аварийка (luz de emergencia).",
+    "trap_warning": "Габаритные огни показывают габариты машины ночью и в туннеле, а аварийная сигнализация предупреждает об опасности остановки.",
+    "linguistic_focus": "Coordinación aditiva instrumental: 'con las luces de posición y la luz de emergencia en caso de poseerse'.",
+    "vocabulary_hints": [
+      {
+        "word": "luces de posición",
+        "ru": "габаритные огни"
+      },
+      {
+        "word": "luz de emergencia",
+        "ru": "аварийная световая сигнализация (аварийка)"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s14",
+    "statement_id": "T01_S14",
+    "section_num": 4,
+    "question_es": "¿Cuáles son las características reglamentarias del dispositivo de preseñalización de peligro V-16?",
+    "question_ru": "Каковы нормативные характеристики устройства предварительного оповещения об опасности V-16?",
+    "options_es": [
+      "Luz azul rotativa conectada a la toma de 12V del salpicadero.",
+      "Triángulo reflectante situado en la calzada a 100 metros del coche.",
+      "Luz amarillo auto, geolocalizada, con alimentación autónoma y en la parte más alta del vehículo."
+    ],
+    "options_ru": [
+      "Синий проблесковый маячок, подключаемый к розетке 12В на панели.",
+      "Светоотражающий треугольник на проезжей части в 100 метрах от машины.",
+      "Желтый автомобильный свет, геолокация, автономное питание и установка на самой высокой части ТС."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El dispositivo oficial V-16 emite destellos color amarillo auto 360º, tiene batería autónoma, envía la ubicación por geolocalización a la plataforma DGT 3.0 y se coloca en el techo sin bajar a la calzada.",
+    "explanation_ru": "Новый маячок V-16: желтый/оранжевый свет, автономная батарейка, IoT-геолокация в сеть DGT 3.0, крепится на крышу рукой через окно.",
+    "trap_warning": "Остерегайтесь старых маячков без геолокации: с 2026 года закон требует обязательную связь с сервером DGT.",
+    "linguistic_focus": "Sintagma descriptivo técnico copulativo: 'amarillo auto, geolocalización y alimentación autónoma'.",
+    "vocabulary_hints": [
+      {
+        "word": "amarillo auto",
+        "ru": "автомобильный желтый/оранжевый свет"
+      },
+      {
+        "word": "geolocalización",
+        "ru": "геолокация (DGT 3.0)"
+      },
+      {
+        "word": "alimentación autónoma",
+        "ru": "автономное питание (батарейка)"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t1_s15",
+    "statement_id": "T01_S15",
+    "section_num": 4,
+    "question_es": "Los equipos de asistencia mecánica y conservación de carreteras, al actuar en la vía, deben procurar...",
+    "question_ru": "Бригады техпомощи и дорожно-эксплуатационных служб при работе на дороге обязаны стремиться...",
+    "options_es": [
+      "Cortar todos los carriles del sentido afectado para trabajar mejor.",
+      "La menor afectación posible a la circulación, siguiendo las instrucciones de la DGT o agentes.",
+      "Concluir la asistencia antes de la puesta de sol en todo tramo."
+    ],
+    "options_ru": [
+      "Перекрыть все полосы данного направления для удобства работы.",
+      "Минимально влиять на движение, следуя указаниям DGT или полицейских.",
+      "Завершить оказание помощи до захода солнца на любом участке."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Los servicios de auxilio deben minimizar el impacto en el tráfico, ocupar el menor espacio indispensable y acatar las órdenes de los agentes de tráfico.",
+    "explanation_ru": "Службы эвакуации и ремонта должны минимизировать заторы, занимать минимум места и подчиняться командам инспекторов DGT.",
+    "trap_warning": "Приоритет безопасности дорожного потока — даже машины техпомощи обязаны подчиняться распоряжениям регулировщиков.",
+    "linguistic_focus": "Superlativo relativo modal: 'la menor afectación posible... ocupando el mínimo posible...'",
+    "vocabulary_hints": [
+      {
+        "word": "menor afectación posible",
+        "ru": "минимально возможное негативное влияние"
+      },
+      {
+        "word": "ocupando el mínimo",
+        "ru": "занимая минимальное пространство"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s16",
+    "statement_id": "T01_S16",
+    "section_num": 4,
+    "question_es": "¿Cómo debe efectuarse la parada o estacionamiento de los vehículos de auxilio en carretera?",
+    "question_ru": "Как должна осуществляться остановка или стоянка автомобилей аварийно-спасательных служб и техпомощи?",
+    "options_es": [
+      "Ocupando el carril izquierdo de la calzada para aumentar la visibilidad de otros conductores.",
+      "Sin crear nuevo peligro y donde cause menor obstáculo.",
+      "En cualquier lugar sin restricciones reglamentarias, al tratarse de vehículos de auxilio."
+    ],
+    "options_ru": [
+      "Занимая левую полосу проезжей части для лучшей заметности другим водителям.",
+      "Не создавая новой опасности и там, где причиняется наименьшая помеха.",
+      "В любом месте без нормативных ограничений, поскольку это транспорт помощи."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La detención, parada o estacionamiento debe realizarse con la mayor precaución para no generar un peligro secundario y reduciendo al mínimo la molestia al tráfico.",
+    "explanation_ru": "Останавливать эвакуатор или машину техпомощи нужно так, чтобы не спровоцировать новое ДТП и минимально перекрывать полосы.",
+    "trap_warning": "Даже спецтранспорт не имеет права бросать автомобиль поперек дороги, если есть возможность встать безопаснее.",
+    "linguistic_focus": "Subordinada final y consecutiva: 'de forma que no cree un nuevo peligro y donde cause menor obstáculo'.",
+    "vocabulary_hints": [
+      {
+        "word": "no cree un nuevo peligro",
+        "ru": "не создавало новой опасности"
+      },
+      {
+        "word": "menor obstáculo",
+        "ru": "наименьшее препятствие"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s17",
+    "statement_id": "T01_S17",
+    "section_num": 5,
+    "question_es": "¿Qué sanción de puntos conlleva arrojar a la vía o en sus inmediaciones objetos que puedan producir incendios (como colillas)?",
+    "question_ru": "Какое снятие баллов влечет за собой выбрасывание на дорогу или прилегающую территорию предметов, способных вызвать пожар (например, окурков)?",
+    "options_es": [
+      "Pérdida de 6 puntos (además de sanción económica).",
+      "Sanción administrativa grave de 200 euros sin pérdida de puntos del permiso de conducción.",
+      "Pérdida de 3 puntos si el hecho ocurre en vías interurbanas durante los meses de verano."
+    ],
+    "options_ru": [
+      "Лишение 6 баллов (помимо денежного штрафа).",
+      "Грубое административное нарушение со штрафом 200 евро без списания баллов.",
+      "Лишение 3 баллов, если нарушение совершено на загородной дороге в летние месяцы."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La Ley de Tráfico sanciona arrojar a la vía objetos que puedan provocar incendios o accidentes con la pérdida de 6 puntos y multa de 500€.",
+    "explanation_ru": "Выброс окурка или легковоспламеняющихся предметов наказывается снятием 6 баллов и штрафом 500€ круглый год.",
+    "trap_warning": "Топ-ловушка обновлений DGT: раньше за окурки снимали 4 балла, теперь — ровно 6 баллов!",
+    "linguistic_focus": "Prohibición categórica: 'Se prohíbe arrojar... cualquier objeto que pueda dar lugar a la producción de incendios'.",
+    "vocabulary_hints": [
+      {
+        "word": "producción de incendios",
+        "ru": "возникновение пожаров"
+      },
+      {
+        "word": "pérdida de 6 puntos",
+        "ru": "снятие 6 баллов"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t1_s18",
+    "statement_id": "T01_S18",
+    "section_num": 6,
+    "question_es": "¿Está permitido circular emitiendo perturbaciones electromagnéticas, ruidos o gases contaminantes?",
+    "question_ru": "Разрешено ли двигаться с излучением электромагнитных помех, шума или загрязняющих газов?",
+    "options_es": [
+      "Sí, mientras tenga la inspección técnica (ITV) en vigor.",
+      "Sí, salvo dentro de las zonas de bajas emisiones (ZBE) de municipios con más de 50.000 habitantes.",
+      "No, está prohibido superar los límites reglamentarios de ruido, gases o perturbaciones."
+    ],
+    "options_ru": [
+      "Да, пока у автомобиля действует техосмотр (ITV).",
+      "Да, за исключением зон с низким уровнем выбросов (ZBE) в городах с населением свыше 50 000 человек.",
+      "Нет, запрещено превышать нормативные пределы шума, газов или электромагнитных помех."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Ningún vehículo puede superar los límites reglamentarios de emisión sonora, gaseosa ni electromagnética en ninguna vía pública.",
+    "explanation_ru": "Запрещено превышать установленные нормы шума (в дБ) и токсичности выхлопа в любом месте дорожной сети.",
+    "trap_warning": "Наличие талона ITV не дает права ездить с пробитым глушителем или дымящим мотором.",
+    "linguistic_focus": "Modalidad prohibitiva con límite: 'no podrán circular emitiendo... por encima de las limitaciones'.",
+    "vocabulary_hints": [
+      {
+        "word": "perturbaciones electromagnéticas",
+        "ru": "электромагнитные помехи"
+      },
+      {
+        "word": "por encima de las limitaciones",
+        "ru": "сверх установленных пределов"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s19",
+    "statement_id": "T01_S19",
+    "section_num": 6,
+    "question_es": "Si un vehículo emite humos o ruidos en valores claramente superiores a los límites legales, los agentes de la autoridad podrán...",
+    "question_ru": "Если автомобиль производит дым или шум в значениях, явно превышающих законные нормы, сотрудники полиции вправе...",
+    "options_es": [
+      "Imponer una advertencia económica leve y conceder un plazo de treinta días para repararlo.",
+      "Retirar el permiso de conducción de inmediato hasta superar una inspección extraordinaria.",
+      "Sancionar al conductor e inmovilizar el vehículo."
+    ],
+    "options_ru": [
+      "Наложить легкий штраф и предоставить тридцать дней на устранение неисправности.",
+      "Немедленно изъять водительские права до прохождения внеочередного техосмотра.",
+      "Оштрафовать водителя и задержать (обездвижить) транспортное средство."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Los agentes tienen la facultad legal no solo de multar al conductor, sino de aplicar la medida cautelar de inmovilización del vehículo.",
+    "explanation_ru": "Полиция имеет право не только выписать штраф, но и немедленно задержать автомобиль (inmovilizar) до устранения неисправности.",
+    "trap_warning": "Задержание ТС (inmovilización) — законная обеспечительная мера для предотвращения загрязнения или грохота.",
+    "linguistic_focus": "Potestad sancionadora añadida: 'los agentes, además de aplicar la sanción, podrán inmovilizar el vehículo'.",
+    "vocabulary_hints": [
+      {
+        "word": "inmovilizar el vehículo",
+        "ru": "задержать / обездвижить автомобиль"
+      },
+      {
+        "word": "valores superiores a los límites",
+        "ru": "значения выше лимитов"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s20",
+    "statement_id": "T01_S20",
+    "section_num": 6,
+    "question_es": "¿Dónde y a qué vehículos está prohibido circular con el llamado 'escape libre'?",
+    "question_ru": "Где и каким транспортным средствам запрещено движение с так называемым 'прямоточным выхлопом' (escape libre)?",
+    "options_es": [
+      "En vías urbanas e interurbanas, a vehículos a motor y ciclomotores.",
+      "A camiones y turismos en vías urbanas de noche.",
+      "A motocicletas de gran cilindrada cuando circulan por zonas residenciales y proximidades de hospitales."
+    ],
+    "options_ru": [
+      "На городских и загородных дорогах всем моторным ТС и мопедам.",
+      "Грузовикам и легковым авто на городских улицах ночью.",
+      "Мощным мотоциклам при движении в жилых зонах и вблизи больниц."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Se prohíbe terminantemente la circulación con escape libre (sin silenciador de explosiones) a vehículos de motor y ciclomotores, tanto en ciudad como en carretera.",
+    "explanation_ru": "Прямоток запрещен везде (в городе и на трассе) и для всех — включая мопеды (ciclomotores).",
+    "trap_warning": "Внимание на слово 'ciclomotores': мопеды тоже подпадают под запрет, хотя мопед формально не 'vehículo de motor'.",
+    "linguistic_focus": "Ámbito subjetivo y espacial absoluto: 'Tanto en vías urbanas como interurbanas... vehículos a motor y ciclomotores'.",
+    "vocabulary_hints": [
+      {
+        "word": "escape libre",
+        "ru": "прямоток (выхлоп без глушителя)"
+      },
+      {
+        "word": "dispositivo silenciador",
+        "ru": "глушитель"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s21",
+    "statement_id": "T01_S21",
+    "section_num": 6,
+    "question_es": "Al quedar detenido en el interior de un túnel por un atasco durante más de dos minutos, ¿qué debe hacer el conductor?",
+    "question_ru": "Оказавшись в пробке внутри тоннеля на время более двух минут, что обязан сделать водитель?",
+    "options_es": [
+      "Mantener el motor al ralentí y conectar las luces de emergencia junto con la antiniebla trasera.",
+      "Apagar todas las luces del vehículo para ahorrar batería dejando el motor en marcha.",
+      "Apagar el motor y conservar el alumbrado de posición."
+    ],
+    "options_ru": [
+      "Оставить двигатель на холостом ходу и включить аварийку вместе с задним противотуманным фонарем.",
+      "Выключить все световые приборы для экономии аккумулятора, оставив мотор работать.",
+      "Заглушить двигатель и сохранить включенными габаритные огни."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Si la detención en túnel supera los 2 minutos, es preceptivo apagar el motor para no acumular gases tóxicos, dejando las luces de posición puestas para ser visto.",
+    "explanation_ru": "Более 2 минут в тоннеле: глушим мотор (чтобы не задохнуться угарным газом), но обязательно оставляем габариты (luces de posición).",
+    "trap_warning": "Магическое число DGT: 'более 2 минут'. Не путайте габариты (posición) с полным выключением фар!",
+    "linguistic_focus": "Condición cuantitativa temporal con obligación simultánea: 'superior a dos minutos... deberá interrumpir el motor, conservando encendido...'",
+    "vocabulary_hints": [
+      {
+        "word": "superior a dos minutos",
+        "ru": "более двух минут (> 2 min)"
+      },
+      {
+        "word": "alumbrado de posición",
+        "ru": "габаритные огни"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t1_s22",
+    "statement_id": "T01_S22",
+    "section_num": 6,
+    "question_es": "Durante la operación de carga de combustible en el vehículo, el motor...",
+    "question_ru": "Во время заправки транспортного средства топливом двигатель...",
+    "options_es": [
+      "Puede permanecer al ralentí si el conductor no baja del vehículo.",
+      "Solo debe apagarse si se reposta gasolina, no siendo necesario con diésel.",
+      "Deberá estar obligatoriamente parado."
+    ],
+    "options_ru": [
+      "Может работать на холостом ходу, если водитель не выходит из машины.",
+      "Нужно глушить только при заправке бензином, а дизель можно не глушить.",
+      "Должен быть в обязательном порядке заглушен."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Durante el repostaje el motor debe estar siempre apagado, sin importar el tipo de carburante.",
+    "explanation_ru": "При заправке двигатель обязан быть выключен всегда, независимо от бензина, дизеля или газа.",
+    "trap_warning": "Ловушка о типе топлива: требование едино для всех видов горючего.",
+    "linguistic_focus": "Mandato obligativo de estado: 'deberá estar parado'.",
+    "vocabulary_hints": [
+      {
+        "word": "carga de combustible",
+        "ru": "заправка топливом"
+      },
+      {
+        "word": "motor parado",
+        "ru": "заглушенный двигатель"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s23",
+    "statement_id": "T01_S23",
+    "section_num": 6,
+    "question_es": "¿Qué elementos deben estar apagados en el vehículo para que se pueda suministrar combustible en una gasolinera?",
+    "question_ru": "Какие приборы и элементы должны быть выключены в автомобиле для отпуска топлива на АЗС?",
+    "options_es": [
+      "El motor, las luces del vehículo, los sistemas eléctricos como la radio y los teléfonos móviles.",
+      "Únicamente el limpiaparabrisas y el aire acondicionado.",
+      "Solo el motor, pudiendo permanecer encendidas las luces de cruce y la radio."
+    ],
+    "options_ru": [
+      "Двигатель, фары, электрические системы (такие как радио) и мобильные телефоны.",
+      "Только стеклоочистители и кондиционер.",
+      "Только двигатель; ближний свет и радио можно оставить включенными."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El reglamento exige cuatro elementos apagados: motor parado, luces apagadas, sistemas eléctricos (radio) apagados y dispositivos emisores (móviles) apagados.",
+    "explanation_ru": "Четыре правила АЗС: выключить двигатель, фары, радио и мобильный телефон во избежание искр и статики.",
+    "trap_warning": "Частая ловушка: телефон и радио тоже должны быть выключены, а не только двигатель!",
+    "linguistic_focus": "Prótasis condicional múltiple negativa: 'si no está parado el motor y apagadas las luces, radio y móviles'.",
+    "vocabulary_hints": [
+      {
+        "word": "sistemas eléctricos como la radio",
+        "ru": "электросистемы, такие как радио"
+      },
+      {
+        "word": "dispositivos emisores (móviles)",
+        "ru": "излучающие приборы (телефоны)"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s24",
+    "statement_id": "T01_S24",
+    "section_num": 6,
+    "question_es": "En estaciones de servicio desatendidas (en ausencia de empleados), ¿quién debe cumplir los requisitos de seguridad al repostar?",
+    "question_ru": "На автоматических АЗС самообслуживания (в отсутствие работников), кто обязан соблюдать правила безопасности при заправке?",
+    "options_es": [
+      "La empresa propietaria de la estación mediante cámaras de control remoto.",
+      "Quedan suspendidas las obligaciones de apagar la radio al no haber empleados presentes.",
+      "El conductor del vehículo o la persona que vaya a cargar el combustible."
+    ],
+    "options_ru": [
+      "Компания-владелец АЗС с помощью камер удаленного наблюдения.",
+      "Требование выключать радио отменяется в связи с отсутствием персонала.",
+      "Водитель транспортного средства или лицо, осуществляющее заправку топлива."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En gasolineras autoservicio, la obligación de apagar motor, luces, radio y móvil recae directamente sobre la persona que realiza la carga.",
+    "explanation_ru": "При самообслуживании вся полнота ответственности переходит на самого водителя или заправляющего.",
+    "trap_warning": "Отсутствие оператора не освобождает от правил пожарной безопасности.",
+    "linguistic_focus": "Extensión subjetiva de la obligación: 'En ausencia de... el conductor o la persona que cargue deberá cumplir los mismos requisitos'.",
+    "vocabulary_hints": [
+      {
+        "word": "en ausencia de empleados",
+        "ru": "в отсутствие персонала (самообслуживание)"
+      },
+      {
+        "word": "los mismos requisitos",
+        "ru": "те же самые требования"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s25",
+    "statement_id": "T01_S25",
+    "section_num": 7,
+    "question_es": "¿En qué momento debe estar el conductor en condiciones de controlar su vehículo?",
+    "question_ru": "В какой момент времени водитель обязан быть в состоянии контролировать свое транспортное средство?",
+    "options_es": [
+      "Únicamente cuando circule a velocidades superiores a 50 km/h o con lluvia.",
+      "Solo en intersecciones y tramos de visibilidad reducida.",
+      "En todo momento, de forma ininterrumpida mientras esté al volante."
+    ],
+    "options_ru": [
+      "Только при движении со скоростью выше 50 км/ч или во время дождя.",
+      "Только на перекрестках и участках с ограниченным обзором.",
+      "В любой момент времени, непрерывно, пока находится за рулем."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El conductor debe estar en condiciones de controlar su vehículo 'en todo momento', sin excepciones ni lapsos de distracción.",
+    "explanation_ru": "Водитель обязан контролировать машину всегда и непрерывно (en todo momento).",
+    "trap_warning": "Формулировка 'en todo momento' исключает любые оправдания потерей внимания даже на прямом участке пустой дороги.",
+    "linguistic_focus": "Universalidad temporal deóntica: 'deberán estar en todo momento en condiciones de controlar...'",
+    "vocabulary_hints": [
+      {
+        "word": "en todo momento",
+        "ru": "в любой момент / непрерывно"
+      },
+      {
+        "word": "controlar su vehículo",
+        "ru": "контролировать транспортное средство"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s26",
+    "statement_id": "T01_S26",
+    "section_num": 7,
+    "question_es": "Al aproximarse a niños, ancianos, invidentes o personas con movilidad reducida, ¿qué conducta debe adoptar el conductor?",
+    "question_ru": "При приближении к детям, пожилым людям, незрячим или лицам с ограниченной подвижностью, какую тактику обязан выбрать водитель?",
+    "options_es": [
+      "Tocar el claxon con insistencia para que despejen rápidamente el paso.",
+      "Adoptar las precauciones necesarias para la seguridad de los mismos, moderando la velocidad.",
+      "Acelerar para rebasarlos cuanto antes y reducir el tiempo de exposición."
+    ],
+    "options_ru": [
+      "Настойчиво сигналить клаксоном, чтобы они быстрее освободили дорогу.",
+      "Принять необходимые меры предосторожности для их безопасности, снизив скорость.",
+      "Ускориться, чтобы опередить их как можно быстрее и сократить время опасности."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Ante usuarios vulnerables (niños, ancianos, invidentes) es obligatorio extremar las precauciones y moderar la velocidad para evitar atropellos.",
+    "explanation_ru": "Рядом с детьми, стариками или слепыми пешеходами водитель обязан сбавить скорость и быть готовым к неожиданным действиям пешехода.",
+    "trap_warning": "Подача звукового сигнала в городе запрещена, кроме предотвращения неминуемого ДТП; пугать детей и стариков клаксоном нельзя.",
+    "linguistic_focus": "Construcción temporal e intensificadora: 'Al aproximarse a otros usuarios... especialmente cuando se trate de niños, ancianos...'",
+    "vocabulary_hints": [
+      {
+        "word": "invidentes",
+        "ru": "незрячие (слепые) люди"
+      },
+      {
+        "word": "manifiestamente impedidas",
+        "ru": "лица с явными физическими ограничениями"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s27",
+    "statement_id": "T01_S27",
+    "section_num": 7,
+    "question_es": "¿Cuáles son las tres condiciones fundamentales que el conductor está obligado a mantener permanentemente?",
+    "question_ru": "Каковы три фундаментальных условия, которые водитель обязан поддерживать непрерывно?",
+    "options_es": [
+      "Velocidad constante, manos en el volante y distancia fija de 50 metros.",
+      "Alumbrado de cruce conectado, climatización moderada y retrovisor interior despejado de equipaje.",
+      "Libertad de movimientos, campo de visión necesario y atención permanente."
+    ],
+    "options_ru": [
+      "Постоянную скорость, руки на руле и фиксированную дистанцию 50 метров.",
+      "Включенный ближний свет, умеренный климат-контроль и незакрытое багажом внутреннее зеркало.",
+      "Свободу движений, необходимое поле зрения и постоянное внимание."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La tríada reglamentaria obligatoria del conductor comprende: libertad de movimiento, campo de visión diáfano y atención permanente.",
+    "explanation_ru": "Золотая триада водителя: свобода движений (удобная одежда/посадка), обзорность (чистые стекла/зеркала) и внимание к дороге.",
+    "trap_warning": "Любой фактор, сковывающий руки/ноги (шлепки, объемные пуховики) или закрывающий обзор, нарушает статью 18 RGC.",
+    "linguistic_focus": "Tríada nominal objetiva deóntica: 'libertad de movimiento, el campo necesario de visión y la atención permanente'.",
+    "vocabulary_hints": [
+      {
+        "word": "libertad de movimiento",
+        "ru": "свобода движений"
+      },
+      {
+        "word": "campo necesario de visión",
+        "ru": "необходимое поле зрения"
+      },
+      {
+        "word": "atención permanente",
+        "ru": "постоянное внимание"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s28",
+    "statement_id": "T01_S28",
+    "section_num": 7,
+    "question_es": "¿Qué debe vigilar el conductor respecto a la posición de los pasajeros y la colocación de animales u objetos?",
+    "question_ru": "За чем обязан следить водитель в отношении посадки пассажиров и размещения животных или багажа?",
+    "options_es": [
+      "Mantener la posición adecuada de pasajeros y colocación de objetos o animales para no interferir.",
+      "Vigilar al copiloto, siendo los pasajeros traseros libres de acomodarse.",
+      "Que los animales viajen en el asiento delantero para verlos mejor."
+    ],
+    "options_ru": [
+      "Обеспечивать правильную посадку пассажиров и размещение предметов или животных без помех.",
+      "Следить за передним пассажиром, а задние вольны сидеть как угодно.",
+      "Чтобы животные ехали на переднем сиденье в поле зрения водителя."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El conductor es responsable de que nadie adopte posturas peligrosas (como pies en el salpicadero) y de que bultos y mascotas no interfieran con los mandos.",
+    "explanation_ru": "Водитель обязан следить за посадкой всех пассажиров и фиксацией животных (ремнями/сетками), исключая любые помехи рулению.",
+    "trap_warning": "Пассажир с ногами на приборной панели или собака на коленях у водителя — прямое основание для штрафа.",
+    "linguistic_focus": "Régimen verbal de vigilancia: 'Deberán cuidar especialmente de mantener la posición adecuada... y evitar interferencias'.",
+    "vocabulary_hints": [
+      {
+        "word": "posición adecuada",
+        "ru": "правильная посадка"
+      },
+      {
+        "word": "evitar interferencias",
+        "ru": "не допускать помех"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s29",
+    "statement_id": "T01_S29",
+    "section_num": 7,
+    "question_es": "¿Qué pantallas o monitores SÍ están legalmente autorizados a la vista del conductor durante la marcha?",
+    "question_ru": "Какие экраны или мониторы ЗАКОННО разрешено располагать в поле зрения водителя во время движения?",
+    "options_es": [
+      "Cualquier monitor multimedia que reproduzca vídeo a bajo volumen sin interferir en el parabrisas.",
+      "Pantallas táctiles para consultar mensajes o correo mientras se circula despacio.",
+      "Monitores de acceso/bajada de peatones, cámaras traseras y dispositivos GPS."
+    ],
+    "options_ru": [
+      "Любой мультимедийный экран, воспроизводящий видео на малой громкости без помех для лобового стекла.",
+      "Сенсорные экраны для просмотра сообщений или почты при медленном движении.",
+      "Мониторы посадки/высадки пассажиров, камеры заднего хода и GPS-навигаторы."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Las pantallas con TV, vídeos o Internet son incompatibles con la atención y están prohibidas. Se exceptúan taxativamente: cámara de marcha atrás, visión de puertas de autobús y GPS.",
+    "explanation_ru": "Разрешены только камеры маневрирования/заднего вида, контроль дверей автобуса и GPS-навигатор. Телевизоры и видео водителю запрещены.",
+    "trap_warning": "GPS разрешен к просмотру, но программировать маршрут вручную во время движения категорически запрещено!",
+    "linguistic_focus": "Cláusula atributiva de incompatibilidad y excepción taxativa: 'Se considera incompatible... Se exceptúan...'",
+    "vocabulary_hints": [
+      {
+        "word": "cámara de maniobras traseras",
+        "ru": "камера заднего вида / маневрирования"
+      },
+      {
+        "word": "se exceptúan",
+        "ru": "делаются исключения для"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s30",
+    "statement_id": "T01_S30",
+    "section_num": 7,
+    "question_es": "¿En qué única circunstancia se permite conducir utilizando cascos de audio o auriculares conectados a receptores de sonido?",
+    "question_ru": "В каком единственном случае разрешается управлять ТС с использованием наушников (накладных или вкладышей)?",
+    "options_es": [
+      "Cuando se utilice un solo auricular para escuchar música a bajo volumen.",
+      "En trayectos nocturnos por autopista para prevenir la somnolencia.",
+      "Durante la realización de las pruebas de aptitud en circuito abierto para la obtención del permiso de conducción."
+    ],
+    "options_ru": [
+      "При использовании одного наушника для тихой музыки.",
+      "В ночных поездках по автомагистрали для предотвращения сна за рулем.",
+      "Во время сдачи практического экзамена на открытой трассе для получения водительских прав."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Conducir con auriculares está absolutamente prohibido (incluso con uno solo). La única excepción legal es el examen práctico de moto en circuito abierto.",
+    "explanation_ru": "Наушники в ушах запрещены даже в одно ухо! Единственное исключение — практический экзамен DGT (связь экзаменатора с курсантом).",
+    "trap_warning": "Ловушка: 'один наушник разрешен' — это миф! Запрещены любые наушники (multa 200€ и -3 балла).",
+    "linguistic_focus": "Prohibición perentoria con excepción singular: 'Queda prohibido... excepto durante la realización de las pruebas de aptitud...'",
+    "vocabulary_hints": [
+      {
+        "word": "casco de audio o auricular",
+        "ru": "накладные наушники или вкладыши"
+      },
+      {
+        "word": "pruebas de aptitud en circuito abierto",
+        "ru": "практический экзамен по вождению"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s31",
+    "statement_id": "T01_S31",
+    "section_num": 7,
+    "question_es": "¿Cuándo está permitido utilizar un dispositivo de telefonía móvil durante la conducción?",
+    "question_ru": "Когда разрешено использовать мобильный телефон во время движения?",
+    "options_es": [
+      "Mediante manos libres, sin emplear las manos ni cascos o auriculares.",
+      "Cuando se sujete con una mano apoyada en el volante.",
+      "Cuando el vehículo esté detenido ante un semáforo en rojo o en una retención de tráfico urbana."
+    ],
+    "options_ru": [
+      "Через систему громкой связи, без использования рук и без наушников.",
+      "Если держать его одной рукой, опираясь на руль.",
+      "Когда автомобиль стоит на красный сигнал светофора или в городской дорожной пробке."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Solo es legal el manos libres integrado o altavoz, sin usar las manos ni auriculares. Sujetar el móvil con la mano, incluso en un semáforo, resta 6 puntos.",
+    "explanation_ru": "Разрешен только настоящий Hands-Free без рук и без наушников. Держать телефон в руке (даже на светофоре) = потеря 6 баллов и 200€.",
+    "trap_warning": "Остановка на красный свет — это часть дорожного движения (conducción), брать телефон в руки на светофоре категорически запрещено!",
+    "linguistic_focus": "Subordinada modal privativa: 'excepto cuando tenga lugar sin emplear las manos ni usar cascos, auriculares'.",
+    "vocabulary_hints": [
+      {
+        "word": "sin emplear las manos",
+        "ru": "без использования рук (громкая связь)"
+      },
+      {
+        "word": "detenido en un semáforo",
+        "ru": "остановившийся на светофоре"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t1_s32",
+    "statement_id": "T01_S32",
+    "section_num": 7,
+    "question_es": "¿Está permitido a los conductores de motos y ciclomotores usar intercomunicadores inalámbricos integrados en el casco?",
+    "question_ru": "Разрешено ли водителям мотоциклов и мопедов использовать беспроводные интеркомы, встроенные в шлем?",
+    "options_es": [
+      "No, la normativa equipara cualquier dispositivo integrado en el casco a los auriculares prohibidos.",
+      "Sí, cuando la motocicleta circule por vías urbanas a menos de 45 km/h.",
+      "Sí, si son dispositivos inalámbricos homologados para comunicación o navegación."
+    ],
+    "options_ru": [
+      "Нет, правила приравнивают любое встроенное в шлем устройство к запрещенным наушникам.",
+      "Да, когда мотоцикл едет по городским улицам со скоростью менее 45 км/ч.",
+      "Да, если это омологированные беспроводные устройства для связи или навигации."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La reforma de la Ley de Tráfico autoriza expresamente los intercomunicadores inalámbricos homologados en cascos de moto para comunicarse o escuchar el GPS.",
+    "explanation_ru": "Реформа DGT официально легализовала беспроводные гарнитуры (интеркомы) в мотошлемах при наличии омологации.",
+    "trap_warning": "Устройства должны быть именно беспроводными и сертифицированными (homologados), не являясь проводами с наушниками-затычками.",
+    "linguistic_focus": "Exclusión legal de prohibición: 'No se considerará dentro de la prohibición la utilización de dispositivos inalámbricos certificados...'",
+    "vocabulary_hints": [
+      {
+        "word": "dispositivos inalámbricos homologados",
+        "ru": "сертифицированные беспроводные устройства"
+      },
+      {
+        "word": "casco de protección",
+        "ru": "защитный мотошлем"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s33",
+    "statement_id": "T01_S33",
+    "section_num": 7,
+    "question_es": "¿Quiénes quedan expresamente exentos de la prohibición de utilizar sistemas de comunicación durante la conducción?",
+    "question_ru": "Кто прямо освобожден от запрета на использование систем связи во время движения?",
+    "options_es": [
+      "Los taxistas y conductores de vehículos de reparto urgente en todo momento.",
+      "Los agentes de la autoridad en el ejercicio de sus funciones y los vehículos de las Fuerzas Armadas en convoy.",
+      "Los conductores que acrediten más de diez años de antigüedad en el permiso B."
+    ],
+    "options_ru": [
+      "Таксисты и курьеры срочной доставки в любое время.",
+      "Представители органов власти при исполнении своих обязанностей и транспорт Вооруженных Сил в колонне.",
+      "Водители со стажем более 10 лет по категории B."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La ley exime únicamente a policías y fuerzas de seguridad en servicio, así como a convoyes militares con emisoras reglamentarias.",
+    "explanation_ru": "Исключение сделано только для полиции/спецслужб при исполнении служебных обязанностей и военных колонн.",
+    "trap_warning": "Таксисты, курьеры и дальнобойщики НЕ освобождаются от запрета и обязаны использовать hands-free.",
+    "linguistic_focus": "Predicativo de exención institucional: 'Quedan exentos de dicha prohibición los agentes de la autoridad... y las Fuerzas Armadas'.",
+    "vocabulary_hints": [
+      {
+        "word": "quedan exentos",
+        "ru": "освобождаются от ответственности / исключение"
+      },
+      {
+        "word": "ejercicio de sus funciones",
+        "ru": "исполнение служебных обязанностей"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s34",
+    "statement_id": "T01_S34",
+    "section_num": 7,
+    "question_es": "¿Qué consecuencia legal tiene llevar en el vehículo un mecanismo de detección de radares (detector de radar)?",
+    "question_ru": "Каковы правовые последствия наличия в автомобиле механизма обнаружения радаров (радар-детектора)?",
+    "options_es": [
+      "Es legal si el aparato permanece apagado y guardado en la guantera.",
+      "Está prohibido llevarlo en el vehículo: infracción grave con 500 € y retirada de 3 puntos.",
+      "Se sanciona con multa leve si el conductor supera el límite de velocidad."
+    ],
+    "options_ru": [
+      "Это законно, если прибор выключен и убран в бардачок.",
+      "Запрещено перевозить его в автомобиле: грубое нарушение, штраф 500 € и снятие 3 баллов.",
+      "Наказывается легким штрафом, если водитель превышает скорость."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Llevar un detector en el vehículo (aunque esté apagado) es infracción grave: 500€ y 3 puntos. Llevar un inhibidor (que interfiere la señal) es infracción muy grave: 6.000€ y 6 puntos.",
+    "explanation_ru": "Запрещено даже просто ВОЗИТЬ радар-детектор (500€ и 3 балла). А глушилка-антирадар (inhibidor) — 6.000€ и 6 баллов!",
+    "trap_warning": "С 2022 года наказуемо именно 'llevar' (возить/иметь в авто), полицейским больше не нужно доказывать, что он был включен.",
+    "linguistic_focus": "Ampliación del verbo de conducta: 'instalar o llevar en los vehículos... Asimismo se prohíbe llevar'.",
+    "vocabulary_hints": [
+      {
+        "word": "inhibidores de radares",
+        "ru": "глушилки радаров (антирадары)"
+      },
+      {
+        "word": "mecanismos de detección",
+        "ru": "радар-детекторы"
+      },
+      {
+        "word": "eludir o interferir",
+        "ru": "уклоняться или глушить сигнал"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t1_s35",
+    "statement_id": "T01_S35",
+    "section_num": 7,
+    "question_es": "¿Es legal utilizar mecanismos de aviso (avisadores) que informan de la posición geográfica de los radares de tráfico?",
+    "question_ru": "Законно ли использовать системы оповещения (avisadores), информирующие о координатах камер контроля скорости?",
+    "options_es": [
+      "No, los dispositivos que informan de radares están equiparados a los detectores prohibidos.",
+      "Sí, pero su utilización queda restringida a vehículos de transporte comercial y mercancías.",
+      "Sí, están excluidos de la prohibición y son legales."
+    ],
+    "options_ru": [
+      "Нет, устройства, информирующие о радарах, приравнены к запрещенным детекторам.",
+      "Да, но их использование ограничено коммерческим и грузовым транспортом.",
+      "Да, они исключены из запрета и полностью законны."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Los avisadores de radar (que usan la base de datos pública y oficial de la DGT vía satélite/GPS, como Google Maps o Waze) son 100% legales.",
+    "explanation_ru": "Avisadores (предупреждалки в навигаторах по открытой базе координат DGT) полностью легальны.",
+    "trap_warning": "Четкая граница DGT: Avisador (GPS база) = ЛЕГАЛЬНО. Detector (ловит частоту) = ЗАПРЕЩЕНО (-3 балла). Inhibidor (глушит радар) = ЗАПРЕЩЕНО (-6 баллов).",
+    "linguistic_focus": "Exclusión expresa de permisión: 'Quedan excluidos de esta prohibición los mecanismos de aviso que informan de la posición...'",
+    "vocabulary_hints": [
+      {
+        "word": "mecanismos de aviso (avisadores)",
+        "ru": "системы оповещения о радарах по GPS"
+      },
+      {
+        "word": "quedan excluidos",
+        "ru": "исключаются из запрета (разрешены)"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s36",
+    "statement_id": "T01_S36",
+    "section_num": 8,
+    "question_es": "¿Cómo debe ser la visibilidad del conductor a través de la superficie acristalada del vehículo?",
+    "question_ru": "Какой должна быть видимость для водителя через остекленную поверхность транспортного средства?",
+    "options_es": [
+      "Suficiente para distinguir bultos voluminosos a menos de 20 metros.",
+      "Diáfana sobre toda la vía por la que circule, sin interferencias de láminas o adhesivos en el campo de visión.",
+      "Se permite tapar el parabrisas delantero hasta un 50% con cortinillas decorativas."
+    ],
+    "options_ru": [
+      "Достаточной для распознавания крупных объектов на расстоянии менее 20 метров.",
+      "Кристально ясной (diáfana) по всей дороге, без помех от пленок или наклеек в поле зрения.",
+      "Разрешается закрывать лобовое стекло декоративными шторками до 50% площади."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La visibilidad debe ser diáfana en todo el arco visual frontal y lateral delantero, sin adhesivos ni láminas que perturben la visión.",
+    "explanation_ru": "Закон требует 'visibilidad diáfana' — кристально прозрачный, ничем не искаженный обзор дороги без тонировки спереди.",
+    "trap_warning": "Термин 'diáfana' означает полную прозрачность и отсутствие помех (на лобовом и передних боковых стеклах).",
+    "linguistic_focus": "Obligación de resultado cualitativo: 'deberá permitir, en todo caso, la visibilidad diáfana...'",
+    "vocabulary_hints": [
+      {
+        "word": "superficie acristalada",
+        "ru": "остекленная поверхность (стекла)"
+      },
+      {
+        "word": "visibilidad diáfana",
+        "ru": "кристально ясная/прозрачная видимость"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s37",
+    "statement_id": "T01_S37",
+    "section_num": 8,
+    "question_es": "¿Cuándo se permite circular con láminas adhesivas o cortinillas contra el sol en las ventanillas posteriores?",
+    "question_ru": "Когда разрешается двигаться с тонировочными пленками или защитными шторками на задних стеклах?",
+    "options_es": [
+      "Cuando el vehículo lleve dos retrovisores exteriores.",
+      "En cualquier turismo con luneta térmica, con independencia de los retrovisores exteriores.",
+      "Cuando no viajen pasajeros en las plazas traseras y se circule en horario diurno."
+    ],
+    "options_ru": [
+      "Когда на транспортном средстве установлены два наружных зеркала.",
+      "На любом легковом авто с обогревом заднего стекла, независимо от наружных зеркал.",
+      "Когда на задних сиденьях нет пассажиров и движение происходит днем."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Si se instalan cortinillas o láminas traseras que anulan la visión por el espejo interior, es obligatorio disponer de los dos espejos retrovisores exteriores.",
+    "explanation_ru": "Задние стекла можно тонировать или завешивать шторками ТОЛЬКО при наличии обоих наружных зеркал (левого и правого).",
+    "trap_warning": "Обратите внимание: слово 'Únicamente' здесь ПРАВИЛЬНОЕ, потому что наружное правое зеркало обязательно при закрытом заднем стекле!",
+    "linguistic_focus": "Permisión condicional técnica estricta: 'Únicamente se permitirá... cuando el vehículo lleve dos espejos retrovisores exteriores'.",
+    "vocabulary_hints": [
+      {
+        "word": "ventanillas posteriores",
+        "ru": "задние боковые и заднее стекло"
+      },
+      {
+        "word": "dos espejos retrovisores exteriores",
+        "ru": "два наружных зеркала"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t1_s38",
+    "statement_id": "T01_S38",
+    "section_num": 8,
+    "question_es": "Para que la instalación de láminas adhesivas solares en un turismo sea legal, ¿qué requisito deben cumplir?",
+    "question_ru": "Чтобы установка тонировочных пленок на легковом автомобиле была законной, какому требованию они должны соответствовать?",
+    "options_es": [
+      "Estar debidamente homologadas con certificado o grabado reglamentario.",
+      "Contar con autorización escrita de la Jefatura Provincial de Tráfico y pasar ITV extraordinaria.",
+      "Tener una tonalidad clara que deje pasar al menos el 75% de la luz."
+    ],
+    "options_ru": [
+      "Быть надлежащим образом омологированными с сертификатом или регламентной маркировкой.",
+      "Иметь письменное разрешение провинциального управления DGT и пройти внеочередной ITV.",
+      "Иметь светлый оттенок, пропускающий не менее 75% света."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Las láminas adhesivas deben estar homologadas para poder superar la inspección técnica ITV y circular legalmente.",
+    "explanation_ru": "Пленки обязаны иметь омологацию (homologadas): специальное клеймо на стекле и сертификат мастера-установщика.",
+    "trap_warning": "Самодельная тонировка без сертификата омологации — это штраф 200€ и непройденный техосмотр ITV.",
+    "linguistic_focus": "Condición administrativa de homologación: 'se permitirá cuando se encuentren homologadas'.",
+    "vocabulary_hints": [
+      {
+        "word": "homologadas",
+        "ru": "омологированные / сертифицированные"
+      },
+      {
+        "word": "láminas adhesivas",
+        "ru": "тонировочные пленки"
+      }
+    ],
+    "is_trap": false
+  }
+]

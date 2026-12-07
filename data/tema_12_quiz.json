@@ -1,0 +1,1260 @@
+[
+  {
+    "id": "quiz_t12_s01",
+    "statement_id": "T12_S01",
+    "section_num": 1,
+    "question_es": "¿Cuál es la función principal que desempeña el aceite lubricante en el motor de un vehículo?",
+    "question_ru": "Какова основная функция моторного масла в двигателе автомобиля?",
+    "options_es": [
+      "Lubricar piezas móviles para reducir fricción y disipar calor.",
+      "Aumentar la compresión en los cilindros mediante la combustión controlada de sus aditivos.",
+      "Refrigerar el tubo de escape y el catalizador para reducir las emisiones contaminantes."
+    ],
+    "options_ru": [
+      "Смазывать подвижные детали для снижения трения и отвода тепла.",
+      "Повышать компрессию в цилиндрах за счет контролируемого сгорания его присадок.",
+      "Охлаждать выхлопную трубу и катализатор для снижения вредных выбросов."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El aceite tiene como fin principal interponer una película lubricante entre las piezas metálicas en movimiento para evitar el rozamiento directo, la fricción y el gripaje.",
+    "explanation_ru": "Масло создает защитную пленку между деталями двигателя, предотвращая трение, износ и заклинивание мотора.",
+    "trap_warning": "Ловушка: моторное масло НЕ должно гореть в цилиндрах и НЕ охлаждает выхлопную трубу!",
+    "linguistic_focus": "Aceite de motor: lubricar piezas móviles, disminuir fricción y disipar calor.",
+    "vocabulary_hints": [
+      {
+        "word": "lubricar",
+        "ru": "смазывать"
+      },
+      {
+        "word": "fricción",
+        "ru": "трение"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s02",
+    "statement_id": "T12_S02",
+    "section_num": 1,
+    "question_es": "¿En qué condiciones reglamentarias y mecánicas se debe verificar el nivel de aceite del motor mediante la varilla?",
+    "question_ru": "При каких нормативных и технических условиях следует проверять уровень моторного масла с помощью щупа?",
+    "options_es": [
+      "Con el motor al ralentí y el vehículo en una pendiente suave para facilitar la circulación.",
+      "En terreno horizontal, con el motor apagado y en frío.",
+      "Inmediatamente tras apagar el motor caliente después de un viaje por autopista."
+    ],
+    "options_ru": [
+      "При работающем на холостом ходу двигателе на небольшом уклоне для текучести.",
+      "На горизонтальной площадке, с выключенным и холодным двигателем.",
+      "Сразу после выключения горячего двигателя после поездки по автомагистрали."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Para obtener una lectura fiable y exacta, el vehículo debe estar en plano horizontal y el motor debe estar parado y frío.",
+    "explanation_ru": "Правило DGT: проверка уровня масла проводится ТОЛЬКО на ровной горизонтальной поверхности при заглушенном и холодном моторе.",
+    "trap_warning": "Ловушка DGT: никогда не проверяйте масло при работающем двигателе или на наклонной дороге!",
+    "linguistic_focus": "Comprobación de nivel: terreno horizontal, motor apagado y en frío.",
+    "vocabulary_hints": [
+      {
+        "word": "terreno horizontal",
+        "ru": "горизонтальная площадка"
+      },
+      {
+        "word": "motor apagado y frío",
+        "ru": "заглушенный и холодный двигатель"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s03",
+    "statement_id": "T12_S03",
+    "section_num": 1,
+    "question_es": "Si al sacar y limpiar la varilla de medición se comprueba que el nivel de aceite sobrepasa notablemente la marca de 'MÁXIMO', ¿es correcto continuar la marcha?",
+    "question_ru": "Если после извлечения и очистки щупа обнаружено, что уровень масла заметно превышает отметку «МАКСИМУМ», допустимо ли продолжать движение?",
+    "options_es": [
+      "Sí, ya que un volumen extra de lubricante mejora la refrigeración y protección de las válvulas.",
+      "No, puede causar sobrepresiones, quemar aceite y averiar el catalizador.",
+      "Sí, siempre que no se superen los 90 km/h."
+    ],
+    "options_ru": [
+      "Да, так как дополнительный объем смазки улучшает охлаждение и защиту клапанов.",
+      "Нет, это может вызвать избыточное давление, сгорание масла и поломку катализатора.",
+      "Да, при условии скорости не выше 90 км/ч."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El nivel debe mantenerse entre MIN y MAX. Superar el máximo provoca sobrepresión en retenes, paso de aceite a las cámaras de combustión y destrucción del catalizador.",
+    "explanation_ru": "Превышать отметку MAX категорически нельзя: избыток масла выдавливает сальники, горит в цилиндрах и разрушает катализатор!",
+    "trap_warning": "Ловушка 'чем больше, тем лучше': избыток масла столь же опасен для двигателя, как и его нехватка.",
+    "linguistic_focus": "Nivel de aceite: debe estar entre MIN y MAX; el exceso daña el catalizador.",
+    "vocabulary_hints": [
+      {
+        "word": "sobrepasar el máximo",
+        "ru": "превысить максимум"
+      },
+      {
+        "word": "daño al catalizador",
+        "ru": "повреждение катализатора"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t12_s04",
+    "statement_id": "T12_S04",
+    "section_num": 1,
+    "question_es": "Si durante la marcha se ilumina en rojo el testigo con el símbolo de una aceitera en el cuadro de mandos, ¿cómo debe actuar el conductor?",
+    "question_ru": "Если во время движения на приборной панели загорелся красный индикатор с изображением маслёнки, как должен поступить водитель?",
+    "options_es": [
+      "Inmovilizar de inmediato el vehículo en lugar seguro y parar el motor, no continuando la marcha.",
+      "Acelerar suavemente para que la bomba de aceite genere mayor presión y apague la advertencia luminosa.",
+      "Continuar circulando con normalidad hasta la siguiente estación de servicio para revisar el nivel de gasolina."
+    ],
+    "options_ru": [
+      "Немедленно остановить автомобиль в безопасном месте и заглушить двигатель, прекратив движение.",
+      "Плавно прибавить газ, чтобы масляный насос создал большее давление и погасил лампу.",
+      "Продолжать обычное движение до следующей АЗС для проверки уровня бензина."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El testigo de aceitera roja señala falta de presión de engrase. Si no se apaga el motor al instante, el propulsor se gripará en cuestión de segundos.",
+    "explanation_ru": "Красная маслёнка означает отсутствие давления масла. Продолжать движение категорически запрещено: двигатель заклинит через секунды.",
+    "trap_warning": "Красный индикатор маслёнки требует немедленной остановки двигателя, а не спокойной поездки до сервиса!",
+    "linguistic_focus": "Testigo rojo de aceitera: inmovilizar inmediatamente y parar el motor.",
+    "vocabulary_hints": [
+      {
+        "word": "testigo rojo",
+        "ru": "красный индикатор"
+      },
+      {
+        "word": "inmovilizar de inmediato",
+        "ru": "немедленно остановить"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s05",
+    "statement_id": "T12_S05",
+    "section_num": 1,
+    "question_es": "¿Con qué periodicidad se recomienda sustituir el filtro de aceite del motor?",
+    "question_ru": "С какой периодичностью рекомендуется заменять масляный фильтр двигателя?",
+    "options_es": [
+      "Cuando el vehículo no supere la prueba de emisiones de gases en la inspección ITV.",
+      "Según el fabricante, habitualmente en cada cambio de aceite.",
+      "Cada cinco años o cada 100.000 kilómetros coincidiendo con la correa de distribución."
+    ],
+    "options_ru": [
+      "Когда автомобиль не пройдет проверку токсичности выхлопа на техосмотре ITV.",
+      "По регламенту производителя, обычно при каждой замене масла.",
+      "Каждые пять лет или каждые 100 000 км одновременно с ремнем ГРМ."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El filtro acumula residuos y partículas metálicas; debe sustituirse periódicamente según el fabricante, habitualmente con cada cambio de aceite.",
+    "explanation_ru": "Масляный фильтр меняют строго по регламенту изготовителя, обычно при каждой заливке свежего масла.",
+    "trap_warning": "Не ждите техосмотра: грязный фильтр пускает неочищенное масло напрямую в двигатель!",
+    "linguistic_focus": "Filtro de aceite: sustitución periódica según el fabricante, en cada cambio de aceite.",
+    "vocabulary_hints": [
+      {
+        "word": "filtro de aceite",
+        "ru": "масляный фильтр"
+      },
+      {
+        "word": "intervalos del fabricante",
+        "ru": "интервалы производителя"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s06",
+    "statement_id": "T12_S06",
+    "section_num": 2,
+    "question_es": "¿Cuál es la composición y el cometido primordial del líquido refrigerante del circuito del motor?",
+    "question_ru": "Каков состав и основное назначение охлаждающей жидкости в контуре двигателя?",
+    "options_es": [
+      "Aceite mineral ligero destinado a lubricar el radiador y las válvulas.",
+      "Mezcla de agua y anticongelante que mantiene el motor cerca de 90 °C y evita corrosión y congelación.",
+      "Agua del grifo tratada con sal para acelerar la disipación del calor."
+    ],
+    "options_ru": [
+      "Легкое минеральное масло для смазки радиатора и клапанов.",
+      "Смесь воды и антифриза, поддерживающая около 90 °C и защищающая от коррозии и замерзания.",
+      "Водопроводная вода с солью для ускорения отвода тепла."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El refrigerante contiene agua destilada y aditivos químicos para no congelarse en invierno, no hervir a 100 ºC y no oxidar el interior del motor.",
+    "explanation_ru": "Антифриз защищает двигатель от перегрева (кипения), замерзания зимой и внутренней коррозии каналов.",
+    "trap_warning": "Водопроводную воду заливать нельзя из-за накипи и коррозии!",
+    "linguistic_focus": "Líquido refrigerante: mezcla con anticongelante para mantener temp. óptima (aprox. 90 ºC).",
+    "vocabulary_hints": [
+      {
+        "word": "líquido refrigerante",
+        "ru": "охлаждающая жидкость"
+      },
+      {
+        "word": "anticongelante",
+        "ru": "антифриз"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s07",
+    "statement_id": "T12_S07",
+    "section_num": 2,
+    "question_es": "Si el motor sufre un calentamiento anómalo en carretera, ¿por qué está terminantemente prohibido abrir el tapón del vaso de expansión con el motor aún caliente?",
+    "question_ru": "Если двигатель перегрелся в пути, почему категорически запрещено открывать крышку расширительного бачка на горячем моторе?",
+    "options_es": [
+      "Porque la bomba de agua perdería el cebado impidiendo volver a arrancar.",
+      "Porque el aire frío deformaría instantáneamente el radiador de aluminio.",
+      "Porque el circuito está presurizado y el vapor y líquido hirviendo saldrían causando graves quemaduras."
+    ],
+    "options_ru": [
+      "Потому что водяной насос потеряет закачку и мотор не заведется.",
+      "Потому что холодный воздух мгновенно деформирует алюминиевый радиатор.",
+      "Потому что система под давлением, и кипящая жидкость с паром вырвутся, вызвав тяжелые ожоги."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El circuito trabaja bajo presión para elevar el punto de ebullición. Al abrir en caliente, la presión cae bruscamente y el líquido hierve al instante saliendo despedido.",
+    "explanation_ru": "Открытие крышки на горячем двигателе приводит к взрывному выбросу кипятка и пара — тяжелейшие ожоги гарантированы!",
+    "trap_warning": "Смертельно опасная ошибка: НИКОГДА не открывайте бачок охлаждения на горячем двигателе!",
+    "linguistic_focus": "Vaso de expansión: prohibido abrir en caliente por riesgo de quemaduras por vapor.",
+    "vocabulary_hints": [
+      {
+        "word": "vaso de expansión",
+        "ru": "расширительный бачок"
+      },
+      {
+        "word": "quemaduras por vapor",
+        "ru": "ожоги паром"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s08",
+    "statement_id": "T12_S08",
+    "section_num": 2,
+    "question_es": "Si en ruta advertimos que el depósito de refrigerante está bajo mínimos sin tener anticongelante a mano, ¿qué se puede hacer provisionalmente para llegar a un taller?",
+    "question_ru": "Если в пути уровень охлаждающей жидкости упал ниже минимума, а антифриза нет, что можно временно предпринять, чтобы доехать до сервиса?",
+    "options_es": [
+      "Rellenar el vaso con líquido de frenos o aceite de caja de cambios.",
+      "Añadir agua destilada o limpia como medida de emergencia excepcional, debiendo acudir luego a reponer el anticongelante.",
+      "Dejar el tapón abierto para que el aire exterior refrigere los tubos directamente."
+    ],
+    "options_ru": [
+      "Залить в бачок тормозную жидкость или трансмиссионное масло.",
+      "Долить дистиллированную или чистую воду в качестве экстренной меры, с последующей заменой жидкости на антифриз в сервисе.",
+      "Оставить бачок открытым, чтобы наружный воздух обдувал трубки напрямую."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Excepcionalmente se puede rellenar con agua para evitar que el motor gripe por falta de líquido, pero debe acudirse luego al taller para purgar y añadir refrigerante con anticongelante.",
+    "explanation_ru": "В крайнем случае допустимо долить чистую воду, но затем обязательно нужно заменить смесь на полноценный антифриз.",
+    "trap_warning": "Ни в коем случае нельзя заливать другие технические жидкости (масло, тормозную жидкость) в радиатор!",
+    "linguistic_focus": "Emergencia de refrigerante: agua limpia provisionalmente y posterior reposición de anticongelante.",
+    "vocabulary_hints": [
+      {
+        "word": "medida excepcional",
+        "ru": "исключительная мера"
+      },
+      {
+        "word": "agua limpia / destilada",
+        "ru": "чистая/дистиллированная вода"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s09",
+    "statement_id": "T12_S09",
+    "section_num": 2,
+    "question_es": "Si se rompe en plena marcha la correa que acciona la bomba de agua del motor, ¿qué consecuencia mecánica inmediata sufrirá el vehículo?",
+    "question_ru": "Если на ходу оборвется ремень привода водяного насоса (помпы), какое прямое последствие это вызовет?",
+    "options_es": [
+      "El motor se sobrecalentará enseguida al detenerse la refrigeración.",
+      "El motor se acelerará de forma incontrolada.",
+      "El sistema de frenado hidráulico dejará de actuar de manera instantánea sobre las cuatro ruedas."
+    ],
+    "options_ru": [
+      "Двигатель сразу перегреется из-за остановки циркуляции охлаждения.",
+      "Двигатель начнет бесконтрольно набирать обороты.",
+      "Гидравлическая тормозная система мгновенно перестанет действовать на все четыре колеса."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La bomba impulsa el líquido entre el motor y el radiador. Si la correa se rompe, el líquido se detiene y el motor sufre un sobrecalentamiento crítico de inmediato.",
+    "explanation_ru": "Помпа гоняет охлаждающую жидкость. При обрыве ремня циркуляция замирает, и температура мотора моментально уходит в красную зону.",
+    "trap_warning": "Обрыв ремня помпы ведет к перегреву двигателя, тормоза при этом не отказывают.",
+    "linguistic_focus": "Bomba de agua: su detención paraliza la refrigeración y sobrecalienta el motor.",
+    "vocabulary_hints": [
+      {
+        "word": "bomba de agua",
+        "ru": "водяной насос (помпа)"
+      },
+      {
+        "word": "sobrecalentamiento",
+        "ru": "перегрев"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s10",
+    "statement_id": "T12_S10",
+    "section_num": 3,
+    "question_es": "¿Sobre qué ruedas del vehículo ejerce su acción deceleradora el freno de servicio (pedal de freno)?",
+    "question_ru": "На какие колеса автомобиля воздействует рабочий тормоз (педаль тормоза)?",
+    "options_es": [
+      "Sobre las dos ruedas del eje motriz que transmiten la tracción.",
+      "Sobre las cuatro ruedas simultáneamente.",
+      "Sobre las ruedas del eje trasero para evitar el bloqueo delantero."
+    ],
+    "options_ru": [
+      "На два колеса ведущей оси, передающей тягу.",
+      "Одновременно на все четыре колеса.",
+      "На колеса задней оси во избежание блокировки передних."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El freno de servicio (accionado con el pie) actúa obligatoriamente sobre todas las ruedas del automóvil para asegurar una deceleración estable.",
+    "explanation_ru": "Педаль рабочего тормоза тормозит ВСЕ 4 КОЛЕСА одновременно. Только ручник действует на заднюю ось.",
+    "trap_warning": "Не путайте рабочий тормоз (4 колеса) со стояночным (только задние колеса)!",
+    "linguistic_focus": "Freno de servicio: actúa obligatoriamente sobre las cuatro ruedas de forma simultánea.",
+    "vocabulary_hints": [
+      {
+        "word": "freno de servicio",
+        "ru": "рабочий тормоз"
+      },
+      {
+        "word": "cuatro ruedas",
+        "ru": "четыре колеса"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s11",
+    "statement_id": "T12_S11",
+    "section_num": 3,
+    "question_es": "¿Cuál es el funcionamiento y cometido reglamentario del freno de estacionamiento (freno de mano)?",
+    "question_ru": "Каков принцип работы и нормативное назначение стояночного тормоза (ручника)?",
+    "options_es": [
+      "Actúa hidráulicamente sobre las ruedas delanteras en detenciones breves.",
+      "Actúa sobre la caja de cambios reduciendo las revoluciones en bajadas.",
+      "Actúa generalmente sobre las ruedas traseras para mantener inmovilizado el vehículo parado o estacionado."
+    ],
+    "options_ru": [
+      "Действует гидравлически на передние колеса при коротких остановках.",
+      "Воздействует на коробку передач, снижая обороты на спусках.",
+      "Действует обычно на задние колеса для удержания неподвижным стоящего автомобиля."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El freno de mano actúa por transmisión mecánica (cable) sobre las ruedas traseras para impedir que el vehículo se mueva una vez aparcado.",
+    "explanation_ru": "Стояночный тормоз удерживает машину на месте на стоянке и воздействует механическим тросом на задние колеса.",
+    "trap_warning": "Ручной тормоз НЕ предназначен для торможения на ходу (опасность заноса)!",
+    "linguistic_focus": "Freno de estacionamiento: acción mecánica sobre ruedas traseras para inmovilización.",
+    "vocabulary_hints": [
+      {
+        "word": "freno de estacionamiento",
+        "ru": "стояночный тормоз"
+      },
+      {
+        "word": "eje trasero",
+        "ru": "задняя ось"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s12",
+    "statement_id": "T12_S12",
+    "section_num": 3,
+    "question_es": "En caso de que se produzca una avería fortuita con fuga de presión en una tubería del freno de servicio, ¿cómo responde el sistema de freno de socorro?",
+    "question_ru": "В случае внезапной поломки с утечкой давления в одной из трубок рабочего тормоза, как сработает система аварийного тормоза?",
+    "options_es": [
+      "Gracias al doble circuito independiente, se garantiza la capacidad de frenado en al menos dos ruedas del vehículo.",
+      "El vehículo se detiene en seco al bloquearse de inmediato las cuatro ruedas.",
+      "Se despliegan automáticamente los airbags para retener el avance del turismo."
+    ],
+    "options_ru": [
+      "Благодаря независимому двухконтурному приводу сохраняется способность тормозить как минимум двумя колесами.",
+      "Автомобиль встанет как вкопанный из-за мгновенной блокировки всех четырех колес.",
+      "Автоматически сработают подушки безопасности для торможения кузова."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Los turismos disponen de circuito de frenos doble independiente. Si falla uno, el circuito restante conserva capacidad de frenado en dos ruedas.",
+    "explanation_ru": "Двухконтурная система гарантирует: при разрыве одной трубки машина сохранит тормоза как минимум на двух колесах.",
+    "trap_warning": "При утечке в одном контуре тормоза не пропадают полностью, но тормозной путь сильно возрастает!",
+    "linguistic_focus": "Doble circuito independiente: asegura frenada de al menos dos ruedas ante avería.",
+    "vocabulary_hints": [
+      {
+        "word": "doble circuito",
+        "ru": "двухконтурная система"
+      },
+      {
+        "word": "al menos dos ruedas",
+        "ru": "минимум два колеса"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s13",
+    "statement_id": "T12_S13",
+    "section_num": 3,
+    "question_es": "Si el nivel del líquido de frenos desciende visiblemente en su depósito translúcido, ¿a qué causa técnica suele obedecer?",
+    "question_ru": "Если уровень тормозной жидкости заметно снизился в бачке, какова обычно техническая причина?",
+    "options_es": [
+      "Al desgaste de las pastillas o a una fuga en el circuito.",
+      "A la evaporación normal del fluido hidráulico durante los meses de calor.",
+      "Al consumo interno del líquido por el servofreno al circular por ciudad."
+    ],
+    "options_ru": [
+      "Износу тормозных колодок или утечке в контуре.",
+      "Естественному испарению гидравлической жидкости в жаркие месяцы.",
+      "Внутреннему расходу жидкости вакуумным усилителем в городском цикле."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El líquido de frenos no se evapora. Su bajada indica que las pastillas están muy gastadas (los bombines quedan más salidos) o hay una fuga peligrosa.",
+    "explanation_ru": "Тормозная жидкость НЕ испаряется! Ее падение означает либо сильный износ колодок, либо опасную утечку.",
+    "trap_warning": "Ловушка DGT: тормозная жидкость не испаряется и не расходуется мотором!",
+    "linguistic_focus": "Líquido de frenos: descenso debido a desgaste de pastillas o fuga en el circuito.",
+    "vocabulary_hints": [
+      {
+        "word": "desgaste de pastillas",
+        "ru": "износ колодок"
+      },
+      {
+        "word": "fuga de líquido",
+        "ru": "утечка жидкости"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s14",
+    "statement_id": "T12_S14",
+    "section_num": 3,
+    "question_es": "¿Por qué razón técnica es preceptivo sustituir periódicamente el líquido de frenos cada dos años según la recomendación general?",
+    "question_ru": "По какой технической причине обязательно периодически заменять тормозную жидкость каждые 2 года?",
+    "options_es": [
+      "Porque al cabo de dos años pierde viscosidad y deja de lubricar los discos y pastillas de freno.",
+      "Porque absorbe humedad y baja peligrosamente su punto de ebullición.",
+      "Porque se solidifica con el calor y bloquea el pedal."
+    ],
+    "options_ru": [
+      "Потому что через два года она теряет вязкость и перестает смазывать диски и колодки.",
+      "Потому что она впитывает влагу и опасно снижает точку кипения.",
+      "Потому что она твердеет от жары и заклинивает педаль."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El líquido de frenos es higroscópico (absorbe agua del ambiente). Al envejecer, el agua hierve con facilidad al frenar, creando burbujas de gas que anulan los frenos.",
+    "explanation_ru": "Тормозная жидкость гигроскопична. Накопленная вода закипает при торможении, образуя паровые пробки и приводя к провалу педали.",
+    "trap_warning": "Понятие 'higroscópico' (впитывает влагу) — классический вопрос на экзамене DGT!",
+    "linguistic_focus": "Líquido de frenos: higroscópico, absorbe humedad y baja su punto de ebullición.",
+    "vocabulary_hints": [
+      {
+        "word": "higroscópico",
+        "ru": "гигроскопичный"
+      },
+      {
+        "word": "punto de ebullición",
+        "ru": "точка кипения"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s15",
+    "statement_id": "T12_S15",
+    "section_num": 4,
+    "question_es": "Si al pisar el pedal de freno se nota un tacto anormalmente esponjoso y blando que baja hasta el fondo, ¿qué anomalía denota?",
+    "question_ru": "Если при нажатии на тормоз педаль ощущается аномально мягкой, «ватной» и проваливается до пола, о чем это говорит?",
+    "options_es": [
+      "Una presión de inflado excesivamente alta en los neumáticos del eje delantero.",
+      "Que el freno de estacionamiento ha quedado parcialmente tensado en marcha.",
+      "Presencia de aire en el circuito hidráulico."
+    ],
+    "options_ru": [
+      "Чрезмерно высокое давление в шинах передней оси.",
+      "Что стояночный тормоз остался частично затянутым во время движения.",
+      "Наличие воздуха в гидравлическом контуре."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El aire es compresible; si entra aire en las tuberías de freno, la presión se pierde en comprimir ese gas y el pedal se siente esponjoso y blando.",
+    "explanation_ru": "«Ватная» педаль — явный признак завоздушивания тормозной системы. Воздух сжимается, давление на колодки не передается, требуется прокачка.",
+    "trap_warning": "Симптом неисправности: ощущение «ватной» педали тормоза указывает на воздух в гидравлическом контуре. Требуется немедленная прокачка тормозной системы.",
+    "linguistic_focus": "Pedal esponjoso: presencia de aire en el circuito hidráulico, requiere purga.",
+    "vocabulary_hints": [
+      {
+        "word": "tacto esponjoso",
+        "ru": "«ватное»/мягкое ощущение педали"
+      },
+      {
+        "word": "purgar el circuito",
+        "ru": "прокачать систему от воздуха"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s16",
+    "statement_id": "T12_S16",
+    "section_num": 4,
+    "question_es": "¿En qué consiste el fenómeno del 'fading' y cómo se debe prevenir al descender puertos prolongados de montaña?",
+    "question_ru": "В чем заключается эффект «фейдинга» (fading) и как его предотвратить при спуске с затяжных горных перевалов?",
+    "options_es": [
+      "Pérdida de presión hidráulica por frío extremo; se previene frenando continuamente.",
+      "Pérdida de eficacia de los frenos por sobrecalentamiento; se previene con marchas cortas y freno motor.",
+      "Desconexión automática del ABS al bajar puertos pronunciados."
+    ],
+    "options_ru": [
+      "Падение давления гидравлики на морозе; предотвращается постоянным торможением.",
+      "Потеря эффективности тормозов из-за перегрева; предотвращается низкими передачами и торможением двигателем.",
+      "Автоматическое отключение ABS при спуске с крутых перевалов."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El 'fading' es la pérdida de fricción por calor excesivo en discos y pastillas tras frenar continuamente en bajadas. Se evita reteniendo con el motor.",
+    "explanation_ru": "Фейдинг — перегрев тормозов на спусках. Колодки теряют трение, педаль давится, а машина не тормозит. Спасает торможение двигателем (пониженная передача).",
+    "trap_warning": "На затяжных спусках всегда используйте freno motor (пониженные передачи) во избежание fading!",
+    "linguistic_focus": "Fading: pérdida de eficacia por sobrecalentamiento; prevención con marchas cortas y freno motor.",
+    "vocabulary_hints": [
+      {
+        "word": "fading",
+        "ru": "перегрев и отказ тормозов"
+      },
+      {
+        "word": "freno motor",
+        "ru": "торможение двигателем"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s17",
+    "statement_id": "T12_S17",
+    "section_num": 4,
+    "question_es": "¿Cuál es la ventaja primordial que aporta el sistema antibloqueo ABS durante una frenada de emergencia sobre calzada mojada?",
+    "question_ru": "Каково главное преимущество системы ABS при экстренном торможении на мокрой дороге?",
+    "options_es": [
+      "Evita el bloqueo de ruedas y permite conservar el control de la dirección.",
+      "Reduce siempre a la mitad la distancia de frenado en pavimento mojado respecto al asfalto seco.",
+      "Desconecta la tracción trasera para evitar derrapes."
+    ],
+    "options_ru": [
+      "Предотвращает блокировку колес и позволяет сохранить управляемость.",
+      "Всегда вдвое сокращает тормозной путь на мокром покрытии по сравнению с сухим.",
+      "Отключает задний привод для предотвращения заноса."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La misión fundamental del ABS no es necesariamente acortar la frenada, sino impedir el bloqueo para que las ruedas sigan respondiendo a los giros del volante.",
+    "explanation_ru": "Главная цель ABS — сохранить управляемость автомобиля. Незаблокированные колеса слушаются руля, позволяя объехать препятствие во время торможения в пол.",
+    "trap_warning": "Ловушка: ABS не всегда сокращает тормозной путь, его главная цель — сохранить управляемость (control direccional)!",
+    "linguistic_focus": "Sistema ABS: evita el bloqueo de ruedas y mantiene el control de la dirección.",
+    "vocabulary_hints": [
+      {
+        "word": "bloqueo de ruedas",
+        "ru": "блокировка колес"
+      },
+      {
+        "word": "control direccional",
+        "ru": "управляемость (контроль траектории)"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s18",
+    "statement_id": "T12_S18",
+    "section_num": 4,
+    "question_es": "Si durante una frenada de emergencia a fondo el pedal de freno vibra y tiembla fuertemente bajo el pie, ¿qué debe hacer el conductor?",
+    "question_ru": "Если при экстренном торможении педаль тормоза сильно вибрирует и дрожит под ногой, что обязан делать водитель?",
+    "options_es": [
+      "Mantener el pedal pisado a fondo sin soltar, pues es la acción normal del ABS.",
+      "Poner punto muerto y accionar el freno de mano.",
+      "Soltar ligeramente el pedal y bombearlo varias veces para evitar que falle el circuito hidráulico."
+    ],
+    "options_ru": [
+      "Продолжать жать педаль в пол, не отпуская, так как это нормальная работа ABS.",
+      "Включить нейтраль и воспользоваться ручным тормозом.",
+      "Слегка отпустить педаль и несколько раз качнуть ее, чтобы не отказала гидравлика."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La vibración del pedal es la respuesta normal del ABS al modular la presión. No debe soltarse el pedal bajo ningún concepto hasta detenerse.",
+    "explanation_ru": "Вибрация педали — нормальная работа АБС. Ни в коем случае нельзя пугаться и отпускать педаль: жмите изо всех сил до полной остановки!",
+    "trap_warning": "При срабатывании ABS педаль дрожит — продолжайте давить со всей силы, не отпуская!",
+    "linguistic_focus": "Frenada con ABS: la vibración es normal; mantener pisado a fondo sin soltar ni bombear.",
+    "vocabulary_hints": [
+      {
+        "word": "vibración en el pedal",
+        "ru": "вибрация педали"
+      },
+      {
+        "word": "mantener pisado a fondo",
+        "ru": "удерживать выжатой до упора"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s19",
+    "statement_id": "T12_S19",
+    "section_num": 5,
+    "question_es": "¿Cuál es la profundidad mínima legal que debe conservar el dibujo de la banda de rodadura en los neumáticos de un turismo?",
+    "question_ru": "Какова минимальная законная глубина рисунка протектора шин легкового автомобиля?",
+    "options_es": [
+      "Basta con que el neumático no deje al descubierto la llanta metálica.",
+      "Al menos 3 milímetros en verano y 5 milímetros en invierno obligatoriamente.",
+      "Al menos 1,6 milímetros en las ranuras principales de la banda de rodadura."
+    ],
+    "options_ru": [
+      "Достаточно, чтобы шина не обнажала металлический диск колеса.",
+      "Не менее 3 миллиметров летом и строго 5 миллиметров зимой.",
+      "Не менее 1,6 миллиметра в основных канавках протектора."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La normativa española y europea fija en 1,6 mm la profundidad mínima obligatoria en las ranuras principales de los neumáticos de turismos.",
+    "explanation_ru": "Золотое правило DGT: минимальная законная глубина протектора для легковых машин (turismos) составляет ровно 1,6 мм.",
+    "trap_warning": "Цифра 1,6 мм для легковых автомобилей — фундаментальный вопрос экзамена DGT!",
+    "linguistic_focus": "Profundidad mínima legal de turismos: 1,6 mm en ranuras principales.",
+    "vocabulary_hints": [
+      {
+        "word": "1,6 mm",
+        "ru": "1,6 миллиметра"
+      },
+      {
+        "word": "ranuras principales",
+        "ru": "основные канавки протектора"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s20",
+    "statement_id": "T12_S20",
+    "section_num": 5,
+    "question_es": "¿Cómo puede comprobar el conductor visualmente que un neumático ha alcanzado el límite legal de desgaste de 1,6 mm?",
+    "question_ru": "Как водитель может визуально убедиться, что шина достигла законного предела износа в 1,6 мм?",
+    "options_es": [
+      "Midiendo la presión con el manómetro hasta que baje de 1,6 bares.",
+      "Cuando la goma queda al mismo nivel que los testigos de desgaste (TWI) en las ranuras.",
+      "Comprobando que los flancos laterales hayan perdido el color negro."
+    ],
+    "options_ru": [
+      "Измерив давление манометром до падения ниже 1,6 бара.",
+      "Когда поверхность резины сравнивается с индикаторами износа (TWI) в канавках.",
+      "Проверив, что боковины шины потеряли черный цвет."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Los tacos TWI miden 1,6 mm. Cuando la banda de rodadura se desgasta y queda a la misma altura que el taco testigo, la rueda debe cambiarse de inmediato.",
+    "explanation_ru": "Индикаторы TWI в канавках имеют высоту ровно 1,6 мм. Когда протектор сровнялся с перемычкой TWI — шина полностью изношена и незаконна.",
+    "trap_warning": "TWI (Tread Wear Indicator) на одном уровне с протектором = шина достигла 1,6 мм!",
+    "linguistic_focus": "Testigos TWI: enrasados con la banda indican que se ha alcanzado el límite de 1,6 mm.",
+    "vocabulary_hints": [
+      {
+        "word": "testigos TWI",
+        "ru": "индикаторы износа TWI"
+      },
+      {
+        "word": "enrasado",
+        "ru": "на одном уровне / заподлицо"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s21",
+    "statement_id": "T12_S21",
+    "section_num": 5,
+    "question_es": "Si un neumático conserva suficiente profundidad de dibujo pero presenta una ampolla o abultamiento ('huevo') en un flanco lateral, ¿está permitido circular con él?",
+    "question_ru": "Если шина имеет достаточный протектор, но на боковине есть вздутие («грыжа»), разрешено ли на ней ездить?",
+    "options_es": [
+      "Sí, si se monta en el eje trasero y no se superan los 90 km/h.",
+      "Sí, reduciendo la presión en 0,5 bares para aliviar la tensión.",
+      "No, está prohibido circular con deformaciones o grietas laterales por riesgo grave de reventón."
+    ],
+    "options_ru": [
+      "Да, если переставить на заднюю ось и не превышать 90 км/ч.",
+      "Да, снизив давление на 0,5 бара для уменьшения нагрузки.",
+      "Нет, запрещено ездить с боковыми деформациями или трещинами из-за риска разрыва шины."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Un abultamiento lateral indica rotura interna de las lonas de la carcasa. El riesgo de reventón violento es inminente y está prohibido circular así.",
+    "explanation_ru": "«Грыжа» на боковине означает разрыв внутреннего корда. Шина может лопнуть в любой момент — движение строго запрещено!",
+    "trap_warning": "Глубина протектора не имеет значения, если на боковине есть деформация или трещина до корда!",
+    "linguistic_focus": "Deformaciones y ampollas en flancos: prohibición estricta de circular por riesgo de reventón.",
+    "vocabulary_hints": [
+      {
+        "word": "ampolla / abultamiento",
+        "ru": "вздутие / «грыжа»"
+      },
+      {
+        "word": "flanco lateral",
+        "ru": "боковина шины"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s22",
+    "statement_id": "T12_S22",
+    "section_num": 5,
+    "question_es": "¿Es legal montar neumáticos de diferente marca o dibujo en las ruedas de un mismo eje de un turismo?",
+    "question_ru": "Законно ли устанавливать шины разной марки или рисунка на колеса одной оси легкового автомобиля?",
+    "options_es": [
+      "Sí, incluso combinando un neumático diagonal con otro radial en el mismo eje.",
+      "No, está prohibido llevar marcas distintas incluso entre ejes diferentes.",
+      "Sí, si tienen iguales dimensiones, características y estructura (ambos radiales), aunque se aconseja igual modelo."
+    ],
+    "options_ru": [
+      "Да, даже сочетая диагональную и радиальную шину на одной оси.",
+      "Нет, запрещено иметь разные марки шин даже на разных осях.",
+      "Да, при одинаковых размерах, характеристиках и конструкции (обе радиальные), хотя лучше одна модель."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En un mismo eje los neumáticos deben ser idénticos en tipo de estructura (no mezclar radial con diagonal) y medidas. Pueden diferir en marca, pero no es recomendable.",
+    "explanation_ru": "На одной оси шины ОБЯЗАНЫ быть одинакового размера и одной конструкции (обе радиальные). Разные марки допустимы по закону, но не рекомендуются.",
+    "trap_warning": "Никогда нельзя смешивать на одной оси шины радиальной и диагональной конструкции!",
+    "linguistic_focus": "Mismo eje: idéntica estructura y medidas; no mezclar radial y diagonal.",
+    "vocabulary_hints": [
+      {
+        "word": "mismo eje",
+        "ru": "одна и та же ось"
+      },
+      {
+        "word": "estructura radial",
+        "ru": "радиальная конструкция"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t12_s23",
+    "statement_id": "T12_S23",
+    "section_num": 6,
+    "question_es": "¿Por qué razón técnica insiste la normativa en comprobar la presión de inflado de los neumáticos siempre 'en frío'?",
+    "question_ru": "По какой технической причине правила требуют проверять давление в шинах обязательно «на холодную»?",
+    "options_es": [
+      "Porque al rodar el aire se calienta, se dilata y falsea la lectura.",
+      "Porque los manómetros de las estaciones de servicio pierden precisión por encima de 20 °C.",
+      "Porque las válvulas de goma se endurecen con el calor y pueden fugar aire al medir."
+    ],
+    "options_ru": [
+      "Потому что при езде воздух нагревается, расширяется и искажает замер.",
+      "Потому что манометры на АЗС теряют точность при температуре выше 20 °C.",
+      "Потому что резиновые клапаны твердеют от жары и могут травить воздух при замере."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El calor del rodaje expande el aire aumentando la presión entre 0,2 y 0,4 bares. Medir en caliente falsea la lectura al alza.",
+    "explanation_ru": "При качении шина греется от трения, воздух внутри расширяется и манометр показывает завышенное давление. Точный замер возможен только на холодную.",
+    "trap_warning": "Давление ВСЕГДА проверяется НА ХОЛОДНУЮ (en frío)!",
+    "linguistic_focus": "Presión en frío: al rodar el aire se calienta y dilata falseando la medición.",
+    "vocabulary_hints": [
+      {
+        "word": "en frío",
+        "ru": "на холодную"
+      },
+      {
+        "word": "dilatación del aire",
+        "ru": "расширение воздуха"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s24",
+    "statement_id": "T12_S24",
+    "section_num": 6,
+    "question_es": "Si tras un recorrido por autopista medimos la presión y observamos que supera en 0,3 bares la cifra del manual, ¿qué debemos hacer?",
+    "question_ru": "Если после езды по трассе мы измерили давление и увидели, что оно на 0,3 бара выше нормы по инструкции, что делать?",
+    "options_es": [
+      "Desinflar inmediatamente la rueda hasta dejarla exactamente en la cifra recomendada por el manual.",
+      "Aumentar otros 0,2 bares para equilibrar el eje.",
+      "No desinflarla en caliente, pues al enfriarse quedaría por debajo de la presión."
+    ],
+    "options_ru": [
+      "Немедленно спустить колесо точно до значения, рекомендованного в инструкции.",
+      "Добавить еще 0,2 бара для выравнивания оси.",
+      "Не спускать на горячую, иначе после остывания давление окажется ниже нормы."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Jamás se debe quitar aire a una rueda caliente. Ese aumento térmico está previsto por los ingenieros; si se baja la presión, al enfriarse quedará desinflada.",
+    "explanation_ru": "Классическая ловушка DGT: НИКОГДА не спускайте воздух из горячей шины! При остывании колесо окажется полуспущенным.",
+    "trap_warning": "НИКОГДА не стравливайте воздух из горячих шин!",
+    "linguistic_focus": "Neumático caliente: nunca retirar aire ni desinflar.",
+    "vocabulary_hints": [
+      {
+        "word": "no desinflar nunca",
+        "ru": "никогда не спускать"
+      },
+      {
+        "word": "incremento térmico",
+        "ru": "температурный прирост давления"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t12_s25",
+    "statement_id": "T12_S25",
+    "section_num": 6,
+    "question_es": "¿Qué consecuencias mecánicas y dinámicas inmediatas provoca circular con una presión de inflado inferior a la recomendada en los neumáticos?",
+    "question_ru": "К каким непосредственным последствиям приводит езда с давлением в шинах ниже рекомендованного?",
+    "options_es": [
+      "Mayor rigidez de la suspensión con menor superficie de contacto.",
+      "Desgaste exclusivo en el centro de la banda y menor consumo.",
+      "Desgaste acusado en los bordes u hombros, mayor consumo de combustible y riesgo de reventón."
+    ],
+    "options_ru": [
+      "Большая жесткость подвески при меньшем пятне контакта.",
+      "Износ исключительно центральной части протектора и меньший расход.",
+      "Выраженный износ краев (плечевых зон), повышенный расход топлива и риск разрыва."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Con presión baja, la rueda se deforma y apoya en los bordes (hombros). Además, la mayor resistencia eleva el consumo y la flexión extrema sobrecalienta la goma hasta reventar.",
+    "explanation_ru": "При низком давлении стираются КРАЯ (hombros), растет расход бензина, а резина перегревается и может взорваться на скорости.",
+    "trap_warning": "Низкое давление = износ по КРАЯМ (hombros) + перегрев + больше расход топлива!",
+    "linguistic_focus": "Presión baja: desgaste en hombros/bordes, mayor consumo y riesgo de reventón.",
+    "vocabulary_hints": [
+      {
+        "word": "presión inferior / baja",
+        "ru": "низкое давление"
+      },
+      {
+        "word": "hombros / bordes",
+        "ru": "плечи / края протектора"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s26",
+    "statement_id": "T12_S26",
+    "section_num": 6,
+    "question_es": "Si inflamos los neumáticos con una presión notablemente superior a la estipulada por el fabricante, ¿qué desgaste característico experimentará la rueda?",
+    "question_ru": "Если накачать шины до давления заметно выше нормы производителя, какой характерный износ получит колесо?",
+    "options_es": [
+      "Desgaste acusado en ambos bordes laterales exteriores con mayor riesgo de sobrecalentamiento.",
+      "Desgaste acelerado en la zona central, menor adherencia y suspensión más dura.",
+      "Desgaste uniforme con menor consumo y mejor frenada."
+    ],
+    "options_ru": [
+      "Усиленный износ обоих наружных боковых краев с высоким риском перегрева.",
+      "Ускоренный износ центральной зоны, хуже сцепление и жестче подвеска.",
+      "Равномерный износ с меньшим расходом и лучшим торможением."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Con exceso de presión, el neumático se abomba por el centro, apoyando menos goma en el suelo (menos agarre) y gastando la zona central.",
+    "explanation_ru": "При избыточном давлении колесо раздувается по центру: стирается ЦЕНТР протектора, пятно контакта уменьшается, сцепление падает.",
+    "trap_warning": "Высокое давление = износ по ЦЕНТРУ (centro) + меньше сцепление!",
+    "linguistic_focus": "Presión excesiva: desgaste en el centro de la banda de rodadura y menor adherencia.",
+    "vocabulary_hints": [
+      {
+        "word": "presión superior / alta",
+        "ru": "высокое давление"
+      },
+      {
+        "word": "franja central",
+        "ru": "центральная полоса"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s27",
+    "statement_id": "T12_S27",
+    "section_num": 7,
+    "question_es": "¿Qué equipamiento reglamentario debe llevar a bordo un turismo en relación con los posibles pinchazos en carretera?",
+    "question_ru": "Какое нормативное оснащение должен иметь легковой автомобиль на случай прокола колеса на дороге?",
+    "options_es": [
+      "Obligatoriamente una rueda completa idéntica a las montadas y compresor eléctrico.",
+      "Ningún equipamiento especial si el turismo dispone de asistencia en carretera.",
+      "Rueda de repuesto completa con herramientas, rueda temporal ('galleta') o kit reparapinchazos homologado."
+    ],
+    "options_ru": [
+      "Обязательно полноразмерное колесо, идентичное установленным, и компрессор.",
+      "Никакого оснащения, если на автомобиль оформлена помощь на дорогах.",
+      "Полноразмерную запаску с инструментом, докатку ('galleta') или омологированный ремкомплект."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La ley exige llevar una de estas tres opciones homologadas: rueda completa, rueda de uso temporal (galleta) o kit antipinchazos con compresor.",
+    "explanation_ru": "Закон DGT разрешает любой из трех вариантов: полноразмерная запаска, докатка (galleta) или ремонтный герметик с компрессором.",
+    "trap_warning": "Достаточно иметь ОДИН из трех вариантов, возить все три не требуется!",
+    "linguistic_focus": "Dotación para pinchazos: rueda completa, rueda temporal ('galleta') o kit antipinchazos.",
+    "vocabulary_hints": [
+      {
+        "word": "rueda de galleta",
+        "ru": "«докатка» (узкая запаска)"
+      },
+      {
+        "word": "kit de reparación",
+        "ru": "ремкомплект от проколов"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s28",
+    "statement_id": "T12_S28",
+    "section_num": 7,
+    "question_es": "Si pinchamos en autopista e instalamos la rueda de repuesto de uso temporal ('de galleta'), ¿a qué velocidad máxima podemos circular con ella?",
+    "question_ru": "Если на автостраде мы прокололи колесо и поставили временную запаску-«докатку», с какой максимальной скоростью разрешено ехать?",
+    "options_es": [
+      "A un máximo de 80 km/h (o lo indicado en la rueda) y solo hasta el taller.",
+      "A 120 km/h como cualquier turismo en autopista, siempre que se coloque en el eje no motriz.",
+      "A un máximo de 50 km/h por el arcén con emergencia."
+    ],
+    "options_ru": [
+      "Не более 80 км/ч (или указанного на колесе) и только до автосервиса.",
+      "120 км/ч, как любой легковой автомобиль на автостраде, если поставить на неведущую ось.",
+      "Не более 50 км/ч по обочине с аварийкой."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La rueda de galleta es muy estrecha y reduce la estabilidad. Su velocidad máxima legal está limitada habitualmente a 80 km/h y debe sustituirse de inmediato.",
+    "explanation_ru": "Докатка (rueda de galleta) рассчитана максимум на 80 км/ч и только для того, чтобы доковылять до ближайшего шиномонтажа.",
+    "trap_warning": "Максимальная скорость с докаткой — 80 км/ч!",
+    "linguistic_focus": "Rueda de uso temporal (galleta): velocidad máxima 80 km/h y trayecto indispensable.",
+    "vocabulary_hints": [
+      {
+        "word": "máximo 80 km/h",
+        "ru": "максимум 80 км/ч"
+      },
+      {
+        "word": "trayecto indispensable",
+        "ru": "необходимый путь до ремонта"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t12_s29",
+    "statement_id": "T12_S29",
+    "section_num": 7,
+    "question_es": "¿A qué presión de inflado se aconseja mantener habitualmente en el maletero la rueda de repuesto convencional de dimensiones completas?",
+    "question_ru": "При каком давлении рекомендуется поддерживать в багажнике обычное полноразмерное запасное колесо?",
+    "options_es": [
+      "A la mitad de la presión normal para no deformar la goma durante el almacenaje.",
+      "A la presión más alta recomendada por el fabricante.",
+      "A una presión inferior en 0,5 bares a la recomendada para el eje delantero."
+    ],
+    "options_ru": [
+      "При половинном давлении, чтобы резина не деформировалась при хранении.",
+      "При самом высоком давлении из рекомендованных производителем.",
+      "При давлении на 0,5 бара ниже рекомендованного для передней оси."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La rueda de repuesto debe llevarse a la presión más alta estipulada para plena carga; si se monta en vacío, siempre es fácil desinflar un poco.",
+    "explanation_ru": "Запаску качают по верхней планке (для полной загрузки). Спустить излишек на дороге легко, а накачать спущенное без насоса не выйдет.",
+    "trap_warning": "Запаску накачивают до САМОГО ВЫСОКОГО давления из таблицы нагрузок!",
+    "linguistic_focus": "Rueda de repuesto completa: inflar a la presión más alta recomendada para plena carga.",
+    "vocabulary_hints": [
+      {
+        "word": "presión más alta",
+        "ru": "наивысшее давление"
+      },
+      {
+        "word": "plena carga",
+        "ru": "полная загрузка"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s30",
+    "statement_id": "T12_S30",
+    "section_num": 8,
+    "question_es": "Si mientras circulamos a 100 km/h por una autovía se produce el reventón súbito de una rueda, ¿cuál debe ser la pauta de actuación inmediata al volante?",
+    "question_ru": "Если при движении со скоростью 100 км/ч по автомагистрали внезапно лопнула шина, каков порядок действий за рулем?",
+    "options_es": [
+      "Sujetar con firmeza el volante, levantar suavemente el acelerador y evitar frenar de forma brusca.",
+      "Poner punto muerto de inmediato y girar rápido hacia el arcén derecho.",
+      "Pisar a fondo el pedal de freno y accionar progresivamente el freno de mano."
+    ],
+    "options_ru": [
+      "Крепко держать руль, плавно отпустить газ и избегать резкого торможения.",
+      "Немедленно включить нейтраль и быстро свернуть на правую обочину.",
+      "Нажать тормоз в пол и постепенно затягивать ручной тормоз."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Ante un reventón, clavar el freno causa un trompo o vuelco. Se debe sujetar el volante firmemente, dejar de acelerar y decelerar con suavidad.",
+    "explanation_ru": "При разрыве шины резкое торможение переворачивает машину! Крепко держите руль двумя руками, плавно отпустите газ и плавно съезжайте на обочину.",
+    "trap_warning": "При разрыве шины категорически запрещено резко бить по тормозам!",
+    "linguistic_focus": "Reventón: sujetar firmemente el volante con ambas manos, no frenar bruscamente y decelerar suavemente.",
+    "vocabulary_hints": [
+      {
+        "word": "reventón",
+        "ru": "разрыв шины"
+      },
+      {
+        "word": "no frenar de forma brusca",
+        "ru": "не тормозить резко"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s31",
+    "statement_id": "T12_S31",
+    "section_num": 8,
+    "question_es": "Al circular por un tramo de montaña donde la señal R-412 obliga al uso de cadenas de nieve, ¿en qué ruedas es imperativo instalarlas?",
+    "question_ru": "При движении по горному участку, где знак R-412 обязывает использовать цепи, на какие колеса обязательно их ставить?",
+    "options_es": [
+      "Obligatoriamente en las cuatro ruedas en cualquier turismo de tracción simple.",
+      "Siempre en las dos ruedas delanteras, con independencia del eje motriz.",
+      "Al menos en las dos ruedas motrices."
+    ],
+    "options_ru": [
+      "Обязательно на все четыре колеса любого моноприводного легкового авто.",
+      "Всегда на два передних колеса, независимо от типа привода.",
+      "Как минимум на два ведущих колеса."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La ley estipula que las cadenas o elementos antideslizantes deben colocarse al menos en las ruedas que transmiten la tracción del motor.",
+    "explanation_ru": "Цепи противоскольжения ставятся КАК МИНИМУМ на ВЕДУЩИЕ колеса (ruedas motrices).",
+    "trap_warning": "Цепи ставят на ведущие колеса (motrices), а не на любые!",
+    "linguistic_focus": "Cadenas de nieve: obligatorias al menos en las ruedas motrices.",
+    "vocabulary_hints": [
+      {
+        "word": "ruedas motrices",
+        "ru": "ведущие колеса"
+      },
+      {
+        "word": "cadenas de nieve",
+        "ru": "цепи противоскольжения"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s32",
+    "statement_id": "T12_S32",
+    "section_num": 8,
+    "question_es": "Si nuestro turismo tiene configuración de propulsión trasera y debemos montar un único juego de cadenas para nieve, ¿en qué eje debemos colocarlas?",
+    "question_ru": "Если наш автомобиль заднеприводный и у нас есть один комплект цепей, на какую ось их следует установить?",
+    "options_es": [
+      "En el eje delantero para conservar en todo momento la capacidad de dirección.",
+      "En el eje trasero, que es el eje motriz.",
+      "En una rueda delantera y la trasera opuesta en diagonal para equilibrar agarre."
+    ],
+    "options_ru": [
+      "На переднюю ось для сохранения управляемости руля в любой момент.",
+      "На заднюю ось, так как она ведущая.",
+      "На одно переднее и противоположное заднее колесо по диагонали для баланса."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En vehículos de propulsión trasera, las ruedas motrices son las traseras; por tanto, las cadenas deben instalarse obligatoriamente en el eje trasero.",
+    "explanation_ru": "Задний привод (propulsión) = ведущие колеса сзади. Цепи ставятся на заднюю ось.",
+    "trap_warning": "Правило установки цепей: цепи противоскольжения монтируются строго на ведущие колёса (задний привод — задняя ось, передний привод — передняя ось).",
+    "linguistic_focus": "Propulsión trasera: cadenas obligatorias en el eje trasero por ser el eje motriz.",
+    "vocabulary_hints": [
+      {
+        "word": "propulsión trasera",
+        "ru": "задний привод"
+      },
+      {
+        "word": "eje motriz",
+        "ru": "ведущая ось"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t12_s33",
+    "statement_id": "T12_S33",
+    "section_num": 9,
+    "question_es": "¿Qué elemento mecánico es el encargado de recargar la batería y suministrar electricidad a los circuitos del coche mientras el motor está en marcha?",
+    "question_ru": "Какой механический узел отвечает за подзарядку аккумулятора и питание электропотребителей машины во время работы двигателя?",
+    "options_es": [
+      "El motor de arranque mediante un sistema de condensadores de alta capacidad.",
+      "La bomba de gasolina a través de la presión del combustible.",
+      "El alternador, impulsado mecánicamente por el propio motor térmico."
+    ],
+    "options_ru": [
+      "Стартер с помощью конденсаторов высокой емкости.",
+      "Бензонасос за счет давления топлива.",
+      "Генератор (альтернатор), приводимый в движение самим двигателем."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El alternador genera corriente eléctrica con el motor en marcha, recargando la batería y alimentando las luces, la radio y la electrónica.",
+    "explanation_ru": "При работающем моторе электричество вырабатывает ГЕНЕРАТОР (alternador). Стартер нужен только для запуска двигателя.",
+    "trap_warning": "Аккумулятор питает стартер при запуске, но на ходу электричество дает генератор (alternador)!",
+    "linguistic_focus": "Alternador: recarga la batería y abastece la electricidad con motor en marcha.",
+    "vocabulary_hints": [
+      {
+        "word": "alternador",
+        "ru": "генератор"
+      },
+      {
+        "word": "motor de arranque",
+        "ru": "стартер"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s34",
+    "statement_id": "T12_S34",
+    "section_num": 9,
+    "question_es": "Si al revisar una batería que requiere mantenimiento se observa que las placas de plomo están descubiertas por falta de electrolito, ¿qué fluido se debe añadir?",
+    "question_ru": "Если при осмотре обслуживаемого аккумулятора видно, что свинцовые пластины оголены из-за нехватки электролита, какую жидкость нужно долить?",
+    "options_es": [
+      "Líquido refrigerante anticongelante para evitar la congelación invernal.",
+      "Ácido sulfúrico diluido para restablecer la densidad nominal del electrolito.",
+      "Agua destilada, pues el ácido no se evapora."
+    ],
+    "options_ru": [
+      "Охлаждающую жидкость (антифриз) для предотвращения замерзания зимой.",
+      "Разбавленную серную кислоту для восстановления плотности электролита.",
+      "Дистиллированную воду, так как кислота не испаряется."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En una batería con tapones solo se evapora el agua por calor. Debe rellenarse ÚNICAMENTE con agua destilada hasta cubrir las placas. Jamás añadir ácido.",
+    "explanation_ru": "В аккумуляторе выкипает ТОЛЬКО вода! Кислота не испаряется. Доливать можно ИСКЛЮЧИТЕЛЬНО дистиллированную воду.",
+    "trap_warning": "Ловушка DGT: в аккумулятор доливают ТОЛЬКО дистиллированную воду, кислоту доливать ЗАПРЕЩЕНО!",
+    "linguistic_focus": "Mantenimiento de batería: rellenar exclusivamente con agua destilada; nunca con ácido.",
+    "vocabulary_hints": [
+      {
+        "word": "agua destilada",
+        "ru": "дистиллированная вода"
+      },
+      {
+        "word": "ácido sulfúrico",
+        "ru": "серная кислота"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s35",
+    "statement_id": "T12_S35",
+    "section_num": 9,
+    "question_es": "¿Cómo se deben proteger y mantener los bornes metálicos de la batería del automóvil para evitar su sulfatación?",
+    "question_ru": "Как следует защищать и обслуживать металлические клеммы аккумулятора автомобиля для предотвращения сульфатации?",
+    "options_es": [
+      "Bien apretados, limpios de óxido y con una fina capa de vaselina o grasa neutra.",
+      "Ligeramente flojos para permitir la dilatación térmica de los cables y evitar cortocircuitos.",
+      "Recubiertos de esmalte aislante de color rojo."
+    ],
+    "options_ru": [
+      "Надежно затянутыми, чистыми от окислов и покрытыми тонким слоем вазелина или нейтральной смазки.",
+      "Слегка ослабленными для теплового расширения проводов и защиты от короткого замыкания.",
+      "Покрытыми красной изоляционной эмалью."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Los bornes deben estar apretados y limpios. La vaselina o grasa neutra crea una película protectora que evita que se forme sulfato (polvillo blanco corrosivo).",
+    "explanation_ru": "Клеммы должны быть плотно затянуты, а тонкий слой технического вазелина защищает их от окисления и сульфатации.",
+    "trap_warning": "Вазелин или нейтральная смазка защищают клеммы от сульфатации и плохого контакта!",
+    "linguistic_focus": "Bornes de batería: limpios, apretados y protegidos con vaselina o grasa neutra.",
+    "vocabulary_hints": [
+      {
+        "word": "bornes de batería",
+        "ru": "клеммы аккумулятора"
+      },
+      {
+        "word": "vaselina / grasa neutra",
+        "ru": "вазелин / нейтральная смазка"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s36",
+    "statement_id": "T12_S36",
+    "section_num": 10,
+    "question_es": "Si por el tubo de escape de nuestro automóvil sale de manera permanente un humo espeso de color azulado o blanco-azulado con el motor caliente, ¿qué avería nos señala?",
+    "question_ru": "Если из выхлопной трубы прогретого автомобиля постоянно идет густой сизый или синеватый дым, на какую неисправность это указывает?",
+    "options_es": [
+      "Que el motor quema aceite lubricante en las cámaras de combustión.",
+      "Que el depósito contiene agua de condensación.",
+      "Que el filtro de partículas está realizando un ciclo normal de regeneración automática en marcha."
+    ],
+    "options_ru": [
+      "Что двигатель сжигает моторное масло в камерах сгорания.",
+      "Что в топливном баке накопился конденсат воды.",
+      "Что сажевый фильтр выполняет обычный цикл автоматической регенерации на ходу."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El humo azulado persistente denota paso y quema de aceite en los cilindros, provocado por holgura en los segmentos del pistón o guías de válvula.",
+    "explanation_ru": "Сизый (синеватый) дым из выхлопной трубы — безошибочный признак того, что мотор «жрет» и сжигает масло в цилиндрах.",
+    "trap_warning": "Сизый (голубоватый) дым = горит моторное масло! Черный дым = избыток топлива.",
+    "linguistic_focus": "Humo azulado: el motor quema aceite lubricante en los cilindros.",
+    "vocabulary_hints": [
+      {
+        "word": "humo azulado",
+        "ru": "сизый/синеватый дым"
+      },
+      {
+        "word": "quemar aceite",
+        "ru": "сжигать масло"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s37",
+    "statement_id": "T12_S37",
+    "section_num": 10,
+    "question_es": "¿Qué defecto mecánico suele revelar la emisión continuada de humo negro por el tubo de escape de un vehículo al acelerar?",
+    "question_ru": "Какую механическую проблему обычно выявляет постоянный выброс черного дыма из выхлопной трубы при разгоне?",
+    "options_es": [
+      "Que el circuito de refrigeración ha sufrido una fuga de anticongelante hacia la cámara de combustión.",
+      "Mezcla demasiado rica en combustible o filtro de aire sucio u obstruido.",
+      "Que el motor quema aceite por desgaste de segmentos."
+    ],
+    "options_ru": [
+      "Что в системе охлаждения произошла утечка антифриза в камеру сгорания.",
+      "Слишком богатую топливную смесь или грязный/забитый воздушный фильтр.",
+      "Что двигатель сжигает масло из-за износа колец."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El humo negro se debe a combustible mal quemado (hollín). La causa más frecuente es un filtro de aire tupido que no deja entrar suficiente oxígeno a la mezcla.",
+    "explanation_ru": "Черный дым — неполное сгорание топлива (сажа). Чаще всего виноват забитый воздушный фильтр, перекрывший кислород мотору.",
+    "trap_warning": "Черный дым = переобогащенная смесь или грязный воздушный фильтр (filtro de aire sucio)!",
+    "linguistic_focus": "Humo negro: mala combustión, mezcla rica o filtro de aire sucio.",
+    "vocabulary_hints": [
+      {
+        "word": "humo negro",
+        "ru": "черный дым"
+      },
+      {
+        "word": "filtro de aire sucio",
+        "ru": "забитый воздушный фильтр"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t12_s38",
+    "statement_id": "T12_S38",
+    "section_num": 10,
+    "question_es": "¿Qué riesgos de seguridad vial y efectos directos ocasiona circular con los amortiguadores de la suspensión gastados o en mal estado?",
+    "question_ru": "К каким рискам безопасности и последствиям приводит езда с изношенными или неисправными амортизаторами?",
+    "options_es": [
+      "Aumenta la distancia de frenado hasta un 50%, provoca cabeceos y desgaste a parches en los neumáticos.",
+      "Reduce el consumo en autopista y acorta la distancia de frenado.",
+      "Desgasta únicamente el centro de la banda de rodadura en recta."
+    ],
+    "options_ru": [
+      "Увеличивает тормозной путь до 50%, вызывает раскачку кузова и пятнистый износ шин.",
+      "Снижает расход на автостраде и сокращает тормозной путь.",
+      "Изнашивает только центральную полосу протектора на прямой."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Los amortiguadores mantienen la rueda pegada al suelo. Si fallan, el coche bota, la frenada se alarga hasta un 50% y los neumáticos se gastan a parches irregulares.",
+    "explanation_ru": "Изношенные амортизаторы удлиняют тормозной путь до 50%! Колеса подпрыгивают, стираясь неравномерными «пятнами» (a parches).",
+    "trap_warning": "Плохие амортизаторы удлиняют тормозной путь ДО 50% и вызывают пятнистый износ шин (desgaste a parches)!",
+    "linguistic_focus": "Amortiguadores en mal estado: aumentan la distancia de frenado hasta un 50% y causan desgaste a parches.",
+    "vocabulary_hints": [
+      {
+        "word": "amortiguadores gastados",
+        "ru": "изношенные амортизаторы"
+      },
+      {
+        "word": "hasta un 50% más",
+        "ru": "до 50% длиннее"
+      },
+      {
+        "word": "desgaste a parches",
+        "ru": "пятнистый износ шин"
+      }
+    ],
+    "is_trap": false
+  }
+]

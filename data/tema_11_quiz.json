@@ -1,0 +1,1256 @@
+[
+  {
+    "id": "quiz_t11_s01",
+    "statement_id": "T11_S01",
+    "section_num": 1,
+    "question_es": "¿En qué porcentaje aproximado interviene el factor humano como causa determinante o desencadenante en los accidentes de tráfico?",
+    "question_ru": "В каком примерном проценте случаев человеческий фактор выступает определяющей или запускающей причиной дорожно-транспортных происшествий?",
+    "options_es": [
+      "En entre el 70% y el 90% de los accidentes de tráfico.",
+      "En menos del 20%, siendo la mayoría debidos a fallos mecánicos imprevistos.",
+      "Exactamente en el 50%, repartiéndose a partes iguales con el mal estado del asfalto."
+    ],
+    "options_ru": [
+      "В пределах от 70% до 90% всех дорожно-транспортных происшествий.",
+      "Менее чем в 20%, так как большинство аварий вызваны непредвиденными поломками машин.",
+      "Ровно в 50%, разделяясь поровну с плохим состоянием асфальта."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El factor humano (distracciones, alcohol, velocidad, fatiga) está presente como causa principal en entre el 70% y el 90% de los siniestros viales.",
+    "explanation_ru": "Человеческий фактор (ошибки, алкоголь, скорость, телефон) виновен в 70–90% всех аварий на дорогах.",
+    "trap_warning": "Человеческий фактор — причина от 70% до 90% всех ДТП!",
+    "linguistic_focus": "Factor humano: causa determinante en entre el 70% y el 90% de los accidentes.",
+    "vocabulary_hints": [
+      {
+        "word": "factor humano",
+        "ru": "человеческий фактор"
+      },
+      {
+        "word": "entre el 70% y el 90%",
+        "ru": "от 70% до 90%"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s02",
+    "statement_id": "T11_S02",
+    "section_num": 1,
+    "question_es": "¿En qué tipo de vías interurbanas se produce el mayor porcentaje de víctimas mortales en accidentes de tráfico?",
+    "question_ru": "На каких загородных дорогах погибает наибольший процент людей в дорожно-транспортных происшествиях?",
+    "options_es": [
+      "En autopistas y autovías, debido a las elevadas velocidades máximas permitidas.",
+      "En carreteras convencionales (más del 75% de fallecidos).",
+      "En travesías urbanas al producirse atropellos en intersecciones y pasos de peatones."
+    ],
+    "options_ru": [
+      "На автомагистралях и автострадах из-за высоких разрешенных скоростей.",
+      "На обычных загородных дорогах (более 75% погибших).",
+      "На городских транзитных участках при наездах на перекрестках и переходах."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Las carreteras convencionales son las más mortíferas: concentran más del 75% de las muertes en carretera por colisiones frontales y salidas de vía.",
+    "explanation_ru": "Более 75% смертей на дорогах Испании происходит на обычных загородных трассах (carreteras convencionales) из-за лобовых ударов.",
+    "trap_warning": "Самые опасные дороги по числу смертей — обычные загородные трассы (75% погибших), а не автострады!",
+    "linguistic_focus": "Carreteras convencionales: concentran más del 75% de las víctimas mortales.",
+    "vocabulary_hints": [
+      {
+        "word": "carreteras convencionales",
+        "ru": "обычные загородные трассы"
+      },
+      {
+        "word": "víctimas mortales (75%)",
+        "ru": "погибшие (свыше 75%)"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s03",
+    "statement_id": "T11_S03",
+    "section_num": 2,
+    "question_es": "¿Están obligados a detenerse y prestar auxilio los usuarios que presencien un accidente de tráfico?",
+    "question_ru": "Обязаны ли остановиться и оказать помощь участники дорожного движения, ставшие очевидцами ДТП?",
+    "options_es": [
+      "Sí, cuando se trate de profesionales sanitarios, agentes de la autoridad o personal de emergencias.",
+      "Sí, salvo que la ayuda médica y policial ya esté organizada en el lugar.",
+      "Sí, cuando hayan estado directamente implicados en el choque."
+    ],
+    "options_ru": [
+      "Да, когда речь идет о медработниках, представителях власти или сотрудниках экстренных служб.",
+      "Да, если только медицинская и полицейская помощь уже не организована на месте.",
+      "Да, когда они непосредственно участвовали в столкновении."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Todo usuario que presencie un accidente está legalmente obligado a detenerse y ayudar, salvo que los servicios de rescate ya estén actuando en el lugar.",
+    "explanation_ru": "Обязанность помощи всеобщая. Единственное исключение — если скорая помощь и полиция уже работают на месте аварии.",
+    "trap_warning": "Помогать обязаны ВСЕ свидетели, пока на месте нет скорой помощи!",
+    "linguistic_focus": "Obligación de auxilio: universal salvo que la ayuda esté organizada.",
+    "vocabulary_hints": [
+      {
+        "word": "obligados a auxiliar",
+        "ru": "обязаны оказать помощь"
+      },
+      {
+        "word": "salvo que esté organizada",
+        "ru": "если только помощь не организована"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s04",
+    "statement_id": "T11_S04",
+    "section_num": 2,
+    "question_es": "No socorrer a una víctima desamparada y en peligro grave tras provocar un accidente por imprudencia, ¿cómo está tipificado legalmente?",
+    "question_ru": "Неоказание помощи беспомощному пострадавшему в смертельной опасности после совершения ДТП по неосторожности, как квалифицируется законом?",
+    "options_es": [
+      "Delito de omisión del deber de socorro, con prisión de hasta cuatro años.",
+      "Infracción administrativa grave sancionada con 500 euros de multa y pérdida de 6 puntos del carné.",
+      "Falta reglamentaria leve con multa de 100 euros."
+    ],
+    "options_ru": [
+      "Преступление (оставление в опасности), с лишением свободы до четырех лет.",
+      "Грубое административное правонарушение со штрафом 500 евро и лишением 6 баллов.",
+      "Легкое нарушение регламента со штрафом 100 евро."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Omitir el auxilio a una víctima en peligro grave constituye delito penal de omisión del deber de socorro (art. 195 CP), castigado con prisión de 6 meses a 4 años.",
+    "explanation_ru": "Оставление в опасности (omisión del deber de socorro) — это тяжкое уголовное преступление, наказываемое тюремным заключением до 4 лет!",
+    "trap_warning": "Побег с места ДТП без помощи — это ТЮРЬМА (delito penal), а не просто штраф!",
+    "linguistic_focus": "Delito de omisión del deber de socorro: penas de prisión de hasta 4 años en el Código Penal.",
+    "vocabulary_hints": [
+      {
+        "word": "omisión del deber de socorro",
+        "ru": "оставление в опасности"
+      },
+      {
+        "word": "penas de prisión",
+        "ru": "тюремное заключение"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s05",
+    "statement_id": "T11_S05",
+    "section_num": 2,
+    "question_es": "Si al aproximarnos a un accidente observamos que la Guardia Civil y las ambulancias ya están atendiendo a los heridos en la calzada, ¿qué debemos hacer?",
+    "question_ru": "Если при приближении к аварии мы видим, что Гражданская гвардия и скорая помощь уже работают на месте, что мы обязаны сделать?",
+    "options_es": [
+      "Continuar la marcha con precaución sin curiosear (evitando el efecto mirón) para no causar retenciones.",
+      "Detener el turismo en el arcén para ofrecer ayuda complementaria.",
+      "Conectar la luz de emergencia y pasar a menos de 10 km/h mirando el siniestro."
+    ],
+    "options_ru": [
+      "Осторожно продолжить движение без любопытства (избегая эффекта зеваки), чтобы не создавать пробок.",
+      "Остановиться на обочине, чтобы предложить дополнительную помощь.",
+      "Включить аварийку и проезжать со скоростью ниже 10 км/ч, осматривая ДТП."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Cuando la ayuda ya está organizada, los conductores deben seguir su marcha con precaución; pararse a mirar (efecto mirón) genera atascos y colisiones por alcance.",
+    "explanation_ru": "Если скорая и полиция уже на месте, останавливаться и глазеть ЗАПРЕЩЕНО. Проезжайте аккуратно мимо, чтобы не спровоцировать новую аварию.",
+    "trap_warning": "Когда помощь уже организована, останавливаться ЗАПРЕЩЕНО (бороться с «эффектом зеваки»)!",
+    "linguistic_focus": "Ayuda organizada: continuar la marcha con precaución y evitar el efecto mirón.",
+    "vocabulary_hints": [
+      {
+        "word": "efecto mirón",
+        "ru": "«эффект зеваки» (торможение из любопытства)"
+      },
+      {
+        "word": "continuar la marcha",
+        "ru": "продолжить движение без остановки"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s06",
+    "statement_id": "T11_S06",
+    "section_num": 3,
+    "question_es": "¿Cuál es el orden cronológico estricto e inmutable de actuación que compone el protocolo P.A.S. ante un siniestro vial?",
+    "question_ru": "Каков строгий и неизменный хронологический порядок действий по протоколу P.A.S. при обнаружении ДТП?",
+    "options_es": [
+      "1º Socorrer a las víctimas más graves -> 2º Avisar a los servicios de emergencias -> 3º Proteger la zona.",
+      "1º Proteger el lugar -> 2º Avisar al 112 -> 3º Socorrer a las víctimas.",
+      "1º Avisar al 112 -> 2º Socorrer -> 3º Proteger los coches."
+    ],
+    "options_ru": [
+      "1º Помочь тяжелораненым -> 2º Вызвать экстренные службы -> 3º Оградить зону.",
+      "1º Защитить место (Proteger) -> 2º Вызвать 112 (Avisar) -> 3º Помочь (Socorrer).",
+      "1º Позвонить 112 -> 2º Помочь -> 3º Оградить машины."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El protocolo P.A.S. exige siempre el orden: 1º Proteger (para no ser atropellado), 2º Avisar al 112 (para que vengan los médicos) y 3º Socorrer.",
+    "explanation_ru": "Порядок PAS незыблем: сначала Proteger (защитить себя и других), затем Avisar (звонок 112) и только потом Socorrer (помощь).",
+    "trap_warning": "Сначала ЗАЩИТИТЬ (P), потом ВЫЗВАТЬ 112 (A), потом ПОМОЧЬ (S)! Не спасать до защиты!",
+    "linguistic_focus": "Protocolo P.A.S.: 1º Proteger, 2º Avisar, 3º Socorrer.",
+    "vocabulary_hints": [
+      {
+        "word": "protocolo P.A.S.",
+        "ru": "протокол P.A.S."
+      },
+      {
+        "word": "orden cronológico inmutable",
+        "ru": "неизменный порядок действий"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t11_s07",
+    "statement_id": "T11_S07",
+    "section_num": 3,
+    "question_es": "Durante la fase 'P' (Proteger), al aproximarnos a los vehículos accidentados, ¿qué medidas de seguridad inmediatas debemos adoptar?",
+    "question_ru": "Во время фазы «P» (Proteger) при подходе к разбитым автомобилям какие меры безопасности мы обязаны принять немедленно?",
+    "options_es": [
+      "Dar marcha atrás y alejarse si se percibe olor a combustible.",
+      "Retirar los coches siniestrados empujándolos fuera de la vía.",
+      "Inmovilizar los vehículos, apagar los motores y prohibir fumar o hacer fuego cerca."
+    ],
+    "options_ru": [
+      "Сдать назад и уехать, если чувствуется запах топлива.",
+      "Убрать разбитые машины, откатив их за пределы дороги.",
+      "Зафиксировать машины, заглушить двигатели и запретить курение и огонь поблизости."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En la fase Proteger es vital apagar los motores quitando el contacto y prohibir fumar para evitar explosiones por derrames de combustible.",
+    "explanation_ru": "Заглушить моторы и запретить курение — базовые действия фазы Proteger для предотвращения взрыва пролитого бензина.",
+    "trap_warning": "Выключить зажигание и категорически запретить курить — основа фазы Proteger!",
+    "linguistic_focus": "Fase Proteger: cortar el encendido de los motores y prohibición terminante de fumar.",
+    "vocabulary_hints": [
+      {
+        "word": "cortar el encendido",
+        "ru": "выключить зажигание"
+      },
+      {
+        "word": "prohibir terminantemente fumar",
+        "ru": "категорически запретить курить"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s08",
+    "statement_id": "T11_S08",
+    "section_num": 3,
+    "question_es": "Al detenernos para auxiliar en una carretera interurbana, ¿en qué momento debemos ponernos el chaleco reflectante?",
+    "question_ru": "Остановившись для оказания помощи на загородной дороге, в какой момент мы обязаны надеть светоотражающий жилет?",
+    "options_es": [
+      "Dentro del vehículo, antes de pisar la calzada o el arcén.",
+      "Una vez que hayamos descendido a la calzada y abierto el maletero para sacarlo.",
+      "Al bajar al arcén, pero cuando el accidente ocurra de noche o con baja visibilidad."
+    ],
+    "options_ru": [
+      "Внутри салона, еще до выхода на проезжую часть или обочину.",
+      "После выхода на дорогу и открытия багажника, чтобы достать жилет.",
+      "При выходе на обочину, но когда авария произошла ночью или в плохую видимость."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El chaleco reflectante debe ponerse siempre dentro del habitáculo antes de descender del vehículo, para salir a la carretera siendo ya visible.",
+    "explanation_ru": "Убойная ловушка DGT: жилет надевается ВНУТРИ САЛОНА ДО выхода на дорогу! Идти за ним в багажник строго запрещено.",
+    "trap_warning": "Жилет надевается ВНУТРИ САЛОНА ДО выхода из машины!",
+    "linguistic_focus": "Chaleco reflectante: ponerse obligatoriamente dentro del habitáculo antes de descender.",
+    "vocabulary_hints": [
+      {
+        "word": "dentro del habitáculo",
+        "ru": "внутри салона автомобиля"
+      },
+      {
+        "word": "antes de descender",
+        "ru": "до выхода наружу"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s09",
+    "statement_id": "T11_S09",
+    "section_num": 3,
+    "question_es": "Si utilizamos los triángulos de preseñalización de peligro para señalizar un accidente en una carretera convencional de doble sentido, ¿cómo deben colocarse?",
+    "question_ru": "Если мы используем аварийные треугольники для обозначения ДТП на двухполосной загородной дороге с двусторонним движением, как они должны быть установлены?",
+    "options_es": [
+      "Dos triángulos: uno delante y otro detrás, a 50 m mínimo y visibles a 100 m.",
+      "Dos triángulos colocados ambos detrás del vehículo siniestrado en el arcén derecho a 50 y 100 metros.",
+      "Un solo triángulo detrás a 50 metros del parachoques."
+    ],
+    "options_ru": [
+      "Два треугольника: спереди и сзади, минимум за 50 м и видимые за 100 м.",
+      "Два треугольника, оба позади разбитой машины на правой обочине на расстоянии 50 и 100 метров.",
+      "Один треугольник сзади на расстоянии 50 метров от бампера."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En vías de doble sentido sin mediana se colocan dos triángulos (delante y detrás) a un mínimo de 50 metros cada uno, visibles a 100 metros.",
+    "explanation_ru": "На двусторонней дороге ставятся ДВА треугольника (спереди и сзади) на расстоянии от 50 метров, видимые за 100 метров.",
+    "trap_warning": "На двусторонней дороге — ДВА треугольника (спереди и сзади) минимум за 50 метров!",
+    "linguistic_focus": "Triángulos en vía de doble sentido: uno por delante y otro por detrás a un mínimo de 50 metros.",
+    "vocabulary_hints": [
+      {
+        "word": "vía de doble sentido",
+        "ru": "дорога с двусторонним движением"
+      },
+      {
+        "word": "mínimo de 50 metros",
+        "ru": "не менее 50 метров"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s10",
+    "statement_id": "T11_S10",
+    "section_num": 3,
+    "question_es": "Al llamar al teléfono de emergencias 112 para alertar de un accidente, ¿cuál de los siguientes datos es el más crítico e imprescindible?",
+    "question_ru": "При звонке в службу спасения 112 для вызова помощи на место ДТП какая информация является наиболее критичной и обязательной?",
+    "options_es": [
+      "El número de matrícula, la marca y el modelo de todos los vehículos implicados.",
+      "La localización exacta (vía, punto kilométrico y sentido).",
+      "Los datos personales de los conductores para verificar la vigencia del seguro."
+    ],
+    "options_ru": [
+      "Государственные номера, марку и модель всех участвующих автомобилей.",
+      "Точное место (дорога, километровый знак и направление).",
+      "Личные данные водителей для проверки действия страховых полисов."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Sin la localización exacta (carretera, PK y sentido) las ambulancias no pueden llegar. Es el dato inicial más crítico que se debe facilitar.",
+    "explanation_ru": "Самое важное для диспетчера 112 — точные координаты: номер дороги, километровый столбик (PK) и направление движения.",
+    "trap_warning": "Главное при звонке 112 — ТОЧНОЕ МЕСТО (дорога, PK и направление)!",
+    "linguistic_focus": "Avisar al 112: la localización exacta (carretera, punto kilométrico y sentido) es prioritaria.",
+    "vocabulary_hints": [
+      {
+        "word": "punto kilométrico (PK)",
+        "ru": "километровый столб"
+      },
+      {
+        "word": "sentido de la marcha",
+        "ru": "направление движения"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s11",
+    "statement_id": "T11_S11",
+    "section_num": 3,
+    "question_es": "En un accidente con múltiples heridos, encontramos a una persona que grita desesperadamente de dolor por un brazo roto y a otra que yace inmóvil y en silencio. ¿A quién debemos atender primero?",
+    "question_ru": "В ДТП с несколькими пострадавшими один человек отчаянно кричит от боли из-за сломанной руки, а другой лежит неподвижно и молчит. Кому мы обязаны оказать помощь в первую очередь?",
+    "options_es": [
+      "Al que yace inmóvil y en silencio, pues puede estar inconsciente o en parada cardiorrespiratoria.",
+      "Al que grita, pues sus gritos indican mayor gravedad inmediata.",
+      "A ninguno de los dos hasta que llegue la ambulancia medicalizada."
+    ],
+    "options_ru": [
+      "Лежащему неподвижно и молча, так как он может быть без сознания или в остановке сердца.",
+      "Кричащему, поскольку крики указывают на большую непосредственную опасность.",
+      "Никому из них до прибытия реанимобиля скорой помощи."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La regla de oro del triaje: el que grita está consciente y tiene la vía aérea abierta; el que calla e inmóvil puede estar muriendo asfixiado o en paro cardíaco.",
+    "explanation_ru": "Тот, кто кричит — дышит и в сознании. Тот, кто молчит — может умирать от остановки сердца или удушья. Спасают сначала «тихого»!",
+    "trap_warning": "Сначала спасают тех, кто МОЛЧИТ и не двигается, а НЕ тех, кто громко кричит!",
+    "linguistic_focus": "Triaje: atender primero a las víctimas inconscientes o silenciosas antes que a los que gritan.",
+    "vocabulary_hints": [
+      {
+        "word": "yace inmóvil y en silencio",
+        "ru": "лежит неподвижно и в тишине"
+      },
+      {
+        "word": "el que grita respira",
+        "ru": "тот, кто кричит — дышит"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t11_s12",
+    "statement_id": "T11_S12",
+    "section_num": 4,
+    "question_es": "Como norma general, ¿está permitido sacar o mover a un herido del interior del habitáculo de un turismo accidentado?",
+    "question_ru": "По общему правилу, разрешено ли извлекать или перемещать раненого из салона разбитого легкового автомобиля?",
+    "options_es": [
+      "Sí, conviene extraer a los heridos cuanto antes para tumbarlos cómodamente en el arcén derecho.",
+      "Sí, si el herido está consciente y solicita salir.",
+      "No, salvo peligro inminente para su vida (incendio o explosión)."
+    ],
+    "options_ru": [
+      "Да, раненых следует вытащить как можно скорее и удобно уложить на правой обочине.",
+      "Да, если раненый в сознании и просит выйти.",
+      "Нет, кроме непосредственной угрозы жизни (пожар или взрыв)."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Nunca se debe mover a un herido para no agravar posibles lesiones vertebrales, salvo riesgo inminente de muerte (fuego, explosión o parada que exija RCP).",
+    "explanation_ru": "Раненых НЕЛЬЗЯ трогать и вытаскивать из машины из-за риска перелома позвоночника, кроме ситуации пожара или взрыва!",
+    "trap_warning": "НЕ извлекайте раненого из машины, если нет угрозы пожара или взрыва!",
+    "linguistic_focus": "Prohibición de mover al herido: salvo peligro inminente como incendio o explosión.",
+    "vocabulary_hints": [
+      {
+        "word": "prohibido mover al herido",
+        "ru": "запрещено перемещать раненого"
+      },
+      {
+        "word": "riesgo real de incendio o explosión",
+        "ru": "реальный риск пожара или взрыва"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s13",
+    "statement_id": "T11_S13",
+    "section_num": 4,
+    "question_es": "Al socorrer a un motorista accidentado que yace en la calzada, ¿debemos quitarle el casco de protección?",
+    "question_ru": "Оказывая помощь упавшему мотоциклисту на проезжей части, обязаны ли мы снять с него защитный шлем?",
+    "options_es": [
+      "Sí, cuando el motorista lleve un casco integral que dificulte hablar con él.",
+      "Sí, conviene retirarlo de inmediato para facilitar que respire aire fresco.",
+      "No, salvo que sea personal sanitario especializado."
+    ],
+    "options_ru": [
+      "Да, когда на мотоциклисте закрытый шлем, мешающий общаться с ним.",
+      "Да, его следует снять немедленно, чтобы облегчить поступление свежего воздуха.",
+      "Нет, если вы не являетесь специализированным медработником."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Jamás se debe quitar el casco a un motorista: cualquier tirón o giro puede fracturar las vértebras cervicales y seccionar la médula espinal.",
+    "explanation_ru": "НИКОГДА не снимайте шлем с мотоциклиста! Это смертельно опасно и приводит к разрыву спинного мозга.",
+    "trap_warning": "Шлем с мотоциклиста НИКОГДА НЕ СНИМАЮТ (только медики)!",
+    "linguistic_focus": "Motoristas accidentados: jamás quitar el casco de protección.",
+    "vocabulary_hints": [
+      {
+        "word": "jamás quitar el casco",
+        "ru": "никогда не снимать шлем"
+      },
+      {
+        "word": "sección medular",
+        "ru": "разрыв спинного мозга"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t11_s14",
+    "statement_id": "T11_S14",
+    "section_num": 4,
+    "question_es": "Un herido grave en un accidente nos pide agua con insistencia porque tiene mucha sed. ¿Qué debemos hacer?",
+    "question_ru": "Тяжелораненый в аварии настойчиво просит дать ему воды, так как испытывает сильную жажду. Что мы должны сделать?",
+    "options_es": [
+      "Darle pequeños sorbos de agua templada sin gas para prevenir un cuadro de deshidratación aguda.",
+      "No darle de beber; como mucho, humedecerle los labios con una gasa.",
+      "Darle una bebida azucarada o café para reanimarlo."
+    ],
+    "options_ru": [
+      "Дать ему маленькие глотки теплой негазированной воды во избежание обезвоживания.",
+      "Не давать пить; максимум — смочить губы влажной салфеткой.",
+      "Дать сладкий напиток или кофе для приведения в чувство."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Está prohibido dar agua a los heridos: puede provocar asfixia por vómito y anula la anestesia si tienen que operarlo de urgencia. Solo se humedecen los labios.",
+    "explanation_ru": "Поить раненого водой ЗАПРЕЩЕНО: он может захлебнуться рвотой, и ему нельзя будет дать наркоз на операции. Можно только смочить губы.",
+    "trap_warning": "НЕ поите раненого водой! Можно только слегка смочить губы салфеткой.",
+    "linguistic_focus": "Prohibición de dar líquidos: jamás dar agua a un herido, solo humedecer los labios.",
+    "vocabulary_hints": [
+      {
+        "word": "no darle de beber",
+        "ru": "не давать пить"
+      },
+      {
+        "word": "humedecer los labios con una gasa",
+        "ru": "смочить губы марлей"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s15",
+    "statement_id": "T11_S15",
+    "section_num": 4,
+    "question_es": "Si una víctima presenta un trozo de cristal o un hierro profundamente clavado en el muslo, ¿debemos retirarlo?",
+    "question_ru": "Если у пострадавшего в бедро глубоко воткнулся кусок стекла или арматуры, должны ли мы вытащить его?",
+    "options_es": [
+      "Sí, extrayéndolo con un movimiento firme y continuo para poder aplicar presión directa sobre la herida.",
+      "Sí, si sobresale menos de cinco centímetros.",
+      "No, no debe extraerse porque tapona la hemorragia; hay que inmovilizarlo."
+    ],
+    "options_ru": [
+      "Да, вытащив уверенным движением, чтобы затем прижать рану напрямую.",
+      "Да, если предмет выступает менее чем на пять сантиметров.",
+      "Нет, вынимать нельзя, так как он сдерживает кровь; нужно зафиксировать его."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Nunca se retiran objetos clavados: hacen de tapón en vasos sanguíneos rotos. Si se quitan, el herido puede desangrarse en segundos.",
+    "explanation_ru": "Воткнутые предметы НЕЛЬЗЯ вытаскивать! Они затыкают пробитые сосуды. Выдергивание приведет к мгновенной смерти от потери крови.",
+    "trap_warning": "НИКОГДА не вытаскивайте воткнутые предметы (осколки, железо) из тела!",
+    "linguistic_focus": "Objetos clavados: jamás extraerlos, inmovilizarlos para evitar hemorragias mortales.",
+    "vocabulary_hints": [
+      {
+        "word": "jamás extraer objetos clavados",
+        "ru": "никогда не извлекать воткнутые предметы"
+      },
+      {
+        "word": "efecto tapón",
+        "ru": "эффект пробки против кровотечения"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s16",
+    "statement_id": "T11_S16",
+    "section_num": 4,
+    "question_es": "¿Es correcto meter a un herido grave de tráfico en los asientos traseros de nuestro turismo para llevarlo rápidamente al hospital?",
+    "question_ru": "Правильно ли усадить тяжелораненого в ДТП человека на заднее сиденье своей машины, чтобы срочно отвезти его в больницу?",
+    "options_es": [
+      "Sí, si el hospital está a menos de diez kilómetros.",
+      "Sí, resulta preferible trasladarlo de inmediato en nuestro turismo para ahorrar tiempo de espera.",
+      "No, no deben trasladarse en coches particulares; hay que esperar la ambulancia."
+    ],
+    "options_ru": [
+      "Да, если больница находится ближе десяти километров.",
+      "Да, предпочтительнее сразу отвезти на своей машине, чтобы не терять время на ожидание.",
+      "Нет, нельзя перевозить на частных авто; нужно ждать скорую помощь."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En vehículos particulares no se puede inmovilizar la columna ni dar soporte vital: doblar a un herido en un coche particular puede dejarlo tetrapléjico o matarlo en ruta.",
+    "explanation_ru": "Перевозить тяжелораненого в своей легковушке ЗАПРЕЩЕНО. Любая кочка на дороге сломает ему шею. Ждите реанимобиль скорой помощи!",
+    "trap_warning": "НЕ везите раненого на своей машине! Ждите специализированную скорую помощь.",
+    "linguistic_focus": "Traslado de heridos: no realizarlo en vehículos particulares, esperar ambulancia medicalizada.",
+    "vocabulary_hints": [
+      {
+        "word": "no trasladar en vehículos particulares",
+        "ru": "не перевозить на личных авто"
+      },
+      {
+        "word": "ambulancia medicalizada",
+        "ru": "реанимационная скорая помощь"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s17",
+    "statement_id": "T11_S17",
+    "section_num": 5,
+    "question_es": "¿Cuál es el orden riguroso de exploración de las constantes vitales en un herido?",
+    "question_ru": "Каков строгий порядок проверки жизненно важных функций у пострадавшего?",
+    "options_es": [
+      "1º Pulso carotídeo -> 2º Respiración espontánea -> 3º Nivel de consciencia.",
+      "1º Consciencia -> 2º Respiración -> 3º Pulso o circulación.",
+      "1º Fracturas visibles -> 2º Nivel de consciencia -> 3º Reacción de las pupilas."
+    ],
+    "options_ru": [
+      "1º Пульс на сонной артерии -> 2º Спонтанное дыхание -> 3º Уровень сознания.",
+      "1º Сознание -> 2º Дыхание -> 3º Пульс или кровообращение.",
+      "1º Видимые переломы -> 2º Уровень сознания -> 3º Реакция зрачков."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El orden vital de evaluación es siempre: primero consciencia (¿responde?), segundo respiración (¿respira?) y tercero circulación/pulso.",
+    "explanation_ru": "Порядок проверки жизненных функций: 1) Сознание (реагирует ли?), 2) Дыхание (дышит ли?), 3) Пульс (есть ли кровообращение?).",
+    "trap_warning": "Порядок оценки: 1º Сознание -> 2º Дыхание -> 3º Пульс!",
+    "linguistic_focus": "Constantes vitales: secuencia 1º consciencia, 2º respiración, 3º circulación.",
+    "vocabulary_hints": [
+      {
+        "word": "consciencia",
+        "ru": "сознание"
+      },
+      {
+        "word": "respiración y pulso",
+        "ru": "дыхание и пульс"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s18",
+    "statement_id": "T11_S18",
+    "section_num": 5,
+    "question_es": "¿Cómo se realiza la maniobra 'frente-mentón' para abrir la vía aérea de un herido inconsciente?",
+    "question_ru": "Как выполняется прием «лоб-подбородок» (frente-mentón) для открытия дыхательных путей у человека без сознания?",
+    "options_es": [
+      "Girando la cabeza del herido 90 grados hacia el hombro izquierdo.",
+      "Introduciendo los dedos profundamente en la garganta para extraer la lengua.",
+      "Colocando una mano sobre la frente empujando hacia atrás y las yemas de la otra mano bajo la barbilla elevando el mentón."
+    ],
+    "options_ru": [
+      "Поворотом головы раненого на 90 градусов к левому плечу.",
+      "Введением пальцев глубоко в глотку, чтобы вытащить язык наружу.",
+      "Наложением одной руки на лоб с легким отклонением назад и пальцев другой руки под подбородок с подъемом подбородка вверх."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La maniobra frente-mentón hiperextiende con suavidad el cuello mediante una mano en la frente y dedos elevando la barbilla, evitando que la lengua tape la garganta.",
+    "explanation_ru": "Прием «лоб-подбородок»: одна рука на лоб назад, пальцы другой под подбородок вверх. Язык поднимается и освобождает дыхание.",
+    "trap_warning": "Никаких пальцев в рот! Дыхательные пути открываются приемом «лоб-подбородок»!",
+    "linguistic_focus": "Maniobra frente-mentón: mano en la frente y dedos elevando el mentón para despejar la vía aérea.",
+    "vocabulary_hints": [
+      {
+        "word": "maniobra frente-mentón",
+        "ru": "прием «лоб-подбородок»"
+      },
+      {
+        "word": "elevar el mentón",
+        "ru": "приподнять подбородок"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s19",
+    "statement_id": "T11_S19",
+    "section_num": 5,
+    "question_es": "¿Cuánto tiempo como máximo debemos dedicar a comprobar si un herido inconsciente respira mediante la técnica de 'Ver, Oír y Sentir'?",
+    "question_ru": "Сколько времени максимум мы должны потратить на проверку дыхания человека без сознания по правилу «Слышу, Вижу, Ощущаю»?",
+    "options_es": [
+      "30 segundos alternando entre la boca y el pulso carotídeo.",
+      "Al menos dos minutos completos para estar totalmente seguros.",
+      "Un máximo de 10 segundos."
+    ],
+    "options_ru": [
+      "30 секунд, чередуя проверку рта и сонной артерии.",
+      "Не менее двух полных минут для абсолютной уверенности.",
+      "Максимум 10 секунд."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La respiración se comprueba durante un máximo de 10 segundos. No se debe demorar más el inicio de la reanimación.",
+    "explanation_ru": "На проверку дыхания отводится МАКСИМУМ 10 секунд. Дольше ждать нельзя: мозг умирает без кислорода.",
+    "trap_warning": "Проверка дыхания длится МАКСИМУМ 10 СЕКУНД (не минуты)!",
+    "linguistic_focus": "Comprobación de respiración: máximo de 10 segundos con Ver, Oír y Sentir.",
+    "vocabulary_hints": [
+      {
+        "word": "máximo de 10 segundos",
+        "ru": "максимум 10 секунд"
+      },
+      {
+        "word": "Ver, Oír y Sentir",
+        "ru": "Слышу, Вижу, Ощущаю"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s20",
+    "statement_id": "T11_S20",
+    "section_num": 5,
+    "question_es": "¿A qué heridos se debe colocar obligatoriamente en la Posición Lateral de Seguridad (PLS)?",
+    "question_ru": "Каких пострадавших необходимо обязательно переводить в устойчивое боковое положение (PLS)?",
+    "options_es": [
+      "A los heridos que están inconscientes pero RESPIRAN con normalidad.",
+      "A los heridos que están conscientes y tienen fracturas abiertas en las piernas.",
+      "A los heridos que no respiran para preparar las compresiones de RCP."
+    ],
+    "options_ru": [
+      "Пострадавших, которые находятся без сознания, но ДЫШАТ нормально.",
+      "Раненых, которые находятся в сознании и имеют открытые переломы ног.",
+      "Пострадавших, которые не дышат, для подготовки к массажу сердца."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La PLS (posición lateral de seguridad) se aplica exclusivamente a personas inconscientes que SÍ respiran, para evitar que se asfixien con vómitos o con la lengua.",
+    "explanation_ru": "Боковое положение (PLS) применяется ТОЛЬКО если человек без сознания, но ДЫШИТ! Если не дышит — кладут на спину для реанимации.",
+    "trap_warning": "Положение на боку (PLS) — ТОЛЬКО если пострадавший БЕЗ СОЗНАНИЯ, но ДЫШИТ!",
+    "linguistic_focus": "Posición Lateral de Seguridad (PLS): para heridos inconscientes que respiran con normalidad.",
+    "vocabulary_hints": [
+      {
+        "word": "inconsciente pero respira",
+        "ru": "без сознания, но дышит"
+      },
+      {
+        "word": "Posición Lateral de Seguridad (PLS)",
+        "ru": "устойчивое боковое положение"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s21",
+    "statement_id": "T11_S21",
+    "section_num": 6,
+    "question_es": "¿Cuál es la pauta reglamentaria de compresiones e insuflaciones en la Reanimación Cardiopulmonar (RCP) para adultos?",
+    "question_ru": "Какова нормативная схема соотношения нажатий на грудину и вдохов при сердечно-легочной реанимации (СЛР) у взрослых?",
+    "options_es": [
+      "30 compresiones seguidas de 2 insuflaciones (ritmo de 100-120 por minuto).",
+      "5 compresiones y 1 insuflación de forma rápida.",
+      "15 compresiones torácicas alternadas con 2 insuflaciones a un ritmo pausado de 60 a 80 por minuto."
+    ],
+    "options_ru": [
+      "30 компрессий и 2 вдоха (темп 100–120 нажатий в минуту).",
+      "5 компрессий и 1 вдох в быстром темпе.",
+      "15 компрессий грудной клетки с 2 вдохами в спокойном темпе 60–80 в минуту."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El estándar universal de RCP básica para adultos es 30 compresiones seguidas de 2 insuflaciones (30:2) a un ritmo de 100-120 por minuto.",
+    "explanation_ru": "Универсальный стандарт реанимации взрослых: 30 нажатий на грудину и 2 вдоха (30:2) со скоростью 100–120 нажатий в минуту.",
+    "trap_warning": "Схема СЛР: 30 нажатий : 2 вдоха со скоростью 100-120 в минуту!",
+    "linguistic_focus": "Pauta universal de RCP: 30 compresiones torácicas y 2 insuflaciones (30:2).",
+    "vocabulary_hints": [
+      {
+        "word": "30 compresiones y 2 insuflaciones",
+        "ru": "30 нажатий и 2 вдоха"
+      },
+      {
+        "word": "100 a 120 compresiones por minuto",
+        "ru": "100-120 нажатий в минуту"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s22",
+    "statement_id": "T11_S22",
+    "section_num": 6,
+    "question_es": "Durante el masaje cardíaco de una RCP en un adulto, ¿cuánto debe descender el esternón en cada compresión?",
+    "question_ru": "Во время непрямого массажа сердца взрослого человека на какую глубину должна продавливаться грудина при каждом нажатии?",
+    "options_es": [
+      "Apenas 2 centímetros para no romper ninguna costilla.",
+      "Al menos 10 centímetros para alcanzar el ventrículo izquierdo.",
+      "Entre 5 y 6 centímetros en adultos."
+    ],
+    "options_ru": [
+      "Всего 2 сантиметра, чтобы не сломать ребра.",
+      "Не менее 10 сантиметров, чтобы достать до левого желудочка.",
+      "От 5 до 6 сантиметров у взрослых."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La profundidad correcta de compresión en un adulto es de entre 5 y 6 cm, permitiendo que el pecho vuelva a su posición original tras cada compresión.",
+    "explanation_ru": "Глубина продавливания грудной клетки взрослого человека при массаже сердца составляет строго от 5 до 6 см.",
+    "trap_warning": "Глубина продавливания груди при массаже сердца — от 5 до 6 см!",
+    "linguistic_focus": "Compresiones torácicas: profundidad reglamentaria de entre 5 y 6 cm en adultos.",
+    "vocabulary_hints": [
+      {
+        "word": "descender entre 5 y 6 cm",
+        "ru": "продавливать на 5-6 см"
+      },
+      {
+        "word": "esternón",
+        "ru": "грудина"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s23",
+    "statement_id": "T11_S23",
+    "section_num": 6,
+    "question_es": "Si un auxiliador que debe socorrer a una víctima en parada cardiorrespiratoria no se siente capaz o no desea realizar el boca a boca por presencia de sangre, ¿qué debe hacer?",
+    "question_ru": "Если спасатель на месте аварии не умеет или не хочет делать искусственное дыхание «рот в рот» из-за крови на лице, что он обязан предпринять?",
+    "options_es": [
+      "Realizar compresiones torácicas continuas a un ritmo de 100 a 120 por minuto.",
+      "Suspender la reanimación y colocar a la víctima en posición lateral de seguridad hasta que llegue la ambulancia.",
+      "Estimular al herido dándole golpes suaves en las mejillas."
+    ],
+    "options_ru": [
+      "Выполнять непрерывные компрессии грудной клетки с частотой 100–120 в минуту.",
+      "Прекратить реанимацию и уложить пострадавшего в боковое положение до прибытия скорой помощи.",
+      "Приводить раненого в чувство легкими похлопываниями по щекам."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Si no se puede o no se quiere hacer ventilación boca a boca, se debe realizar RCP solo con compresiones torácicas continuas (100-120 cpm).",
+    "explanation_ru": "Если дыхание «рот в рот» невозможно или неприятно — делайте ТОЛЬКО компрессии груди (массаж сердца) непрерывно со скоростью 100-120 в минуту!",
+    "trap_warning": "Если не можете делать «рот в рот» — делайте НЕПРЕРЫВНЫЙ МАССАЖ СЕРДЦА без пауз!",
+    "linguistic_focus": "RCP solo con las manos: compresiones torácicas continuas a 100-120 por minuto.",
+    "vocabulary_hints": [
+      {
+        "word": "compresiones torácicas continuas",
+        "ru": "непрерывный массаж сердца"
+      },
+      {
+        "word": "ritmo de 100 a 120 por minuto",
+        "ru": "темп 100-120 нажатий в минуту"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s24",
+    "statement_id": "T11_S24",
+    "section_num": 6,
+    "question_es": "Al utilizar un Desfibrilador Externo Semiautomático (DESA) con un herido en parada cardíaca, ¿qué precaución de seguridad capital debemos observar?",
+    "question_ru": "При использовании автоматического дефибриллятора (DESA) у человека с остановкой сердца какую главнейшую меру безопасности необходимо соблюдать?",
+    "options_es": [
+      "Sujetar firmemente la cabeza y los hombros durante la descarga.",
+      "Humedecer el pecho del herido con agua para mejorar el contacto.",
+      "Asegurarse de que nadie toque al herido durante el análisis del ritmo y la descarga eléctrica."
+    ],
+    "options_ru": [
+      "Крепко удерживать голову и плечи пострадавшего во время разряда.",
+      "Смочить грудь пострадавшего водой для улучшения контакта.",
+      "Убедиться, что никто не касается раненого во время анализа ритма и разряда."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Es fundamental gritar '¡Nadie toque!' y verificar que nadie roza al paciente durante el análisis y la descarga del DESA para evitar descargas accidentales al rescatador.",
+    "explanation_ru": "Никто не должен прикасаться к телу во время анализа ритма и разряда дефибриллятора, иначе спасателя самого ударит током!",
+    "trap_warning": "Во время разряда дефибриллятора НИКТО НЕ ДОЛЖЕН КАСАТЬСЯ пострадавшего!",
+    "linguistic_focus": "Desfibrilador DESA: nadie debe tocar al herido durante el análisis ni la descarga.",
+    "vocabulary_hints": [
+      {
+        "word": "nadie toque al herido",
+        "ru": "никто не прикасается к пострадавшему"
+      },
+      {
+        "word": "administración de la descarga",
+        "ru": "подача электрического разряда"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s25",
+    "statement_id": "T11_S25",
+    "section_num": 7,
+    "question_es": "Al atender una herida que sangra abundantemente en el brazo, la gasa colocada se empapa por completo de sangre a los dos minutos. ¿Qué debemos hacer?",
+    "question_ru": "При обработке сильно кровоточащей раны на руке марлевая салфетка полностью пропиталась кровью через две минуты. Что мы обязаны сделать?",
+    "options_es": [
+      "Retirar rápidamente la gasa empapada para limpiar la herida con agua oxigenada y aplicar un vendaje nuevo.",
+      "Colocar nuevas gasas encima sin retirar la primera, manteniendo presión directa.",
+      "Aflojar la presión para que la sangre coagule al aire."
+    ],
+    "options_ru": [
+      "Быстро снять промокшую салфетку, промыть рану перекисью и наложить свежую повязку.",
+      "Наложить новые салфетки поверх первой, не снимая ее, и продолжать давление.",
+      "Ослабить давление, чтобы кровь свернулась на воздухе."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Nunca se retira la primera gasa empapada porque se destruiría el coágulo en formación; se añaden apósitos limpios encima y se sigue apretando.",
+    "explanation_ru": "Первую марлю снимать ЗАПРЕЩЕНО: вы сорвете образующийся тромб. Кладите новые салфетки прямо поверх пропитанных!",
+    "trap_warning": "НЕ убирайте пропитанную кровью марлю! Новые салфетки кладут ПОВЕРХ старых.",
+    "linguistic_focus": "Hemorragias: colocar nuevos apósitos sobre el primero sin retirarlo jamás.",
+    "vocabulary_hints": [
+      {
+        "word": "gasa empapada",
+        "ru": "пропитанная кровью марля"
+      },
+      {
+        "word": "sin retirarla en ningún caso",
+        "ru": "ни в коем случае не снимая ее"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t11_s26",
+    "statement_id": "T11_S26",
+    "section_num": 7,
+    "question_es": "El torniquete para cortar una hemorragia es una maniobra que:",
+    "question_ru": "Наложение жгута для остановки кровотечения — это манипуляция, которая:",
+    "options_es": [
+      "Medida preventiva recomendada en cualquier herida profunda de extremidades.",
+      "Medida de último recurso ante amputaciones o si fracasa la presión directa con riesgo vital.",
+      "Técnica que debe aflojarse cada cinco minutos para oxigenar el miembro."
+    ],
+    "options_ru": [
+      "Профилактическая мера при любой глубокой ране конечностей.",
+      "Крайняя мера при ампутациях или если прямое давление не помогло при угрозе жизни.",
+      "Прием, который нужно ослаблять каждые пять минут для притока кислорода."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El torniquete solo se usa como último recurso (amputación o riesgo de muerte por hemorragia incontrolable); una vez puesto se anota la hora y no se afloja.",
+    "explanation_ru": "Жгут — это мера ПОСЛЕДНЕГО РЕСУРСА (ампутация конечности). Его нельзя накладывать при обычных порезах, а после наложения запрещено ослаблять!",
+    "trap_warning": "Жгут — это ПОСЛЕДНИЙ РЕСУРС (ампутация), а не первая помощь! И его НЕ ослабляют.",
+    "linguistic_focus": "Torniquete: medida extrema de último recurso en amputaciones o riesgo vital.",
+    "vocabulary_hints": [
+      {
+        "word": "medida de último recurso",
+        "ru": "мера последнего шанса"
+      },
+      {
+        "word": "amputaciones traumáticas",
+        "ru": "травматические ампутации конечностей"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s27",
+    "statement_id": "T11_S27",
+    "section_num": 7,
+    "question_es": "Si un herido inconsciente tras un fuerte golpe en la cabeza sangra por el oído (otorragia), ¿qué debemos hacer?",
+    "question_ru": "Если пострадавший без сознания после сильного удара головой истекает кровью из уха (оторрагия), что мы обязаны сделать?",
+    "options_es": [
+      "Taponar firmemente el oído con gasas limpias para frenar la sangre.",
+      "Limpiar el conducto auditivo con agua oxigenada y colocarlo boca arriba.",
+      "No taponar el oído y colocarlo en posición lateral de seguridad sobre el oído que sangra."
+    ],
+    "options_ru": [
+      "Плотно заткнуть ухо чистой марлей, чтобы остановить кровь.",
+      "Промыть слуховой проход перекисью водорода и уложить на спину.",
+      "Не затыкать ухо и уложить в боковое положение на сторону кровоточащего уха."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La sangre por el oído suele indicar fractura de la base del cráneo: taponarlo aumentaría la presión dentro del cerebro. Se le tumba sobre ese lado sin taponar.",
+    "explanation_ru": "Кровь из уха — симптом перелома основания черепа. Затыкать ухо СТРОЖАЙШЕ ЗАПРЕЩЕНО: кровь должна вытекать, иначе разорвет мозг от давления.",
+    "trap_warning": "Кровь из уха НЕЛЬЗЯ ЗАТЫКАТЬ! Положить раненого на бок на больное ухо.",
+    "linguistic_focus": "Otorragia: jamás taponar el oído, colocar en PLS sobre el lado que sangra.",
+    "vocabulary_hints": [
+      {
+        "word": "sangrado por el oído (otorragia)",
+        "ru": "кровь из уха"
+      },
+      {
+        "word": "jamás taponar",
+        "ru": "категорически не затыкать"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s28",
+    "statement_id": "T11_S28",
+    "section_num": 7,
+    "question_es": "Para combatir el estado de shock en un herido que presenta palidez extrema, pulso rápido y débil y piel fría y sudorosa, ¿qué postura es la adecuada?",
+    "question_ru": "Для борьбы с шоковым состоянием у пострадавшего с резкой бледностью, слабым частым пульсом и холодной липкой кожей какая поза является правильной?",
+    "options_es": [
+      "Sentado erguido con la cabeza inclinada hacia las rodillas para facilitar el riego.",
+      "Tumbado boca arriba con las piernas elevadas 30-45 cm.",
+      "Tumbado boca abajo con el torso elevado sobre una manta para despejar el pecho."
+    ],
+    "options_ru": [
+      "Сидя прямо с головой, наклоненной к коленям, для улучшения кровотока.",
+      "Лежа на спине с приподнятыми на 30–45 см ногами.",
+      "Лежа на животе с приподнятой грудной клеткой на одеяле для облегчения дыхания."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La posición antishock consiste en colocar al paciente tumbado boca arriba con las piernas elevadas para que la sangre fluya hacia el cerebro y el corazón.",
+    "explanation_ru": "При шоке пострадавшего кладут на спину и поднимают ноги на 30–45 см (положение Trendelenburg), чтобы кровь прилила к мозгу и сердцу.",
+    "trap_warning": "Положение при шоке — лежа на спине с ПРИПОДНЯТЫМИ НОГАМИ (antishock)!",
+    "linguistic_focus": "Posición antishock: tumbado boca arriba con piernas elevadas 30-45 cm.",
+    "vocabulary_hints": [
+      {
+        "word": "posición antishock",
+        "ru": "противошоковое положение"
+      },
+      {
+        "word": "piernas elevadas",
+        "ru": "приподнятые ноги"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s29",
+    "statement_id": "T11_S29",
+    "section_num": 8,
+    "question_es": "Ante un herido con sospecha de lesión en la columna vertebral, ¿cuál es la regla de oro que se debe respetar?",
+    "question_ru": "При подозрении на травму позвоночника у пострадавшего каково золотое правило, которого необходимо придерживаться?",
+    "options_es": [
+      "Colocarle una prenda doblada bajo la nuca y elevarle ligeramente la cabeza para facilitar la respiración.",
+      "Flexionar sus piernas para comprobar los reflejos.",
+      "Mantener alineado e inmóvil el eje cabeza-cuello-tronco en bloque."
+    ],
+    "options_ru": [
+      "Подложить сложенную одежду под шею и слегка приподнять голову для облегчения дыхания.",
+      "Согнуть его ноги для проверки рефлексов.",
+      "Сохранять прямую и неподвижную ось голова–шея–туловище единым блоком."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La sospecha de fractura vertebral exige mantener el eje cabeza-cuello-tronco completamente recto e inmóvil sin doblar el cuello.",
+    "explanation_ru": "При травме позвоночника голова, шея и туловище должны составлять абсолютно прямую единую линию без изгибов и поворотов!",
+    "trap_warning": "Травма позвоночника: голова, шея и туловище должны составлять ЕДИНУЮ ПРЯМУЮ ЛИНИЮ!",
+    "linguistic_focus": "Lesión de columna: mantener alineado e inmóvil el eje cabeza-cuello-tronco.",
+    "vocabulary_hints": [
+      {
+        "word": "eje cabeza-cuello-tronco",
+        "ru": "ось «голова - шея - туловище»"
+      },
+      {
+        "word": "bloque rígido alineado",
+        "ru": "жесткий выровненный блок"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s30",
+    "statement_id": "T11_S30",
+    "section_num": 8,
+    "question_es": "¿En qué circunstancia excepcional está justificado utilizar la maniobra de Rautek para extraer rápidamente a un herido del interior de un coche?",
+    "question_ru": "В каком исключительном случае оправдано применение приема Раутека (maniobra de Rautek) для экстренного извлечения раненого из машины?",
+    "options_es": [
+      "Ante peligro vital inminente, como incendio del vehículo o parada cardiorrespiratoria en el asiento.",
+      "Para acomodarlo tumbado en el arcén antes de que llegue la policía.",
+      "Cuando el herido tenga frío y convenga trasladarlo a otro coche."
+    ],
+    "options_ru": [
+      "При непосредственной угрозе жизни, например пожаре автомобиля или остановке сердца на сиденье.",
+      "Чтобы удобно уложить его на обочине до прибытия полиции.",
+      "Когда раненому холодно и лучше пересадить его в другую машину."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La maniobra de Rautek solo se usa ante peligro inminente de muerte (coche ardiendo o paro cardíaco); de lo contrario se espera a los bomberos.",
+    "explanation_ru": "Прием Раутека применяется ТОЛЬКО при угрозе гибели (пожар машины или клиническая смерть в кресле). Без огня раненого из машины НЕ вытаскивают!",
+    "trap_warning": "Прием Раутека — ТОЛЬКО при риске пожара/взрыва или остановке сердца в машине!",
+    "linguistic_focus": "Maniobra de Rautek: justificada exclusivamente ante peligro vital inminente como incendio o parada.",
+    "vocabulary_hints": [
+      {
+        "word": "maniobra de Rautek",
+        "ru": "прием Раутека (экстренное извлечение)"
+      },
+      {
+        "word": "peligro vital inminente",
+        "ru": "непосредственная смертельная опасность"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s31",
+    "statement_id": "T11_S31",
+    "section_num": 8,
+    "question_es": "Ante una víctima con quemaduras graves en los brazos producidas por el fuego del motor, ¿qué actuación es la correcta?",
+    "question_ru": "При оказании помощи пострадавшему с тяжелыми ожогами рук от вспыхнувшего двигателя какие действия являются правильными?",
+    "options_es": [
+      "Enfriar con agua limpia fresca 10-15 minutos y cubrir con gasas húmedas, sin pomadas ni quitar ropa.",
+      "Aplicar pomada calmante o aceite doméstico para reducir el dolor.",
+      "Pinchar las ampollas con aguja limpia y despegar la tela pegada."
+    ],
+    "options_ru": [
+      "Охлаждать чистой прохладной водой 10–15 минут и прикрыть влажной марлей без мазей и снятия одежды.",
+      "Нанести успокаивающую мазь или масло для уменьшения боли.",
+      "Вскрыть пузыри чистой иглой и аккуратно отделить прилипшую ткань."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En quemaduras: enfriar con agua limpia 10-15 minutos, tapar con apósitos húmedos. Jamás aplicar pomadas, no pinchar ampollas y no arrancar la ropa pegada.",
+    "explanation_ru": "Ожоги охлаждают чистой водой 10–15 минут и накрывают мокрой стерильной салфеткой. Никаких мазей, масла, прокалывания пузырей или отдирания одежды!",
+    "trap_warning": "При ожогах — ТОЛЬКО вода 10-15 мин! Никаких мазей, масла и не прокалывать пузыри!",
+    "linguistic_focus": "Quemaduras: enfriar con agua limpia 10-15 min, sin pomadas y sin despegar ropa.",
+    "vocabulary_hints": [
+      {
+        "word": "enfriar con agua limpia",
+        "ru": "охлаждать чистой водой"
+      },
+      {
+        "word": "no aplicar pomadas",
+        "ru": "не наносить мази"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s32",
+    "statement_id": "T11_S32",
+    "section_num": 8,
+    "question_es": "Si sospechamos que un herido tiene una fractura en la pierna, ¿está permitido tirar del pie para intentar encajar el hueso roto?",
+    "question_ru": "Если мы подозреваем у раненого перелом ноги, разрешается ли потянуть за стопу, чтобы попытаться вправить сломанную кость?",
+    "options_es": [
+      "Sí, conviene alinear el hueso en su posición original antes de inmovilizar.",
+      "Sí, cuando la fractura sea cerrada y no exista herida sangrante.",
+      "No, está prohibido encajar huesos; debe inmovilizarse tal como esté abarcando articulaciones contiguas."
+    ],
+    "options_ru": [
+      "Да, следует выровнять кость в исходное положение перед фиксацией.",
+      "Да, если перелом закрытый и нет кровоточащей раны.",
+      "Нет, вправлять кости запрещено; нужно зафиксировать как есть, захватывая соседние суставы."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Jamás se intentan recolocar los huesos rotos: se inmoviliza la fractura tal como esté sujetando la articulación superior e inferior.",
+    "explanation_ru": "Вправлять сломанные кости СТРОГО ЗАПРЕЩЕНО! Конечность фиксируют шиной как есть, обездвиживая суставы выше и ниже перелома.",
+    "trap_warning": "НИКОГДА не вправляйте сломанные кости на месте ДТП!",
+    "linguistic_focus": "Fracturas: terminantemente prohibido intentar recolocar los huesos, inmovilizar tal como esté.",
+    "vocabulary_hints": [
+      {
+        "word": "jamás recolocar los huesos",
+        "ru": "никогда не вправлять кости"
+      },
+      {
+        "word": "inmovilizar articulaciones contiguas",
+        "ru": "зафиксировать соседние суставы"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s33",
+    "statement_id": "T11_S33",
+    "section_num": 8,
+    "question_es": "En España, ¿es obligatorio llevar un botiquín de primeros auxilios a bordo de un turismo particular?",
+    "question_ru": "В Испании обязательно ли иметь автомобильную аптечку первой помощи на борту частного легкового автомобиля?",
+    "options_es": [
+      "Sí, es obligatorio en todos los turismos y su ausencia conlleva multa de 200 euros.",
+      "No es obligatorio en turismos privados, pero sí recomendable.",
+      "Sí, cuando el turismo realice desplazamientos interurbanos por autopista o autovía."
+    ],
+    "options_ru": [
+      "Да, обязательна во всех легковых авто, и ее отсутствие влечет штраф 200 евро.",
+      "В частных легковых авто не обязательна, но рекомендуется.",
+      "Да, при загородных поездках на легковом автомобиле по автомагистралям."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En la normativa de tráfico española, el botiquín de primeros auxilios NO es obligatorio para turismos particulares (a diferencia de otros países europeos), aunque sí es recomendable.",
+    "explanation_ru": "Убойнейшая ловушка DGT: в Испании аптечка в частном легковом автомобиле НЕ ОБЯЗАТЕЛЬНА по закону (хотя и рекомендуется). Штрафа за нее нет!",
+    "trap_warning": "В Испании аптечка в легковом автомобиле НЕ ОБЯЗАТЕЛЬНА (но рекомендуется)!",
+    "linguistic_focus": "Botiquín en turismos: no es obligatorio por ley en España, aunque sí muy recomendable.",
+    "vocabulary_hints": [
+      {
+        "word": "no es obligatorio por ley",
+        "ru": "не является обязательным по закону"
+      },
+      {
+        "word": "altamente aconsejable",
+        "ru": "крайне рекомендуется"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t11_s34",
+    "statement_id": "T11_S34",
+    "section_num": 8,
+    "question_es": "Al hablar con un herido consciente atrapado en su vehículo, ¿qué actitud psicológica debemos adoptar?",
+    "question_ru": "Разговаривая с раненым в сознании, зажатым в машине, какую психологическую позицию мы обязаны занять?",
+    "options_es": [
+      "Informarle del estado de su coche para que avise al seguro.",
+      "Describirle con detalle las lesiones para prepararle mentalmente.",
+      "Transmitirle calma, asegurarle que llega ayuda y evitar comentarios alarmistas sobre las lesiones."
+    ],
+    "options_ru": [
+      "Сообщить о состоянии машины, чтобы он уведомил страховую.",
+      "Подробно описать ему травмы, чтобы подготовить его морально.",
+      "Внушать спокойствие, заверять в скорой помощи и избегать панических комментариев о травмах."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El apoyo psicológico debe tranquilizar a la víctima: se le habla con calma, se le da seguridad y jamás se le da información dramática que pueda provocar un shock.",
+    "explanation_ru": "Раненых нужно успокаивать, говорить мягко и уверенно, не пугать и ни в коем случае не говорить о тяжести травм или гибели других людей.",
+    "trap_warning": "Успокаивайте раненого! НЕ сообщайте ему пугающих деталей об аварии.",
+    "linguistic_focus": "Apoyo psicológico: transmitir calma y evitar comentarios dramáticos o alarmistas.",
+    "vocabulary_hints": [
+      {
+        "word": "transmitir calma y serenidad",
+        "ru": "внушать спокойствие и уверенность"
+      },
+      {
+        "word": "evitar comentarios alarmistas",
+        "ru": "избегать панических высказываний"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s35",
+    "statement_id": "T11_S35",
+    "section_num": 8,
+    "question_es": "En un accidente en el que hay un bebé ileso en su sillita infantil y las condiciones de seguridad son buenas, ¿qué se recomienda hacer con él?",
+    "question_ru": "При ДТП, в котором в детском автокресле находится невредимый младенец и условия безопасности стабильны, что рекомендуется сделать?",
+    "options_es": [
+      "Sacarlo de inmediato de la sillita para calmarlo en brazos junto al arcén fuera del vehículo.",
+      "Mantenerlo abrigado dentro de su sillita hasta que lo revisen los sanitarios.",
+      "Darle agua o leche templada para tranquilizarlo."
+    ],
+    "options_ru": [
+      "Немедленно вытащить его из кресла и успокаивать на руках у обочины вне машины.",
+      "Оставить его укутанным в автокресле до осмотра медицинскими работниками.",
+      "Дать ему теплой воды или молока для успокоения."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La sillita infantil actúa como la mejor estructura de retención y protección espinal; si no hay fuego ni peligro, es mejor mantener al bebé dentro de ella bien abrigado.",
+    "explanation_ru": "Детское кресло идеально фиксирует шею и позвоночник ребенка. Если нет пожара, малыша лучше оставить в кресле и укрыть пледом до приезда врачей.",
+    "trap_warning": "Младенца без угрозы пожара лучше оставить в детском автокресле до приезда скорой!",
+    "linguistic_focus": "Niños en accidentes: mantener en su sillita infantil bien abrigados si no hay peligro añadido.",
+    "vocabulary_hints": [
+      {
+        "word": "sillita infantil",
+        "ru": "детское автокресло"
+      },
+      {
+        "word": "bien abrigado",
+        "ru": "хорошо укутанный пледом"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s36",
+    "statement_id": "T11_S36",
+    "section_num": 8,
+    "question_es": "Si una persona atrapada en un vehículo accidentado está consciente pero no puede desabrochar el cinturón de seguridad que le oprime el pecho, ¿qué debemos hacer?",
+    "question_ru": "Если человек зажат в машине, находится в сознании, но не может расстегнуть заклинивший ремень безопасности, сдавливающий грудь, что мы должны сделать?",
+    "options_es": [
+      "Cortar la banda del cinturón con cuidado, sujetando al herido para que no caiga bruscamente.",
+      "Esperar a los bomberos sin tocar el cinturón aunque le impida respirar.",
+      "Tirar con fuerza del herido para deslizarlo por debajo del cinturón."
+    ],
+    "options_ru": [
+      "Аккуратно перерезать ленту ремня, придерживая раненого, чтобы он не упал резко.",
+      "Ждать пожарных, не трогая ремень, даже если он мешает дыханию.",
+      "Сильно потянуть раненого, чтобы вытащить его из-под ремня."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Si el cierre del cinturón está atascado y oprime a la víctima, se debe cortar la cinta con precaución, sosteniendo al paciente para evitar caídas bruscas.",
+    "explanation_ru": "Если замок заклинило, ремень безопасности аккуратно разрезают, придерживая пострадавшего от удара о руль или панель.",
+    "trap_warning": "Заклинивший ремень разрезают, ПРИДЕРЖИВАЯ тело раненого!",
+    "linguistic_focus": "Cinturón bloqueado: cortar la banda sujetando el cuerpo para evitar movimientos bruscos.",
+    "vocabulary_hints": [
+      {
+        "word": "cortar la banda del cinturón",
+        "ru": "перерезать ленту ремня безопасности"
+      },
+      {
+        "word": "no caiga bruscamente",
+        "ru": "чтобы тело резко не упало"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s37",
+    "statement_id": "T11_S37",
+    "section_num": 8,
+    "question_es": "Mientras prestamos auxilio en el arcén de una autopista, ¿en qué lugar es más peligroso situarse?",
+    "question_ru": "Оказывая помощь на обочине автомагистрали, где находиться опаснее всего?",
+    "options_es": [
+      "Entre dos vehículos detenidos, por el riesgo mortal de ser aplastado si otro coche embiste por detrás.",
+      "Detrás de la bionda o barrera metálica de seguridad.",
+      "En el asiento del conductor con el cinturón abrochado."
+    ],
+    "options_ru": [
+      "Между двумя стоящими автомобилями из-за смертельного риска быть раздавленным при ударе сзади.",
+      "За пределами металлического дорожного ограждения (отбойника).",
+      "На сиденье водителя с пристегнутым ремнем безопасности."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Colocarse entre dos vehículos en el arcén es mortal: cualquier impacto por alcance aplasta al auxiliador entre los parachoques.",
+    "explanation_ru": "НИКОГДА не вставайте между двумя автомобилями на обочине! Удар сзади мгновенно раздавит человека насмерть.",
+    "trap_warning": "НИКОГДА не стойте между двумя машинами на обочине — это смертельная ловушка раздавливания!",
+    "linguistic_focus": "Autoprotección: jamás situarse entre dos vehículos por riesgo letal de aplastamiento.",
+    "vocabulary_hints": [
+      {
+        "word": "entre dos vehículos",
+        "ru": "между двумя автомобилями"
+      },
+      {
+        "word": "riesgo mortal de aplastamiento",
+        "ru": "смертельный риск раздавливания"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t11_s38",
+    "statement_id": "T11_S38",
+    "section_num": 8,
+    "question_es": "Tras un accidente leve con solo daños de chapa y sin ningún herido, ¿en qué plazo máximo deben los conductores remitir la Declaración Amistosa de Accidente (DAA) firmada a sus respectivas aseguradoras?",
+    "question_ru": "После мелкого ДТП только с повреждением кузова и без пострадавших в какой максимальный срок водители обязаны направить подписанный европротокол (DAA) в свои страховые компании?",
+    "options_es": [
+      "En un plazo improrrogable de 24 horas desde la hora del siniestro.",
+      "En un máximo de siete días naturales.",
+      "En un plazo de treinta días naturales junto con copia de la tarjeta ITV."
+    ],
+    "options_ru": [
+      "В строго обязательный срок 24 часа с момента дорожного происшествия.",
+      "В течение максимум семи календарных дней.",
+      "В срок тридцать календарных дней вместе с копией карты ITV."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La Ley de Contrato de Seguro fija en 7 días naturales el plazo para comunicar el siniestro y remitir el parte amistoso a la aseguradora.",
+    "explanation_ru": "Срок сдачи подписанного европротокола (DAA) в свою страховую компанию составляет 7 календарных дней.",
+    "trap_warning": "Срок передачи европротокола в страховую компанию — ровно 7 ДНЕЙ!",
+    "linguistic_focus": "Parte amistoso (DAA): plazo máximo de 7 días naturales para enviarlo a la aseguradora.",
+    "vocabulary_hints": [
+      {
+        "word": "Declaración Amistosa de Accidente (DAA)",
+        "ru": "европротокол"
+      },
+      {
+        "word": "plazo de siete días",
+        "ru": "срок 7 дней"
+      }
+    ],
+    "is_trap": false
+  }
+]

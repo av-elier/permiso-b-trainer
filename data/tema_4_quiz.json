@@ -1,0 +1,1265 @@
+[
+  {
+    "id": "quiz_t4_s01",
+    "statement_id": "T04_S01",
+    "section_num": 1,
+    "question_es": "¿Tiene la travesía la consideración de vía urbana?",
+    "question_ru": "Считается ли сквозной проезд через город (травесия) городской улицей (vía urbana)?",
+    "options_es": [
+      "Sí, porque transcurre íntegramente dentro del casco urbano de la población.",
+      "No, es el tramo de una carretera interurbana que discurre por poblado.",
+      "Únicamente si la velocidad máxima autorizada está limitada a 30 km/h."
+    ],
+    "options_ru": [
+      "Да, потому что она полностью проходит в черте жилой застройки населенного пункта.",
+      "Нет, это участок загородной дороги, проходящий через населенный пункт.",
+      "Только если максимальная разрешенная скорость ограничена 30 км/ч."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La vía urbana es toda vía pública situada dentro de poblado, EXCEPTO las travesías. La travesía es el tramo de una carretera interurbana que discurre por poblado.",
+    "explanation_ru": "Городская улица (vía urbana) — это любая дорога в черте города, ЗА ИСКЛЮЧЕНИЕМ травесий. Травесия — это участок загородной дороги, проходящий через город.",
+    "trap_warning": "Ловушка категоричности: многие считают, что раз дорога внутри города, она автоматически 'vía urbana'. Закон строго исключает травесии из этого понятия.",
+    "linguistic_focus": "Cláusula exceptiva legal: 'excepto las travesías'.",
+    "vocabulary_hints": [
+      {
+        "word": "travesía",
+        "ru": "участок загородной трассы в черте города"
+      },
+      {
+        "word": "vía urbana",
+        "ru": "городская улица"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t4_s02",
+    "statement_id": "T04_S02",
+    "section_num": 1,
+    "question_es": "Un tramo de carretera que discurre por poblado, ¿cuándo NO tiene la consideración de travesía?",
+    "question_ru": "В каком случае участок дороги, проходящий через населенный пункт, НЕ считается травесией?",
+    "options_es": [
+      "Cuando esté iluminada por farolas durante toda la noche.",
+      "Cuando tenga más de dos carriles delimitados para cada sentido de circulación.",
+      "Cuando disponga de una alternativa viaria o variante a la cual tiene acceso."
+    ],
+    "options_ru": [
+      "Когда она освещается уличными фонарями на протяжении всей ночи.",
+      "Когда на ней более двух размеченных полос движения в каждом направлении.",
+      "Когда имеется альтернативный объездной путь или объездная дорога (variante) с доступом к ней."
+    ],
+    "correct_index": 2,
+    "explanation_es": "No tendrán la consideración de travesías aquellos tramos de carretera que dispongan de una alternativa viaria o variante a la cual se tenga acceso.",
+    "explanation_ru": "Участки дороги, имеющие объездную дорогу (variante) или альтернативный путь с доступом к нему, юридически не считаются травесией.",
+    "trap_warning": "Дистракторы часто ссылаются на число полос или фонари, но единственным юридическим критерием исключения является наличие объездной дороги (variante).",
+    "linguistic_focus": "Condición resolutoria de exclusión: 'No tendrán la consideración de travesías aquellos tramos que dispongan de una alternativa viaria o variante'.",
+    "vocabulary_hints": [
+      {
+        "word": "variante de población",
+        "ru": "объездная дорога вокруг города"
+      },
+      {
+        "word": "alternativa viaria",
+        "ru": "альтернативный объезд"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s03",
+    "statement_id": "T04_S03",
+    "section_num": 1,
+    "question_es": "¿Cuál es una característica exclusiva de una autopista frente a una autovía?",
+    "question_ru": "Какая характеристика является исключительной особенностью автомагистрали (autopista) в отличие от скоростной трассы (autovía)?",
+    "options_es": [
+      "Tener calzadas separadas por una mediana para cada sentido de circulación.",
+      "No tener acceso directo a las propiedades colindantes en ningún tramo.",
+      "Tener un límite de velocidad máximo genérico de 120 km/h."
+    ],
+    "options_ru": [
+      "Наличие раздельных проезжих частей с медианой для каждого направления.",
+      "Полное отсутствие прямого доступа к прилегающим территориям на всем протяжении.",
+      "Наличие общего скоростного лимита 120 км/ч."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La autopista se caracteriza por no tener acceso a las propiedades colindantes en ningún caso, mientras que la autovía tiene acceso limitado a las mismas.",
+    "explanation_ru": "Автомагистраль не имеет прямого доступа к прилегающим объектам вообще (no tiene acceso), тогда как автовия имеет ограниченный доступ (acceso limitado). Раздельные проезжие части и скорость 120 км/ч у них одинаковы.",
+    "trap_warning": "И автописта, и автовия имеют скорость 120 км/ч и медиану. Главная правовая разница — доступ к участкам: у autopista его НЕТ вообще, у autovía он ОГРАНИЧЕН.",
+    "linguistic_focus": "Diferencia deóntica clave: 'no tener acceso' (autopista) vs 'acceso limitado' (autovía).",
+    "vocabulary_hints": [
+      {
+        "word": "autopista",
+        "ru": "автомагистраль (без съездов к домам/полям)"
+      },
+      {
+        "word": "propiedades colindantes",
+        "ru": "прилегающие земельные участки"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s04",
+    "statement_id": "T04_S04",
+    "section_num": 1,
+    "question_es": "¿Pueden las propiedades colindantes tener acceso directo a una autovía?",
+    "question_ru": "Могут ли прилегающие земельные участки иметь доступ к скоростной трассе (autovía)?",
+    "options_es": [
+      "No, en ningún caso pueden tener ningún tipo de acceso.",
+      "Sí, tienen acceso totalmente libre y directo como en una carretera convencional.",
+      "Sí, tienen acceso limitado a las propiedades colindantes."
+    ],
+    "options_ru": [
+      "Нет, ни в коем случае не могут иметь никакого доступа.",
+      "Да, доступ абсолютно свободный и прямой, как на обычной трассе.",
+      "Да, они имеют ограниченный доступ (acceso limitado)."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Por definición legal, la autovía es una carretera con distintas calzadas para cada sentido que tiene acceso limitado a las propiedades colindantes.",
+    "explanation_ru": "По закону автовия имеет ограниченный доступ (acceso limitado) к прилегающим территориям, в отличие от автописты, где доступа нет вовсе.",
+    "trap_warning": "Слово 'No, en ningún caso' — классическая ловушка категоричности, описывающая автописту, а не автовию.",
+    "linguistic_focus": "Gradación jurídica: 'acceso limitado' frente a 'acceso prohibido total'.",
+    "vocabulary_hints": [
+      {
+        "word": "autovía",
+        "ru": "скоростная дорога (автовия)"
+      },
+      {
+        "word": "acceso limitado",
+        "ru": "ограниченный доступ"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s05",
+    "statement_id": "T04_S05",
+    "section_num": 1,
+    "question_es": "¿Cómo se define una «vía para automóviles» según la normativa de tráfico?",
+    "question_ru": "Как определяется «дорога для автомобилей» (vía para automóviles) согласно правилам?",
+    "options_es": [
+      "Carretera convencional con al menos dos carriles por sentido.",
+      "Autopista o autovía reservada a turismos y motocicletas.",
+      "Carretera de calzada única, reservada a automóviles, con limitación total de accesos (S-3)."
+    ],
+    "options_ru": [
+      "Обычная дорога минимум с двумя полосами в каждом направлении.",
+      "Автомагистраль или автострада для легковых авто и мотоциклов.",
+      "Дорога с одной проезжей частью для автомобилей с полным ограничением доступа (знак S-3)."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La vía para automóviles es una carretera de una sola calzada (sin mediana separadora), con limitación total de accesos a propiedades colindantes y reservada a automóviles (señal S-3).",
+    "explanation_ru": "Vía para automóviles имеет одну проезжую часть (без медианы), полное ограничение доступа и предназначена только для автомобилей (знак S-3).",
+    "trap_warning": "Не путайте с автопистой: у 'vía para automóviles' всего одна calzada (нет разделения встречных потоков медианой).",
+    "linguistic_focus": "Sintagma definitorio: 'con una sola calzada y limitación total de accesos'.",
+    "vocabulary_hints": [
+      {
+        "word": "vía para automóviles",
+        "ru": "дорога для автомобилей (знак S-3)"
+      },
+      {
+        "word": "una sola calzada",
+        "ru": "единая проезжая часть без разделительной полосы"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s06",
+    "statement_id": "T04_S06",
+    "section_num": 1,
+    "question_es": "¿Qué función cumple una «vía de servicio» contigua a una carretera?",
+    "question_ru": "Какую функцию выполняет сервисная дорога (vía de servicio), прилегающая к трассе?",
+    "options_es": [
+      "Es un camino sensiblemente paralelo de carácter secundario que da servicio a las propiedades o instalaciones contiguas.",
+      "Permite circular a mayor velocidad que en la calzada principal para realizar adelantamientos.",
+      "Está destinada exclusivamente al estacionamiento prolongado de vehículos pesados y caravanas."
+    ],
+    "options_ru": [
+      "Это параллельная второстепенная дорога, обслуживающая прилегающие территории и объекты сервиса.",
+      "Позволяет двигаться с большей скоростью, чем по основной трассе, для совершения обгонов.",
+      "Она предназначена исключительно для длительной стоянки грузовиков и автодомов."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La vía o calzada de servicio es un camino sensiblemente paralelo a una carretera, respecto de la cual tiene carácter secundario y sirve a las propiedades o edificios contiguos.",
+    "explanation_ru": "Сервисная дорога идет параллельно трассе, имеет второстепенный статус и обеспечивает подъезд к придорожным участкам, отелям, заправкам.",
+    "trap_warning": "Сервисная дорога никогда не предназначена для скоростного движения или обгона попутных машин на шоссе.",
+    "linguistic_focus": "Atributo relacional: 'de carácter secundario y sirve a las propiedades contiguas'.",
+    "vocabulary_hints": [
+      {
+        "word": "vía de servicio",
+        "ru": "сервисная/боковая дорога"
+      },
+      {
+        "word": "sensiblemente paralelo",
+        "ru": "практически параллельный"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s07",
+    "statement_id": "T04_S07",
+    "section_num": 2,
+    "question_es": "¿Qué elementos componen la «plataforma» de una carretera?",
+    "question_ru": "Какие элементы образуют «платформу» (plataforma) дороги?",
+    "options_es": [
+      "Únicamente la calzada destinada a la circulación rodada.",
+      "La calzada y los arcenes.",
+      "La calzada, los arcenes, la mediana y las bermas."
+    ],
+    "options_ru": [
+      "Исключительно проезжая часть, предназначенная для колесного движения.",
+      "Проезжая часть и обочины.",
+      "Проезжая часть, обочины, разделительная полоса и бермы."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La plataforma es la zona de la carretera dedicada al uso de vehículos, formada conjuntamente por la calzada y los arcenes.",
+    "explanation_ru": "Платформа (plataforma) состоит строго из проезжей части и обочин (calzada + arcenes). Медиана и бермы в состав платформы не входят.",
+    "trap_warning": "Классическая ловушка анатомии дороги: в plataforma входят только calzada и arcenes!",
+    "linguistic_focus": "Fórmula de composición anatómica: 'formada por la calzada y los arcenes'.",
+    "vocabulary_hints": [
+      {
+        "word": "plataforma",
+        "ru": "платформа (calzada + arcenes)"
+      },
+      {
+        "word": "arcén",
+        "ru": "обочина"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s08",
+    "statement_id": "T04_S08",
+    "section_num": 2,
+    "question_es": "¿Es imprescindible que una banda longitudinal esté delimitada por marcas viales para ser considerada «carril»?",
+    "question_ru": "Обязательно ли полоса должна быть выделена линиями разметки, чтобы считаться «полосой движения» (carril)?",
+    "options_es": [
+      "No, basta con que tenga anchura suficiente para una fila de automóviles que no sean motos.",
+      "Sí, sin líneas pintadas se considera calzada de un solo carril.",
+      "Sí, salvo en vías urbanas limitadas a 30 km/h."
+    ],
+    "options_ru": [
+      "Нет, достаточно ширины для движения одного ряда автомобилей, кроме мотоциклов.",
+      "Да, без нарисованных линий дорога считается однополосной.",
+      "Да, за исключением городских улиц с ограничением 30 км/ч."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Se define como carril la banda longitudinal esté o no delimitada por marcas viales, siempre que tenga anchura suficiente para permitir la circulación de una fila de automóviles que no sean motocicletas.",
+    "explanation_ru": "Полоса движения признается юридически полосой независимо от наличия разметки (esté o no delimitada), если ее ширины хватает для ряда легковых машин.",
+    "trap_warning": "Многие думают: 'нет разметки = нет полос'. Закон прямо говорит: carril существует и без разметки по фактической ширине!",
+    "linguistic_focus": "Cláusula concesiva: 'esté o no delimitada por marcas viales longitudinales'.",
+    "vocabulary_hints": [
+      {
+        "word": "esté o no delimitada",
+        "ru": "обозначена или не обозначена разметкой"
+      },
+      {
+        "word": "anchura suficiente",
+        "ru": "достаточная ширина"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s09",
+    "statement_id": "T04_S09",
+    "section_num": 3,
+    "question_es": "¿Tiene la denominada «glorieta partida» la consideración de glorieta propiamente dicha?",
+    "question_ru": "Считается ли «перекресток с разрезанным кругом» (glorieta partida) настоящим круговым перекрестком?",
+    "options_es": [
+      "Sí, porque dispone de una isleta central circular u ovalada con circulación alrededor.",
+      "No, porque dos tramos la atraviesan sin rodear la isleta.",
+      "Sí, siempre que no existan semáforos regulando los cruces del tramo central."
+    ],
+    "options_ru": [
+      "Да, так как имеется круглый или овальный центральный островок с круговым движением вокруг.",
+      "Нет, так как два участка пересекают ее напрямую без объезда островка.",
+      "Да, если на центральном участке нет светофоров, регулирующих пересечение."
+    ],
+    "correct_index": 1,
+    "explanation_es": "No son glorietas propiamente dichas las glorietas partidas en las que dos tramos se conectan directamente a través de la isleta central, por lo que el tráfico pasa directo y no la rodea.",
+    "explanation_ru": "Glorieta partida не является настоящей ротондой, поскольку сквозной поток едет прямо через островок, не совершая кругового движения вокруг него.",
+    "trap_warning": "Внешне glorieta partida напоминает круг, но правила ротонды (приоритет находящегося на кольце) там не действуют!",
+    "linguistic_focus": "Negación taxativa: 'no tienen la consideración de glorietas... por lo que no la rodea'.",
+    "vocabulary_hints": [
+      {
+        "word": "glorieta partida",
+        "ru": "перекресток с разрезанным кругом"
+      },
+      {
+        "word": "sin rodearla",
+        "ru": "не огибая ее вокруг"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t4_s10",
+    "statement_id": "T04_S10",
+    "section_num": 4,
+    "question_es": "En una senda ciclopeatonal, ¿cómo deben actuar los ciclistas ante la presencia de peatones?",
+    "question_ru": "Как должны действовать велосипедисты на велопешеходной дорожке (senda ciclopeatonal) при наличии пешеходов?",
+    "options_es": [
+      "Tienen preferencia absoluta y pueden hacer sonar el timbre para que los peatones despejen la vía.",
+      "Tienen prohibido circular montados en la bicicleta, debiendo continuar a pie.",
+      "Deberán reducir su velocidad para garantizar la seguridad y la convivencia con los peatones."
+    ],
+    "options_ru": [
+      "Они имеют абсолютный приоритет и могут звонить в звонок, требуя освободить путь.",
+      "Им запрещено ехать верхом на велосипеде, они обязаны спешиться.",
+      "Они обязаны снизить скорость для обеспечения безопасности и сосуществования с пешеходами."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En las sendas ciclopeatonales, en presencia de personas caminando, los ciclos deberán reducir su velocidad para garantizar la seguridad y la convivencia pacífica.",
+    "explanation_ru": "На совмещенных велопешеходных дорожках при наличии пешеходов велосипедисты обязаны снизить скорость ради безопасности.",
+    "trap_warning": "Спешиваться закон не требует, но требует обязательного снижения скорости перед пешеходами.",
+    "linguistic_focus": "Mandato de subordinación de velocidad: 'deberán reducir su velocidad para garantizar la seguridad'.",
+    "vocabulary_hints": [
+      {
+        "word": "senda ciclopeatonal",
+        "ru": "велопешеходная дорожка"
+      },
+      {
+        "word": "reducir su velocidad",
+        "ru": "снизить свою скорость"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s11",
+    "statement_id": "T04_S11",
+    "section_num": 5,
+    "question_es": "Como norma general, ¿por dónde se debe circular en la calzada, especialmente en curvas de reducida visibilidad?",
+    "question_ru": "По какому участку проезжей части по общему правилу следует двигаться, особенно на поворотах с ограниченной видимостью?",
+    "options_es": [
+      "Por el centro de la calzada para tener mayor margen de maniobra ante imprevistos.",
+      "Por la derecha y lo más cerca posible del borde derecho de la calzada, dejando libre la mitad izquierda.",
+      "Por el carril que presente el asfalto en mejores condiciones de adherencia."
+    ],
+    "options_ru": [
+      "По центру проезжей части, чтобы иметь больший запас пространства при неожиданностях.",
+      "По правой стороне и как можно ближе к правому краю проезжей части, оставляя свободной левую половину.",
+      "По полосе с наилучшим состоянием асфальта и сцеплением."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Como norma general se circulará por la derecha y, especialmente en curvas y cambios de rasante de reducida visibilidad, lo más arrimado posible al borde derecho de la calzada.",
+    "explanation_ru": "По общему правилу едут по правой стороне и как можно ближе к правому краю, оставляя встречную половину абсолютно свободной.",
+    "trap_warning": "Никакого 'движения по центру для безопасности': в слепых поворотах прижиматься к правому краю — железный закон.",
+    "linguistic_focus": "Superlativo relativo posicional: 'lo más cerca posible de su borde derecho'.",
+    "vocabulary_hints": [
+      {
+        "word": "arrimado al borde",
+        "ru": "прижавшись к краю"
+      },
+      {
+        "word": "reducida visibilidad",
+        "ru": "ограниченная видимость"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s12",
+    "statement_id": "T04_S12",
+    "section_num": 5,
+    "question_es": "Al aproximarse a un refugio o isleta en una vía de doble sentido de circulación, ¿por qué lado se debe circular?",
+    "question_ru": "При приближении к островку безопасности (refugio) на дороге с двусторонним движением, с какой стороны его следует объезжать?",
+    "options_es": [
+      "Por cualquiera de los dos lados indistintamente.",
+      "Por la izquierda, si la visibilidad es buena y no vienen vehículos de frente.",
+      "Por la parte de la calzada que quede a la derecha del refugio o isleta."
+    ],
+    "options_ru": [
+      "С любой из двух сторон по выбору водителя.",
+      "Слева, если хорошая видимость и нет встречных машин.",
+      "По части проезжей части, которая находится СПРАВА от островка по ходу движения."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En vías de doble sentido, se circulará por la parte que quede a la derecha de refugios o isletas. Sólo en vías de sentido único se puede circular por cualquiera de los dos lados.",
+    "explanation_ru": "При двустороннем движении островок объезжают строго СПРАВА. С любой стороны можно объезжать только на односторонней дороге (sentido único).",
+    "trap_warning": "С любой стороны разрешено объезжать ТОЛЬКО на дороге с односторонним движением!",
+    "linguistic_focus": "Regla directiva condicional: 'se circulará por la parte... a la derecha... salvo en vía de sentido único'.",
+    "vocabulary_hints": [
+      {
+        "word": "refugio",
+        "ru": "островок безопасности"
+      },
+      {
+        "word": "vía de sentido único",
+        "ru": "дорога с односторонним движением"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='0' y='20' width='240' height='100' fill='%236b7280'/%3E%3Cline x1='0' y1='24' x2='240' y2='24' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='116' x2='240' y2='116' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cpath d='M80 70 q0 -12 14 -12 h52 q14 0 14 12 q0 12 -14 12 h-52 q-14 0 -14 -12 z' fill='%23ffffff' stroke='%23334155'/%3E%3Cpath d='M93 76 L103 64 M103 76 L93 64' stroke='%23334155' stroke-width='1'/%3E%3Cpath d='M101 76 L111 64 M111 76 L101 64' stroke='%23334155' stroke-width='1'/%3E%3Cpath d='M109 76 L119 64 M119 76 L109 64' stroke='%23334155' stroke-width='1'/%3E%3Cpath d='M117 76 L127 64 M127 76 L117 64' stroke='%23334155' stroke-width='1'/%3E%3Cpath d='M125 76 L135 64 M135 76 L125 64' stroke='%23334155' stroke-width='1'/%3E%3Cpath d='M133 76 L143 64 M143 76 L133 64' stroke='%23334155' stroke-width='1'/%3E%3Cpolygon points='51,41 59,36.5 59,39.6 73,39.6 73,42.4 59,42.4 59,45.5' fill='%23ffffff'/%3E%3Cpolygon points='73,99 65,103.5 65,100.4 51,100.4 51,97.6 65,97.6 65,94.5' fill='%23ffffff'/%3E%3Cg transform='translate(32 99) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(196 41) rotate(180)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t4_s13",
+    "statement_id": "T04_S13",
+    "section_num": 5,
+    "question_es": "En las plazas y glorietas, ¿cómo deben circular los vehículos con respecto a su centro?",
+    "question_ru": "Как должны двигаться транспортные средства на площадях и круговых перекрестках относительно их центра?",
+    "options_es": [
+      "Dejando el centro a su izquierda (sentido antihorario).",
+      "Dejando a su derecha el centro de la plaza o glorieta en sentido horario.",
+      "Por el trayecto más corto en línea recta cuando no haya tráfico interior."
+    ],
+    "options_ru": [
+      "Оставляя центр слева от себя (против часовой стрелки).",
+      "Оставляя центр площади или круга справа от себя (по часовой стрелке).",
+      "По кратчайшему пути по прямой при отсутствии транспорта внутри."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En las plazas, glorietas y encuentros de vías los vehículos circularán dejando siempre a su izquierda el centro de aquéllas.",
+    "explanation_ru": "На площадях и круговых развязках центр всегда оставляют СЛЕВА от себя (вращение против часовой стрелки).",
+    "trap_warning": "Оставить центр справа означало бы поехать по встречке по часовой стрелке!",
+    "linguistic_focus": "Orientación espacial normativa: 'dejando a su izquierda el centro de aquéllas'.",
+    "vocabulary_hints": [
+      {
+        "word": "dejando a su izquierda",
+        "ru": "оставляя слева от себя"
+      },
+      {
+        "word": "sentido antihorario",
+        "ru": "против часовой стрелки"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s14",
+    "statement_id": "T04_S14",
+    "section_num": 5,
+    "question_es": "¿Qué se entiende en seguridad vial por «progresión normal» del vehículo?",
+    "question_ru": "Что понимается в безопасности дорожного движения под «нормальным движением в потоке» (progresión normal)?",
+    "options_es": [
+      "Circular adelantando continuamente a los vehículos más lentos para dinamizar la marcha.",
+      "Circular dentro de la corriente del tráfico adaptándose a ella sin alterar injustificadamente la posición en la calzada.",
+      "Circular siempre a la velocidad máxima permitida de la vía en el carril izquierdo."
+    ],
+    "options_ru": [
+      "Движение с постоянным обгоном более медленных ТС для ускорения поездки.",
+      "Движение в общем транспортном потоке с адаптацией к нему без необоснованной смены положения на полосе.",
+      "Движение всегда с максимально разрешенной скоростью по левой полосе."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Progresión normal es circular dentro de la corriente del tráfico adaptándose a ella, manteniendo la debida separación, velocidad y observación sin cambios injustificados.",
+    "explanation_ru": "Progresión normal — это спокойное следование в потоке без неоправданных перестроений и с соблюдением безопасной дистанции.",
+    "trap_warning": "Постоянное 'шахматное' перестроение нарушает принцип progresión normal и наказывается штрафом.",
+    "linguistic_focus": "Concepto de integración pacífica: 'sin alterar injustificadamente la posición en la calzada'.",
+    "vocabulary_hints": [
+      {
+        "word": "progresión normal",
+        "ru": "нормальное движение в потоке"
+      },
+      {
+        "word": "sin alterar injustificadamente",
+        "ru": "без необоснованного изменения"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s15",
+    "statement_id": "T04_S15",
+    "section_num": 6,
+    "question_es": "Fuera de poblado, ¿por qué lado de la calzada o del arcén deben circular con carácter general los peatones?",
+    "question_ru": "По какой стороне проезжей части или обочины за городом по общему правилу обязаны идти пешеходы?",
+    "options_es": [
+      "Por la derecha, en el mismo sentido de marcha en que circulan los automóviles.",
+      "Por la izquierda, de frente a los vehículos que se aproximan.",
+      "Por el margen que disponga de arcén más ancho o mejor iluminación, indistintamente."
+    ],
+    "options_ru": [
+      "Справа, в том же направлении, в котором движутся автомобили.",
+      "Слева, навстречу приближающимся транспортным средствам.",
+      "По стороне с более широкой обочиной или лучшим освещением, без разницы."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Fuera de poblado y en travesías, los peatones deben circular por su izquierda para ver venir de frente a los vehículos que se acercan.",
+    "explanation_ru": "Вне населенного пункта пешеходы идут по ЛЕВОЙ стороне, чтобы видеть приближающийся транспорт лицом к лицу.",
+    "trap_warning": "В городе пешеход идет по любой стороне тротуара, но за городом по трассе — строго по ЛЕВОЙ.",
+    "linguistic_focus": "Finalidad preventiva expresa: 'para ver aproximarse de frente a los vehículos'.",
+    "vocabulary_hints": [
+      {
+        "word": "por la izquierda",
+        "ru": "по левой стороне"
+      },
+      {
+        "word": "de frente",
+        "ru": "навстречу лицом к потоку"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s16",
+    "statement_id": "T04_S16",
+    "section_num": 6,
+    "question_es": "Fuera de poblado, ¿quiénes están obligados por excepción a circular por la DERECHA?",
+    "question_ru": "Кто вне населенного пункта в виде исключения обязан двигаться по ПРАВОЙ стороне дороги?",
+    "options_es": [
+      "Los peatones que caminen en solitario sin equipaje.",
+      "Los peatones que lleven puesto un chaleco reflectante homologado de alta visibilidad.",
+      "Quienes empujen un ciclo o ciclomotor, sillas de ruedas y grupos."
+    ],
+    "options_ru": [
+      "Пешеходы-одиночки, идущие без багажа.",
+      "Пешеходы, надевшие сертифицированный светоотражающий жилет высокой видимости.",
+      "Лица, катящие велосипед или мопед, инвалидные коляски и группы пешеходов."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Circularán obligatoriamente por la derecha fuera de poblado: los que empujen un ciclo o ciclomotor de 2 ruedas, carros de mano, sillas de ruedas y grupos de peatones o cortejos.",
+    "explanation_ru": "По правой стороне за городом идут те, кто катит велосипед или мопед, инвалиды в колясках и организованные группы пешеходов.",
+    "trap_warning": "Пешеход с велосипедом — это исключение! Он идет СПРАВА, а не слева.",
+    "linguistic_focus": "Enumeración cerrada de excepciones: 'quienes empujen un ciclo o ciclomotor, carros de mano, sillas de ruedas y grupos'.",
+    "vocabulary_hints": [
+      {
+        "word": "empujar un ciclo",
+        "ru": "катить велосипед пешком"
+      },
+      {
+        "word": "silla de ruedas",
+        "ru": "инвалидная коляска"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s17",
+    "statement_id": "T04_S17",
+    "section_num": 6,
+    "question_es": "De noche fuera de poblado, ¿a qué distancia mínima debe ser visible el elemento reflectante que lleve un peatón?",
+    "question_ru": "Ночью за городом на каком минимальном расстоянии должен быть виден световозвращающий элемент пешехода?",
+    "options_es": [
+      "A 150 metros como mínimo.",
+      "A una distancia mínima de 50 metros en carretera.",
+      "A una distancia mínima de 100 metros en tramo recto."
+    ],
+    "options_ru": [
+      "Не менее чем со 150 метров.",
+      "На минимальном расстоянии 50 метров на трассе.",
+      "На минимальном расстоянии 100 метров на прямом участке."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Fuera de poblado entre el ocaso y la salida del sol, el peatón debe llevar un elemento luminoso o retrorreflectante homologado visible a una distancia mínima de 150 metros.",
+    "explanation_ru": "Пешеход за городом в темноте обязан иметь светоотражающий элемент, видимый с расстояния не менее 150 метров.",
+    "trap_warning": "Цифра 150 м стандартна в DGT для видимости пешеходов и аварийных треугольников/знаков.",
+    "linguistic_focus": "Exigencia métrica reglamentaria: 'visible a una distancia mínima de 150 metros'.",
+    "vocabulary_hints": [
+      {
+        "word": "distancia mínima de 150 m",
+        "ru": "минимальная дистанция 150 метров"
+      },
+      {
+        "word": "retrorreflectante",
+        "ru": "световозвращающий"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s18",
+    "statement_id": "T04_S18",
+    "section_num": 6,
+    "question_es": "¿Está permitida la circulación de animales o vehículos de tracción animal por autopistas y autovías?",
+    "question_ru": "Разрешено ли движение животных или гужевых повозок по автомагистралям и скоростным дорогам?",
+    "options_es": [
+      "No, está terminantemente prohibido en cualquier caso.",
+      "Sí, si van custodiados por una persona mayor de 18 años por el arcén derecho.",
+      "Únicamente en autovías cuando no exista vía pecuaria alternativa."
+    ],
+    "options_ru": [
+      "Нет, это категорически запрещено в любых случаях.",
+      "Да, если они сопровождаются лицом старше 18 лет по правой обочине.",
+      "Только по автовиям, если нет альтернативной скотопрогонной дороги."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Se prohíbe terminantemente la circulación de animales y vehículos de tracción animal por autopistas y autovías sin ninguna excepción.",
+    "explanation_ru": "Движение животных и гужевого транспорта по автомагистралям и автовиям категорически запрещено без исключений.",
+    "trap_warning": "Правило 'совершеннолетний погонщик' действует на обычных дорогах, но на autopistas и autovías животные запрещены абсолютно!",
+    "linguistic_focus": "Prohibición absoluta taxativa: 'se prohíbe terminantemente la circulación... por autopistas y autovías'.",
+    "vocabulary_hints": [
+      {
+        "word": "tracción animal",
+        "ru": "гужевая тяга (повозки)"
+      },
+      {
+        "word": "terminantemente prohibido",
+        "ru": "категорически запрещено"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s19",
+    "statement_id": "T04_S19",
+    "section_num": 7,
+    "question_es": "¿Puede un turismo circular normalmente por el arcén de una carretera para adelantar a un vehículo lento?",
+    "question_ru": "Может ли легковой автомобиль двигаться по обочине дороги для обгона тихоходного транспорта?",
+    "options_es": [
+      "Sí, cuando el arcén esté pavimentado y supere 1,5 metros de anchura, volviendo pronto a la calzada.",
+      "No, los automóviles deben circular por la calzada y no por el arcén, salvo emergencia.",
+      "Sí, advirtiendo la maniobra con destellos luminosos."
+    ],
+    "options_ru": [
+      "Да, когда обочина заасфальтирована и шире 1,5 м, с быстрым возвратом на проезжую часть.",
+      "Нет, автомобили должны ехать по проезжей части, а не по обочине, кроме экстренных случаев.",
+      "Да, предупреждая о маневре миганием фар."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El conductor de un automóvil circulará por la calzada y nunca por el arcén, salvo por estrictas razones de emergencia o avería.",
+    "explanation_ru": "Легковой автомобиль обязан двигаться по проезжей части и никогда по обочине (только при вынужденной аварийной ситуации).",
+    "trap_warning": "Обочина не предназначена для движения легковых авто или обгонов, штраф 200 евро.",
+    "linguistic_focus": "Interdicción categórica: 'circulará por la calzada y nunca por el arcén, salvo emergencia'.",
+    "vocabulary_hints": [
+      {
+        "word": "nunca por el arcén",
+        "ru": "никогда по обочине"
+      },
+      {
+        "word": "salvo emergencia",
+        "ru": "кроме экстренных случаев"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='0' y='44' width='240' height='88' fill='%238b93a3'/%3E%3Crect x='0' y='44' width='240' height='72' fill='%236b7280'/%3E%3Cline x1='0' y1='48' x2='240' y2='48' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='116' x2='240' y2='116' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='80' x2='240' y2='80' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cg transform='translate(124 98) rotate(0)'%3E%3Crect x='-26' y='-9.5' width='36' height='19' rx='2' fill='%23f59e0b' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='10' y='-9' width='13' height='18' rx='3' fill='%23f59e0b' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='18' y='-6.5' width='3' height='13' rx='1' fill='%23dbeafe'/%3E%3C/g%3E%3Cg transform='translate(60 98) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(176 62) rotate(180)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t4_s20",
+    "statement_id": "T04_S20",
+    "section_num": 7,
+    "question_es": "En una calzada con doble sentido de circulación y dos carriles separados por marcas viales, ¿por cuál se debe circular?",
+    "question_ru": "На дороге с двусторонним движением и двумя полосами, разделенными разметкой, по какой полосе следует ехать?",
+    "options_es": [
+      "Por el carril izquierdo si se va a circular a la velocidad máxima permitida.",
+      "Por cualquiera de los dos carriles indistintamente si no vienen vehículos de frente.",
+      "Por el de la derecha, ocupando el izquierdo únicamente de forma transitoria para adelantar."
+    ],
+    "options_ru": [
+      "По левой полосе, если скорость равна максимальной разрешенной.",
+      "По любой из полос по выбору, если нет встречных машин.",
+      "По правой полосе, выезжая на левую лишь кратковременно для обгона."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En calzadas con doble sentido y dos carriles se circulará siempre por el carril de la derecha, usando el izquierdo sólo para adelantar cuando esté permitido.",
+    "explanation_ru": "На дороге с 2 полосами и 2 направлениями едут строго по правой полосе, левая полоса — встречная.",
+    "trap_warning": "Скорость не дает права занимать встречную левую полосу.",
+    "linguistic_focus": "Prescripción de carril propio: 'circulará siempre por el de su derecha'.",
+    "vocabulary_hints": [
+      {
+        "word": "doble sentido",
+        "ru": "двустороннее движение"
+      },
+      {
+        "word": "carril de la derecha",
+        "ru": "правая полоса"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s21",
+    "statement_id": "T04_S21",
+    "section_num": 7,
+    "question_es": "En calzada con doble sentido y TRES carriles separados por líneas discontinuas, ¿para qué se utiliza el carril central?",
+    "question_ru": "На дороге с двусторонним движением и ТРЕМЯ полосами с прерывистой разметкой, для чего используется средняя полоса?",
+    "options_es": [
+      "Para circular a velocidad reducida cuando el arcén derecho no sea transitable.",
+      "Para circular de forma continua cuando se supere la velocidad de 80 km/h.",
+      "Para adelantar y cambiar de dirección a la izquierda."
+    ],
+    "options_ru": [
+      "Для движения с пониженной скоростью, когда правая обочина непригодна.",
+      "Для непрерывного движения при скорости выше 80 км/ч.",
+      "Для обгона и поворота налево."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En calzadas de 3 carriles y doble sentido, el carril central se usará EXCLUSIVAMENTE para adelantar y girar a la izquierda. El carril situado más a la izquierda está terminantemente prohibido.",
+    "explanation_ru": "На трехполосной дороге с двусторонним движением средняя полоса используется ТОЛЬКО для обгона и поворота налево. Крайняя левая полоса строго запрещена!",
+    "trap_warning": "По средней полосе нельзя ехать непрерывно — только для обгона или левого поворота. Выезд на 3-й ряд слева — встречка!",
+    "linguistic_focus": "Mandato de uso exclusivo: 'el carril central sólo se utilizará para efectuar los adelantamientos precisos y para cambiar de dirección a la izquierda'.",
+    "vocabulary_hints": [
+      {
+        "word": "carril central",
+        "ru": "средняя полоса"
+      },
+      {
+        "word": "cambiar de dirección a la izquierda",
+        "ru": "поворот налево"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='20' width='240' height='100' fill='%236b7280'/%3E%3Cline x1='0' y1='24' x2='240' y2='24' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='55' x2='240' y2='55' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='0' y1='85' x2='240' y2='85' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='0' y1='116' x2='240' y2='116' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cg transform='rotate(-90 60 40)'%3E%3Crect x='59' y='38' width='2' height='14' fill='%23ffffff'/%3E%3Cpolygon points='60,30 56,38 64,38' fill='%23ffffff'/%3E%3C/g%3E%3Cg transform='rotate(90 60 100)'%3E%3Crect x='59' y='98' width='2' height='14' fill='%23ffffff'/%3E%3Cpolygon points='60,90 56,98 64,98' fill='%23ffffff'/%3E%3C/g%3E%3Cg transform='translate(180 100) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t4_s22",
+    "statement_id": "T04_S22",
+    "section_num": 7,
+    "question_es": "Fuera de poblado, en calzada con tres carriles para su sentido, ¿por cuál se debe circular como norma general?",
+    "question_ru": "За городом на дороге с тремя попутными полосами, по какой полосе следует ехать по общему правилу?",
+    "options_es": [
+      "Por el carril central para dejar libre el derecho a las incorporaciones.",
+      "Normalmente por el situado más a su derecha, pudiendo usar los demás si el tráfico lo aconseja sin entorpecer.",
+      "Por el carril que permita mantener una velocidad más constante y uniforme."
+    ],
+    "options_ru": [
+      "По средней полосе, чтобы оставить правую свободной для въезжающих машин.",
+      "Обычно по крайней правой полосе, используя остальные при необходимости без создания помех.",
+      "По полосе, которая позволяет держать самую равномерную скорость."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Fuera de poblado se circulará normalmente por el carril situado más a la derecha. Los otros carriles sólo se utilizarán cuando el tráfico lo aconseje, sin entorpecer a quien siga.",
+    "explanation_ru": "За городом всегда едут по крайней правой полосе. Езда по средней при свободной правой — наказуемое нарушение.",
+    "trap_warning": "Распространенное заблуждение: ехать посередине 'для удобства'. Закон DGT требует держаться правее.",
+    "linguistic_focus": "Obligación preferente: 'normalmente por el situado más a su derecha'.",
+    "vocabulary_hints": [
+      {
+        "word": "más a su derecha",
+        "ru": "крайняя правая"
+      },
+      {
+        "word": "sin entorpecer",
+        "ru": "не создавая помех"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='20' width='240' height='100' fill='%236b7280'/%3E%3Cline x1='0' y1='24' x2='240' y2='24' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='55' x2='240' y2='55' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='0' y1='85' x2='240' y2='85' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='0' y1='116' x2='240' y2='116' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cg transform='rotate(90 60 40)'%3E%3Crect x='59' y='38' width='2' height='14' fill='%23ffffff'/%3E%3Cpolygon points='60,30 56,38 64,38' fill='%23ffffff'/%3E%3C/g%3E%3Cg transform='rotate(90 120 70)'%3E%3Crect x='119' y='68' width='2' height='14' fill='%23ffffff'/%3E%3Cpolygon points='120,60 116,68 124,68' fill='%23ffffff'/%3E%3C/g%3E%3Cg transform='rotate(90 180 100)'%3E%3Crect x='179' y='98' width='2' height='14' fill='%23ffffff'/%3E%3Cpolygon points='180,90 176,98 184,98' fill='%23ffffff'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t4_s23",
+    "statement_id": "T04_S23",
+    "section_num": 8,
+    "question_es": "En calzada interurbana con 3 carriles para el mismo sentido, ¿qué vehículos tienen PROHIBIDO usar el tercer carril (izquierdo)?",
+    "question_ru": "На загородной трассе с 3 полосами в одном направлении, каким ТС ЗАПРЕЩЕНО выезжать на третью (левую) полосу?",
+    "options_es": [
+      "Los autobuses de más de 3.500 kg de MMA y los microbuses escolares.",
+      "Los camiones de más de 3.500 kg de MMA y los conjuntos de vehículos de más de 7 metros.",
+      "Los turismos que arrastren un remolque ligero de hasta 750 kg y menos de 6 metros."
+    ],
+    "options_ru": [
+      "Автобусы с MMA более 3500 кг и школьные микроавтобусы.",
+      "Грузовики с MMA более 3500 кг и автопоезда длиной более 7 метров.",
+      "Легковые авто с легким прицепом до 750 кг и общей длиной менее 6 метров."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Los camiones > 3.500 kg y conjuntos de vehículos > 7 metros de longitud sólo pueden usar el carril derecho y el inmediato (segundo). El tercer carril les está terminantemente prohibido. (Los autobuses SÍ pueden usarlo).",
+    "explanation_ru": "Грузовикам > 3,5 т и автопоездам > 7 м запрещено выезжать на 3-ю полосу (только 1-я и 2-я). Автобусам выезд на 3-ю полосу разрешен!",
+    "trap_warning": "Автобусы НЕ попадают под этот запрет! Запрет касается camiones > 3.500 kg и conjuntos > 7 metros.",
+    "linguistic_focus": "Doble condición restrictiva: 'camiones con MMA superior a 3.500 kg y conjuntos de más de 7 metros'.",
+    "vocabulary_hints": [
+      {
+        "word": "conjuntos de vehículos de más de 7 metros",
+        "ru": "составы ТС длиннее 7 метров"
+      },
+      {
+        "word": "tercer carril prohibido",
+        "ru": "третья полоса запрещена"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t4_s24",
+    "statement_id": "T04_S24",
+    "section_num": 9,
+    "question_es": "En una vía urbana con tres carriles para el mismo sentido DELIMITADOS por líneas, ¿por qué carril se puede circular?",
+    "question_ru": "На городской улице с тремя попутными полосами, РАЗМЕЧЕННЫМИ линиями, по какой полосе разрешено ехать?",
+    "options_es": [
+      "Por el que mejor convenga a su destino, sin abandonarlo salvo para maniobras.",
+      "Por el carril situado más a la derecha, igual que en carreteras interurbanas.",
+      "Por el carril central de forma habitual, reservando los laterales para paradas, giros e incorporaciones."
+    ],
+    "options_ru": [
+      "По наиболее удобной для маршрута полосе, меняя ее только для маневров.",
+      "По крайней правой полосе, как на загородных дорогах.",
+      "По центральной полосе, оставляя боковые для остановок, поворотов и выездов."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En vías urbanas con varios carriles delimitados para el mismo sentido, se puede circular por el que mejor convenga al destino, no abandonándolo más que para maniobras.",
+    "explanation_ru": "В городе при наличии разметки можно ехать по полосе, наиболее удобной по маршруту, меняя ее только перед маневром.",
+    "trap_warning": "Если разметки НЕТ — тогда и в городе обязаны ехать по правой! Но если разметка ЕСТЬ — выбираем ту, что удобнее по маршруту.",
+    "linguistic_focus": "Facultad urbana reglamentaria: 'el carril que mejor convenga a su destino'.",
+    "vocabulary_hints": [
+      {
+        "word": "mejor convenga al destino",
+        "ru": "наиболее удобна по маршруту"
+      },
+      {
+        "word": "carriles delimitados",
+        "ru": "размеченные линиями полосы"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t4_s25",
+    "statement_id": "T04_S25",
+    "section_num": 10,
+    "question_es": "Al circular por un carril reversible, ¿qué alumbrado es obligatorio llevar encendido en el vehículo?",
+    "question_ru": "При движении по реверсивной полосе какое освещение обязательно должно быть включено на автомобиле?",
+    "options_es": [
+      "La luz de corto alcance o cruce, tanto de día como de noche.",
+      "Únicamente las luces de posición.",
+      "La luz de largo alcance o carretera fuera de poblado si no hay niebla."
+    ],
+    "options_ru": [
+      "Ближний свет фар (corto alcance o cruce) как днем, так и ночью.",
+      "Исключительно габаритные огни.",
+      "Дальний свет фар за городом при отсутствии тумана."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En el carril reversible es obligatorio llevar encendida al menos la luz de corto alcance o cruce en todo momento, tanto de día como de noche.",
+    "explanation_ru": "На реверсивной полосе ближний свет обязателен ВСЕГДА, как днем, так и ночью.",
+    "trap_warning": "Днем водители часто забывают включить фары — на реверсивной полосе это грубое нарушение!",
+    "linguistic_focus": "Mandato temporal absoluto: 'tanto de día como de noche'.",
+    "vocabulary_hints": [
+      {
+        "word": "carril reversible",
+        "ru": "реверсивная полоса"
+      },
+      {
+        "word": "luz de corto alcance o cruce",
+        "ru": "ближний свет фар"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='0' y='30' width='240' height='100' fill='%236b7280'/%3E%3Cline x1='0' y1='34' x2='240' y2='34' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='126' x2='240' y2='126' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='60' x2='240' y2='60' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='0' y1='66' x2='240' y2='66' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='0' y1='94' x2='240' y2='94' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='0' y1='100' x2='240' y2='100' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cpath d='M118 24 L118 136' stroke='%234b5563' stroke-width='2.5'/%3E%3Crect x='115' y='21' width='6' height='6' fill='%23374151'/%3E%3Crect x='115' y='133' width='6' height='6' fill='%23374151'/%3E%3Crect x='105' y='67' width='26' height='26' rx='3' fill='%230b0f14' stroke='%233a4351' stroke-width='1'/%3E%3Cg transform='rotate(90 118 80)'%3E%3Crect x='109' y='78.38' width='11.52' height='3.24' fill='%232bb35a'/%3E%3Cpolygon points='127,80 119.08,74.24 119.08,85.76' fill='%232bb35a'/%3E%3C/g%3E%3Cg transform='translate(84 80) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(158 47) rotate(180)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t4_s26",
+    "statement_id": "T04_S26",
+    "section_num": 10,
+    "question_es": "Sobre un carril se enciende una luz roja en forma de aspa fija en un semáforo de carril. ¿Qué deben hacer los conductores?",
+    "question_ru": "Над полосой на квадратном светофоре загорается красный свет в виде косого креста (aspa roja). Что обязаны сделать водители?",
+    "options_es": [
+      "Detenerse inmediatamente en el mismo lugar donde se encuentran.",
+      "No ocupar dicho carril y abandonarlo en el tiempo más breve posible si circulaban por él.",
+      "Reducir la velocidad a 30 km/h y encender las luces de emergencia."
+    ],
+    "options_ru": [
+      "Немедленно остановиться прямо там, где находятся.",
+      "Не занимать данную полосу и покинуть ее как можно быстрее, если уже ехали по ней.",
+      "Снизить скорость до 30 км/ч и включить аварийную сигнализацию."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La luz roja en forma de aspa indica prohibición de ocupar el carril. Quienes circulen por él deberán abandonarlo en el tiempo más breve posible hacia un carril abierto.",
+    "explanation_ru": "Красный крест запрещает въезд на полосу, а едущие по ней обязаны немедленно перестроиться на свободную полосу.",
+    "trap_warning": "Нельзя экстренно бить по тормозам и стоять под крестом — нужно безопасно и быстро перестроиться.",
+    "linguistic_focus": "Mandato de desalojo expedito: 'deberán abandonarlo en el tiempo más breve posible'.",
+    "vocabulary_hints": [
+      {
+        "word": "luz roja en forma de aspa",
+        "ru": "красный косой крест"
+      },
+      {
+        "word": "abandonarlo en el tiempo más breve",
+        "ru": "покинуть ее в кратчайший срок"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='0' y='30' width='240' height='100' fill='%236b7280'/%3E%3Cline x1='0' y1='34' x2='240' y2='34' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='126' x2='240' y2='126' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='80' x2='240' y2='80' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cpath d='M110 24 L110 136' stroke='%234b5563' stroke-width='2.5'/%3E%3Crect x='107' y='21' width='6' height='6' fill='%23374151'/%3E%3Crect x='107' y='133' width='6' height='6' fill='%23374151'/%3E%3Crect x='97' y='44' width='26' height='26' rx='3' fill='%230b0f14' stroke='%233a4351' stroke-width='1'/%3E%3Cg transform='rotate(45 110 57)'%3E%3Crect x='101' y='55.2' width='18' height='3.6' fill='%23e0243a'/%3E%3C/g%3E%3Cg transform='rotate(-45 110 57)'%3E%3Crect x='101' y='55.2' width='18' height='3.6' fill='%23e0243a'/%3E%3C/g%3E%3Crect x='97' y='90' width='26' height='26' rx='3' fill='%230b0f14' stroke='%233a4351' stroke-width='1'/%3E%3Cg transform='rotate(90 110 103)'%3E%3Crect x='101' y='101.38' width='11.52' height='3.24' fill='%232bb35a'/%3E%3Cpolygon points='119,103 111.08,97.24 111.08,108.76' fill='%232bb35a'/%3E%3C/g%3E%3Cg transform='translate(60 103) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(150 57) rotate(180)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t4_s27",
+    "statement_id": "T04_S27",
+    "section_num": 10,
+    "question_es": "Si circula por un carril con semáforo de carril en flecha verde y llega a una intersección con un semáforo circular en rojo, ¿qué debe hacer?",
+    "question_ru": "Если вы едете по полосе с зеленой стрелкой светофора над полосой и подъезжаете к перекрестку с круглым красным светофором, как следует поступить?",
+    "options_es": [
+      "Detenerse obligatoriamente ante el semáforo circular rojo, ya que la flecha verde no exime de obedecerlo.",
+      "Continuar la marcha, porque la flecha verde de carril otorga prioridad absoluta de paso.",
+      "Ceder el paso sólo si se aproximan vehículos por la derecha."
+    ],
+    "options_ru": [
+      "Обязательно остановиться перед круглым красным светофором, так как стрелка над полосой не освобождает от его выполнения.",
+      "Продолжать движение, так как зеленая стрелка полосы дает абсолютный приоритет.",
+      "Уступить дорогу, только если справа приближаются автомобили."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La flecha verde de carril autoriza a circular por él, pero NO exime de obedecer un semáforo circular rojo ni concede prioridad en las intersecciones.",
+    "explanation_ru": "Зеленая стрелка над полосой означает лишь то, что полоса открыта, но перед круглым красным светофором на перекрестке остановка строго обязательна!",
+    "trap_warning": "Стрелка над полосой (квадратный светофор) не отменяет обычный круглый красный светофор на перекрестке!",
+    "linguistic_focus": "Principio de no exoneración: 'no exime de la obligación de detenerse ante una luz roja circular'.",
+    "vocabulary_hints": [
+      {
+        "word": "no exime",
+        "ru": "не освобождает от обязанности"
+      },
+      {
+        "word": "semáforo circular",
+        "ru": "круглый светофор перекрестка"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s28",
+    "statement_id": "T04_S28",
+    "section_num": 11,
+    "question_es": "¿Cuál es la masa máxima autorizada (MMA) límite general para los automóviles que utilizan un carril VAO?",
+    "question_ru": "Каков общий предел разрешенной максимальной массы (MMA) для автомобилей, использующих полосу VAO?",
+    "options_es": [
+      "No existe límite de peso si el vehículo lleva tres o más ocupantes.",
+      "No exceder de 2.000 kilogramos de MMA en turismos.",
+      "Hasta 3.500 kg de MMA."
+    ],
+    "options_ru": [
+      "Ограничения по массе нет, если в машине трое или более человек.",
+      "Не более 2000 килограммов MMA для легковых авто.",
+      "До 3500 кг MMA."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Se consideran vehículos para carril VAO aquellos automóviles destinados al transporte de personas cuya masa máxima autorizada no exceda de 3.500 kg.",
+    "explanation_ru": "Автомобили для полосы VAO ограничены массой до 3500 кг (кроме автобусов, которым разрешено и свыше 3500 кг).",
+    "trap_warning": "3.500 kg — фундаментальный весовой рубеж категории B и легковых авто на VAO.",
+    "linguistic_focus": "Límite cuantitativo formal: 'cuya masa máxima autorizada no exceda de 3.500 kilogramos'.",
+    "vocabulary_hints": [
+      {
+        "word": "no exceda de 3.500 kg",
+        "ru": "не превышает 3500 кг"
+      },
+      {
+        "word": "alta ocupación",
+        "ru": "высокая заполненность"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s29",
+    "statement_id": "T04_S29",
+    "section_num": 11,
+    "question_es": "Un turismo que viaja con 3 ocupantes lleva enganchado un pequeño remolque de carga. ¿Puede utilizar el carril VAO?",
+    "question_ru": "Легковой автомобиль с 3 пассажирами буксирует небольшой грузовой прицеп. Может ли он заехать на полосу VAO?",
+    "options_es": [
+      "Sí, porque supera el número mínimo de ocupantes exigido para circular por el carril VAO.",
+      "Sí, siempre que el remolque sea ligero y su masa máxima no supere los 750 kilogramos.",
+      "No, el carril VAO está prohibido a turismos con remolque."
+    ],
+    "options_ru": [
+      "Да, так как превышено минимальное число пассажиров, требуемое для полосы VAO.",
+      "Да, при условии, что прицеп легкий и его максимальная масса не превышает 750 килограммов.",
+      "Нет, полоса VAO запрещена для легковых автомобилей с прицепом."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El carril VAO está terminantemente prohibido a los turismos con remolque, con independencia del número de ocupantes que viajen a bordo.",
+    "explanation_ru": "Легковым авто с прицепом въезд на полосу VAO СТРОГО ЗАПРЕЩЕН, даже если в салоне 5 человек!",
+    "trap_warning": "Одна из самых коварных ловушек DGT: любой прицеп мгновенно лишает права въезда на VAO!",
+    "linguistic_focus": "Prohibición categórica expresa: 'está prohibida, por tanto... incluidos los turismos con remolque'.",
+    "vocabulary_hints": [
+      {
+        "word": "turismo con remolque",
+        "ru": "легковой авто с прицепом (ЗАПРЕЩЕН на VAO)"
+      },
+      {
+        "word": "terminantemente prohibida",
+        "ru": "категорически запрещена"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t4_s30",
+    "statement_id": "T04_S30",
+    "section_num": 11,
+    "question_es": "¿Puede un conductor solo (único ocupante) circular legalmente por un carril VAO en su turismo?",
+    "question_ru": "Может ли водитель в одиночку (без пассажиров) законно ехать по полосе VAO на легковом авто?",
+    "options_es": [
+      "Sí, si el vehículo lleva la señal V-15 de discapacidad.",
+      "No, porque el carril VAO exige en cualquier circunstancia al menos dos ocupantes.",
+      "Sí, siempre que el resto de los carriles de la calzada estén congestionados."
+    ],
+    "options_ru": [
+      "Да, если на автомобиле установлен знак V-15 лица с инвалидностью.",
+      "Нет, потому что на полосе VAO при любых обстоятельствах требуется минимум два человека.",
+      "Да, если остальные полосы дороги перегружены."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Los turismos que ostenten la señal oficial V-15 (discapacidad) pueden circular por el carril VAO aun cuando sólo los ocupe su conductor.",
+    "explanation_ru": "Автомобили со знаком V-15 (водитель с инвалидностью) имеют право использовать полосу VAO в одиночку (только водитель).",
+    "trap_warning": "Слово 'No, en ningún caso' здесь неверно из-за исключения для знака V-15 (инвалидность).",
+    "linguistic_focus": "Excepción privilegiada individual: 'aun cuando sólo los ocupe su conductor, si el vehículo ostenta la señal V-15'.",
+    "vocabulary_hints": [
+      {
+        "word": "señal V-15",
+        "ru": "знак лица с инвалидностью"
+      },
+      {
+        "word": "único ocupante",
+        "ru": "единственный человек в машине"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s31",
+    "statement_id": "T04_S31",
+    "section_num": 12,
+    "question_es": "En una subida con carril reservado en función de la velocidad (señal S-50 con un 70), ¿quiénes pueden circular por el carril contiguo izquierdo?",
+    "question_ru": "На подъеме со знаком S-50 (цифра 70 на левых полосах), кто может двигаться по соседней левой полосе?",
+    "options_es": [
+      "Los vehículos que circulen a 70 km/h o más.",
+      "Todos los turismos y motocicletas, con independencia de la velocidad que mantengan en la subida.",
+      "Los vehículos de servicios de urgencia y autobuses de transporte regular de viajeros."
+    ],
+    "options_ru": [
+      "Транспортные средства, движущиеся со скоростью 70 км/ч и выше.",
+      "Все легковые авто и мотоциклы, независимо от скорости на подъеме.",
+      "Транспорт экстренных служб и рейсовые автобусы регулярных маршрутов."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Por el carril reservado con señal S-50 sólo pueden circular los vehículos que circulen a velocidad igual o superior a la indicada en la señal (70 km/h). Si van a menor velocidad, deben usar el derecho.",
+    "explanation_ru": "По полосам со знаком S-50 разрешено ехать только тем, чья скорость не ниже указанной на знаке (>= 70 км/ч).",
+    "trap_warning": "Если машина не тянет 70 км/ч на подъеме, она обязана оставаться в правом ряду.",
+    "linguistic_focus": "Condición de umbral cinemático: 'a velocidad igual o superior a la indicada en la señal'.",
+    "vocabulary_hints": [
+      {
+        "word": "señal S-50",
+        "ru": "знак минимальной скорости на выделенной полосе"
+      },
+      {
+        "word": "velocidad igual o superior",
+        "ru": "скорость равная или выше"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s32",
+    "statement_id": "T04_S32",
+    "section_num": 12,
+    "question_es": "En un carril bus delimitado por línea discontinua, ¿qué maniobra está permitida a los demás conductores?",
+    "question_ru": "На полосе Bus, отделенной прерывистой линией, какой маневр разрешен другим водителям?",
+    "options_es": [
+      "Parar menos de 2 minutos para subir o bajar viajeros.",
+      "Adelantar a un vehículo lento que circule por el carril contiguo siempre que no venga ningún autobús.",
+      "Cambiar de dirección hacia ese lado, cediendo el paso al bus o taxi."
+    ],
+    "options_ru": [
+      "Остановиться менее чем на 2 минуты для посадки или высадки пассажиров.",
+      "Обогнать медленное ТС из соседнего ряда при условии отсутствия автобуса.",
+      "Повернуть в сторону этой полосы, уступив дорогу автобусу или такси."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Con línea discontinua en carril bus sólo se permite entrar para cambiar de dirección (girar), cediendo el paso. Está terminantemente prohibido parar, estacionar, adelantar o cambiar el sentido.",
+    "explanation_ru": "При прерывистой линии на полосу Bus можно заезжать ТОЛЬКО для поворота направо/налево. Остановка, стоянка, обгон и разворот строго запрещены!",
+    "trap_warning": "На полосе bus нельзя останавливаться даже 'на секундочку' (парада запрещена)!",
+    "linguistic_focus": "Autorización restrictiva excepcional: 'exclusivamente para realizar alguna maniobra que no sea parar, estacionar, cambiar de sentido o adelantar'.",
+    "vocabulary_hints": [
+      {
+        "word": "línea discontinua",
+        "ru": "прерывистая линия"
+      },
+      {
+        "word": "prohibido parar o estacionar",
+        "ru": "запрещена остановка и стоянка"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23dfe3e8'/%3E%3Crect x='0' y='12' width='240' height='124' fill='%236b7280'/%3E%3Crect x='0' y='92' width='240' height='44' fill='%237c879a'/%3E%3Crect x='180' y='136' width='52' height='24' fill='%236b7280'/%3E%3Cline x1='0' y1='15' x2='240' y2='15' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='52' x2='240' y2='52' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='0' y1='92' x2='240' y2='92' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cpolygon points='51,33 43,37.5 43,34.4 29,34.4 29,31.6 43,31.6 43,28.5' fill='%23ffffff'/%3E%3Cpolygon points='51,72 43,76.5 43,73.4 29,73.4 29,70.6 43,70.6 43,67.5' fill='%23ffffff'/%3E%3Ctext x='56' y='119' font-family='Arial,Helvetica,sans-serif' font-weight='bold' text-anchor='middle' font-size='13' fill='%23ffffff'%3EBUS%3C/text%3E%3Cg transform='translate(104 114) rotate(0)'%3E%3Crect x='-24' y='-8.5' width='48' height='17' rx='3.5' fill='%23ffffff' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='-21' y='-6' width='40' height='12' rx='1.5' fill='%230b5aa6'/%3E%3Crect x='20' y='-6' width='3' height='12' rx='1' fill='%23dbeafe'/%3E%3C/g%3E%3Cg transform='translate(150 72) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t4_s33",
+    "statement_id": "T04_S33",
+    "section_num": 13,
+    "question_es": "Cuando se habilita un carril en sentido contrario al habitual por razones de FLUIDEZ, ¿qué vehículos pueden utilizarlo?",
+    "question_ru": "Когда открывается полоса встречного направления для разгрузки движения (по соображениям FLUIDEZ), какие ТС могут по ней ехать?",
+    "options_es": [
+      "Exclusivamente turismos sin remolque y motocicletas.",
+      "Todos los turismos (con o sin remolque) y vehículos comerciales ligeros.",
+      "Cualquier vehículo autorizado a circular por la autopista."
+    ],
+    "options_ru": [
+      "Исключительно легковые автомобили БЕЗ прицепа и мотоциклы.",
+      "Все легковые авто (с прицепом или без) и легкие фургоны.",
+      "Любые транспортные средства, допущенные на автомагистраль."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Por razones de fluidez, el carril en sentido contrario queda reservado EXCLUSIVAMENTE a turismos sin remolque y motocicletas. Los camiones, furgones y turismos con remolque tienen prohibido entrar.",
+    "explanation_ru": "Для разгрузки пробок (fluidez) на встречную полосу пускают ТОЛЬКО легковые авто без прицепа и мотоциклы. Прицепы и фургоны запрещены!",
+    "trap_warning": "Золотое правило DGT: Por fluidez = SOLO turismos sin remolque y motos. Por obras = TODOS los autorizados.",
+    "linguistic_focus": "Reserva cerrada exclusiva: 'queda limitada exclusivamente a las motocicletas y turismos sin remolque'.",
+    "vocabulary_hints": [
+      {
+        "word": "por razones de fluidez",
+        "ru": "для разгрузки пробок"
+      },
+      {
+        "word": "turismos sin remolque",
+        "ru": "легковые автомобили БЕЗ прицепа"
+      }
+    ],
+    "is_trap": true,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='20' width='240' height='100' fill='%236b7280'/%3E%3Cline x1='0' y1='24' x2='240' y2='24' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='116' x2='240' y2='116' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='55' x2='240' y2='55' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='0' y1='85' x2='240' y2='85' stroke='%23ffffff' stroke-width='2'/%3E%3Cg transform='rotate(-90 60 40)'%3E%3Crect x='59' y='38' width='2' height='14' fill='%23ffffff'/%3E%3Cpolygon points='60,30 56,38 64,38' fill='%23ffffff'/%3E%3C/g%3E%3Cg transform='rotate(-90 120 70)'%3E%3Crect x='119' y='68' width='2' height='14' fill='%23ffffff'/%3E%3Cpolygon points='120,60 116,68 124,68' fill='%23ffffff'/%3E%3C/g%3E%3Cg transform='rotate(90 180 100)'%3E%3Crect x='179' y='98' width='2' height='14' fill='%23ffffff'/%3E%3Cpolygon points='180,90 176,98 184,98' fill='%23ffffff'/%3E%3C/g%3E%3Cg transform='translate(60 100) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t4_s34",
+    "statement_id": "T04_S34",
+    "section_num": 13,
+    "question_es": "Si un carril en sentido contrario al habitual se habilita por motivos de OBRAS en la calzada, ¿quiénes pueden utilizarlo?",
+    "question_ru": "Если полоса встречного направления открывается из-за ДОРОЖНЫХ РАБОТ (obras), кто может по ней ехать?",
+    "options_es": [
+      "Todos los vehículos autorizados a circular por la vía, salvo prohibición expresa.",
+      "Los turismos sin remolque y las motocicletas, al igual que en los carriles por fluidez.",
+      "Los vehículos de obras y conservación de carreteras junto con los servicios prioritarios."
+    ],
+    "options_ru": [
+      "Все транспортные средства, допущенные на данную дорогу, если нет прямого запрета.",
+      "Легковые авто без прицепа и мотоциклы, как на полосах для разгрузки потока.",
+      "Техника дорожных и строительных служб наряду с транспортом экстренных служб."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Cuando se habilita por obras en la calzada, pueden utilizar el carril en sentido contrario TODOS los tipos de vehículos autorizados a circular por la vía en obras, incluidos camiones y remolques.",
+    "explanation_ru": "При дорожных работах (por obras) по встречной полосе разрешено ехать ВСЕМ типам транспорта (включая грузовики и авто с прицепом).",
+    "trap_warning": "Не путайте fluidez (только авто без прицепа и мото) и obras (все допущенные ТС)!",
+    "linguistic_focus": "Extensión universal por causa de obra: 'pudiendo, en este caso, circular todos los tipos de vehículos'.",
+    "vocabulary_hints": [
+      {
+        "word": "por motivos de obras",
+        "ru": "из-за ремонтных работ"
+      },
+      {
+        "word": "todos los tipos de vehículos",
+        "ru": "все типы транспортных средств"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s35",
+    "statement_id": "T04_S35",
+    "section_num": 13,
+    "question_es": "Al circular por un carril en sentido contrario al habitual, ¿a qué velocidad y con qué luces se debe circular?",
+    "question_ru": "При движении по полосе встречного направления с какой скоростью и с каким светом фар необходимо двигаться?",
+    "options_es": [
+      "A la velocidad genérica de la vía y con luces de posición.",
+      "A 100 km/h de día sin luces y a 60 km/h de noche con luz de carretera.",
+      "A una velocidad máxima de 80 km/h y mínima de 60 km/h, con luz de cruce encendida día y noche."
+    ],
+    "options_ru": [
+      "С обычной разрешенной скоростью дороги и габаритными огнями.",
+      "Днем 100 км/ч без фар, а ночью 60 км/ч с дальним светом.",
+      "Со скоростью максимум 80 км/ч и минимум 60 км/ч, с ближним светом фар днем и ночью."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En carril en sentido contrario rige: luz de cruce obligatoria día y noche, velocidad de entre 60 km/h y 80 km/h, y prohibición absoluta de adelantar o cambiar de carril.",
+    "explanation_ru": "На полосе встречного направления: ближний свет фар круглые сутки, скорость строго 60–80 км/ч, выезд из полосы и обгон запрещены.",
+    "trap_warning": "Запомните формулу: 60-80 км/ч + ближний свет день/ночь + запрет обгона.",
+    "linguistic_focus": "Mandato cumulativo de velocidad y alumbrado: 'velocidad máxima de 80 km/h y mínima de 60... al menos luz de cruce día y noche'.",
+    "vocabulary_hints": [
+      {
+        "word": "máxima de 80 y mínima de 60",
+        "ru": "максимум 80 и минимум 60 км/ч"
+      },
+      {
+        "word": "luz de cruce día y noche",
+        "ru": "ближний свет днем и ночью"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s36",
+    "statement_id": "T04_S36",
+    "section_num": 13,
+    "question_es": "Usted circula en sentido normal por el carril contiguo al habilitado en sentido contrario y sólo dispone de un carril para su sentido. ¿Qué normas debe cumplir?",
+    "question_ru": "Вы едете в обычном направлении по полосе, соседней с открытой встречной полосой, и для вашего направления осталась всего одна полоса. Какие правила вы обязаны соблюдать?",
+    "options_es": [
+      "Ninguna especial, puede circular a 120 km/h sin luces de día.",
+      "Las mismas que el carril contrario: luz de cruce encendida día y noche y velocidad de 60 a 80 km/h.",
+      "Únicamente reducir la velocidad a 50 km/h sin necesidad de encender las luces."
+    ],
+    "options_ru": [
+      "Никаких особых правил, можно ехать 120 км/ч без света днем.",
+      "Те же, что и на встречной полосе: ближний свет фар день и ночь и скорость от 60 до 80 км/ч.",
+      "Только снизить скорость до 50 км/ч без включения фар."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En el carril contiguo normal, si sólo dispone de un carril para su marcha, se debe llevar luz de cruce día y noche y la velocidad se limita también a 60-80 km/h.",
+    "explanation_ru": "Водитель соседней обычной полосы, если полоса осталась одна, также обязан включить ближний свет и ехать 60-80 км/ч.",
+    "trap_warning": "Правила 60-80 км/ч и ближнего света действуют зеркально и для соседнего обычного ряда, если он один!",
+    "linguistic_focus": "Obligación refleja: 'Llevarán encendida al menos la luz de cruce... y si disponen de un solo carril, velocidad máxima 80 y mínima 60'.",
+    "vocabulary_hints": [
+      {
+        "word": "carril contiguo",
+        "ru": "соседняя полоса"
+      },
+      {
+        "word": "un solo carril",
+        "ru": "единственная полоса"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t4_s37",
+    "statement_id": "T04_S37",
+    "section_num": 14,
+    "question_es": "En una carretera convencional con arcén transitable de 1 metro, ¿qué vehículos están obligados a circular por el arcén?",
+    "question_ru": "На обычной дороге с пригодной обочиной шириной 1 метр, какие ТС обязаны ехать по обочине?",
+    "options_es": [
+      "Los turismos que circulen a menos de 70 km/h por avería leve.",
+      "Todos los camiones y furgones para facilitar el adelantamiento.",
+      "Ciclos, ciclomotores, vehículos de movilidad reducida y vehículos especiales de hasta 3.500 kg."
+    ],
+    "options_ru": [
+      "Легковые авто, едущие медленнее 70 км/ч из-за мелкой неисправности.",
+      "Все грузовики и фургоны для облегчения обгона.",
+      "Велосипеды, мопеды, ТС для маломобильных граждан и спецтехника до 3500 кг."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Están obligados a usar el arcén transitable: ciclos, ciclomotores, vehículos para personas de movilidad reducida, tracción animal y vehículos especiales de hasta 3.500 kg de MMA.",
+    "explanation_ru": "По обочине обязаны ехать велосипеды, мопеды, мотоколяски инвалидов, гужевой транспорт и спецтехника до 3,5 тонн.",
+    "trap_warning": "Легковым авто и грузовикам запрещено ехать по обочине просто так!",
+    "linguistic_focus": "Sujetos vinculados por ley: 'ciclos, ciclomotores, PMR y vehículos especiales <= 3.500 kg'.",
+    "vocabulary_hints": [
+      {
+        "word": "arcén transitable",
+        "ru": "пригодная для движения обочина"
+      },
+      {
+        "word": "vehículo especial",
+        "ru": "специальное ТС (трактор)"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='0' y='44' width='240' height='90' fill='%238b93a3'/%3E%3Crect x='0' y='44' width='240' height='76' fill='%236b7280'/%3E%3Cline x1='0' y1='48' x2='240' y2='48' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='120' x2='240' y2='120' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='82' x2='240' y2='82' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cg transform='translate(150 127) rotate(0) scale(1.5)'%3E%3Ccircle cx='-5' cy='-2.5' r='2.4' fill='%23111111'/%3E%3Ccircle cx='-5' cy='2.5' r='2.4' fill='%23111111'/%3E%3Ccircle cx='5' cy='-2.5' r='2.4' fill='%23111111'/%3E%3Ccircle cx='5' cy='2.5' r='2.4' fill='%23111111'/%3E%3Crect x='-5' y='-1.4' width='10' height='2.8' rx='1' fill='%23111111'/%3E%3Cellipse cx='-1' rx='3' ry='2.2' fill='%231e3a5f'/%3E%3Ccircle cx='2.6' r='1.7' fill='%23e9b99a'/%3E%3C/g%3E%3Cg transform='translate(60 102) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(150 64) rotate(180)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t4_s38",
+    "statement_id": "T04_S38",
+    "section_num": 14,
+    "question_es": "Un turismo circula por avería en autopista a 50 km/h (velocidad anormalmente reducida) perturbando gravemente el tráfico. ¿Por dónde debe circular?",
+    "question_ru": "Легковой автомобиль из-за неисправности едет по автомагистрали со скоростью 50 км/ч (аномально низкая скорость), создавая серьезные помехи движению. Где он должен ехать?",
+    "options_es": [
+      "Debe continuar por la calzada obligatoriamente, porque los automóviles tienen prohibido el arcén.",
+      "Deberá circular por el arcén derecho hasta abandonarla por la primera salida.",
+      "Debe detenerse inmediatamente en la mediana izquierda y esperar la grúa."
+    ],
+    "options_ru": [
+      "Обязан продолжать ехать по проезжей части, так как автомобилям запрещена обочина.",
+      "Обязан съехать на правую обочину и следовать по ней до ближайшего съезда.",
+      "Обязан немедленно остановиться на левой разделительной полосе и ждать эвакуатор."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Si un automóvil de hasta 3.500 kg circula a velocidad anormalmente reducida por avería perturbando gravemente la circulación, deberá circular por el arcén derecho hasta la primera salida. (Si no perturba gravemente, seguiría por la calzada).",
+    "explanation_ru": "Если из-за аварии легковое авто едет медленнее 60 км/ч на автописте и СЕРЬЕЗНО МЕШАЕТ движению, водитель обязан съехать на правую обочину и покинуть трассу на ближайшем съезде.",
+    "trap_warning": "Ключевое условие для выезда на обочину: 'perturbando gravemente la circulación'. Если помех нет — едет по calzada!",
+    "linguistic_focus": "Condición restrictiva de evacuación: 'circule a velocidad anormalmente reducida perturbando gravemente la circulación'.",
+    "vocabulary_hints": [
+      {
+        "word": "velocidad anormalmente reducida",
+        "ru": "аномально низкая скорость (< 60 на автомагистрали)"
+      },
+      {
+        "word": "perturbando gravemente",
+        "ru": "создавая серьезные опасные помехи"
+      }
+    ],
+    "is_trap": false
+  }
+]

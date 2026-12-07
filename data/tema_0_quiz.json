@@ -1,0 +1,838 @@
+[
+  {
+    "id": "quiz_t00_s01",
+    "statement_id": "T00_S01",
+    "question_es": "¿Cuál es la definición legal de 'vehículo' según la normativa de tráfico española?",
+    "question_ru": "Каково юридическое определение «транспортного средства» согласно испанским правилам дорожного движения?",
+    "options_es": [
+      "Todo aparato apto para circular por las vías o terrenos aptos para el tráfico, con o sin motor.",
+      "Los automóviles provistos de motor térmico o eléctrico homologado.",
+      "Cualquier medio de transporte autopropulsado que requiera matrícula reglamentaria y seguro obligatorio en vigor."
+    ],
+    "options_ru": [
+      "Любое устройство, пригодное для движения по дорогам или территориям, открытым для движения, с мотором или без.",
+      "Автомобили, оснащенные сертифицированным тепловым или электрическим двигателем.",
+      "Любое самоходное транспортное средство, требующее наличия регламентного номерного знака и действующей страховки."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El Anexo I de la Ley sobre Tráfico define vehículo como todo aparato apto para circular por las vías o terrenos objeto de la ley, abarcando tanto vehículos con motor como sin motor (bicicletas, carretas, patinetes).",
+    "explanation_ru": "Приложение I к Закону о дорожном движении определяет ТС как любое устройство, пригодное для движения по дорогам или территориям, подпадающим под действие закона, включая как ТС с двигателем, так и без него (велосипеды, повозки, самокаты).",
+    "trap_warning": "Ловушка DGT: не путайте транспортное средство и механическое ТС! Велосипед или повозка юридически являются транспортными средствами (vehículo), даже без мотора.",
+    "linguistic_focus": "La expresión 'tenga o no motor' abarca la totalidad de artefactos rodantes aptos para circular.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s02",
+    "statement_id": "T00_S02",
+    "question_es": "A efectos de la Ley sobre Tráfico, ¿cuál de los siguientes vehículos NO se considera 'vehículo de motor'?",
+    "question_ru": "Для целей Закона о дорожном движении, какое из следующих ТС НЕ считается «механическим транспортным средством» (vehículo de motor)?",
+    "options_es": [
+      "La motocicleta de dos ruedas con cilindrada superior a 50 cm³.",
+      "El turismo destinado al transporte de hasta 9 personas.",
+      "El ciclomotor de dos o tres ruedas."
+    ],
+    "options_ru": [
+      "Двухколесный мотоцикл с объемом двигателя более 50 см³.",
+      "Легковой автомобиль, предназначенный для перевозки до 9 человек.",
+      "Двух- или трехколесный мопед."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El Anexo I de la LTSV excluye taxativamente de la definición de 'vehículo de motor' a los ciclomotores, tranvías, vehículos para personas de movilidad reducida y VMP. Aunque el ciclomotor tiene motor, la ley NO lo considera vehículo de motor.",
+    "explanation_ru": "Приложение I к LTSV прямо исключает из определения «vehículo de motor» мопеды, трамваи, ТС для инвалидов и самокаты (VMP). Несмотря на наличие мотора, мопед по закону НЕ является механическим ТС.",
+    "trap_warning": "Классическая ловушка DGT: мопед (ciclomotor) имеет двигатель, но юридически НЕ относится к механическим транспортным средствам (vehículo de motor)!",
+    "linguistic_focus": "El verbo 'excluye expresamente' anula la lógica intuitiva de que todo aparato con motor es vehículo de motor.",
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t00_s03",
+    "statement_id": "T00_S03",
+    "question_es": "¿Cuál de estos vehículos queda expresamente excluido de la definición legal de 'automóvil'?",
+    "question_ru": "Какое из этих транспортных средств прямо исключено из юридического определения «автомобиля» (automóvil)?",
+    "options_es": [
+      "El derivado de turismo destinado al transporte exclusivo de mercancías.",
+      "El vehículo mixto adaptable de hasta 9 plazas.",
+      "El tractor agrícola y demás vehículos especiales autopropulsados."
+    ],
+    "options_ru": [
+      "Автомобиль на базе легкового (derivado de turismo), предназначенный только для грузов.",
+      "Грузопассажирский адаптивный автомобиль вместимостью до 9 мест.",
+      "Сельскохозяйственный трактор и прочие самоходные специальные транспортные средства."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La definición legal de automóvil comprende a los vehículos de motor destinados al transporte de personas o cosas o su tracción, pero excluye expresamente a los vehículos especiales (agrícolas o de obras).",
+    "explanation_ru": "Юридическое определение автомобиля включает механические ТС для перевозки людей или грузов или их буксировки, но прямо исключает специальные ТС (сельскохозяйственные или дорожно-строительные).",
+    "trap_warning": "Ловушка экзамена: тракторы имеют мотор и колёса, но юридически это спецтехника (vehículo especial), а не автомобиль (automóvil).",
+    "linguistic_focus": "La fórmula 'quedando excluidos de esta definición los vehículos especiales' establece una frontera legal estricta.",
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t00_s04",
+    "statement_id": "T00_S04",
+    "question_es": "¿Cómo se define formalmente una bicicleta según la normativa de tráfico?",
+    "question_ru": "Как официально определяется велосипед согласно правилам дорожного движения?",
+    "options_es": [
+      "Vehículo de motor ligero de dos ruedas y propulsión mecánica.",
+      "Ciclo de dos ruedas accionado por el esfuerzo muscular mediante pedales o manivelas.",
+      "Vehículo de movilidad personal dotado de pedales y motor eléctrico que asiste hasta los 45 km/h."
+    ],
+    "options_ru": [
+      "Легкое двухколесное механическое ТС с механическим приводом.",
+      "Двухколесный цикл, приводимый в движение мускульным усилием с помощью педалей или рукояток.",
+      "Средство индивидуальной мобильности с педалями и электромотором, помогающим до 45 км/ч."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El ciclo es el vehículo accionado por esfuerzo muscular de al menos dos ruedas, y la bicicleta es específicamente el ciclo de dos ruedas accionado por esfuerzo humano.",
+    "explanation_ru": "Цикл — это ТС, приводимое в движение мускульным усилием, имеющее не менее двух колес, а велосипед — это двухколесный цикл на мускульной тяге.",
+    "trap_warning": "Ловушка DGT: обычный велосипед приводится в движение исключительно мускульной силой. Он НЕ является средством индивидуальной мобильности (VMP) и не имеет мотора.",
+    "linguistic_focus": "'Esfuerzo muscular' delimita la ausencia intrínseca de motor autónomo.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s05",
+    "statement_id": "T00_S05",
+    "question_es": "En una bicicleta de pedaleo asistido (EPAC), ¿cuándo debe interrumpirse la asistencia del motor auxiliar eléctrico?",
+    "question_ru": "На велосипеде с ассистентом педалирования (EPAC), когда должна отключаться помощь вспомогательного электромотора?",
+    "options_es": [
+      "Al dejar de pedalear o al alcanzar los 25 km/h.",
+      "Cuando el ciclista acciona el freno delantero o circula por una vía urbana de plataforma única.",
+      "Al superar los 45 km/h o cuando la potencia del motor auxiliar eléctrico sobrepase los 1.000 W."
+    ],
+    "options_ru": [
+      "При прекращении вращения педалей или при достижении скорости 25 км/ч.",
+      "Когда велосипедист нажимает передний тормоз или едет по городской улице с единой платформой.",
+      "При превышении 45 км/ч или когда мощность вспомогательного электромотора превышает 1000 Вт."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Las bicicletas EPAC tienen motor auxiliar de hasta 250 W cuya propulsión se interrumpe preceptivamente si se deja de pedalear o si se alcanzan los 25 km/h. Si funciona sin pedalear o a más de 25 km/h, deja de ser bicicleta y pasa a ser ciclomotor.",
+    "explanation_ru": "Велосипеды EPAC имеют мотор до 250 Вт, подача тяги которого обязательно прекращается при прекращении вращения педалей или при достижении 25 км/ч. Без педалей или свыше 25 км/ч это уже мопед.",
+    "trap_warning": "Ловушка с цифрами: электровелосипед (EPAC) отключает помощь мотора строго на 25 км/ч (а не 45 км/ч, которые относятся к мопедам).",
+    "linguistic_focus": "El verbo 'se interrumpe' describe la desconexión imperativa y automática de la asistencia eléctrica.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s06",
+    "statement_id": "T00_S06",
+    "question_es": "¿Cuál de las siguientes condiciones es OBLIGATORIA para que un patinete eléctrico sea clasificado como VMP?",
+    "question_ru": "Какое из следующих условий является ОБЯЗАТЕЛЬНЫМ для классификации электросамоката как VMP?",
+    "options_es": [
+      "Disponer de una o dos plazas para ocupantes adultos y estar matriculado.",
+      "Alcanzar una velocidad por diseño superior a 25 km/h y disponer de sillín regulable en todos los modelos.",
+      "Tener una plaza, velocidad entre 6 y 25 km/h y sillín solo con autoequilibrado."
+    ],
+    "options_ru": [
+      "Иметь одно или два места для взрослых и быть зарегистрированным.",
+      "Развивать расчетную скорость свыше 25 км/ч и иметь регулируемое сиденье во всех моделях.",
+      "Быть одноместным, иметь скорость от 6 до 25 км/ч и сиденье только с самобалансировкой."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Un VMP tiene una sola plaza, propulsión exclusivamente eléctrica, velocidad entre 6 y 25 km/h, y solo puede incorporar sillín si tiene sistema de autoequilibrado (tipo segway). Tiene prohibido circular por aceras y vías interurbanas.",
+    "explanation_ru": "VMP рассчитан строго на одного человека, приводится только электромотором, скорость 6–25 км/ч, сиденье допустимо только при системе самобалансировки. Запрещен на тротуарах и загородных дорогах.",
+    "trap_warning": "Ловушка классификации: электросамокат с обычным сиденьем (без самобалансировки) юридически считается мопедом и требует номера и водительских прав!",
+    "linguistic_focus": "'Dotado de una única plaza' prohíbe taxativamente llevar a dos personas en un patinete.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s07",
+    "statement_id": "T00_S07",
+    "question_es": "¿Qué límites técnicos definen reglamentariamente a un ciclomotor de dos ruedas?",
+    "question_ru": "Какие технические пределы нормативно определяют двухколесный мопед?",
+    "options_es": [
+      "Velocidad máxima de 45 km/h y cilindrada de hasta 50 cm³ (o potencia hasta 4 kW).",
+      "Velocidad de hasta 90 km/h y cilindrada de hasta 125 cm³.",
+      "Velocidad máxima de 50 km/h y motor eléctrico o térmico de hasta 50 cm³, sin necesidad de matrícula trasera."
+    ],
+    "options_ru": [
+      "Максимальная скорость 45 км/ч и объем до 50 см³ (или мощность до 4 кВт).",
+      "Скорость до 90 км/ч и рабочий объем до 125 см³.",
+      "Максимальная скорость 50 км/ч и электрический или бензиновый мотор до 50 см³ без заднего номера."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El ciclomotor de dos ruedas tiene como topes infranqueables una cilindrada máxima de 50 cm³ y una velocidad máxima por construcción de 45 km/h (o 4 kW en eléctricos). Si supera cualquiera de estos dos valores, pasa a ser motocicleta.",
+    "explanation_ru": "Двухколесный мопед имеет жесткие пределы: объем ДВС не более 50 см³ и скорость не более 45 км/ч (или 4 кВт для электро). При превышении хотя бы одного из них он становится мотоциклом.",
+    "trap_warning": "Ловушка с объёмом: предел для мопеда — до 50 см³. Объём 125 см³ относится к лёгким мотоциклам (права A1), а не к мопедам.",
+    "linguistic_focus": "'No superior a' marca el techo o límite superior legal admisible.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s08",
+    "statement_id": "T00_S08",
+    "question_es": "Un cuatriciclo ligero (microcoche), a efectos de la normativa de tráfico:",
+    "question_ru": "Легкий квадрицикл (микроавтомобиль), для целей правил дорожного движения:",
+    "options_es": [
+      "Es considerado un automóvil ligero que puede circular por autopistas y autovías hasta 90 km/h.",
+      "Se asimila a los ciclomotores: velocidad máxima 45 km/h y MOM ≤ 425 kg.",
+      "Requiere el permiso de la clase A1 si supera los 350 kg de tara."
+    ],
+    "options_ru": [
+      "Считается легким автомобилем, которому разрешено движение по автомагистралям и автострадам до 90 км/ч.",
+      "Приравнивается к мопедам: максимальная скорость 45 км/ч и снаряженная масса ≤ 425 кг.",
+      "Требует водительских прав категории A1, если его тара превышает 350 кг."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El cuatriciclo ligero tiene masa en orden de marcha no superior a 425 kg, velocidad no superior a 45 km/h y se rige por el régimen legal de los ciclomotores (permiso AM, prohibición en autopistas/autovías).",
+    "explanation_ru": "Легкий квадрицикл имеет снаряженную массу до 425 кг, скорость до 45 км/ч и подчиняется правилам для мопедов (права AM, запрет на автомагистралях).",
+    "trap_warning": "Ловушка внешнего вида: наличие 4 колёс и закрытого кузова не делает квадрицикл легковым автомобилем. Он приравнен к мопеду (права AM, скорость до 45 км/ч).",
+    "linguistic_focus": "'Se asimila a' denota equivalencia de estatus legal y régimen de circulación.",
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t00_s09",
+    "statement_id": "T00_S09",
+    "question_es": "¿Cuál es la velocidad máxima por construcción y la tara máxima de un vehículo para personas de movilidad reducida?",
+    "question_ru": "Какова максимальная конструктивная скорость и максимальная собственная масса (tara) ТС для лиц с ограниченной подвижностью?",
+    "options_es": [
+      "45 km/h y tara no superior a 350 kg.",
+      "Velocidad máxima por diseño de 25 km/h y tara de 250 kg.",
+      "Velocidad máxima por construcción de 60 km/h y tara de 450 kg."
+    ],
+    "options_ru": [
+      "45 км/ч и тара не более 350 кг.",
+      "Максимальная расчетная скорость 25 км/ч и тара 250 кг.",
+      "Максимальная конструктивная скорость 60 км/ч и тара 450 кг."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El vehículo para personas de movilidad reducida tiene una velocidad máxima por diseño de 45 km/h y una tara que no sobrepasa los 350 kg, asimilándose al régimen de circulación de los ciclomotores.",
+    "explanation_ru": "ТС для лиц с ограниченной подвижностью имеет макс. скорость 45 км/ч и собственную массу не более 350 кг, приравниваясь к режиму движения мопедов.",
+    "trap_warning": "Ловушка с весом: для транспорта маломобильных лиц порог тары — 350 кг (не путайте с 425 кг для лёгких квадрициклов).",
+    "linguistic_focus": "'Tara no superior a 350 kg' se refiere al vehículo vacío con sus herramientas y fluidos.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s10",
+    "statement_id": "T00_S10",
+    "question_es": "En una intersección sin señalizar, ¿tiene prioridad de paso el tranvía que circula por raíles frente a los automóviles?",
+    "question_ru": "На нерегулируемом перекрестке без знаков приоритета, имеет ли трамвай преимущество перед автомобилями?",
+    "options_es": [
+      "No, la prioridad corresponde al vehículo que circule por la vía más ancha.",
+      "No, en ausencia de señalización el tranvía debe ceder el paso a los vehículos que se aproximen por su derecha.",
+      "Sí, los vehículos sobre raíles tienen preferencia salvo señal en contrario."
+    ],
+    "options_ru": [
+      "Нет, преимущество принадлежит транспортному средству на более широкой дороге.",
+      "Нет, при отсутствии знаков трамвай обязан уступать дорогу транспортным средствам, приближающимся справа.",
+      "Да, рельсовые ТС имеют преимущество, если знаки не предписывают иное."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El artículo 57 del RGC otorga prioridad general de paso a los vehículos que circulan sobre raíles en cualquier intersección que no esté expresamente regulada por señales en contrario, sin importar por qué lado se aproximen.",
+    "explanation_ru": "Статья 57 RGC дает общее преимущество рельсовым транспортным средствам на любых перекрестках, не отрегулированных знаками или светофорами, независимо от того, с какой стороны они приближаются.",
+    "trap_warning": "Ловушка приоритета: трамвай на рельсах имеет безусловный приоритет перед безрельсовыми ТС, правило «помехи справа» против него не действует.",
+    "linguistic_focus": "'Ostenta prioridad' expresa un derecho de preferencia legal otorgado por el reglamento.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s11",
+    "statement_id": "T00_S11",
+    "question_es": "¿A partir de qué cilindrada o velocidad un vehículo de dos ruedas pasa a considerarse legalmente motocicleta?",
+    "question_ru": "Начиная с какого объема двигателя или скорости двухколесное ТС по закону считается мотоциклом?",
+    "options_es": [
+      "A partir de 125 cm³ o cuando supere los 90 km/h de velocidad.",
+      "Cilindrada superior a 50 cm³ o velocidad máxima superior a 45 km/h.",
+      "Cuando disponga de cambio de marchas manual y supere los 75 km/h en carreteras convencionales."
+    ],
+    "options_ru": [
+      "Начиная со 125 см³ или при скорости свыше 90 км/ч.",
+      "Объем двигателя свыше 50 см³ или максимальная скорость свыше 45 км/ч.",
+      "При наличии механической коробки передач и скорости свыше 75 км/ч на обычных дорогах."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Una motocicleta de dos ruedas es un automóvil con motor de más de 50 cm³ o que supere los 45 km/h por construcción. Basta superar uno solo de estos parámetros para que no sea ciclomotor y sea motocicleta.",
+    "explanation_ru": "Двухколесный мотоцикл — это автомобиль с двигателем более 50 см³ или со скоростью более 45 км/ч. Достаточно превысить хотя бы один параметр, чтобы выйти из категории мопедов.",
+    "trap_warning": "Ловушка классификации: если скорость превышает 45 км/ч или объём больше 50 см³, ТС автоматически переходит в категорию мотоциклов (motocicleta).",
+    "linguistic_focus": "'Superior a' es la clave que marca el paso inmediato a la categoría superior.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s12",
+    "statement_id": "T00_S12",
+    "question_es": "¿Cómo se define geométricamente una motocicleta con sidecar en la reglamentación española?",
+    "question_ru": "Как геометрически определяется мотоцикл с коляской (sidecar) в испанских правилах?",
+    "options_es": [
+      "Vehículo de tres ruedas simétricas acopladas a un chasis rígido de turismo.",
+      "Vehículo de tres ruedas asimétricas respecto a su eje medio longitudinal, con motor superior a 50 cm³ o más de 45 km/h.",
+      "Vehículo de dos ruedas con un remolque trasero de carga desmontable."
+    ],
+    "options_ru": [
+      "Транспортное средство с тремя симметричными колесами на жестком шасси легкового автомобиля.",
+      "Транспортное средство с тремя асимметричными колесами относительно продольной оси, с мотором более 50 см³ или скоростью свыше 45 км/ч.",
+      "Двухколесное ТС со съемным задним грузовым прицепом."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La motocicleta con sidecar tiene tres ruedas asimétricas respecto a su eje medio longitudinal (la rueda del sidecar está desplazada a un lado), a diferencia del vehículo de tres ruedas simétricas.",
+    "explanation_ru": "Мотоцикл с коляской имеет три асимметричных колеса относительно продольной оси (колесо коляски вынесено вбок), в отличие от симметричного трицикла.",
+    "trap_warning": "Ключевое слово-ловушка: при асимметричном расположении колёс это мотоцикл с коляской. При симметричном расположении — трицикл (vehículo de tres ruedas).",
+    "linguistic_focus": "'Asimétricas respecto a su eje medio longitudinal' distingue el sidecar del triciclo simétrico.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s13",
+    "statement_id": "T00_S13",
+    "question_es": "¿Qué caracteriza al vehículo de tres ruedas (triciclo de motor) frente a la motocicleta con sidecar?",
+    "question_ru": "Что характеризует трехколесное ТС (трицикл) по сравнению с мотоциклом с коляской?",
+    "options_es": [
+      "Su masa en orden de marcha supera los 425 kg y requiere el permiso de la clase A.",
+      "Tiene dos ruedas en el eje trasero y una rueda auxiliar asimétrica acoplada en el lateral derecho.",
+      "Sus tres ruedas son simétricas respecto al eje medio longitudinal."
+    ],
+    "options_ru": [
+      "Его снаряженная масса превышает 425 кг, и для управления требуются права категории A.",
+      "У него два колеса на задней оси и одно асимметричное колесо, закрепленное с правой стороны.",
+      "Его три колеса симметричны относительно средней продольной оси."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El vehículo de tres ruedas tiene tres ruedas simétricas y motor de más de 50 cm³ o velocidad superior a 45 km/h, catalogándose como automóvil independiente.",
+    "explanation_ru": "Трехколесное ТС имеет симметричное расположение трех колес и двигатель свыше 50 см³ или скорость более 45 км/ч, являясь самостоятельным автомобилем.",
+    "trap_warning": "Ловушка симметрии: трицикл имеет строго симметричную ось колёс относительно продольной линии, в отличие от мотоцикла с коляской.",
+    "linguistic_focus": "'Ruedas simétricas' implica equidistancia geométrica respecto a la línea central del chasis.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s14",
+    "statement_id": "T00_S14",
+    "question_es": "Un cuatriciclo no ligero (pesado), ¿qué permiso de conducción requiere y cuál es su límite de potencia máxima neta?",
+    "question_ru": "Тяжелый (не легкий) квадрицикл: какое водительское удостоверение требуется и каков предел его полезной мощности?",
+    "options_es": [
+      "Permiso de la clase AM y potencia máxima neta del motor inferior o igual a 4 kW.",
+      "Permiso B y potencia máxima neta ≤ 15 kW.",
+      "Permiso de la clase A1 y potencia máxima neta del motor inferior o igual a 11 kW."
+    ],
+    "options_ru": [
+      "Права категории AM и полезная максимальная мощность двигателя не более 4 кВт.",
+      "Права категории B и полезная максимальная мощность ≤ 15 кВт.",
+      "Права категории A1 и полезная максимальная мощность двигателя не более 11 кВт."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El cuatriciclo pesado es un automóvil con masa en orden de marcha ≤ 450 kg (o 550 kg para mercancías), potencia máxima neta ≤ 15 kW y exige obligatoriamente el permiso de la clase B para su conducción.",
+    "explanation_ru": "Тяжелый квадрицикл — это автомобиль с массой до 450 кг (или 550 кг для грузов), полезной мощностью до 15 кВт и требует для управления права категории B.",
+    "trap_warning": "Ловушка с категориями прав: для тяжёлого квадрицикла (cuatriciclo no ligero) прав мопеда AM недостаточно — требуются полноценные права категории B.",
+    "linguistic_focus": "'Potencia máxima neta inferior o igual a 15 kW' es el límite estructural de esta categoría.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s15",
+    "statement_id": "T00_S15",
+    "question_es": "¿Cuál es el número MÁXIMO de plazas autorizadas que puede tener un automóvil para ser clasificado como 'turismo'?",
+    "question_ru": "Каково МАКСИМАЛЬНОЕ число разрешенных мест, которое может иметь автомобиль, чтобы классифицироваться как «легковой» (turismo)?",
+    "options_es": [
+      "Cinco plazas en total, incluida la del conductor, en los vehículos con carrocería turismo.",
+      "Siete plazas además de la del conductor, formando un máximo de ocho plazas autorizadas.",
+      "Nueve plazas en total, incluida la del conductor."
+    ],
+    "options_ru": [
+      "Всего пять мест, включая водителя, в автомобилях с кузовом легкового авто.",
+      "Семь мест помимо водителя, что составляет максимум восемь разрешенных мест.",
+      "Всего девять мест, включая место водителя."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Por definición de la LTSV, el turismo está destinado al transporte de personas, tiene al menos 4 ruedas y dispone de hasta 8 plazas además de la del conductor (máximo 9 plazas en total). Si tuviera 10 plazas, sería autobús.",
+    "explanation_ru": "По закону LTSV легковой автомобиль предназначен для перевозки людей, имеет минимум 4 колеса и не более 8 мест помимо водителя (всего максимум 9 мест). С 10 местами это уже автобус.",
+    "trap_warning": "Хитрая формулировка DGT: «не более 8 мест кроме водителя» означает ровно то же самое, что «не более 9 мест включая водителя» (предел легкового авто).",
+    "linguistic_focus": "'Además de la del conductor' suma 1 plaza adicional a la cifra expresada.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s16",
+    "statement_id": "T00_S16",
+    "question_es": "¿Qué caracteriza esencialmente a un 'derivado de turismo' frente al turismo del que procede?",
+    "question_ru": "Что принципиально отличает «автомобиль на базе легкового» (derivado de turismo) от легкового авто, на базе которого он создан?",
+    "options_es": [
+      "Admite hasta nueve plazas con asientos abatibles y se rige por las mismas velocidades máximas que un turismo ordinario.",
+      "Tiene cabina separada del resto de la carrocería y una masa máxima superior a 3.500 kg.",
+      "Conserva la carrocería del turismo, con una sola fila de asientos para mercancías o servicios."
+    ],
+    "options_ru": [
+      "Допускает до девяти мест со складными сиденьями и подчиняется тем же лимитам скорости, что и обычный легковой автомобиль.",
+      "Имеет кабину, отделенную от остального кузова, и максимальную массу свыше 3500 кг.",
+      "Сохраняет кузов легкового авто, но с одним рядом сидений для грузов или оказания услуг."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El derivado de turismo conserva la carrocería del turismo del que deriva, pero su interior está destinado exclusivamente a carga o servicios, disponiendo únicamente de la fila delantera de asientos (máximo 2 personas).",
+    "explanation_ru": "Derivado de turismo сохраняет кузов легкового автомобиля, но внутри предназначен исключительно для грузов или сервиса, имея только передний ряд сидений (максимум 2 человека).",
+    "trap_warning": "Ловушка назначения: производное легкового автомобиля (derivado de turismo) предназначено строго для грузов и услуг, задний ряд сидений запрещён.",
+    "linguistic_focus": "'Transporte exclusivo de mercancías' prohíbe llevar pasajeros en la parte posterior.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s17",
+    "statement_id": "T00_S17",
+    "question_es": "¿Cuál es la principal ventaja operativa de un 'vehículo mixto adaptable'?",
+    "question_ru": "В чем главное эксплуатационное преимущество «грузопассажирского адаптивного автомобиля» (vehículo mixto adaptable)?",
+    "options_es": [
+      "Permite transportar simultáneamente o no personas (hasta 9 plazas) y mercancías.",
+      "Puede circular a 120 km/h por autopistas y autovías igual que un turismo.",
+      "Está exento de pasar la ITV periódica los primeros seis años."
+    ],
+    "options_ru": [
+      "Позволяет перевозить одновременно или раздельно людей (до 9 мест) и грузы.",
+      "Может двигаться со скоростью 120 км/ч по автомагистралям и автострадам, как легковой автомобиль.",
+      "Освобожден от прохождения периодического техосмотра ITV первые шесть лет."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El vehículo mixto adaptable es especialmente versátil: permite transportar mercancías y personas (hasta 9 incluido conductor), pudiendo aumentarse las plazas abatiendo o añadiendo asientos homologados.",
+    "explanation_ru": "Vehículo mixto adaptable универсален: позволяет возить груз и людей (до 9 с водителем), трансформируя салон путем складывания или добавления сидений.",
+    "trap_warning": "Скоростная ловушка: для смешанного адаптируемого ТС (vehículo mixto adaptable) ограничение на автостраде — 100 км/ч, а не 120 км/ч, как у легковушки!",
+    "linguistic_focus": "'Simultáneo o no' autoriza a llevar a la vez carga y personas si están separadas de forma segura.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s18",
+    "statement_id": "T00_S18",
+    "question_es": "¿A partir de cuántas plazas autorizadas un automóvil pasa a considerarse legalmente 'autobús o autocar'?",
+    "question_ru": "Начиная со скольких разрешенных мест автомобиль по закону считается «автобусом или автокаром»?",
+    "options_es": [
+      "Más de nueve plazas incluida la del conductor.",
+      "A partir de ocho plazas además de la del conductor en servicios de transporte público.",
+      "A partir de nueve plazas en total, incluida la del conductor, en recorridos interurbanos."
+    ],
+    "options_ru": [
+      "Более девяти мест, включая место водителя.",
+      "Начиная с восьми мест помимо водителя при осуществлении общественных перевозок.",
+      "Начиная с девяти мест всего, включая водителя, на междугородных маршрутах."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El turismo tiene hasta 9 plazas en total. En el momento en que un vehículo de personas tiene MÁS de 9 plazas (es decir, 10 plazas o más incluida la del conductor), se cataloga obligatoriamente como autobús o autocar.",
+    "explanation_ru": "Легковой автомобиль вмещает до 9 мест всего. Как только мест становится БОЛЕЕ 9 (то есть 10 и более с водителем), он считается автобусом.",
+    "trap_warning": "Ловушка вместимости: до 9 мест (включая водителя) — это легковой автомобиль. От 10 мест — это уже автобус (autobús).",
+    "linguistic_focus": "'Más de nueve plazas' excluye el 9 e incluye a partir del 10.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s19",
+    "statement_id": "T00_S19",
+    "question_es": "¿Qué diferencia principal distingue a una autocaravana de una caravana tradicional?",
+    "question_ru": "Какое главное отличие выделяет автодом (autocaravana) по сравнению с традиционным прицепом-дачей (caravana)?",
+    "options_es": [
+      "La caravana puede alojar ocupantes durante la circulación si llevan cinturón, mientras que la autocaravana lo prohíbe.",
+      "La autocaravana requiere permiso C y la caravana permiso B.",
+      "La autocaravana tiene motor propio (automóvil) y la caravana es un remolque."
+    ],
+    "options_ru": [
+      "Караван может перевозить пассажиров на ходу с ремнями, тогда как в автодоме это запрещено.",
+      "Для автодома требуются права категории C, а для каравана — категории B.",
+      "Автодом имеет собственный двигатель (автомобиль), а караван является прицепом."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La autocaravana es un automóvil con motor propio y habitáculo integrado para vivienda. La caravana es un remolque carente de propulsión que debe ser arrastrado por otro vehículo.",
+    "explanation_ru": "Автодом — это автомобиль с собственным мотором и жилым модулем. Караван — это прицеп без двигателя, буксируемый другим ТС.",
+    "trap_warning": "Строгий запрет DGT: в прицепе-караване категорически запрещено находиться людям во время движения! В автодоме (autocaravana) можно, но только на штатных местах с ремнями.",
+    "linguistic_focus": "'Autopropulsado con motor propio' define la condición de automóvil frente al remolque.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s20",
+    "statement_id": "T00_S20",
+    "question_es": "En la definición de camión, ¿cómo se encuentra estructurada su cabina respecto al resto de la carrocería?",
+    "question_ru": "В определении грузового автомобиля (camión), как скомпонована его кабина относительно остальной части кузова?",
+    "options_es": [
+      "La cabina está completamente integrada formando un único volumen habitable con la zona de carga.",
+      "La cabina debe estar situada obligatoriamente encima del remolque arrastrado.",
+      "La cabina NO está integrada en el resto de la carrocería."
+    ],
+    "options_ru": [
+      "Кабина полностью интегрирована, образуя единый жилой и грузовой объем.",
+      "Кабина обязательно должна располагаться над буксируемым полуприцепом.",
+      "Кабина НЕ интегрирована в остальную часть кузова."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El Anexo I de la LTSV define camión como el automóvil de mercancías cuya cabina NO está integrada en el resto de la carrocería. Si estuviera integrada, sería un furgón o furgoneta.",
+    "explanation_ru": "Приложение I к LTSV определяет грузовик (camión) как автомобиль для грузов, кабина которого НЕ интегрирована в кузов. При интеграции это фургон (furgón).",
+    "trap_warning": "Ловушка конструкции: у грузовика (camión) кабина конструктивно отделена от грузовой платформы, а у фургона (furgón) — интегрирована в единый кузов.",
+    "linguistic_focus": "'Cuya cabina no está integrada' es el rasgo sintáctico distintivo de la definición.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s21",
+    "statement_id": "T00_S21",
+    "question_es": "¿Cuál de estos automóviles para el transporte de mercancías tiene su cabina INTEGRADA en la carrocería?",
+    "question_ru": "Какой из этих автомобилей для перевозки грузов имеет кабину, ИНТЕГРИРОВАННУЮ в кузов?",
+    "options_es": [
+      "El camión volquete de cantera.",
+      "El furgón o furgoneta.",
+      "El tractocamión acoplado a un semirremolque."
+    ],
+    "options_ru": [
+      "Карьерный самосвал.",
+      "Фургон или автофургон (furgón / furgoneta).",
+      "Седельный тягач с полуприцепом."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El furgón o furgoneta es el automóvil de carga con cuatro ruedas o más cuya cabina está integrada en el resto de la carrocería en un único cuerpo.",
+    "explanation_ru": "Фургон (furgón / furgoneta) — это грузовой автомобиль на 4 и более колесах, кабина которого интегрирована в остальную часть кузова в едином корпусе.",
+    "trap_warning": "Запомните различие: отдельная кабина = грузовик (camión); единый нераздельный кузов = фургон (furgón).",
+    "linguistic_focus": "'Cabina integrada' designa la continuidad estructural de la chapa entre puesto de conducción y zona de carga.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s22",
+    "statement_id": "T00_S22",
+    "question_es": "¿Para qué función principal está concebido y construido un 'tractocamión'?",
+    "question_ru": "Для какой основной функции спроектирован и построен седельный тягач (tractocamión)?",
+    "options_es": [
+      "Para arrastrar remolques ligeros de hasta 750 kg de MMA.",
+      "Para realizar principalmente el arrastre de un semirremolque sobre su quinta rueda.",
+      "Para realizar labores agrícolas de tracción en vías interurbanas."
+    ],
+    "options_ru": [
+      "Для буксировки легких прицепов с MMA до 750 кг.",
+      "Главным образом для буксировки полуприцепа, опирающегося на его седельно-сцепное устройство.",
+      "Для выполнения сельскохозяйственных тяговых работ на загородных дорогах."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El tractocamión es un automóvil concebido para arrastrar un semirremolque, careciendo de caja de carga propia y contando con la placa o quinta rueda donde acoplarlo.",
+    "explanation_ru": "Седельный тягач — это автомобиль для буксировки полуприцепа; у него нет собственного грузового кузова, а есть «седло» для сцепки.",
+    "trap_warning": "Ловушка терминов: седельный тягач (tractocamión) — это автомобиль для буксировки полуприцепов по трассе, а не сельскохозяйственный трактор (vehículo especial).",
+    "linguistic_focus": "'Arrastre de un semirremolque' define su finalidad técnica exclusiva.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s23",
+    "statement_id": "T00_S23",
+    "question_es": "¿Qué requisito legal distingue a un remolque no ligero (más de 750 kg de MMA) de uno ligero?",
+    "question_ru": "Какое правовое требование отличает нелегкий прицеп (MMA более 750 кг) от легкого?",
+    "options_es": [
+      "Lleva la misma matrícula blanca del tractor y queda cubierto por su seguro.",
+      "Está exento de pasar la ITV periódica los primeros cuatro años.",
+      "Precisa matrícula roja propia (letra R), permiso de circulación y seguro independiente."
+    ],
+    "options_ru": [
+      "Носит тот же белый номер, что и тягач, и покрывается его страховкой.",
+      "Освобожден от прохождения периодического техосмотра ITV первые четыре года.",
+      "Требует собственный красный номер (буква R), свидетельство о регистрации и отдельную страховку."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Los remolques ligeros (MMA ≤ 750 kg) llevan la misma placa del coche tractor y quedan cubiertos por su seguro. Los no ligeros (MMA > 750 kg) requieren matrícula propia roja con la letra R, su propia tarjeta de ITV/permiso y póliza de seguro independiente.",
+    "explanation_ru": "Легкие прицепы (до 750 кг) несут номер тягача и покрываются его страховкой. Свыше 750 кг требуется собственный красный номер с буквой R, техпаспорт и отдельный полис ОСАГО.",
+    "trap_warning": "Ключевая граница веса: лёгкий прицеп (remolque ligero) — это строго до 750 кг MMA включительно. Свыше 750 кг — нелёгкий (no ligero).",
+    "linguistic_focus": "'Matrícula roja con la letra R' identifica a los remolques pesados en España.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s24",
+    "statement_id": "T00_S24",
+    "question_es": "¿Qué rasgo técnico define al 'semirremolque' frente a un remolque ordinario?",
+    "question_ru": "Какая техническая особенность определяет «полуприцеп» в отличие от обычного прицепа?",
+    "options_es": [
+      "Posee dos ejes independientes y no transmite peso vertical al vehículo tractor que lo arrastra.",
+      "Reposa sobre el tractocamión transfiriéndole parte sustancial de su masa.",
+      "Dispone de un motor auxiliar eléctrico para maniobrar sin tractor."
+    ],
+    "options_ru": [
+      "Имеет две независимые оси и не передает вертикальной нагрузки на буксирующий автомобиль.",
+      "Опирается на седельный тягач, передавая ему значительную часть своей массы.",
+      "Оснащен вспомогательным электромотором для маневрирования без тягача."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El semirremolque está diseñado para acoplarse sobre un tractocamión, apoyando parte de su estructura en él y transfiriéndole una parte sustancial de su masa y carga.",
+    "explanation_ru": "Полуприцеп сконструирован так, что опирается передней частью на седельный тягач и передает на него значительную долю своего веса и веса груза.",
+    "trap_warning": "Ловушка прицепов: обычный прицеп опирается на собственные оси, а полуприцеп (semirremolque) передаёт значительную часть массы на опорно-сцепное устройство тягача.",
+    "linguistic_focus": "'Transfiriéndole una parte sustancial de su masa' es la clave física y legal de la definición.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s25",
+    "statement_id": "T00_S25",
+    "question_es": "¿Cuál es la diferencia entre un 'vehículo articulado' y un 'tren de carretera'?",
+    "question_ru": "В чем разница между «сочлененным ТС» (vehículo articulado) и «автопоездом с прицепом» (tren de carretera)?",
+    "options_es": [
+      "El vehículo articulado es tractocamión + semirremolque; el tren de carretera es vehículo de motor + remolque.",
+      "El articulado supera los 18,75 metros y el tren de carretera se limita a 16,50 metros.",
+      "El articulado transporta viajeros urbanos y el tren de carretera mercancías peligrosas."
+    ],
+    "options_ru": [
+      "Сочлененное ТС — тягач + полуприцеп; автопоезд — механическое ТС + прицеп.",
+      "Сочлененное ТС превышает 18,75 метра, а автопоезд ограничен длиной 16,50 метра.",
+      "Сочлененное ТС перевозит городских пассажиров, а автопоезд — опасные грузы."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Tractocamión + Semirremolque = Vehículo articulado (máx 16,50 m). Camión rígido de motor + Remolque independiente = Tren de carretera (máx 18,75 m).",
+    "explanation_ru": "Тягач + Полуприцеп = Vehículo articulado (макс. длина 16,5 м). Одиночный грузовик + Прицеп = Tren de carretera (макс. длина 18,75 м).",
+    "trap_warning": "Ложный друг переводчика: «tren de carretera» (автопоезд) — это не железнодорожный поезд, а сцепка грузового автомобиля с обычным прицепом на автодороге.",
+    "linguistic_focus": "'Tractocamión más semirremolque' define al vehículo articulado en contraposición al remolque ordinario.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s26",
+    "statement_id": "T00_S26",
+    "question_es": "¿Está permitido que viajen pasajeros en el interior de una caravana (remolque vivienda) mientras el conjunto está en marcha?",
+    "question_ru": "Разрешено ли пассажирам находиться внутри прицепа-дачи (каравана) во время движения автопоезда?",
+    "options_es": [
+      "Sí, siempre que lleven puesto el casco de protección homologado.",
+      "No, está terminantemente prohibido transportar personas dentro de una caravana en movimiento.",
+      "Sí, en trayectos diurnos que no superen los 50 km de distancia."
+    ],
+    "options_ru": [
+      "Да, при условии ношения сертифицированного защитного шлема.",
+      "Нет, категорически запрещено перевозить людей внутри каравана во время движения.",
+      "Да, в дневное время на расстояния не более 50 км."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El artículo 12 del RGC prohíbe taxativamente el transporte de personas en remolques y semirremolques habitables (caravanas) durante la marcha. El habitáculo solo puede usarse con el vehículo estacionado.",
+    "explanation_ru": "Статья 12 RGC строго запрещает нахождение людей в прицепах-дачах во время движения. Жилой модуль используется только на парковке.",
+    "trap_warning": "Абсолютный запрет: в жилом прицепе (caravana) перевозка людей на ходу запрещена без каких-либо исключений.",
+    "linguistic_focus": "'Terminantemente prohibido' enfatiza una interdicción absoluta sin ninguna excepción legal.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s27",
+    "statement_id": "T00_S27",
+    "question_es": "¿Cómo se identifica visualmente la placa de matrícula de un vehículo especial (agrícola o de obras)?",
+    "question_ru": "Как визуально идентифицируется номерной знак специального транспортного средства (сельхозтехника или спецтехника)?",
+    "options_es": [
+      "Placa amarilla con caracteres negros como los ciclomotores.",
+      "Placa de fondo blanco con caracteres rojos, comenzando por la letra E.",
+      "Placa de fondo rojo con caracteres negros comenzando por la letra R en el extremo izquierdo."
+    ],
+    "options_ru": [
+      "Желтая табличка с черными символами, как у мопедов.",
+      "Табличка с белым фоном и красными символами, начинающаяся с буквы E.",
+      "Табличка с красным фоном и черными символами, начинающаяся с буквы R с левого края."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Los vehículos especiales llevan placa de matrícula con fondo blanco, letras y números en color rojo, comenzando por la letra 'E' (de Especial), por ejemplo: E 0000 BBB.",
+    "explanation_ru": "Специальные транспортные средства имеют номерные знаки с белым фоном и красными буквами/цифрами, начинающиеся с буквы 'E' (Especial), например: E 0000 BBB.",
+    "trap_warning": "Ловушка с номерами: красный номер с буквой «R» — у тяжёлых прицепов (>750 кг). Белый номер с красными буквами и буквой «E» — у спецтехники (vehículo especial).",
+    "linguistic_focus": "'Caracteres en rojo precedidos de la letra E' es la seña de identidad gráfica del VE.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s28",
+    "statement_id": "T00_S28",
+    "question_es": "¿Cuál es la diferencia fundamental entre un tractor agrícola y un motocultor?",
+    "question_ru": "В чем принципиальная разница между сельскохозяйственным трактором и мотоблоком (motocultor)?",
+    "options_es": [
+      "El tractor agrícola tiene dos o más ejes; el motocultor tiene un eje y es guiado a pie por manceras.",
+      "El tractor agrícola no puede circular por vías públicas y el motocultor sí.",
+      "El motocultor es una máquina de obras de dos ejes con cabina cerrada."
+    ],
+    "options_ru": [
+      "У сельхозтрактора две или более осей; у мотоблока одна ось, и он управляется пешком за рукоятки.",
+      "Сельхозтрактор не может двигаться по дорогам общего пользования, а мотоблок может.",
+      "Мотоблок — это двухосная дорожная машина с закрытой кабиной."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El tractor agrícola es un vehículo especial autopropulsado de dos o más ejes. El motocultor tiene un solo eje y se maneja con manceras por una persona que marcha a pie.",
+    "explanation_ru": "Сельхозтрактор — самоходное спецтранспортное средство с двумя и более осями. Мотоблок имеет одну ось и управляется пешим водителем за рукоятки.",
+    "trap_warning": "Ловушка с мотоблоком: одноосный мотокультиватор без сиденья ведётся пешком; при сцепке с прицепом с сиденьем скорость ограничена 25 км/ч.",
+    "linguistic_focus": "'Dirigible por manceras' describe el control manual directo de la dirección por palancas.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s29",
+    "statement_id": "T00_S29",
+    "question_es": "¿A qué velocidad máxima por construcción y bajo qué condición puede circular un tren turístico?",
+    "question_ru": "С какой максимальной конструктивной скоростью и на каких условиях может двигаться туристический поезд?",
+    "options_es": [
+      "A una velocidad máxima de 45 km/h por vías urbanas e interurbanas con arcén.",
+      "A un máximo de 25 km/h y por itinerarios autorizados.",
+      "A una velocidad máxima de 50 km/h en poblado si dispone de cinturones en todos los vagones."
+    ],
+    "options_ru": [
+      "С максимальной скоростью 45 км/ч по городским и загородным дорогам с обочиной.",
+      "Со скоростью не более 25 км/ч и по согласованным маршрутам.",
+      "С максимальной скоростью 50 км/ч в населенном пункте при наличии ремней во всех вагонах."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El tren turístico es un vehículo especial para transporte de personas con fines turísticos, con velocidad máxima de 25 km/h y supeditado a una autorización de itinerario y horario expedida por la autoridad competente.",
+    "explanation_ru": "Туристический автопоезд — специальное ТС для туристов, с макс. скоростью 25 км/ч и движением строго по согласованному властями маршруту.",
+    "trap_warning": "Ловушка маршрута: туристический автопоезд имеет право двигаться только по согласованному маршруту и никогда не допускается на автомагистрали.",
+    "linguistic_focus": "'Supeditado a autorización previa' limita la libertad de circulación a un recorrido reglado.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s30",
+    "statement_id": "T00_S30",
+    "question_es": "¿Qué elemento diferencial suma la Masa en Orden de Marcha (MOM) respecto a la Tara de un vehículo?",
+    "question_ru": "Какой дифференцирующий элемент добавляет снаряженная масса (MOM) к собственной массе тары (Tara) автомобиля?",
+    "options_es": [
+      "El peso estimado de todos los pasajeros y el equipaje máximo autorizado del maletero.",
+      "La masa estándar de 75 kg correspondiente al conductor.",
+      "La masa de la carga útil máxima autorizada en el techo."
+    ],
+    "options_ru": [
+      "Расчетный вес всех пассажиров и максимально допустимого багажа в багажнике.",
+      "Стандартную массу водителя в 75 кг.",
+      "Максимально разрешенную массу груза на крыше."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La Tara es el vehículo vacío con fluidos al 90% y herramientas SIN conductor. La Masa en Orden de Marcha (MOM) es exactamente la Tara más los 75 kg estandarizados legalmente para el conductor.",
+    "explanation_ru": "Tara — это масса автомобиля с техническими жидкостями и инструментами, но БЕЗ водителя. MOM — это Tara плюс законодательно зафиксированные 75 кг веса водителя.",
+    "trap_warning": "Любимый вопрос экзаменаторов: собственная масса (tara) считается БЕЗ водителя. А снаряжённая масса (masa en orden de marcha) включает водителя весом 75 кг!",
+    "linguistic_focus": "'Masa estándar de 75 kg' es la convención legal de peso del conductor en la Unión Europea.",
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t00_s31",
+    "statement_id": "T00_S31",
+    "question_es": "¿Puede la 'Masa en Carga' de un turismo superar su 'Masa Máxima Autorizada' (MMA)?",
+    "question_ru": "Может ли фактическая масса с нагрузкой (Masa en Carga) легкового автомобиля превышать его максимально разрешенную массу (MMA)?",
+    "options_es": [
+      "Sí, con un margen de tolerancia del 20% si se circula de noche por autovía.",
+      "Sí, siempre que los neumáticos estén inflados a la máxima presión admitida.",
+      "No, bajo ningún concepto; la Masa en Carga jamás puede rebasar la MMA fijada en la ficha técnica."
+    ],
+    "options_ru": [
+      "Да, с погрешностью 20% при ночном движении по автомагистрали.",
+      "Да, при условии накачки шин до максимального допустимого давления.",
+      "Нет, ни при каких обстоятельствах; фактическая масса никогда не может превышать MMA из техпаспорта."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La MMA es el límite legal insuperable. La masa en carga (peso efectivo en báscula de vehículo + pasajeros + equipaje) jamás puede superar la MMA fijada por el fabricante y la homologación.",
+    "explanation_ru": "MMA — непреодолимый предел. Фактический вес автомобиля с людьми и багажом ни в коем случае не может превышать установленную MMA.",
+    "trap_warning": "Ловушка категоричности: разрешённая максимальная масса (MMA) — это абсолютный предел. Превышение ведёт к штрафу и задержанию ТС.",
+    "linguistic_focus": "'Jamás puede rebasar' formula una prohibición estricta e incondicional.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s32",
+    "statement_id": "T00_S32",
+    "question_es": "Durante una clase práctica de autoescuela en vías públicas, ¿quién es legalmente el 'conductor' del vehículo?",
+    "question_ru": "Во время практического урока вождения автошколы на дорогах общего пользования, кто юридически является «водителем» автомобиля?",
+    "options_es": [
+      "El profesor a cargo de los mandos adicionales.",
+      "El alumno que maneja el volante y los pedales principales durante la clase.",
+      "Ambos de forma solidaria a partes iguales, salvo durante el examen práctico oficial."
+    ],
+    "options_ru": [
+      "Инструктор, отвечающий за дублирующие органы управления.",
+      "Ученик, управляющий рулем и основными педалями во время занятия.",
+      "Оба в равной солидарной степени, за исключением официального практического экзамена."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El Anexo I de la LTSV establece expresamente que, en vehículos que circulen en función de aprendizaje, es conductor la persona que está a cargo del doble mando (el profesor).",
+    "explanation_ru": "Приложение I к LTSV прямо устанавливает, что в учебных автомобилях водителем по закону считается лицо, контролирующее дублирующие педали (инструктор).",
+    "trap_warning": "Юридическая тонкость: во время учебной езды за рулём сидит ученик, но юридически водителем (conductor) признаётся инструктор за дублирующими педалями.",
+    "linguistic_focus": "'Persona que está a cargo de los mandos adicionales' asigna la responsabilidad jurídica de conductor.",
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t00_s33",
+    "statement_id": "T00_S33",
+    "question_es": "¿Cuál de las siguientes personas tiene legalmente la consideración de 'peatón'?",
+    "question_ru": "Кто из следующих лиц по закону считается «пешеходом»?",
+    "options_es": [
+      "La persona que empuja a pie un ciclo o ciclomotor de dos ruedas, o transita en silla de ruedas.",
+      "El conductor de un patinete eléctrico que circula a 20 km/h por el carril bici.",
+      "El ciclista que circula montado en su bicicleta pedaleando por la calzada."
+    ],
+    "options_ru": [
+      "Человек, который катит пешком рядом с собой велосипед или мопед, либо передвигается в инвалидной коляске.",
+      "Водитель электросамоката, едущий со скоростью 20 км/ч по велодорожке.",
+      "Велосипедист, едущий верхом на велосипеде и крутящий педали по проезжей части."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Quien conduce a pie un ciclo o ciclomotor de dos ruedas deja de ser conductor y se asimila a peatón, al igual que los ocupantes de sillas de ruedas y quienes empujan coches de niños.",
+    "explanation_ru": "Тот, кто идет пешком и везет рядом велосипед или двухколесный мопед, перестает быть водителем и приравнивается к пешеходу, как и инвалиды в колясках.",
+    "trap_warning": "Ловушка статуса велосипедиста: если едет верхом — он водитель (conductor). Если спешился и катит велосипед рядом — он пешеход (peatón).",
+    "linguistic_focus": "'Empuja a pie' determina el cambio instantáneo de estatus jurídico de conductor a peatón.",
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t00_s34",
+    "statement_id": "T00_S34",
+    "question_es": "¿Qué obligación legal primordial tiene el 'titular' de un vehículo ante un requerimiento de la DGT por infracción?",
+    "question_ru": "Какова главная обязанность собственника (титуляра) ТС при официальном запросе DGT о правонарушении?",
+    "options_es": [
+      "Asumir directamente la pérdida de puntos en su propio permiso sin recurso.",
+      "Identificar verazmente al conductor responsable de la infracción en el plazo establecido.",
+      "Presentar el vehículo ante la Jefatura de Tráfico en un plazo de 48 horas."
+    ],
+    "options_ru": [
+      "Принять на себя списание баллов со своих прав без права обжалования.",
+      "Достоверно указать водителя, совершившего нарушение, в установленный срок.",
+      "Предъявить автомобиль в управление дорожной полиции в течение 48 часов."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El titular registral del vehículo tiene la obligación legal ineludible de identificar al conductor que cometió la infracción; no hacerlo acarrea una sanción muy grave del doble o triple del importe de la multa.",
+    "explanation_ru": "Собственник ТС по реестру обязан достоверно сообщить данные водителя, управлявшего машиной в момент нарушения; отказ влечет штраф в двойном или тройном размере.",
+    "trap_warning": "Обязанность собственника: владелец обязан идентифицировать водителя при штрафе. Отговорка «не помню» наказывается как очень грубое нарушение (infracción muy grave).",
+    "linguistic_focus": "'Identificar fehacientemente' exige aportar nombre, apellidos, DNI/permiso y domicilio verídicos.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s35",
+    "statement_id": "T00_S35",
+    "question_es": "¿Cuál es una diferencia esencial entre una autopista y una autovía?",
+    "question_ru": "В чем заключается принципиальная разница между автомагистралью (autopista) и автострадой (autovía)?",
+    "options_es": [
+      "La autopista no tiene acceso a propiedades colindantes; la autovía tiene acceso limitado.",
+      "En la autopista la velocidad máxima es 120 km/h y en la autovía es 100 km/h.",
+      "La autovía dispone de cruces al mismo nivel con carreteras secundarias."
+    ],
+    "options_ru": [
+      "Автомагистраль не имеет доступа к прилегающим владениям; автострада имеет ограниченный доступ.",
+      "На автомагистрали максимальная скорость 120 км/ч, а на автостраде 100 км/ч.",
+      "Автострада имеет одноуровневые пересечения со второстепенными дорогами."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Tanto autopista como autovía tienen calzadas separadas y carecen de cruces a nivel. La diferencia es que la autopista nunca permite acceso directo a fincas colindantes (está totalmente vallada y cerrada), mientras que la autovía puede presentar accesos limitados a propiedades colindantes.",
+    "explanation_ru": "Обе дороги имеют раздельные проезжие части и не имеют перекрестков в одном уровне. Но на автомагистрали прямой доступ к прилегающим участкам полностью исключен, а на автостраде могут быть ограниченные съезды.",
+    "trap_warning": "Ловушка пересечений: ни автомагистраль (autopista), ни автострада (autovía) не могут иметь одноуровневых перекрёстков или пешеходных переходов.",
+    "linguistic_focus": "'Sin acceso directo a propiedades colindantes' es el rasgo definitorio estricto de la autopista.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s36",
+    "statement_id": "T00_S36",
+    "question_es": "¿Cómo se define una 'vía para automóviles' según la LTSV?",
+    "question_ru": "Как определяется «дорога для автомобилей» (vía para automóviles) согласно LTSV?",
+    "options_es": [
+      "Carretera de dos calzadas separadas por mediana donde circulan ciclomotores.",
+      "Tramo de carretera convencional con dos carriles por sentido y accesos directos.",
+      "Vía reservada a automóviles, de una sola calzada y con limitación total de accesos."
+    ],
+    "options_ru": [
+      "Дорога с двумя проезжими частями и разделительной полосой, по которой ездят мопеды.",
+      "Участок обычной дороги с двумя полосами в каждом направлении и прямыми съездами.",
+      "Дорога, предназначенная для автомобилей, с одной проезжей частью и полным ограничением доступа."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La vía para automóviles (señal S-3) es de una sola calzada (sin mediana física divisoria), con limitación total de accesos a fincas colindantes y reservada exclusivamente a automóviles (prohibidos ciclos, ciclomotores y peatones).",
+    "explanation_ru": "Дорога для автомобилей (знак S-3) имеет одну проезжую часть (без разделительной полосы), полный запрет прямых съездов к участкам и предназначена только для автомобилей.",
+    "trap_warning": "Ловушка дороги для автомобилей (vía para automóviles): она имеет лишь одну проезжую часть, но полностью закрыта для тихоходного транспорта, мопедов и тракторов.",
+    "linguistic_focus": "'De una sola calzada' la diferencia de las autopistas y autovías de doble calzada.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s37",
+    "statement_id": "T00_S37",
+    "question_es": "¿Qué es reglamentariamente una 'travesía' y qué normativa de velocidad se le aplica de forma genérica?",
+    "question_ru": "Что такое «травесия» (travesía) по правилам и какие нормы скорости к ней применяются в общем порядке?",
+    "options_es": [
+      "Tramo de carretera que discurre por poblado, regido por las normas y límites de vías urbanas.",
+      "Carretera convencional que rodea una población con límite genérico de 90 km/h.",
+      "Tramo urbano de autovía donde rige una velocidad máxima genérica de 80 km/h."
+    ],
+    "options_ru": [
+      "Участок дороги через населенный пункт, подчиняющийся правилам и лимитам городских дорог.",
+      "Обычная дорога вокруг населенного пункта с общим лимитом 90 км/ч.",
+      "Городской участок автострады с общим лимитом скорости 80 км/ч."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La travesía es el tramo de carretera que discurre por poblado. En ella rigen las normas urbanas, por lo que la velocidad máxima genérica es de 50 km/h (o 30 km/h si dispone de un único carril por sentido).",
+    "explanation_ru": "Травесия — это отрезок загородной трассы в границах города/поселка. На ней действуют городские правила и лимиты скорости: 50 км/ч (или 30 км/ч при одной полосе в направлении).",
+    "trap_warning": "Ловушка транзитного участка (travesía): участок загородной трассы в черте населённого пункта подчиняется городским правилам (скорость 50/30 км/ч).",
+    "linguistic_focus": "'Tramo de carretera que discurre por poblado' activa automáticamente el régimen urbano.",
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t00_s38",
+    "statement_id": "T00_S38",
+    "question_es": "En la anatomía de una carretera, ¿cómo se denomina la zona total compuesta por la calzada y los arcenes?",
+    "question_ru": "В анатомии дороги, как называется общая зона, состоящая из проезжей части и обочин?",
+    "options_es": [
+      "Plataforma.",
+      "Mediana central.",
+      "Zona de frenado de emergencia."
+    ],
+    "options_ru": [
+      "Дорожное полотно (plataforma).",
+      "Центральная разделительная полоса.",
+      "Зона аварийного торможения."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El Anexo I de la LTSV define 'plataforma' como la zona de la carretera formada por la calzada (donde circulan ordinariamente los vehículos) y los arcenes laterales.",
+    "explanation_ru": "Приложение I к LTSV определяет «plataforma» (дорожное полотно) как общую поверхность дороги, состоящую из проезжей части (calzada) и обочин (arcenes).",
+    "trap_warning": "Разграничение понятий: проезжая часть (calzada) — только для движения ТС; дорожное полотно (plataforma) — включает проезжую часть и обочины (arcenes).",
+    "linguistic_focus": "'Plataforma = Calzada + Arcenes' es una de las identidades matemáticas clave del código de tráfico.",
+    "is_trap": false
+  }
+]

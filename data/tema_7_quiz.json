@@ -1,0 +1,1256 @@
+[
+  {
+    "id": "quiz_t7_s01",
+    "statement_id": "T07_S01",
+    "section_num": 1,
+    "question_es": "¿Cuál de las siguientes acciones se considera legalmente una de las maniobras básicas de circulación?",
+    "question_ru": "Какое из следующих действий юридически считается одним из базовых маневров движения?",
+    "options_es": [
+      "La incorporación a la circulación o el desplazamiento lateral.",
+      "La marcha atrás en cualquier circunstancia como maniobra independiente básica.",
+      "La detención ante una luz roja de un semáforo."
+    ],
+    "options_ru": [
+      "Выезд на проезжую часть (включение в движение) или боковое смещение (перестроение).",
+      "Движение задним ходом в любых обстоятельствах как самостоятельный базовый маневр.",
+      "Остановка перед красным сигналом светофора."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Las maniobras básicas reglamentarias son: incorporación, desplazamiento lateral, cambio de dirección, cambio de sentido, adelantamiento, y parada y estacionamiento. La marcha atrás es una maniobra complementaria, y la detención es involuntaria.",
+    "explanation_ru": "Базовыми маневрами являются: выезд на дорогу, перестроение, поворот, разворот, обгон, остановка и стоянка. Задний ход является лишь вспомогательным маневром, а служебная остановка на светофоре вынужденна.",
+    "trap_warning": "Маршрутная остановка на светофоре или задний ход базовыми самостоятельными маневрами не являются!",
+    "linguistic_focus": "Maniobras básicas canónicas: incorporación, desplazamiento lateral, giros, cambio de sentido, adelantamiento, parada y estacionamiento.",
+    "vocabulary_hints": [
+      {
+        "word": "maniobra básica",
+        "ru": "базовый маневр"
+      },
+      {
+        "word": "desplazamiento lateral",
+        "ru": "перестроение / смещение"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s02",
+    "statement_id": "T07_S02",
+    "section_num": 1,
+    "question_es": "¿Cuál es el orden cronológico estricto que exige la regla de seguridad RSM para realizar cualquier maniobra?",
+    "question_ru": "Каков строгий хронологический порядок действий по правилу безопасности RSM при выполнении любого маневра?",
+    "options_es": [
+      "1º Señalizar, 2º Retrovisor y 3º Ejecutar la maniobra.",
+      "1º Retrovisor, 2º Señal y 3º Maniobra.",
+      "1º Iniciar maniobra, 2º Señalizar y 3º Retrovisor."
+    ],
+    "options_ru": [
+      "1º Сигнал, 2º Зеркало и 3º Выполнение маневра.",
+      "1º Зеркало, 2º Сигнал и 3º Маневр.",
+      "1º Начать маневр, 2º Сигнал и 3º Зеркало."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La regla RSM exige siempre: 1º Retrovisor (comprobar la posibilidad), 2º Señal (advertir con antelación) y 3º Maniobra (ejecutar la acción). Poner el intermitente antes de mirar o sin comprobar no otorga ninguna prioridad.",
+    "explanation_ru": "Правило RSM строго требует: 1º Retrovisor (проверить зеркала), 2º Señal (включить поворотник) и 3º Maniobra (выполнить маневр). Включение поворотника до оценки зеркал является ошибкой.",
+    "trap_warning": "Включение поворотника не дает преимущества и не должно предшествовать проверке по зеркалам!",
+    "linguistic_focus": "Secuencia cronológica fija: Retrovisor -> Señal -> Maniobra (RSM).",
+    "vocabulary_hints": [
+      {
+        "word": "regla RSM",
+        "ru": "правило Зеркало-Сигнал-Маневр"
+      },
+      {
+        "word": "orden cronológico",
+        "ru": "хронологический порядок"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s03",
+    "statement_id": "T07_S03",
+    "section_num": 1,
+    "question_es": "Para comprobar que no existen vehículos en el ángulo muerto antes de realizar un desplazamiento lateral, ¿qué debe hacer el conductor?",
+    "question_ru": "Чтобы убедиться в отсутствии автомобилей в мертвой зоне перед перестроением, что обязан сделать водитель?",
+    "options_es": [
+      "Mirar únicamente por el espejo retrovisor interior del vehículo.",
+      "Comprobar los retrovisores y, en su caso, girar ligeramente la cabeza mediante visión directa.",
+      "Hacer sonar el claxon de advertencia para que se aparten los demás."
+    ],
+    "options_ru": [
+      "Посмотреть только в салонное зеркало заднего вида.",
+      "Проверить зеркала и при необходимости слегка повернуть голову для прямого визуального контроля.",
+      "Подать предупреждающий звуковой сигнал, чтобы остальные освободили полосу."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El ángulo muerto no queda cubierto en su totalidad por los espejos, por lo que el conductor debe recurrir a la visión directa girando la cabeza brevemente hacia el lateral.",
+    "explanation_ru": "Зеркала не закрывают слепую зону полностью, поэтому водитель обязан дополнить контроль зеркал быстрым поворотом головы в сторону маневра.",
+    "trap_warning": "Одного салонного зеркала недостаточно для контроля боковых слепых зон!",
+    "linguistic_focus": "Visión directa: girar la cabeza para cubrir el ángulo muerto lateral.",
+    "vocabulary_hints": [
+      {
+        "word": "ángulo muerto",
+        "ru": "мертвая / слепая зона"
+      },
+      {
+        "word": "visión directa",
+        "ru": "прямой взгляд (поворот головы)"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s04",
+    "statement_id": "T07_S04",
+    "section_num": 1,
+    "question_es": "Si existe una contradicción entre la señal luminosa de un vehículo y la señal que hace el conductor con el brazo, ¿cuál prevalece?",
+    "question_ru": "Если возникает противоречие между световым указателем поворота и сигналом, который водитель подает рукой, какой сигнал имеет приоритет?",
+    "options_es": [
+      "Ninguna prevalece y el conductor queda obligado a detener el vehículo de inmediato.",
+      "Prevalece siempre la señal luminosa, por ser un dispositivo técnico homologado.",
+      "Prevalece la señal efectuada con el brazo, siempre que sea claramente visible."
+    ],
+    "options_ru": [
+      "Ни один не имеет силы, и водитель обязан немедленно остановить автомобиль.",
+      "Всегда преобладает световой сигнал, так как это сертифицированное техническое устройство.",
+      "Приоритет имеет сигнал рукой, при условии что он отчетливо виден."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Las señales manuales realizadas con el brazo prevalecen sobre las señales ópticas del vehículo cuando haya contradicción entre ambas, siempre que sean perceptibles.",
+    "explanation_ru": "Сигналы, подаваемые рукой водителя, имеют юридический приоритет над световыми приборами машины в случае их расхождения, если жест рукой хорошо заметен.",
+    "trap_warning": "Световой прибор не отменяет сигнал рукой: жест рукой всегда главнее поворотника!",
+    "linguistic_focus": "Principio de jerarquía de señales: el brazo prevalece sobre el intermitente.",
+    "vocabulary_hints": [
+      {
+        "word": "prevalecer",
+        "ru": "преобладать / иметь приоритет"
+      },
+      {
+        "word": "señales con el brazo",
+        "ru": "сигналы рукой"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t7_s05",
+    "statement_id": "T07_S05",
+    "section_num": 2,
+    "question_es": "Al salir de un camino exclusivamente privado o de un garaje para incorporarse a una vía pública, ¿a quién se debe ceder el paso?",
+    "question_ru": "При выезде с сугубо частной дороги или из гаража на дорогу общего пользования, кому необходимо уступить дорогу?",
+    "options_es": [
+      "A todos los vehículos de la vía pública, en ambos sentidos.",
+      "A los vehículos que se aproximen por el lado izquierdo.",
+      "A los vehículos que se aproximen por el lado derecho, aplicando la regla general de prioridad."
+    ],
+    "options_ru": [
+      "Всем транспортным средствам на общественной дороге в обоих направлениях.",
+      "Транспортным средствам, приближающимся слева.",
+      "Транспортным средствам справа, применяя общее правило приоритета."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Al acceder a la vía pública desde un camino privado, garaje o propiedad colindante se debe ceder el paso a todos los vehículos de la vía principal, provengan de la derecha o de la izquierda.",
+    "explanation_ru": "При выезде с частной дороги или прилегающей территории правило помехи справа не действует: уступать нужно абсолютно всем машинам с обоих направлений.",
+    "trap_warning": "Правило приоритета справа не защищает тех, кто выезжает с частной территории!",
+    "linguistic_focus": "Ceder el paso a todos los vehículos, cualquiera que sea el sentido.",
+    "vocabulary_hints": [
+      {
+        "word": "camino exclusivamente privado",
+        "ru": "частная дорога"
+      },
+      {
+        "word": "propiedad colindante",
+        "ru": "прилегающая территория"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s06",
+    "statement_id": "T07_S06",
+    "section_num": 2,
+    "question_es": "Si un conductor necesita detenerse para ceder el paso al incorporarse mediante un carril de aceleración, ¿dónde debe hacerlo?",
+    "question_ru": "Если водителю необходимо остановиться, чтобы уступить дорогу при выезде по полосе разгона, где он обязан это сделать?",
+    "options_es": [
+      "Al principio del carril, para disponer de espacio de aceleración.",
+      "En el centro del carril de aceleración.",
+      "Al final del carril de aceleración, justo antes de pisar las marcas viales de la autopista."
+    ],
+    "options_ru": [
+      "В начале полосы, чтобы сохранить пространство для разгона.",
+      "Посередине полосы разгона.",
+      "В конце полосы разгона, непосредственно перед выездом на разметку автомагистрали."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En un carril de aceleración la comprobación y posible detención se efectúan al principio. Detenerse al final dejaría al vehículo sin pista para ganar velocidad, provocando grave riesgo.",
+    "explanation_ru": "Останавливаться при необходимости нужно только в НАЧАЛЕ полосы разгона. Остановка в конце полосы лишит машину возможности набрать скорость потока.",
+    "trap_warning": "Никогда не останавливайтесь в конце полосы разгона — это тяжелейшая аварийная ловушка!",
+    "linguistic_focus": "Comprobación y detención al principio del carril de aceleración.",
+    "vocabulary_hints": [
+      {
+        "word": "al principio del carril",
+        "ru": "в начале полосы"
+      },
+      {
+        "word": "carril de aceleración",
+        "ru": "полоса разгона"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s07",
+    "statement_id": "T07_S07",
+    "section_num": 2,
+    "question_es": "En una vía urbana en poblado, un autobús de transporte colectivo indica su salida desde una parada señalizada. ¿Qué deben hacer los demás conductores?",
+    "question_ru": "На городской улице рейсовый автобус показывает левый поворотник, выезжая с обозначенной остановки. Что обязаны сделать остальные водители?",
+    "options_es": [
+      "Mantener su velocidad constante porque el autobús pierde prioridad al incorporarse.",
+      "Facilitarle la maniobra desplazándose lateralmente o reduciendo velocidad, incluso deteniéndose.",
+      "Acelerar para rebasarlo antes de que invada el carril."
+    ],
+    "options_ru": [
+      "Сохранять постоянную скорость, так как автобус теряет приоритет при выезде.",
+      "Облегчить маневр, сместившись в соседний ряд или снизив скорость, вплоть до остановки.",
+      "Ускориться, чтобы опередить его до выезда на полосу."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En poblado los conductores están obligados a facilitar la incorporación a los autobuses de transporte público desde paradas señalizadas, desplazándose o llegando a detenerse si fuera preciso.",
+    "explanation_ru": "В населенных пунктах водители обязаны оказывать содействие отъезжающим от остановок маршрутным автобусам, смещаясь в соседний ряд или притормаживая вплоть до остановки.",
+    "trap_warning": "В городе закон обязывает уступать и содействовать выезду маршрутных автобусов с остановок!",
+    "linguistic_focus": "Obligación activa en poblado: facilitar la incorporación de transporte colectivo.",
+    "vocabulary_hints": [
+      {
+        "word": "transporte colectivo",
+        "ru": "общественный транспорт"
+      },
+      {
+        "word": "llegando a detenerse",
+        "ru": "вплоть до полной остановки"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s08",
+    "statement_id": "T07_S08",
+    "section_num": 3,
+    "question_es": "Al realizar un desplazamiento lateral para cambiar de carril, ¿quién tiene la prioridad de paso?",
+    "question_ru": "При перестроении (боковом смещении) в соседний ряд, кто пользуется приоритетом?",
+    "options_es": [
+      "Los vehículos que ya circulan por el carril que se pretende ocupar.",
+      "El vehículo que ha encendido antes el intermitente, por haber avisado con antelación.",
+      "El vehículo que procede del carril situado más a la derecha en todo caso."
+    ],
+    "options_ru": [
+      "Автомобили, которые уже движутся по полосе, на которую планируется перестроиться.",
+      "Автомобиль, который раньше включил указатель поворота.",
+      "В любом случае автомобиль, перестраивающийся из крайнего правого ряда."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El conductor que cambia de carril debe ceder siempre el paso a los vehículos que ya circulan por el carril ocupado. El intermitente solo avisa de la intención, no confiere ninguna preferencia.",
+    "explanation_ru": "Полоса принадлежит тем, кто по ней уже едет. Поворотник лишь информирует о намерении, но не дает права влезать и подрезать движущиеся ТС.",
+    "trap_warning": "Включение поворотника не дает права на полосу и не обязывает других пропускать вас!",
+    "linguistic_focus": "Ceder siempre el paso a los vehículos que circulan por el carril que se pretende ocupar.",
+    "vocabulary_hints": [
+      {
+        "word": "carril ocupado",
+        "ru": "занятая полоса"
+      },
+      {
+        "word": "ceder siempre el paso",
+        "ru": "всегда уступать дорогу"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s09",
+    "statement_id": "T07_S09",
+    "section_num": 4,
+    "question_es": "Para cambiar de dirección hacia la derecha con un turismo, ¿cómo debe situarse el conductor en la calzada?",
+    "question_ru": "Для поворота направо на легковом автомобиле, как водитель обязан занять положение на проезжей части?",
+    "options_es": [
+      "En el eje de la calzada para tener mejor ángulo de visión de los peatones.",
+      "Abriéndose previamente hacia el carril izquierdo para no tocar el bordillo.",
+      "Lo más ceñido posible al borde derecho de la calzada."
+    ],
+    "options_ru": [
+      "По центру (оси) дороги, чтобы иметь лучший угол обзора пешеходов.",
+      "Предварительно сместившись влево, чтобы не задеть правый бордюр.",
+      "Как можно ближе к правому краю проезжей части."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Salvo casos especiales por dimensiones del vehículo, el giro a la derecha exige ceñirse todo lo posible al borde derecho de la calzada para evitar dejar huecos a otros usuarios frágiles.",
+    "explanation_ru": "Поворот направо требует максимально прижаться к правому краю проезжей части, не допуская зазоров, куда могут вклиниться мотоциклы или самокаты.",
+    "trap_warning": "Водителю легкового автомобиля запрещено 'замахиваться' влево перед правым поворотом!",
+    "linguistic_focus": "Ceñirse todo lo posible al borde derecho de la calzada.",
+    "vocabulary_hints": [
+      {
+        "word": "ceñirse",
+        "ru": "прижаться / занять крайнее положение"
+      },
+      {
+        "word": "borde derecho",
+        "ru": "правый край"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s10",
+    "statement_id": "T07_S10",
+    "section_num": 4,
+    "question_es": "En una vía de sentido único, ¿dónde debe situarse el vehículo para cambiar de dirección a la izquierda?",
+    "question_ru": "На улице с односторонним движением, где обязан расположиться автомобиль для поворота налево?",
+    "options_es": [
+      "Lo más ceñido posible al borde izquierdo de la calzada.",
+      "Junto al eje central imaginario de la calzada sin pisar la izquierda.",
+      "En el borde derecho de la calzada, iniciando el giro en ángulo recto."
+    ],
+    "options_ru": [
+      "Как можно ближе к левому краю проезжей части.",
+      "У воображаемой центральной оси проезжей части, не заезжая налево.",
+      "У правого края проезжей части, начиная поворот под прямым углом."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En vías de sentido único, al no haber peligro de tráfico frontal, el giro a la izquierda se realiza situándose lo más ceñido posible al borde izquierdo de la calzada.",
+    "explanation_ru": "На односторонней дороге встречного движения нет, поэтому поворот налево выполняется строго с крайнего левого края дороги.",
+    "trap_warning": "Не путайте одностороннюю улицу (крайний левый край) и двухстороннюю (осевая линия)!",
+    "linguistic_focus": "En sentido único: situarse ceñido al borde izquierdo.",
+    "vocabulary_hints": [
+      {
+        "word": "vía de sentido único",
+        "ru": "дорога с односторонним движением"
+      },
+      {
+        "word": "borde izquierdo",
+        "ru": "левый край дороги"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s11",
+    "statement_id": "T07_S11",
+    "section_num": 4,
+    "question_es": "En una carretera de doble sentido con tres carriles separados por marcas discontinuas, ¿desde qué carril se efectúa el giro a la izquierda?",
+    "question_ru": "На двухсторонней загородной трассе с тремя полосами, разделенными прерывистой разметкой, с какой полосы выполняется поворот налево?",
+    "options_es": [
+      "Obligatoriamente desde el carril central.",
+      "Desde el carril situado más a la izquierda, invadiendo el sentido contrario.",
+      "Desde el carril derecho, cortando transversalmente los demás carriles."
+    ],
+    "options_ru": [
+      "Обязательно из центральной (средней) полосы.",
+      "С крайней левой полосы, выезжая на встречную сторону.",
+      "С правого ряда, пересекая остальные полосы поперек."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En vías de doble sentido y tres carriles con líneas discontinuas, el carril central se utiliza exclusivamente para adelantar y girar a la izquierda. El carril izquierdo extremo está totalmente prohibido.",
+    "explanation_ru": "На трехполосных дорогах средняя полоса служит для обгона и поворота налево. Въезд на крайнюю левую полосу строго запрещен, так как она предназначена для встречного движения.",
+    "trap_warning": "Крайняя левая полоса на 3-полосной дороге категорически запрещена!",
+    "linguistic_focus": "En tres carriles y doble sentido: giro a la izquierda obligatoriamente desde el carril central.",
+    "vocabulary_hints": [
+      {
+        "word": "carril central",
+        "ru": "центральная полоса"
+      },
+      {
+        "word": "marcas discontinuas",
+        "ru": "прерывистая разметка"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s12",
+    "statement_id": "T07_S12",
+    "section_num": 4,
+    "question_es": "En carretera convencional fuera de poblado, ¿cómo debe girar a la izquierda un ciclista si no hay carril acondicionado?",
+    "question_ru": "На загородной трассе, как велосипедист обязан повернуть налево, если нет специально обустроенного кармана?",
+    "options_es": [
+      "Colocándose en el eje central de la calzada para detener a los vehículos que le siguen por detrás.",
+      "Situándose a la derecha, fuera de la calzada si es posible, e iniciándolo desde allí.",
+      "Girando desde el centro del carril a velocidad moderada."
+    ],
+    "options_ru": [
+      "Встав на осевую линию проезжей части, чтобы остановить идущие сзади автомобили.",
+      "Сместившись вправо, по возможности за пределы проезжей части, и начав поворот оттуда.",
+      "Поворачивая из центра полосы на умеренной скорости."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Fuera de poblado, los ciclos y ciclomotores de dos ruedas deben situarse a la derecha fuera de la calzada en el arcén e iniciar el giro a la izquierda desde ese punto para evitar atropellos en el centro de la vía.",
+    "explanation_ru": "За городом велосипедисты и мопеды не должны стоять посреди скоростной трассы: поворот налево совершается только с правой обочины после пропуска всех машин.",
+    "trap_warning": "Велосипедистам на загородной трассе запрещено ждать левого поворота на осевой линии!",
+    "linguistic_focus": "Ciclos en vías interurbanas: situarse a la derecha fuera de la calzada para girar a la izquierda.",
+    "vocabulary_hints": [
+      {
+        "word": "arcén derecho",
+        "ru": "правая обочина"
+      },
+      {
+        "word": "fuera de la calzada",
+        "ru": "за пределами проезжей части"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s13",
+    "statement_id": "T07_S13",
+    "section_num": 4,
+    "question_es": "Al realizar un giro a la izquierda en una intersección ordinaria sin señalizar, ¿cómo deben cruzarse dos vehículos que giran en sentidos opuestos?",
+    "question_ru": "При повороте налево на обычном неразмеченном перекрестке, как должны разъехаться два автомобиля, поворачивающих налево навстречу друг другу?",
+    "options_es": [
+      "Dejando el centro a la izquierda y cruzándose por detrás.",
+      "Dejando a la derecha el centro de la intersección y cruzándose por delante.",
+      "Deteniéndose ambos en el centro para acordar el orden de paso mediante señas."
+    ],
+    "options_ru": [
+      "Оставляя центр слева от себя и разъезжаясь за кормой.",
+      "Оставляя центр перекрестка справа и разъезжаясь перед центром.",
+      "Остановившись оба в центре, чтобы жестами согласовать очередность проезда."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La norma general establece que al girar a la izquierda se dejará el centro de la intersección a la izquierda, cruzándose por detrás, salvo diseño o señalización expresa que indique lo contrario.",
+    "explanation_ru": "По общим правилам DGT Испании, поворачивающие налево оставляют геометрический центр перекрестка слева, разъезжаясь правыми бортами за центром.",
+    "trap_warning": "По умолчанию в Испании центр перекрестка оставляют слева (разъезд правыми бортами)!",
+    "linguistic_focus": "Dejar a la izquierda el centro de la intersección (cruce por detrás).",
+    "vocabulary_hints": [
+      {
+        "word": "centro de la intersección",
+        "ru": "центр перекрестка"
+      },
+      {
+        "word": "cruzarse por detrás",
+        "ru": "разъезжаться правыми бортами / сзади"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s14",
+    "statement_id": "T07_S14",
+    "section_num": 5,
+    "question_es": "Si un conductor va a hacer un cambio de sentido y los coches que vienen detrás no pueden pasar mientras él espera, ¿qué debe hacer?",
+    "question_ru": "Если водитель намеревается развернуться, но ожидающие позади автомобили не могут проехать из-за него, что он обязан предпринять?",
+    "options_es": [
+      "Salir de la calzada por el lado derecho hacia el arcén hasta que las condiciones le permitan realizarlo.",
+      "Hacer el cambio de sentido de inmediato aunque se aproxime tráfico de frente.",
+      "Permanecer en el carril tocando el claxon para avisar a los que le siguen."
+    ],
+    "options_ru": [
+      "Съехать с проезжей части на правую обочину и ждать там момента, когда можно безопасно развернуться.",
+      "Немедленно развернуться, даже если навстречу едет поток машин.",
+      "Оставаться в полосе, сигналя клаксоном для предупреждения едущих сзади."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Si al esperar para cambiar de sentido se impide la marcha de los vehículos que le siguen, el conductor está obligado a salirse al arcén derecho a esperar para no bloquear la circulación.",
+    "explanation_ru": "Водитель не имеет права перекрывать полосу: если сзади скапливаются машины, он обязан съехать на правую обочину и ждать окна для разворота там.",
+    "trap_warning": "Запрещено стоять посреди полосы и тормозить попутный поток при развороте!",
+    "linguistic_focus": "Salir de la calzada por el lado derecho hacia el arcén si se impide la marcha detrás.",
+    "vocabulary_hints": [
+      {
+        "word": "cambio de sentido",
+        "ru": "разворот"
+      },
+      {
+        "word": "salir al arcén derecho",
+        "ru": "съехать на правую обочину"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s15",
+    "statement_id": "T07_S15",
+    "section_num": 5,
+    "question_es": "¿En cuál de los siguientes lugares está prohibido realizar un cambio de sentido de la marcha?",
+    "question_ru": "В каком из следующих мест запрещено выполнять разворот?",
+    "options_es": [
+      "En glorietas o plazas giratorias con buena visibilidad.",
+      "En pasos a nivel, túneles, pasos de peatones y tramos de adelantamiento prohibido.",
+      "En tramos de carretera convencional recta con visibilidad suficiente y línea longitudinal discontinua."
+    ],
+    "options_ru": [
+      "На круговых перекрестках или площадях с хорошей видимостью.",
+      "На переездах, в тоннелях, на пешеходных переходах и в местах запрета обгона.",
+      "На прямых участках обычной дороги с хорошей видимостью и прерывистой разметкой."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El cambio de sentido está prohibido en pasos a nivel, túneles, pasos de peatones, curvas sin visibilidad, autopistas y en todos los tramos donde esté prohibido adelantar.",
+    "explanation_ru": "Разворот строго запрещен на ж/д переездах, в тоннелях, на пешеходных переходах и на всех участках дороги, где запрещен обгон.",
+    "trap_warning": "Там, где запрещен обгон, по общему правилу запрещен и разворот!",
+    "linguistic_focus": "Prohibición categórica de cambio de sentido en pasos de peatones, túneles y donde no se puede adelantar.",
+    "vocabulary_hints": [
+      {
+        "word": "paso a nivel",
+        "ru": "ж/д переезд"
+      },
+      {
+        "word": "prohibido adelantar",
+        "ru": "запрещен обгон"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s16",
+    "statement_id": "T07_S16",
+    "section_num": 6,
+    "question_es": "¿Cuál es la norma general sobre la circulación marcha atrás en las vías públicas?",
+    "question_ru": "Каково общее правило относительно движения задним ходом на дорогах общего пользования?",
+    "options_es": [
+      "Está prohibida, salvo en dos excepciones concretas.",
+      "Está permitida libremente siempre que se conecten las luces de emergencia.",
+      "Está permitida hasta 50 metros en calles urbanas si no se aproxima ningún vehículo."
+    ],
+    "options_ru": [
+      "Запрещено, за исключением двух конкретных случаев.",
+      "Разрешено свободно при условии включения аварийной сигнализации.",
+      "Разрешено на расстояние до 50 метров на городских улицах при отсутствии машин."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La norma general prohíbe la marcha atrás. Solo se autoriza: 1) en calle sin salida cuando no se pueda seguir ni girar, y 2) como complemento de parada, estacionamiento o incorporación.",
+    "explanation_ru": "Движение задним ходом в общем порядке запрещено. Допускается только при выезде из тупика либо как элемент парковки/выезда с места стоянки.",
+    "trap_warning": "Включение аварийки не дает права ехать задним ходом по обычной улице!",
+    "linguistic_focus": "Como norma general está prohibido circular marcha atrás.",
+    "vocabulary_hints": [
+      {
+        "word": "norma general",
+        "ru": "общее правило"
+      },
+      {
+        "word": "excepciones tasadas",
+        "ru": "строго оговоренные исключения"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s17",
+    "statement_id": "T07_S17",
+    "section_num": 6,
+    "question_es": "Si un conductor se encuentra en una calle sin salida y no puede avanzar ni dar la vuelta, ¿cuántos metros puede retroceder marcha atrás?",
+    "question_ru": "Если водитель оказался в тупиковой улице и не может двигаться вперед или развернуться, сколько метров разрешено проехать задним ходом?",
+    "options_es": [
+      "Como máximo 15 metros, sin poder invadir nunca una intersección.",
+      "Exactamente 30 metros, pero únicamente en horario nocturno.",
+      "El recorrido mínimo indispensable, sin limitación de metros e incluso invadiendo un cruce de ser necesario."
+    ],
+    "options_ru": [
+      "Максимум 15 метров, категорически не заезжая на перекресток.",
+      "Ровно 30 метров, но только в ночное время суток.",
+      "Минимально необходимое расстояние без ограничения метров, даже с заездом на перекресток при крайней нужде."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En una calle sin salida donde no se puede marchar hacia adelante ni cambiar de sentido, no rige el límite de 15 metros y se puede retroceder lo que haga falta, incluso invadiendo un cruce.",
+    "explanation_ru": "В безвыходном тупике лимит в 15 метров не применяется: можно пятиться назад сколько угодно до выхода из тупика и даже заезжать задом на перекресток.",
+    "trap_warning": "Лимит 15 метров не действует в тупиках, он применяется только при парковке!",
+    "linguistic_focus": "En fondo de saco sin salida: sin limitación de recorrido e invasión de cruce permitida.",
+    "vocabulary_hints": [
+      {
+        "word": "recorrido indispensable",
+        "ru": "необходимое расстояние"
+      },
+      {
+        "word": "sin limitación de metros",
+        "ru": "без ограничения по метрам"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t7_s18",
+    "statement_id": "T07_S18",
+    "section_num": 6,
+    "question_es": "Al realizar la maniobra de marcha atrás como maniobra complementaria para estacionar, ¿qué limitaciones existen?",
+    "question_ru": "При выполнении маневра заднего хода в качестве вспомогательного действия для парковки, какие действуют ограничения?",
+    "options_es": [
+      "No hay límite de metros, pero está prohibido invadir intersecciones.",
+      "El recorrido máximo es de 50 metros y se permite invadir intersecciones si se toca el claxon.",
+      "No podrá ser superior a 15 metros ni invadir en ningún caso una intersección de vías."
+    ],
+    "options_ru": [
+      "Ограничения по метражу нет, но запрещено заезжать на перекрестки.",
+      "Максимальное расстояние 50 метров, и разрешается заезжать на перекресток, если посигналить.",
+      "Не более 15 метров пути и категорический запрет заезда на перекресток в любом случае."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Como maniobra complementaria del estacionamiento, la marcha atrás tiene un límite legal estricto: máximo 15 metros y prohibición absoluta de invadir un cruce de vías.",
+    "explanation_ru": "При парковке задним ходом действуют два жестких правила: не более 15 метров расстояния и абсолютный запрет заезда задом на перекресток.",
+    "trap_warning": "15 метров и ни сантиметра на перекресток — классический вопрос DGT!",
+    "linguistic_focus": "Maniobra complementaria: máximo 15 metros y prohibido invadir cruces.",
+    "vocabulary_hints": [
+      {
+        "word": "no superior a 15 metros",
+        "ru": "не более 15 метров"
+      },
+      {
+        "word": "ni invadir un cruce",
+        "ru": "и не выезжать на перекресток"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t7_s19",
+    "statement_id": "T07_S19",
+    "section_num": 6,
+    "question_es": "Si un conductor se pasa de largo la salida de una autopista, ¿puede retroceder marcha atrás por el arcén?",
+    "question_ru": "Если водитель пропустил нужный съезд на автомагистрали, может ли он сдать назад по обочине?",
+    "options_es": [
+      "Sí, siempre que no sobrepase los 15 metros reglamentarios y lleve encendida la luz de emergencia.",
+      "No, la marcha atrás está prohibida en autopistas y autovías.",
+      "Sí, circulando por el arcén sin pisar la calzada."
+    ],
+    "options_ru": [
+      "Да, если проехать не более 15 метров и включить аварийную сигнализацию.",
+      "Нет, движение задним ходом на автомагистралях и автострадах запрещено.",
+      "Да, двигаясь по обочине без выезда на проезжую часть."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En autopistas y autovías la maniobra de marcha atrás está terminantemente prohibida. Si se pasa una salida, es obligatorio continuar hasta el siguiente enlace.",
+    "explanation_ru": "На скоростных трассах движение задним ходом запрещено абсолютно, даже по обочине. Пропустив съезд, нужно ехать вперед до следующей развязки.",
+    "trap_warning": "Никаких исключений: на автострадах задний ход запрещен абсолютно!",
+    "linguistic_focus": "En autopistas y autovías la marcha atrás está terminantemente prohibida.",
+    "vocabulary_hints": [
+      {
+        "word": "terminantemente prohibida",
+        "ru": "категорически запрещена"
+      },
+      {
+        "word": "sobrepasar la salida",
+        "ru": "пропустить съезд"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s20",
+    "statement_id": "T07_S20",
+    "section_num": 7,
+    "question_es": "¿Cuál es la diferencia jurídica entre un adelantamiento y un rebasamiento?",
+    "question_ru": "В чем заключается юридическое различие между обгоном (adelantamiento) и объездом (rebasamiento)?",
+    "options_es": [
+      "El adelantamiento se hace por la derecha y el rebasamiento por la izquierda.",
+      "El rebasamiento corresponde a vehículos pesados y el adelantamiento a turismos.",
+      "En el adelantamiento ambos circulan; en el rebasamiento el sobrepasado está inmovilizado."
+    ],
+    "options_ru": [
+      "Обгон выполняется справа, а объезд — слева.",
+      "Объезд выполняют тяжелые ТС, а обгон — легковые автомобили.",
+      "При обгоне оба движутся; при объезде объезжаемый автомобиль неподвижен."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El adelantamiento exige que ambos vehículos estén en movimiento. Rebasar es sobrepasar a un obstáculo o vehículo inmovilizado por avería o accidente.",
+    "explanation_ru": "Обгон возможен только тогда, когда оба ТС движутся. Опережение неподвижного сломанного автомобиля юридически является объездом препятствия (rebasamiento).",
+    "trap_warning": "Обгон требует движения обоих ТС; неподвижную машину объезжают (rebasamiento)!",
+    "linguistic_focus": "Adelantamiento (en movimiento) frente a rebasamiento (inmovilizado).",
+    "vocabulary_hints": [
+      {
+        "word": "adelantamiento",
+        "ru": "обгон движущегося ТС"
+      },
+      {
+        "word": "rebasamiento",
+        "ru": "объезд неподвижного ТС"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s21",
+    "statement_id": "T07_S21",
+    "section_num": 7,
+    "question_es": "En una situación de atasco o retención con tráfico denso en el que los vehículos ocupan toda la calzada, ¿se considera adelantamiento avanzar más rápido por el carril derecho?",
+    "question_ru": "В условиях затора (пробки) с плотным потоком, когда машины занимают всю ширину дороги, считается ли обгоном более быстрое движение по правой полосе?",
+    "options_es": [
+      "Sí, constituye un adelantamiento ilegal por la derecha sancionable.",
+      "Sí, cuando se rebasa a más de tres vehículos seguidos.",
+      "No, que los vehículos de un carril avancen más rápido que otro no se considera adelantamiento."
+    ],
+    "options_ru": [
+      "Да, это наказуемый незаконный обгон справа.",
+      "Да, если опередить более трех автомобилей подряд.",
+      "Нет, более быстрое движение одной полосы относительно другой в заторе обгоном не считается."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En atascos o saturación donde la velocidad depende del vehículo de delante, avanzar más rápido por un carril no es adelantamiento y es totalmente legal.",
+    "explanation_ru": "В пробке полосы движутся независимо: опережение по правому ряду в тянучке не считается обгоном и полностью разрешено.",
+    "trap_warning": "В заторе опережение справа не является запрещенным обгоном!",
+    "linguistic_focus": "En saturación de tráfico: no se considera adelantamiento el avance diferencial entre carriles.",
+    "vocabulary_hints": [
+      {
+        "word": "saturación del tráfico",
+        "ru": "затор / пробка"
+      },
+      {
+        "word": "avance más rápido",
+        "ru": "более быстрое продвижение"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t7_s22",
+    "statement_id": "T07_S22",
+    "section_num": 7,
+    "question_es": "¿En cuál de los siguientes casos está expresamente permitido adelantar por la derecha?",
+    "question_ru": "В каком из следующих случаев прямо разрешено обгонять (опережать) справа?",
+    "options_es": [
+      "En autopistas y autovías cuando el vehículo del carril izquierdo circule por debajo del límite de velocidad.",
+      "Al vehículo cuyo conductor indique claramente su propósito de girar a la izquierda o parar a ese lado.",
+      "En cualquier carretera convencional siempre que no vengan ciclistas de frente."
+    ],
+    "options_ru": [
+      "На автомагистралях, если машина в левом ряду едет медленнее установленного лимита.",
+      "Автомобиль, водитель которого четко показывает намерение повернуть налево или остановиться у левого края.",
+      "На любой загородной трассе при условии, что навстречу нет велосипедистов."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Se permite adelantar por la derecha: al vehículo que va a girar a la izquierda o parar en ese lado, a los tranvías centrales, y en poblado con al menos dos carriles delimitados para el mismo sentido.",
+    "explanation_ru": "Обгон справа разрешен, когда передняя машина поворачивает налево, при объезде центрального трамвая и в городе при наличии 2+ размеченных полос.",
+    "trap_warning": "На трассе нельзя обгонять справа тихохода в левом ряду: это разрешено только при левом повороте ТС!",
+    "linguistic_focus": "Excepción de adelantamiento por la derecha: vehículo que gira a la izquierda.",
+    "vocabulary_hints": [
+      {
+        "word": "girar a la izquierda",
+        "ru": "поворачивать налево"
+      },
+      {
+        "word": "adelantar por la derecha",
+        "ru": "обгонять справа"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s23",
+    "statement_id": "T07_S23",
+    "section_num": 7,
+    "question_es": "En una calzada de doble sentido y tres carriles separados por marcas discontinuas, ¿se puede ocupar el carril izquierdo para adelantar?",
+    "question_ru": "На дороге с двухсторонним движением и тремя полосами с прерывистой разметкой, можно ли выезжать на крайнюю левую полосу для обгона?",
+    "options_es": [
+      "Sí, cuando el carril central esté ocupado y no se aproxime ningún vehículo de frente.",
+      "En ningún caso puede ocuparse el carril más a la izquierda.",
+      "Sí, cuando se adelante a camiones o vehículos especiales de marcha lenta."
+    ],
+    "options_ru": [
+      "Да, если средняя полоса занята и навстречу не приближается ни один автомобиль.",
+      "Ни в коем случае нельзя занимать крайнюю левую полосу.",
+      "Да, при обгоне грузовиков или тихоходной спецтехники."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En calzadas de tres carriles y doble sentido el adelantamiento se realiza exclusivamente por el carril central. El carril izquierdo pertenece en exclusiva al sentido contrario y está totalmente prohibido.",
+    "explanation_ru": "На трехполосных дорогах обгон совершается только по средней полосе. Крайняя левая полоса — встречная, въезд на нее строго запрещен всегда.",
+    "trap_warning": "Крайняя левая полоса трехполоски — это встречка: въезд на нее равен самоубийству и запрещен!",
+    "linguistic_focus": "En tres carriles y doble sentido: en ningún caso ocupar el carril más a la izquierda.",
+    "vocabulary_hints": [
+      {
+        "word": "en ningún caso",
+        "ru": "ни в коем случае"
+      },
+      {
+        "word": "carril izquierdo",
+        "ru": "левая полоса (встречная)"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s24",
+    "statement_id": "T07_S24",
+    "section_num": 7,
+    "question_es": "Tras finalizar un adelantamiento en una vía convencional, ¿cómo debe regresar el conductor a su carril derecho?",
+    "question_ru": "После завершения обгона на обычной дороге, как водитель обязан вернуться в свою правую полосу?",
+    "options_es": [
+      "Frenando en seco para situarse a la misma velocidad que el vehículo adelantado.",
+      "Cortando de forma inmediata la trayectoria del vehículo adelantado para despejar el carril contrario.",
+      "De modo gradual y progresivo tan pronto como sea posible, sin obligar al adelantado a modificar su velocidad."
+    ],
+    "options_ru": [
+      "Резко затормозив, чтобы сравнять скорость со скоростью обгоняемого автомобиля.",
+      "Немедленно подрезав обгоняемый автомобиль, чтобы скорее освободить встречную полосу.",
+      "Плавно и постепенно, как только это станет возможным, не вынуждая обгоняемого менять скорость."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El regreso al carril propio debe realizarse tan pronto como sea posible de manera gradual y suave, comprobando por el retrovisor derecho que se ve el vehículo adelantado y sin cortarle el paso.",
+    "explanation_ru": "Возвращение в свой ряд выполняется плавно, как только в правом зеркале появится передок обогнанной машины, без подрезания и резкого торможения.",
+    "trap_warning": "Возврат должен быть плавным и безопасным, подрезать обгоняемого запрещено!",
+    "linguistic_focus": "Reintegrarse de modo gradual sin obligar a modificar velocidad o trayectoria.",
+    "vocabulary_hints": [
+      {
+        "word": "de modo gradual",
+        "ru": "плавным образом"
+      },
+      {
+        "word": "reintegrarse al carril",
+        "ru": "вернуться в свой ряд"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s25",
+    "statement_id": "T07_S25",
+    "section_num": 7,
+    "question_es": "Al adelantar fuera de poblado a un ciclista en una carretera convencional, ¿cuál es la distancia lateral mínima obligatoria?",
+    "question_ru": "При обгоне велосипедиста вне населенного пункта на обычной дороге, каков минимальный обязательный боковой интервал?",
+    "options_es": [
+      "Un metro cuando se circule a menos de 50 km/h.",
+      "Al menos 1,50 metros, ocupando parte o todo el carril contiguo.",
+      "Una distancia proporcional a la anchura del arcén derecho, sin exigirse un mínimo fijo."
+    ],
+    "options_ru": [
+      "Один метр при скорости менее 50 км/ч.",
+      "Не менее 1,50 метра, занимая часть или всю ширину соседней полосы.",
+      "Интервал пропорционально ширине правой обочины без фиксированного минимума."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Fuera de poblado es obligatorio dejar una distancia mínima lateral de 1,50 metros al adelantar a ciclistas, ocupando parte o la totalidad del carril contrario si fuera necesario.",
+    "explanation_ru": "За городом закон жестко требует оставлять не менее 1,5 метра бокового зазора до велосипедиста, выезжая частично или полностью на соседнюю полосу.",
+    "trap_warning": "Никаких '1 метр' или 'на глаз' — закон Испании жестко требует минимум 1,50 метра!",
+    "linguistic_focus": "Separación lateral obligatoria: al menos 1,50 metros fuera de poblado.",
+    "vocabulary_hints": [
+      {
+        "word": "al menos 1,50 metros",
+        "ru": "как минимум 1,50 метра"
+      },
+      {
+        "word": "separación lateral",
+        "ru": "боковой интервал"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s26",
+    "statement_id": "T07_S26",
+    "section_num": 7,
+    "question_es": "En una calzada con dos carriles para el mismo sentido, ¿cómo se debe adelantar a un ciclista según la normativa vigente?",
+    "question_ru": "На дороге с двумя полосами в одном направлении, как необходимо обгонять велосипедиста по действующим правилам?",
+    "options_es": [
+      "Apartándose dentro del mismo carril dejando un metro de separación sin invadir la línea contigua.",
+      "Advirtiendo con ráfagas para que el ciclista se detenga.",
+      "Realizando obligatoriamente un cambio completo de carril."
+    ],
+    "options_ru": [
+      "Сместившись в пределах той же полосы с интервалом в один метр без пересечения разметки.",
+      "Предупредив миганием фар, чтобы велосипедист остановился.",
+      "Обязательно выполнив полную смену полосы движения."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Cuando la calzada cuente con más de un carril por sentido de circulación, es obligatorio realizar el cambio completo de carril para adelantar a ciclos o ciclomotores.",
+    "explanation_ru": "Если в вашем направлении есть две или более полос, закон категорически требует полностью сменить полосу и обогнать велосипедиста со второго ряда.",
+    "trap_warning": "Если полос в вашу сторону две и больше — смена полосы должна быть ПОЛНОЙ!",
+    "linguistic_focus": "Obligatorio el cambio completo de carril en vías de más de un carril por sentido.",
+    "vocabulary_hints": [
+      {
+        "word": "cambio completo de carril",
+        "ru": "полная смена полосы"
+      },
+      {
+        "word": "carril contiguo",
+        "ru": "соседняя полоса"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t7_s27",
+    "statement_id": "T07_S27",
+    "section_num": 7,
+    "question_es": "Si en sentido contrario se aproximan ciclistas circulando por su propio arcén, ¿está permitido iniciar un adelantamiento invadiendo el sentido contrario?",
+    "question_ru": "Если навстречу едут велосипедисты по своей обочине, разрешено ли начинать обгон с выездом на встречную полосу?",
+    "options_es": [
+      "Sí, porque los ciclistas circulan por el arcén y no por la calzada.",
+      "No, está prohibido adelantar poniendo en peligro o entorpeciendo a ciclistas que vengan de frente.",
+      "Sí, siempre que se mantenga una separación lateral de 1,50 metros."
+    ],
+    "options_ru": [
+      "Да, так как велосипедисты едут по обочине, а не по проезжей части.",
+      "Нет, запрещено обгонять, создавая опасность или помеху встречным велосипедистам.",
+      "Да, при соблюдении бокового интервала 1,50 метра."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Está terminantemente prohibido adelantar si se pone en peligro a ciclistas que circulen en sentido contrario, incluso si estos circulan correctamente por el arcén.",
+    "explanation_ru": "Закон абсолютно запрещает обгон в лоб велосипедистам, даже если они едут по обочине: воздушная волна и испуг могут привести к трагедии.",
+    "trap_warning": "Встречный велосипедист на обочине полностью блокирует возможность вашего обгона!",
+    "linguistic_focus": "Prohibido adelantar con ciclistas de frente, incluso si circulan por el arcén.",
+    "vocabulary_hints": [
+      {
+        "word": "sentido contrario",
+        "ru": "встречное направление"
+      },
+      {
+        "word": "entorpecer",
+        "ru": "создавать помеху / стеснять"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s28",
+    "statement_id": "T07_S28",
+    "section_num": 7,
+    "question_es": "Al adelantar a un ciclista dentro de poblado (zona urbana), ¿qué separación lateral se debe mantener?",
+    "question_ru": "При обгоне (опережении) велосипедиста в населенном пункте (городе), какой боковой интервал необходимо соблюдать?",
+    "options_es": [
+      "Una separación lateral de seguridad no inferior a 1,50 metros.",
+      "Cualquier separación proporcional a la velocidad, sin necesidad de alcanzar 1,50 metros.",
+      "Exactamente 50 centímetros, debido a la estrechez de las calles urbanas."
+    ],
+    "options_ru": [
+      "Боковой интервал безопасности не менее 1,50 метра.",
+      "Любой интервал, пропорциональный скорости, без необходимости выдерживать 1,50 м.",
+      "Ровно 50 сантиметров из-за узости городских улиц."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Para ciclos y ciclomotores, la separación lateral mínima obligatoria es de 1,50 metros tanto dentro como fuera de poblado. Para otros vehículos en poblado sí es proporcional.",
+    "explanation_ru": "Для велосипедов и мопедов норма в 1,50 метра действует КАК ЗА ГОРОДОМ, ТАК И В ГОРОДЕ. Пропорциональный интервал в городе действует только для автомобилей.",
+    "trap_warning": "В городе до велосипеда тоже обязательно держать 1,50 метра!",
+    "linguistic_focus": "Separación no inferior a 1,50 metros a ciclistas también en poblado.",
+    "vocabulary_hints": [
+      {
+        "word": "dentro de poblado",
+        "ru": "в городе / в населенном пункте"
+      },
+      {
+        "word": "separación no inferior a 1,50 metros",
+        "ru": "интервал не менее 1,50 м"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s29",
+    "statement_id": "T07_S29",
+    "section_num": 7,
+    "question_es": "¿En cuál de los siguientes casos está permitido rebasar una línea continua invadiendo el sentido contrario?",
+    "question_ru": "В каком из следующих случаев разрешено пересекать сплошную линию разметки с выездом на встречную полосу?",
+    "options_es": [
+      "Para adelantar a un camión pesado o tractor agrícola que circule muy despacio.",
+      "Para adelantar a cualquier turismo si no se superan los 90 km/h.",
+      "Para adelantar a ciclos, ciclomotores, peatones, animales o rebasar vehículos inmovilizados, sin peligro."
+    ],
+    "options_ru": [
+      "Для обгона тяжелого грузовика или трактора, который едет очень медленно.",
+      "Для обгона любого легкового автомобиля, если не превышать 90 км/ч.",
+      "Для обгона велосипедов, мопедов, пешеходов, животных или объезда сломавшихся машин при отсутствии опасности."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Se puede rebasar la línea continua invadiendo el carril contrario únicamente para adelantar a ciclos, ciclomotores, peatones, animales, tracción animal o sortear vehículos inmovilizados. Jamás para tractores o camiones lentos.",
+    "explanation_ru": "Пересекать сплошную линию разрешено только ради велосипедов, мопедов, пешеходов, животных и стоящих сломанных машин. Тракторы через сплошную обгонять строго запрещено!",
+    "trap_warning": "Трактор через сплошную обгонять нельзя! Только велосипеды, мопеды, пешеходов и неподвижные ТС.",
+    "linguistic_focus": "Excepción sobre línea continua: ciclos, ciclomotores, peatones y vehículos inmovilizados.",
+    "vocabulary_hints": [
+      {
+        "word": "línea continua",
+        "ru": "сплошная линия разметки"
+      },
+      {
+        "word": "vehículo inmovilizado",
+        "ru": "неподвижное (сломанное) ТС"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s30",
+    "statement_id": "T07_S30",
+    "section_num": 7,
+    "question_es": "Cuando el conductor de un vehículo advierte que va a ser adelantado por otro, ¿qué le prohíbe la normativa expresamente?",
+    "question_ru": "Когда водитель замечает, что его обгоняет другой автомобиль, что ему прямо запрещают правила?",
+    "options_es": [
+      "Encender el alumbrado de cruce durante la maniobra.",
+      "Ceñirse al borde derecho de la calzada para facilitar el paso.",
+      "Aumentar la velocidad o realizar maniobras que impidan o dificulten el adelantamiento."
+    ],
+    "options_ru": [
+      "Включать ближний свет фар во время маневра.",
+      "Прижиматься к правому краю проезжей части для облегчения проезда.",
+      "Увеличивать скорость или совершать маневры, мешающие или препятствующие обгону."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El vehículo adelantado tiene la obligación de ceñirse a la derecha y la prohibición expresa de aumentar la velocidad o dificultar la maniobra.",
+    "explanation_ru": "Обгоняемому категорически запрещено давить на газ или препятствовать обгону. Он обязан прижаться вправо и сохранять скорость либо притормозить при опасности.",
+    "trap_warning": "Увеличивать скорость, когда вас обгоняют — строго наказуемое нарушение!",
+    "linguistic_focus": "Prohibición taxativa al adelantado: aumentar la velocidad o dificultar el adelantamiento.",
+    "vocabulary_hints": [
+      {
+        "word": "aumentar la velocidad",
+        "ru": "увеличивать скорость"
+      },
+      {
+        "word": "dificultar el adelantamiento",
+        "ru": "затруднять обгон"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s31",
+    "statement_id": "T07_S31",
+    "section_num": 7,
+    "question_es": "Si un camión de grandes dimensiones no puede ceñirse a la derecha pero comprueba que el adelantamiento es seguro, ¿cómo puede indicarlo al turismo que le sigue?",
+    "question_ru": "Если крупногабаритный грузовик не может прижаться вправо, но видит, что обгон безопасен, как он может показать это следующей сзади легковушке?",
+    "options_es": [
+      "Con el intermitente derecho o moviendo el brazo adelante.",
+      "Con el intermitente izquierdo encendido de forma continua o con la luz de marcha atrás.",
+      "Tocando dos veces breves el claxon y reduciendo la velocidad de forma brusca."
+    ],
+    "options_ru": [
+      "Правым поворотником или движением руки сзади вперед.",
+      "Постоянно включенным левым поворотником или фонарем заднего хода.",
+      "Двумя короткими звуковыми сигналами и резким снижением скорости."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Los vehículos pesados pueden indicar que se les puede adelantar mediante el intermitente derecho o moviendo el brazo horizontalmente de atrás adelante. El intermitente izquierdo indica peligro o prohibición.",
+    "explanation_ru": "Сигналом разрешения обгона со стороны грузовика является ПРАВЫЙ поворотник (или взмах рукой вперед). Левый поворотник у грузовика означает: «Не суйся, впереди помеха!»",
+    "trap_warning": "Левый поворотник фуры запрещает обгон, а правый — разрешает!",
+    "linguistic_focus": "Indicación de adelantamiento seguro: intermitente derecho o brazo de atrás adelante.",
+    "vocabulary_hints": [
+      {
+        "word": "intermitente derecho",
+        "ru": "правый поворотник (разрешение)"
+      },
+      {
+        "word": "de atrás adelante",
+        "ru": "сзади наперед (жест рукой)"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s32",
+    "statement_id": "T07_S32",
+    "section_num": 7,
+    "question_es": "¿Se puede adelantar en una curva de visibilidad reducida si no se invade el sentido contrario?",
+    "question_ru": "Можно ли совершить обгон (опережение) в повороте с ограниченной видимостью, если при этом не выезжать на встречную полосу?",
+    "options_es": [
+      "No, en curvas de visibilidad reducida el adelantamiento está prohibido sin excepción alguna.",
+      "Sí, si los sentidos están delimitados y no se invade el sentido contrario.",
+      "Sí, cuando se adelante a ciclos o animales."
+    ],
+    "options_ru": [
+      "Нет, в закрытых поворотах обгон запрещен без каких-либо исключений.",
+      "Да, если направления разделены разметкой и встречная полоса не затрагивается.",
+      "Да, при обгоне велосипедов или животных."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La prohibición de adelantar en curvas y cambios de rasante sin visibilidad decae si los sentidos están delimitados y se puede adelantar sin pisar la zona reservada al sentido contrario.",
+    "explanation_ru": "Если на повороте есть две полосы в вашу сторону и сплошная линия со встречкой, опережать по своей полосе без выезда на встречку разрешено.",
+    "trap_warning": "Если встречная полоса не затрагивается и есть свой попутный второй ряд — опережение в повороте законно!",
+    "linguistic_focus": "Curvas sin visibilidad: permitido si los sentidos están delimitados sin invadir el contrario.",
+    "vocabulary_hints": [
+      {
+        "word": "sentidos claramente delimitados",
+        "ru": "четко разделенные встречные потоки"
+      },
+      {
+        "word": "sin invadir el sentido contrario",
+        "ru": "без выезда на встречную"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s33",
+    "statement_id": "T07_S33",
+    "section_num": 7,
+    "question_es": "¿Cuándo está permitido adelantar en un paso para peatones señalizado?",
+    "question_ru": "Когда разрешено совершить обгон (опережение) на обозначенном пешеходном переходе?",
+    "options_es": [
+      "En ningún caso, porque en los pasos de peatones el adelantamiento está totalmente prohibido.",
+      "Siempre que no haya ningún peatón visible a menos de 50 metros.",
+      "Cuando se realice a una velocidad tan reducida que permita detenerse a tiempo si surgiera peligro de atropello."
+    ],
+    "options_ru": [
+      "Ни в коем случае, так как на пешеходных переходах обгон запрещен абсолютно.",
+      "Всегда, если на расстоянии ближе 50 метров не видно пешеходов.",
+      "Когда опережение совершается на настолько малой скорости, что позволяет остановиться мгновенно при любой опасности."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En pasos para peatones señalizados se puede adelantar a cualquier vehículo a una velocidad tan reducida que permita frenar en el acto ante cualquier peligro de atropello.",
+    "explanation_ru": "На пешеходном переходе опережение разрешено, только если машина движется с черепашьей скоростью, позволяющей остановиться мгновенно.",
+    "trap_warning": "На пешеходном переходе можно опережать, но только на сверхнизкой контролируемой скорости!",
+    "linguistic_focus": "Excepción en paso de peatones: a velocidad tan reducida que permita detenerse en el acto.",
+    "vocabulary_hints": [
+      {
+        "word": "paso para peatones",
+        "ru": "пешеходный переход"
+      },
+      {
+        "word": "velocidad suficientemente reducida",
+        "ru": "достаточно малая скорость"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s34",
+    "statement_id": "T07_S34",
+    "section_num": 7,
+    "question_es": "¿En cuál de las siguientes intersecciones SÍ está permitido adelantar?",
+    "question_ru": "На каком из следующих перекрестков разрешено совершать обгон?",
+    "options_es": [
+      "En aquellas intersecciones donde la calzada goce de prioridad señalizada con la señal R-3 (calzada con prioridad).",
+      "En todas las intersecciones que carezcan de señales de tráfico, aplicando la regla de la derecha.",
+      "En intersecciones urbanas estrechas con semáforo en ámbar intermitente."
+    ],
+    "options_ru": [
+      "На перекрестках, где дорога пользуется приоритетом, обозначенным знаком R-3 (Главная дорога).",
+      "На всех нерегулируемых перекрестках без знаков, где действует помеха справа.",
+      "На узких городских перекрестках с мигающим желтым светофором."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Está permitido adelantar en intersecciones si se circula por una calzada que goza de prioridad expresamente señalizada con la señal R-3, en glorietas, por la derecha reglamentaria o a vehículos de 2 ruedas.",
+    "explanation_ru": "Обгон на перекрестке разрешен, если дорога главная (знак R-3 желтый ромб), на кольцах, при разрешенном обгоне справа и при обгоне двухколесных ТС.",
+    "trap_warning": "Знак R-3 (желтый ромб приоритета) — редкий случай, когда обгон на перекрестке разрешен!",
+    "linguistic_focus": "Adelantamiento permitido en intersección con señal R-3 (calzada con prioridad).",
+    "vocabulary_hints": [
+      {
+        "word": "calzada con prioridad",
+        "ru": "главная дорога (R-3)"
+      },
+      {
+        "word": "intersección",
+        "ru": "перекресток"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s35",
+    "statement_id": "T07_S35",
+    "section_num": 8,
+    "question_es": "Un conductor inmoviliza su turismo durante 45 segundos para comprar el periódico, bajándose del vehículo. ¿Cómo se califica legalmente esta maniobra?",
+    "question_ru": "Водитель остановил машину на 45 секунд, чтобы купить газету, и вышел из автомобиля. Как юридически квалифицируется это действие?",
+    "options_es": [
+      "Como una parada reglamentaria, al tener una duración inferior a dos minutos.",
+      "Como una detención involuntaria impuesta por una necesidad personal urgente.",
+      "Como un estacionamiento, al haber abandonado su puesto."
+    ],
+    "options_ru": [
+      "Как регламентная остановка (parada), так как длилась менее двух минут.",
+      "Как вынужденная остановка (detención) по срочной личной необходимости.",
+      "Как стоянка (estacionamiento), так как водитель покинул свое место."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Para que sea 'parada' se requieren dos condiciones conjuntas: menos de dos minutos Y que el conductor no abandone el vehículo. Si el conductor se baja del coche, se convierte en estacionamiento de forma inmediata.",
+    "explanation_ru": "Остановка (parada) требует ДВУХ условий одновременно: менее 2 минут И водитель не покидает автомобиль. Если водитель вышел из машины даже на 20 секунд — это стоянка (estacionamiento).",
+    "trap_warning": "Вышел из машины на 30 секунд — это уже СТОЯНКА (estacionamiento), а не остановка!",
+    "linguistic_focus": "Criterio de estacionamiento: tiempo >= 2 minutos O abandono del vehículo por el conductor.",
+    "vocabulary_hints": [
+      {
+        "word": "parada",
+        "ru": "остановка (< 2 мин, водитель внутри)"
+      },
+      {
+        "word": "estacionamiento",
+        "ru": "стоянка (выйти из машины = стоянка)"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t7_s36",
+    "statement_id": "T07_S36",
+    "section_num": 8,
+    "question_es": "En una carretera convencional fuera de poblado, ¿dónde se debe estacionar el vehículo?",
+    "question_ru": "На загородной обычной трассе вне населенного пункта, где необходимо припарковать автомобиль?",
+    "options_es": [
+      "Sobre la parte transitable del arcén derecho, dejando encendidas las luces de emergencia y posición.",
+      "En cualquiera de los dos lados si es de sentido único.",
+      "Fuera de la calzada y de la parte transitable del arcén, en el lado derecho."
+    ],
+    "options_ru": [
+      "На проходимой части правой обочины с включенной аварийкой и габаритами.",
+      "С любой из сторон, если дорога односторонняя.",
+      "За пределами проезжей части и проходимой обочины, с правой стороны."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En vías interurbanas tanto la parada como el estacionamiento deben realizarse siempre en el lado derecho y totalmente fuera de la calzada y de la parte transitable del arcén.",
+    "explanation_ru": "На загородной трассе парковаться на проезжей части или на обочине строго запрещено: машина должна стоять полностью за пределами обочины с правой стороны.",
+    "trap_warning": "На загородной обочине стоять нельзя — только ЗА ее пределами в поле/площадке!",
+    "linguistic_focus": "Vías interurbanas: parada y estacionamiento siempre fuera de la calzada y del arcén transitable.",
+    "vocabulary_hints": [
+      {
+        "word": "fuera de la calzada",
+        "ru": "за пределами проезжей части"
+      },
+      {
+        "word": "arcén transitable",
+        "ru": "проходимая обочина (стоянка запрещена)"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s37",
+    "statement_id": "T07_S37",
+    "section_num": 8,
+    "question_es": "Al estacionar un turismo en una pendiente descendente (cuesta abajo), ¿qué precauciones debe adoptar el conductor?",
+    "question_ru": "При парковке легкового автомобиля на спуске (под уклон вниз), какие меры предосторожности обязан принять водитель?",
+    "options_es": [
+      "Dejar colocado el freno de mano y la primera velocidad.",
+      "Dejar accionado el freno de estacionamiento y colocada la marcha atrás.",
+      "Dejar el coche en punto muerto colocando piedras naturales delante de los neumáticos."
+    ],
+    "options_ru": [
+      "Затянуть ручник и включить первую передачу.",
+      "Затянуть стояночный тормоз и включить передачу заднего хода.",
+      "Оставить машину на нейтралке, подложив природные камни под колеса."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En pendientes descendentes (cuesta abajo) se deja accionado el freno de estacionamiento y la marcha atrás colocada. La primera marcha se deja en pendientes ascendentes (cuesta arriba). Usar piedras está prohibido.",
+    "explanation_ru": "На спуске вниз включается передача заднего хода (marcha atrás) и затягивается ручник. Первая передача включается на подъеме вверх. Камни под колеса класть запрещено!",
+    "trap_warning": "Спуск вниз — включается задняя передача (marcha atrás), а не первая!",
+    "linguistic_focus": "Pendiente descendente: marcha atrás y freno de estacionamiento.",
+    "vocabulary_hints": [
+      {
+        "word": "pendiente descendente",
+        "ru": "спуск (вниз)"
+      },
+      {
+        "word": "marcha atrás",
+        "ru": "задняя передача"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t7_s38",
+    "statement_id": "T07_S38",
+    "section_num": 8,
+    "question_es": "Si un vehículo sufre una avería en autopista y queda inmovilizado, ¿qué deben hacer los ocupantes respecto a salir del coche y rellenar el parte?",
+    "question_ru": "Если автомобиль сломался на автомагистрали и не может двигаться, что должны делать пассажиры относительно выхода из машины и оформления документов?",
+    "options_es": [
+      "Salir a la calzada con chaleco reflectante y rellenar el parte en el arcén.",
+      "Colocar la V-16, salir solo si hay lugar seguro fuera de la vía y no rellenar el parte allí.",
+      "Empujar el vehículo marcha atrás hacia el enlace más próximo."
+    ],
+    "options_ru": [
+      "Выйти на проезжую часть в жилете и заполнить европротокол на обочине.",
+      "Поставить V-16, выходить только в безопасное место вне дороги и не оформлять там ДТП.",
+      "Толкать автомобиль задним ходом к ближайшему съезду."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Se debe colocar el dispositivo V-16 en el techo. Los ocupantes solo abandonan el coche si hay lugar seguro fuera de la plataforma (por el lado opuesto al tráfico) y está terminantemente prohibido tramitar el parte en la vía.",
+    "explanation_ru": "Маяк V-16 крепится на крышу. Пассажиры выходят только при наличии безопасного укрытия за отбойником через противоположную дверь. Заполнять европротокол на трассе категорически запрещено!",
+    "trap_warning": "Заполнять документы о ДТП на проезжей части или на обочине строго запрещено законом!",
+    "linguistic_focus": "Dispositivo V-16, evacuación segura y prohibición de atestado en la plataforma de circulación.",
+    "vocabulary_hints": [
+      {
+        "word": "dispositivo V-16",
+        "ru": "маяк V-16"
+      },
+      {
+        "word": "plataforma de circulación",
+        "ru": "проезжая часть и обочины (опасная зона)"
+      }
+    ],
+    "is_trap": false
+  }
+]

@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "quiz_t6_s01",
+    "statement_id": "T06_S01",
+    "section_num": 1,
+    "question_es": "¿Cómo se define una intersección según la normativa de tráfico?",
+    "question_ru": "Как определяется перекресток согласно правилам дорожного движения?",
+    "options_es": [
+      "El nudo de la red viaria donde los cruces de trayectorias se realizan a nivel.",
+      "Cualquier tramo donde se cruzan dos carreteras a distinto nivel mediante enlaces o puentes.",
+      "El tramo de carretera convencional que discurre por el interior de una población con travesía."
+    ],
+    "options_ru": [
+      "Узел дорожной сети, где пересечения траекторий осуществляются в одном уровне.",
+      "Любой участок, где две дороги пересекаются на разных уровнях через развязки или мосты.",
+      "Участок обычной загородной дороги, проходящий через населенный пункт в виде транзита."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Intersección es el nudo de la red viaria en el que todos los cruces de trayectorias posibles se realizan a nivel. Los pasos elevados o subterráneos son cruces a distinto nivel.",
+    "explanation_ru": "Перекресток — это пересечение дорог строго в одном уровне. Мосты, эстакады и тоннели являются развязками в разных уровнях.",
+    "trap_warning": "Пересечение дорог на разных уровнях (через мост или эстакаду) перекрестком не считается!",
+    "linguistic_focus": "Definición canónica: 'nudo de la red viaria en el que todos los cruces de trayectorias se realizan a nivel'.",
+    "vocabulary_hints": [
+      {
+        "word": "cruce a nivel",
+        "ru": "пересечение в одном уровне"
+      },
+      {
+        "word": "nudo viario",
+        "ru": "дорожный узел"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s02",
+    "statement_id": "T06_S02",
+    "section_num": 1,
+    "question_es": "El conductor que tiene la obligación de ceder el paso en una intersección, ¿cómo debe demostrar su intención?",
+    "question_ru": "Водитель, обязанный уступить дорогу на перекрестке, как должен показать свое намерение?",
+    "options_es": [
+      "Acelerando rápidamente para pasar antes de que llegue el vehículo prioritario.",
+      "Reduciendo paulatinamente la velocidad con antelación, sin forzar al prioritario a modificar su velocidad o trayectoria.",
+      "Tocando el claxon y encendiendo las luces de cruce para avisar de que va a frenar."
+    ],
+    "options_ru": [
+      "Резко ускорившись, чтобы проскочить перекресток до приближения приоритетного ТС.",
+      "Заблаговременно плавно снижая скорость, не вынуждая приоритетное ТС менять скорость или траекторию.",
+      "Подавая звуковой сигнал клаксоном и включая ближний свет фар, предупреждая о торможении."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El conductor debe mostrar con suficiente antelación, mediante la reducción paulatina de la velocidad, que efectivamente va a ceder el paso, sin obligar al que tiene prioridad a frenar o esquivar.",
+    "explanation_ru": "Водитель обязан заблаговременно и плавно снизить скорость, чтобы водитель главной дороги не испытывал сомнений и не был вынужден резко тормозить или менять курс.",
+    "trap_warning": "Если водителю на главной дороге пришлось даже слегка нажать на тормоз из-за вашего позднего замедления — вы нарушили требование 'уступить дорогу'!",
+    "linguistic_focus": "Mandato de preaviso de conducta: 'reducción paulatina de velocidad sin forzar a modificar bruscamente trayectoria o marcha'.",
+    "vocabulary_hints": [
+      {
+        "word": "reducción paulatina",
+        "ru": "постепенное/плавное снижение"
+      },
+      {
+        "word": "modificar bruscamente",
+        "ru": "резко изменять"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s03",
+    "statement_id": "T06_S03",
+    "section_num": 1,
+    "question_es": "Un conductor llega a una intersección con semáforo en verde, pero observa que la calle está atascada y puede quedar detenido en medio. ¿Qué debe hacer?",
+    "question_ru": "Водитель подъезжает к перекрестку с зеленым сигналом светофора, но видит, что за перекрестком пробка и он может застрять посередине. Что он обязан сделать?",
+    "options_es": [
+      "No penetrar en la intersección si puede quedar detenido bloqueando el cruce.",
+      "Entrar en el cruce y esperar en el centro tocando el claxon.",
+      "Avanzar porque el semáforo verde obliga a despejar el carril y otorga preferencia sobre los laterales."
+    ],
+    "options_ru": [
+      "Не выезжать на перекресток, если есть риск остановиться и заблокировать движение.",
+      "Въехать на перекресток и ждать в центре, подавая звуковой сигнал.",
+      "Двигаться вперед, так как зеленый свет обязывает освободить полосу и дает приоритет."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Aun cuando se tenga semáforo verde o prioridad, ningún conductor debe penetrar en una intersección si la congestión del tráfico puede hacer que quede detenido obstaculizando el tráfico transversal.",
+    "explanation_ru": "Даже на зеленый свет категорически запрещено выезжать на перекресток, если затор не позволит освободить его и приведет к блокировке поперечного потока.",
+    "trap_warning": "Зеленый свет НЕ дает права блокировать перекресток! Если выезда нет — стойте перед стоп-линией.",
+    "linguistic_focus": "Límite a la prioridad formal: 'Aun cuando goce de prioridad, ningún conductor deberá penetrar si puede quedar detenido'.",
+    "vocabulary_hints": [
+      {
+        "word": "obstruir la circulación transversal",
+        "ru": "блокировать поперечное движение"
+      },
+      {
+        "word": "quedar detenido",
+        "ru": "остаться заблокированным/стоящим"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s04",
+    "statement_id": "T06_S04",
+    "section_num": 2,
+    "question_es": "En una intersección donde no existe ningún tipo de señalización de prioridad, ¿a qué vehículos se debe ceder el paso?",
+    "question_ru": "На перекрестке, где нет никаких знаков приоритета, каким транспортным средствам необходимо уступить дорогу?",
+    "options_es": [
+      "A los vehículos que se aproximen por la derecha, como norma general.",
+      "A los vehículos que circulen a mayor velocidad, con independencia de su posición.",
+      "A los vehículos que se aproximen por la izquierda si circulan en línea recta."
+    ],
+    "options_ru": [
+      "Транспортным средствам, приближающимся справа, по общему правилу.",
+      "Транспортным средствам, движущимся с более высокой скоростью, независимо от их стороны.",
+      "Транспортным средствам, приближающимся слева, если они едут прямо."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En defecto de señal que regule la preferencia, rige la regla general básica de prioridad a la derecha: se debe ceder el paso a los vehículos que se aproximen por el ramal derecho.",
+    "explanation_ru": "При отсутствии знаков действует базовое правило: помеха справа. Водитель уступает всем ТС, приближающимся с правой стороны.",
+    "trap_warning": "Скорость автомобиля или намерение ехать прямо не дают преимущества на равнозначном перекрестке без знаков!",
+    "linguistic_focus": "Regla supletoria universal: 'está obligado a cederlo a los vehículos que se aproximen por su derecha'.",
+    "vocabulary_hints": [
+      {
+        "word": "prioridad a la derecha",
+        "ru": "помеха справа"
+      },
+      {
+        "word": "intersección sin señalizar",
+        "ru": "равнозначный перекресток без знаков"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='94' y='0' width='52' height='160' fill='%236b7280'/%3E%3Crect x='0' y='54' width='240' height='52' fill='%236b7280'/%3E%3Cline x1='96' y1='0' x2='96' y2='54' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='96' y1='106' x2='96' y2='160' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='144' y1='0' x2='144' y2='54' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='144' y1='106' x2='144' y2='160' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='56' x2='94' y2='56' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='146' y1='56' x2='240' y2='56' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='104' x2='94' y2='104' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='146' y1='104' x2='240' y2='104' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='120' y1='0' x2='120' y2='50' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='120' y1='110' x2='120' y2='160' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='0' y1='80' x2='90' y2='80' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='150' y1='80' x2='240' y2='80' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cg transform='translate(131 136) rotate(-90)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(30 93) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(210 67) rotate(180)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%2316a34a' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t6_s05",
+    "statement_id": "T06_S05",
+    "section_num": 2,
+    "question_es": "Un turismo circula por una carretera asfaltada (pavimentada) y por su derecha se aproxima un vehículo procedente de un camino de tierra. ¿Quién tiene prioridad?",
+    "question_ru": "Легковой автомобиль едет по заасфальтированной дороге, а справа к перекрестку подъезжает машина с грунтовой дороги. Кто имеет преимущество?",
+    "options_es": [
+      "El vehículo del camino de tierra, porque se aproxima por la derecha del turismo.",
+      "El turismo, porque la vía pavimentada tiene prioridad.",
+      "El vehículo que alcance primero la línea imaginaria del centro de la intersección."
+    ],
+    "options_ru": [
+      "Транспорт с грунтовой дороги, так как он приближается справа от легкового авто.",
+      "Легковой автомобиль, так как дорога с покрытием имеет приоритет.",
+      "Транспорт, первым достигший воображаемой центральной линии перекрестка."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Es una de las 4 excepciones a la regla de la derecha: los vehículos que circulan por una vía pavimentada tienen preferencia sobre los que proceden de una vía sin pavimentar, aunque vengan por la derecha.",
+    "explanation_ru": "Это исключение из помехи справа: ТС на асфальтированной дороге имеет безусловный приоритет перед выезжающим с грунтовки, даже если тот справа.",
+    "trap_warning": "Ловушка помехи справа: выезжающий с грунтовки (camino de tierra) ВСЕГДА уступает асфальту!",
+    "linguistic_focus": "Excepción tasada: 'preferencia de los que circulen por vía pavimentada frente a los procedentes de vía sin pavimentar'.",
+    "vocabulary_hints": [
+      {
+        "word": "vía pavimentada",
+        "ru": "дорога с твердым покрытием"
+      },
+      {
+        "word": "vía sin pavimentar",
+        "ru": "грунтовая дорога"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='150' y='100' width='30' height='60' fill='%23b89b6b'/%3E%3Crect x='0' y='56' width='240' height='48' fill='%236b7280'/%3E%3Cline x1='0' y1='58' x2='240' y2='58' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='102' x2='240' y2='102' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='80' x2='240' y2='80' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cg transform='translate(60 91) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(165 136) rotate(-90)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t6_s06",
+    "statement_id": "T06_S06",
+    "section_num": 2,
+    "question_es": "En una intersección urbana sin señales de prioridad, un tranvía se aproxima por la izquierda de un turismo. ¿Quién debe ceder el paso?",
+    "question_ru": "На городском перекрестке без знаков приоритета слева от легкового автомобиля приближается трамвай. Кто обязан уступить дорогу?",
+    "options_es": [
+      "El tranvía, porque en intersecciones sin señalizar debe ceder el paso a su derecha.",
+      "El turismo, porque los vehículos sobre raíles tienen prioridad.",
+      "El turismo, pero cuando el tranvía lleve encendida la señal luminosa de prioridad."
+    ],
+    "options_ru": [
+      "Трамвай, так как на нерегулируемых перекрестках он обязан уступать помехе справа.",
+      "Легковой автомобиль, так как рельсовые транспортные средства имеют приоритет.",
+      "Легковой автомобиль, но при включенном световом сигнале приоритета у трамвая."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Segunda excepción a la regla de la derecha: los vehículos sobre raíles (trenes y tranvías) tienen derecho de prioridad sobre los demás usuarios, cualquiera que sea el lado por el que se aproximen.",
+    "explanation_ru": "Второе исключение из помехи справа: трамваи и поезда имеют приоритет перед безрельсовыми ТС, с какой бы стороны они ни ехали (даже слева!).",
+    "trap_warning": "Правило помехи справа НЕ действует против трамваев на нерегулируемых перекрестках: трамваю уступают всегда!",
+    "linguistic_focus": "Privilegio de raíles: 'tienen prioridad sobre los demás usuarios, cualquiera que sea el lado por el que se aproximen'.",
+    "vocabulary_hints": [
+      {
+        "word": "vehículos sobre raíles",
+        "ru": "рельсовый транспорт"
+      },
+      {
+        "word": "tranvía por la izquierda",
+        "ru": "трамвай слева"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='94' y='0' width='52' height='160' fill='%236b7280'/%3E%3Crect x='0' y='54' width='240' height='52' fill='%236b7280'/%3E%3Cline x1='96' y1='0' x2='96' y2='54' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='96' y1='106' x2='96' y2='160' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='144' y1='0' x2='144' y2='54' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='144' y1='106' x2='144' y2='160' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='56' x2='94' y2='56' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='146' y1='56' x2='240' y2='56' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='104' x2='94' y2='104' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='146' y1='104' x2='240' y2='104' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='120' y1='0' x2='120' y2='50' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='120' y1='110' x2='120' y2='160' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='0' y1='80' x2='90' y2='80' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='150' y1='80' x2='240' y2='80' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='0' y1='74' x2='240' y2='74' stroke='%23bfc7d1' stroke-width='1'/%3E%3Cline x1='0' y1='86' x2='240' y2='86' stroke='%23bfc7d1' stroke-width='1'/%3E%3Cg transform='translate(44 80) rotate(0)'%3E%3Crect x='-30' y='-7.5' width='60' height='15' rx='4' fill='%230e9f9f' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='24' y='-5' width='3' height='10' fill='%23dbeafe'/%3E%3Crect x='-22' y='-5' width='12' height='10' rx='1' fill='%23dbeafe' opacity='0.8'/%3E%3Crect x='-4' y='-5' width='12' height='10' rx='1' fill='%23dbeafe' opacity='0.8'/%3E%3C/g%3E%3Cg transform='translate(131 136) rotate(-90)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t6_s07",
+    "statement_id": "T06_S07",
+    "section_num": 2,
+    "question_es": "En una glorieta sin señalización de semáforos o agentes, ¿quién tiene preferencia de paso?",
+    "question_ru": "На круговом перекрестке (глориете) при отсутствии светофоров или регулировщика, кто имеет преимущество в движении?",
+    "options_es": [
+      "Los vehículos que ya circulan dentro de la glorieta frente a los que acceden.",
+      "Los vehículos que entran a la glorieta por la derecha de los que circulan dentro de la vía circular.",
+      "El vehículo de mayor tamaño o masa máxima autorizada."
+    ],
+    "options_ru": [
+      "Транспортные средства, уже движущиеся внутри круга, перед въезжающими.",
+      "Транспортные средства, въезжающие на кольцо справа от движущихся по круговой проезжей части.",
+      "Транспортное средство большего габарита или массы."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Tercera excepción a la regla de la derecha: en las glorietas, la prioridad corresponde a los vehículos que ya están dentro del anillo giratorio frente a los que pretenden entrar.",
+    "explanation_ru": "Третье исключение: на кольце приоритет у тех, кто уже едет внутри круга. Въезжающий обязан уступить.",
+    "trap_warning": "В Испании на круге помеха справа не действует: въезжающие уступают едущим по кругу (хотя видят их слева)!",
+    "linguistic_focus": "Regla del anillo: 'los que se hallen dentro de la vía circular tendrán preferencia sobre los que pretendan acceder'.",
+    "vocabulary_hints": [
+      {
+        "word": "dentro de la vía circular",
+        "ru": "внутри круговой проезжей части"
+      },
+      {
+        "word": "pretender acceder",
+        "ru": "намереваться въехать"
+      }
+    ],
+    "is_trap": true,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='0' y='58' width='76' height='44' fill='%236b7280'/%3E%3Crect x='164' y='58' width='76' height='44' fill='%236b7280'/%3E%3Crect x='98' y='0' width='44' height='76' fill='%236b7280'/%3E%3Crect x='98' y='84' width='44' height='76' fill='%236b7280'/%3E%3Ccircle cx='120' cy='80' r='50' fill='%236b7280'/%3E%3Ccircle cx='120' cy='80' r='26' fill='%23cfe0c3' stroke='%23ffffff' stroke-width='1.4'/%3E%3Ccircle cx='120' cy='80' r='50' fill='none' stroke='%23ffffff' stroke-width='1.4' pathLength='360' stroke-dasharray='38.4 51.6' stroke-dashoffset='-25.8'/%3E%3Cline x1='0' y1='80' x2='68' y2='80' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='172' y1='80' x2='240' y2='80' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='120' y1='0' x2='120' y2='28' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='120' y1='132' x2='120' y2='160' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cpolygon points='123,115 130,115 126.5,123' fill='%23ffffff'/%3E%3Cpolygon points='133,115 140,115 136.5,123' fill='%23ffffff'/%3E%3Cg transform='translate(131 143) rotate(-90)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(147 107) rotate(-45)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t6_s08",
+    "statement_id": "T06_S08",
+    "section_num": 2,
+    "question_es": "Al incorporarse a una autopista por un carril de aceleración, ¿qué vehículo tiene la preferencia de paso?",
+    "question_ru": "При выезде на автомагистраль по полосе разгона, какое транспортное средство пользуется преимуществом?",
+    "options_es": [
+      "El vehículo que se incorpora, porque entra por la derecha de la autopista.",
+      "Los vehículos que circulan por la calzada principal de la autopista.",
+      "El que alcance primero la velocidad de 120 km/h en el carril."
+    ],
+    "options_ru": [
+      "Выезжающий автомобиль, так как он въезжает справа от автострады.",
+      "Транспортные средства, движущиеся по основной проезжей части автомагистрали.",
+      "Тот, кто первым разовьет скорость 120 км/ч на полосе."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Cuarta excepción a la regla de la derecha: los vehículos que circulan por la autopista o autovía tienen prioridad de paso sobre los que pretenden acceder a ella por el carril de aceleración.",
+    "explanation_ru": "Четвертое исключение: основной поток автострады имеет безусловный приоритет перед въезжающими с полосы разгона.",
+    "trap_warning": "Выезжающий по полосе разгона ОБЯЗАН уступить основному потоку и при необходимости остановиться в начале полосы!",
+    "linguistic_focus": "Preferencia de vía troncal: 'los vehículos que circulen por autopista tendrán preferencia sobre los que acceden'.",
+    "vocabulary_hints": [
+      {
+        "word": "carril de aceleración",
+        "ru": "полоса разгона"
+      },
+      {
+        "word": "calzada principal",
+        "ru": "основная проезжая часть"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='0' y='34' width='240' height='64' fill='%236b7280'/%3E%3Cpath d='M40 170 L40 150 Q40 116 72 116 H216' stroke='%236b7280' stroke-width='36' fill='none'/%3E%3Cpath d='M156 134 L216 94 L216 138 L156 138 Z' fill='%23cfe0c3'/%3E%3Cline x1='0' y1='38' x2='240' y2='38' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='66' x2='240' y2='66' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='140' y1='94' x2='174' y2='94' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cpath d='M0 94 H140 M216 94 H240 M22 164 L22 150 Q23 98 64 94 M58 164 L58 150 Q57 132 72 134 H156 L216 94' stroke='%23ffffff' stroke-width='1.6' fill='none'/%3E%3Cpolygon points='51,52 43,56.5 43,53.4 29,53.4 29,50.6 43,50.6 43,47.5' fill='%23ffffff'/%3E%3Cpolygon points='123,116 115,120.5 115,117.4 101,117.4 101,114.6 115,114.6 115,111.5' fill='%23ffffff'/%3E%3Cpath d='M126 118 H142 L149 111' stroke='%23ffffff' stroke-width='3.2' fill='none' stroke-linejoin='round'/%3E%3Cpolygon points='153.5,106.5 151.5,113.5 146.5,108.5' fill='%23ffffff'/%3E%3Cpath d='M178 97.5 L186 106 L178 114.5' stroke='%23ffffff' stroke-width='1.8' fill='none' stroke-linejoin='round'/%3E%3Cpath d='M192 97.5 L200 101.5 L192 105.5' stroke='%23ffffff' stroke-width='1.8' fill='none' stroke-linejoin='round'/%3E%3Cg transform='translate(80 116) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(158 80) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t6_s09",
+    "statement_id": "T06_S09",
+    "section_num": 3,
+    "question_es": "En una intersección, el semáforo está verde pero un agente de la circulación tiene el brazo levantado verticalmente. ¿Qué debe hacer el conductor?",
+    "question_ru": "На перекрестке светофор горит зеленым, но регулировщик поднял руку вертикально вверх. Что обязан сделать водитель?",
+    "options_es": [
+      "Continuar la marcha porque el semáforo en verde prevalece sobre las indicaciones manuales.",
+      "Avanzar a velocidad moderada cediendo el paso a los vehículos que se aproximen por la derecha.",
+      "Detenerse, pues las órdenes de los agentes prevalecen."
+    ],
+    "options_ru": [
+      "Продолжить движение, так как зеленый светофор важнее ручных жестов.",
+      "Продвигаться с умеренной скоростью, уступая дорогу машинам справа.",
+      "Остановиться, так как указания регулировщиков имеют высший приоритет."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En la jerarquía de señales de tráfico, los agentes de la circulación ocupan el primer escalón absoluto y prevalecen sobre semáforos, señales verticales y marcas viales.",
+    "explanation_ru": "В иерархии сигналов жесты регулировщика стоят на самом верху и отменяют сигналы светофоров и дорожных знаков.",
+    "trap_warning": "Иерархия DGT: 1. Агенты > 2. Временные знаки > 3. Светофоры > 4. Вертикальные знаки > 5. Разметка > 6. Общие правила.",
+    "linguistic_focus": "Jerarquía absoluta: 'las señales de los agentes prevalecen sobre cualquier otra norma o señal'.",
+    "vocabulary_hints": [
+      {
+        "word": "agente con brazo levantado",
+        "ru": "регулировщик с поднятой рукой (всем стоп)"
+      },
+      {
+        "word": "prevalecer sobre semáforos",
+        "ru": "превалировать над светофорами"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s10",
+    "statement_id": "T06_S10",
+    "section_num": 3,
+    "question_es": "¿Qué derecho otorga a los conductores la señal R-3 (calzada con prioridad, rombo blanco con centro amarillo)?",
+    "question_ru": "Какое право предоставляет водителям знак R-3 ('Главная дорога', белый ромб с желтым центром)?",
+    "options_es": [
+      "Preferencia de paso únicamente en la primera intersección que encuentre.",
+      "Obligación de circular a la velocidad máxima de la vía sin poder frenar.",
+      "Prioridad de paso en todas las intersecciones de esa calzada sobre los vehículos de las vías transversales."
+    ],
+    "options_ru": [
+      "Преимущество только на первом ближайшем перекрестке.",
+      "Обязанность двигаться с максимальной скоростью без права на торможение.",
+      "Приоритет проезда на всех перекрестках данной дороги перед транспортом с пересекаемых дорог."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La señal R-3 indica que la vía por la que se circula es una calzada con prioridad en todas las intersecciones sucesivas hasta que aparezca la señal de fin de prioridad (R-4).",
+    "explanation_ru": "Знак R-3 дает приоритет на всем протяжении дороги через все перекрестки до знака R-4 'Конец главной дороги'.",
+    "trap_warning": "В отличие от знака P-1 (приоритет на одном конкретном перекрестке), знак R-3 действует на всем протяжении улицы/дороги!",
+    "linguistic_focus": "Alcance espacial continuado: 'calzada con prioridad sobre vehículos que circulen por otra vía hasta fin de prioridad'.",
+    "vocabulary_hints": [
+      {
+        "word": "calzada con prioridad (R-3)",
+        "ru": "главная дорога"
+      },
+      {
+        "word": "vía transversal",
+        "ru": "пересекающая дорога"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s11",
+    "statement_id": "T06_S11",
+    "section_num": 3,
+    "question_es": "¿Qué advierte la señal triangular de peligro P-2 (cruz negra sobre fondo blanco)?",
+    "question_ru": "О чем предупреждает треугольный знак опасности P-2 (черный крест на белом фоне)?",
+    "options_es": [
+      "Peligro por intersección donde rige la regla general de prioridad a la derecha.",
+      "Peligro por proximidad de un paso a nivel sin barreras.",
+      "Peligro porque la calzada por la que circula tiene preferencia sobre los accesos laterales."
+    ],
+    "options_ru": [
+      "Опасность перекрестка, где действует общее правило помехи справа.",
+      "Опасность приближения к ж/д переезду без шлагбаума.",
+      "Опасность, так как дорога имеет преимущество перед боковыми выездами."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La señal P-2 advierte de una intersección en la que ninguna vía tiene preferencia sobre otra, por lo que rige la norma general de ceder el paso a la derecha.",
+    "explanation_ru": "Знак P-2 означает равнозначный перекресток: приоритета нет ни у кого, вы обязаны уступить тем, кто едет СПРАВА.",
+    "trap_warning": "Опасная ловушка: знак P-2 НЕ дает вам приоритета, он напоминает, что вы обязаны пропустить помеху справа!",
+    "linguistic_focus": "Significado normativo preventivo: 'peligro por proximidad de intersección donde tienen prioridad los de la derecha'.",
+    "vocabulary_hints": [
+      {
+        "word": "señal P-2",
+        "ru": "знак равнозначного перекрестка"
+      },
+      {
+        "word": "prioridad de la derecha",
+        "ru": "приоритет справа"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s12",
+    "statement_id": "T06_S12",
+    "section_num": 3,
+    "question_es": "Ante una señal de STOP (R-2), si desde la línea de detención no existe visibilidad suficiente de la vía transversal, ¿cómo se debe proceder?",
+    "question_ru": "Перед знаком STOP, если со стоп-линии нет достаточной видимости пересекаемой дороги, как должен поступить водитель?",
+    "options_es": [
+      "No detenerse en la línea y avanzar hasta el cruce despacio.",
+      "Detenerse una vez en el punto con visibilidad, sin parar en la línea.",
+      "Detenerse en la línea de detención y realizar una segunda detención donde haya visibilidad."
+    ],
+    "options_ru": [
+      "Не останавливаться на линии, а медленно выехать к перекрестку.",
+      "Остановиться один раз в точке видимости, не останавливаясь у линии.",
+      "Остановиться у стоп-линии и выполнить вторую остановку в месте, где есть видимость."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La 'regla del doble STOP': primero se detiene siempre de forma obligatoria ante la línea de detención y, si no hay visibilidad, se avanza despacio y se hace una segunda parada con visibilidad total.",
+    "explanation_ru": "Правило двойного STOP: первая остановка всегда строго перед стоп-линией (скорость 0), затем плавный подъезд к краю и вторая полная остановка с обзором.",
+    "trap_warning": "Проезд стоп-линии без остановки даже при плохой видимости — автоматический провал экзамена DGT!",
+    "linguistic_focus": "Obligación de doble detención: 'detenerse ante la línea de detención y realizar segunda detención con visibilidad'.",
+    "vocabulary_hints": [
+      {
+        "word": "línea de detención",
+        "ru": "стоп-линия"
+      },
+      {
+        "word": "doble detención en STOP",
+        "ru": "двойная остановка на знаке STOP"
+      }
+    ],
+    "is_trap": true,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='0' y='54' width='240' height='52' fill='%236b7280'/%3E%3Crect x='94' y='106' width='52' height='54' fill='%236b7280'/%3E%3Cline x1='96' y1='106' x2='96' y2='160' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='144' y1='106' x2='144' y2='160' stroke='%23ffffff' stroke-width='1.6'/%3E%3Crect x='4' y='112' width='82' height='46' fill='%23b9c0cb' stroke='%236b7280' stroke-width='1.2'/%3E%3Crect x='9' y='117' width='72' height='36' fill='none' stroke='%23e5e9ef' stroke-width='1.2'/%3E%3Crect x='192' y='112' width='44' height='46' fill='%23b9c0cb' stroke='%236b7280' stroke-width='1.2'/%3E%3Crect x='197' y='117' width='34' height='36' fill='none' stroke='%23e5e9ef' stroke-width='1.2'/%3E%3Crect x='168.5' y='138' width='3' height='16' fill='%234b5563'/%3E%3Cpolygon points='184.78,130.12 176.12,138.78 163.88,138.78 155.22,130.12 155.22,117.88 163.88,109.22 176.12,109.22 184.78,117.88' fill='%23d0202f' stroke='%23ffffff' stroke-width='1.28' stroke-linejoin='round'/%3E%3Ctext x='170' y='128.32' font-family='Arial,Helvetica,sans-serif' font-weight='bold' text-anchor='middle' font-size='9.6' fill='%23ffffff'%3ESTOP%3C/text%3E%3Cline x1='121' y1='120' x2='143' y2='120' stroke='%23ffffff' stroke-width='5'/%3E%3Cg transform='translate(133 139) rotate(-90)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(30 93) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t6_s13",
+    "statement_id": "T06_S13",
+    "section_num": 4,
+    "question_es": "En un paso para peatones debidamente señalizado, ¿quién tiene preferencia de paso?",
+    "question_ru": "На должным образом обозначенном пешеходном переходе, кто имеет преимущество в движении?",
+    "options_es": [
+      "Los peatones tienen prioridad de paso sobre los vehículos.",
+      "Los turismos que circulen a la velocidad genérica de la calle sin superar el límite.",
+      "Los peatones cuando ya hayan superado la mitad de la anchura de la calzada."
+    ],
+    "options_ru": [
+      "Пешеходы имеют преимущество прохода перед транспортными средствами.",
+      "Легковые авто, движущиеся с общей скоростью улицы без превышения лимита.",
+      "Пешеходы, уже прошедшие более половины ширины проезжей части."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Los peatones gozan de preferencia absoluta en los pasos de peatones señalizados, en las aceras y en las zonas peatonales; los vehículos deben detenerse para dejarles pasar.",
+    "explanation_ru": "Пешеходы пользуются абсолютным приоритетом на зебрах, тротуарах и пешеходных зонах. Водитель обязан остановиться.",
+    "trap_warning": "Ждать, пока пешеход дойдет до середины, нельзя: как только пешеход ступил на переход (или намеревается перейти), вы обязаны уступить!",
+    "linguistic_focus": "Preferencia absoluta: 'los peatones tienen preferencia en pasos para peatones, aceras y zonas peatonales'.",
+    "vocabulary_hints": [
+      {
+        "word": "paso para peatones",
+        "ru": "пешеходный переход"
+      },
+      {
+        "word": "preferencia absoluta",
+        "ru": "абсолютное преимущество"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s14",
+    "statement_id": "T06_S14",
+    "section_num": 4,
+    "question_es": "Un vehículo gira a la derecha para entrar en otra calle y hay peatones cruzando la calzada donde no existe paso de peatones señalizado. ¿Debe cederles el paso?",
+    "question_ru": "Автомобиль поворачивает направо для въезда на другую улицу, и там переходят дорогу пешеходы при отсутствии обозначенного перехода. Обязан ли водитель уступить им дорогу?",
+    "options_es": [
+      "Sí, al girar para entrar en otra vía debe ceder el paso a peatones que la crucen, haya o no paso.",
+      "No, porque sin paso de peatones pintado carecen de prioridad.",
+      "Sí, pero cuando se trate de personas mayores o escolares."
+    ],
+    "options_ru": [
+      "Да, при повороте на другую дорогу нужно уступать переходящим пешеходам, независимо от наличия зебры.",
+      "Нет, так как без разметки пешеходного перехода они не имеют приоритета.",
+      "Да, но когда речь идет о пожилых людях или школьниках."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El Reglamento General de Circulación obliga a ceder el paso a los peatones cuando se gire con el vehículo para entrar en otra vía y haya peatones cruzándola, 'aunque no exista paso para éstos'.",
+    "explanation_ru": "Статья 65 RGC прямо обязывает уступать дорогу пешеходам при любом повороте на другую улицу, 'даже если там нет пешеходного перехода'.",
+    "trap_warning": "Супер-ловушка DGT: отсутствие нарисованной зебры при повороте на другую улицу НЕ лишает пешеходов преимущества!",
+    "linguistic_focus": "Tutela peatonal en giros: 'al girar para entrar en otra vía cederá el paso, aunque no exista paso para éstos'.",
+    "vocabulary_hints": [
+      {
+        "word": "aunque no exista paso",
+        "ru": "даже если нет перехода"
+      },
+      {
+        "word": "girar para entrar en otra vía",
+        "ru": "поворачивать на другую улицу"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t6_s15",
+    "statement_id": "T06_S15",
+    "section_num": 4,
+    "question_es": "¿Tiene un conductor la obligación de ceder el paso a una columna militar en formación o a una fila de escolares?",
+    "question_ru": "Обязан ли водитель уступать дорогу воинской колонне в строю или организованной колонне школьников?",
+    "options_es": [
+      "No, salvo que crucen por un paso con semáforo en verde.",
+      "Sí, debe cederse el paso a tropas en formación, filas escolares y comitivas organizadas.",
+      "Sí, cuando vayan escoltados por vehículos de la Guardia Civil."
+    ],
+    "options_ru": [
+      "Нет, кроме перехода по зебре на зеленый свет светофора.",
+      "Да, необходимо уступать дорогу воинским колоннам, рядам школьников и организованным процессиям.",
+      "Да, когда их сопровождают автомобили Гражданской гвардии."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La ley impone el deber de ceder el paso a tropas en formación, filas escolares y comitivas organizadas, quedando totalmente prohibido cortar o cruzar a través de ellas.",
+    "explanation_ru": "Водители обязаны пропускать воинские колонны, ряды школьников и организованные процессии, пересекать их строй строго запрещено.",
+    "trap_warning": "Категорически запрещено разрезать или вклиниваться в колонну школьников или военный строй!",
+    "linguistic_focus": "Obligación de respeto colectivo: 'obligación de ceder el paso a tropas en formación, filas escolares y comitivas'.",
+    "vocabulary_hints": [
+      {
+        "word": "tropas en formación",
+        "ru": "воинские колонны"
+      },
+      {
+        "word": "filas escolares",
+        "ru": "колонны школьников"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s16",
+    "statement_id": "T06_S16",
+    "section_num": 4,
+    "question_es": "¿En cuál de los siguientes casos tienen prioridad de paso los animales frente a los vehículos de motor?",
+    "question_ru": "В каком из следующих случаев животные имеют преимущество в движении перед автомобилями?",
+    "options_es": [
+      "En las cañadas señalizadas con la señal de animales y el panel 'CAÑADA'.",
+      "En cualquier carretera convencional donde un rebaño de ganado esté cruzando la calzada de lado a lado.",
+      "Cuando los animales se aproximen por el lado derecho."
+    ],
+    "options_ru": [
+      "На скотопрогонах, обозначенных знаком животных с табличкой 'CAÑADA'.",
+      "На любой обычной загородной дороге, где стадо скота переходит проезжую часть.",
+      "Когда животные приближаются с правой стороны."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Los animales sólo tienen preferencia en cañadas debidamente señalizadas con la placa 'CAÑADA' bajo la señal P-23, o al girar el vehículo para entrar en otra vía.",
+    "explanation_ru": "Животные имеют приоритет только на каньядах (cañadas) с обязательной табличкой 'CAÑADA' под знаком P-23, либо при повороте ТС на другую дорогу.",
+    "trap_warning": "Один лишь знак с коровой P-23 приоритета животным НЕ дает — обязательна табличка с надписью 'CAÑADA'!",
+    "linguistic_focus": "Requisito cumulativo de señalización: 'en cañadas debidamente señalizadas con el panel CAÑADA'.",
+    "vocabulary_hints": [
+      {
+        "word": "panel complementario CAÑADA",
+        "ru": "табличка CAÑADA"
+      },
+      {
+        "word": "preferencia de animales",
+        "ru": "приоритет животных"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s17",
+    "statement_id": "T06_S17",
+    "section_num": 5,
+    "question_es": "Un grupo de ciclistas entra en una glorieta y el primer ciclista ya ha accedido a la misma. ¿Qué prioridad tienen los demás ciclistas del grupo?",
+    "question_ru": "Группа велосипедистов въезжает на круговой перекресток, и первый велосипедист уже заехал на круг. Какой приоритет имеют остальные велосипедисты группы?",
+    "options_es": [
+      "El primer ciclista tiene prioridad, mientras los demás deben ceder el paso a los vehículos que se aproximen.",
+      "Los ciclistas que mantengan una separación menor de dos metros.",
+      "Todo el grupo tiene prioridad, al considerarse una única unidad móvil."
+    ],
+    "options_ru": [
+      "Первый велосипедист имеет приоритет, а остальные обязаны уступать приближающимся автомобилям.",
+      "Велосипедисты, держащие дистанцию менее двух метров.",
+      "Вся группа имеет приоритет, так как считается единой подвижной единицей."
+    ],
+    "correct_index": 2,
+    "explanation_es": "A efectos de prioridad, los ciclistas en grupo constituyen una única unidad móvil: una vez que el primer ciclista entra en la glorieta o cruce, TODO el grupo adquiere la prioridad.",
+    "explanation_ru": "Группа велосипедистов приравнивается к одной большой машине: как только заехал первый — вся группа пользуется преимуществом до последнего велосипедиста.",
+    "trap_warning": "Ни в коем случае нельзя вклиниваться внутрь пелотона: вы обязаны дождаться проезда ВСЕЙ группы!",
+    "linguistic_focus": "Principio de unidad móvil: 'serán considerados como una única unidad móvil; todo el grupo tiene prioridad'.",
+    "vocabulary_hints": [
+      {
+        "word": "única unidad móvil",
+        "ru": "единая подвижная единица"
+      },
+      {
+        "word": "ciclistas en grupo",
+        "ru": "велосипедисты в группе"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t6_s18",
+    "statement_id": "T06_S18",
+    "section_num": 5,
+    "question_es": "Cuando los ciclistas circulan por un paso para ciclistas debidamente señalizado, ¿cómo deben cruzar la calzada?",
+    "question_ru": "Когда велосипедисты пересекают дорогу по специально обозначенному велосипедному переезду, как они должны двигаться?",
+    "options_es": [
+      "Tienen prioridad y pueden cruzar montados en la bicicleta.",
+      "Deben ceder el paso a los vehículos de motor que circulen por la calzada principal.",
+      "Deben descender de la bicicleta y cruzar caminando por el paso para tener prioridad."
+    ],
+    "options_ru": [
+      "Имеют приоритет и могут пересекать дорогу верхом на велосипеде.",
+      "Обязаны уступать дорогу моторным ТС, движущимся по основной проезжей части.",
+      "Обязаны спешиться и перейти пешком, чтобы иметь преимущество."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En un paso para ciclistas (señalizado con marcas viales discontinuas paralelas), los ciclistas tienen prioridad y no están obligados a bajarse de la bicicleta (a diferencia del paso de peatones común).",
+    "explanation_ru": "На велосипедном переезде (две параллельные прерывистые полосы) велосипедист имеет приоритет и едет ВЕРХОМ, слезать не требуется.",
+    "trap_warning": "На обычной пешеходной зебре велосипедист обязан спешиться, но на специальном paso para ciclistas он едет верхом с приоритетом!",
+    "linguistic_focus": "Preferencia ciclista específica: 'tienen prioridad cuando circulen por carril bici o paso para ciclistas debidamente señalizado'.",
+    "vocabulary_hints": [
+      {
+        "word": "paso para ciclistas",
+        "ru": "велосипедный переезд"
+      },
+      {
+        "word": "cruzar montado",
+        "ru": "пересекать верхом"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s19",
+    "statement_id": "T06_S19",
+    "section_num": 5,
+    "question_es": "Un turismo va a girar a la derecha para entrar en otra vía y en sus proximidades circula un ciclista en el mismo sentido. ¿Quién tiene preferencia?",
+    "question_ru": "Легковой автомобиль собирается повернуть направо на другую улицу, и рядом в попутном направлении едет велосипедист. Кто имеет преимущество?",
+    "options_es": [
+      "El turismo, salvo que el ciclista circule por un carril bici segregado.",
+      "El turismo, porque los vehículos de motor tienen preferencia sobre los ciclos en los giros.",
+      "El ciclista, porque el conductor que gira para entrar en otra vía debe ceder el paso a los ciclistas en sus proximidades."
+    ],
+    "options_ru": [
+      "Легковой автомобиль, кроме случаев движения велосипеда по обособленной велодорожке.",
+      "Легковой автомобиль, так как автомобили имеют преимущество перед велосипедами при поворотах.",
+      "Велосипедист, так как поворачивающий на другую дорогу водитель обязан уступить находящимся поблизости велосипедистам."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Los conductores de vehículos de motor deben ceder el paso a los ciclistas cuando giren a derecha o izquierda para entrar en otra vía y haya un ciclista en sus proximidades.",
+    "explanation_ru": "При повороте направо или налево водитель автомобиля обязан пропустить велосипедиста, едущего рядом.",
+    "trap_warning": "Классическая опасная авария: водитель поворачивает направо и сбивает едущего прямо попутного велосипедиста. Виноват всегда водитель авто!",
+    "linguistic_focus": "Deber de cesión en giro: 'deberán ceder el paso a los ciclistas cuando giren para entrar en otra vía'.",
+    "vocabulary_hints": [
+      {
+        "word": "en sus proximidades",
+        "ru": "в непосредственной близости"
+      },
+      {
+        "word": "giro a la derecha",
+        "ru": "поворот направо"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='70' y='0' width='8' height='160' fill='%23dfe3e8'/%3E%3Crect x='158' y='0' width='8' height='160' fill='%23dfe3e8'/%3E%3Crect x='76' y='0' width='82' height='160' fill='%236b7280'/%3E%3Crect x='166' y='52' width='74' height='30' fill='%236b7280'/%3E%3Crect x='158' y='52' width='8' height='30' fill='%236b7280'/%3E%3Cline x1='118' y1='0' x2='118' y2='160' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cline x1='146' y1='0' x2='146' y2='50' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='146' y1='84' x2='146' y2='160' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='146' y1='50' x2='146' y2='84' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Cg transform='rotate(-90 152 146)'%3E%3Ccircle cx='147.95' cy='148.43' r='2.7' fill='none' stroke='%23ffffff' stroke-width='0.81'/%3E%3Ccircle cx='156.05' cy='148.43' r='2.7' fill='none' stroke='%23ffffff' stroke-width='0.81'/%3E%3Cpath d='M147.95 148.43 L151.19 148.16 L152.81 144.38 L156.05 148.43 M151.19 148.16 L153.62 144.38 M152.41 143.84 H154.57' fill='none' stroke='%23ffffff' stroke-width='0.81' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='translate(152 118) rotate(-90) scale(1.2)'%3E%3Ccircle cx='-5' cy='-2.5' r='2.4' fill='%23111111'/%3E%3Ccircle cx='-5' cy='2.5' r='2.4' fill='%23111111'/%3E%3Ccircle cx='5' cy='-2.5' r='2.4' fill='%23111111'/%3E%3Ccircle cx='5' cy='2.5' r='2.4' fill='%23111111'/%3E%3Crect x='-5' y='-1.4' width='10' height='2.8' rx='1' fill='%23111111'/%3E%3Cellipse cx='-1' rx='3' ry='2.2' fill='%231e3a5f'/%3E%3Ccircle cx='2.6' r='1.7' fill='%23e9b99a'/%3E%3C/g%3E%3Cg transform='translate(136 102) rotate(-35)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t6_s20",
+    "statement_id": "T06_S20",
+    "section_num": 6,
+    "question_es": "¿De qué color es la señal luminosa V-1 instalada en ambulancias, bomberos y vehículos policiales en España en servicio urgente?",
+    "question_ru": "Какого цвета проблесковый маячок V-1 устанавливается в Испании на скорых, пожарных и полицейских машинах при экстренном вызове?",
+    "options_es": [
+      "Rojo para policía, amarillo auto para ambulancias y azul para los camiones de bomberos.",
+      "Amarillo auto para ambulancias y azul para policía y Guardia Civil de Tráfico.",
+      "Azul para todos los vehículos prioritarios de urgencia."
+    ],
+    "options_ru": [
+      "Красный для полиции, автожелтый для скорой помощи и синий для пожарных машин.",
+      "Автожелтый для скорой и синий для полиции и дорожной Гражданской гвардии.",
+      "Синий для всех приоритетных автомобилей экстренных служб."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Desde la reforma de la señal V-1, TODOS los vehículos de servicios de urgencia (policía, bomberos, ambulancias y protección civil) utilizan la luz de color AZUL en España.",
+    "explanation_ru": "По закону маячок V-1 синего цвета является единым для ВСЕХ экстренных служб Испании (полиции, пожарных, скорой помощи). Оранжевый маячок V-2 — только для тихоходов, дорожников и тракторов!",
+    "trap_warning": "Раньше на скорых был оранжевый маяк, но сейчас в Испании СТРОГО СИНИЙ для всех экстренных служб!",
+    "linguistic_focus": "Unificación cromática: 'señal luminosa V-1 de color azul para todos los servicios de urgencia'.",
+    "vocabulary_hints": [
+      {
+        "word": "señal luminosa V-1",
+        "ru": "синий проблесковый маячок экстренных служб"
+      },
+      {
+        "word": "asistencia sanitaria",
+        "ru": "скорая медицинская помощь"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s21",
+    "statement_id": "T06_S21",
+    "section_num": 6,
+    "question_es": "Al escuchar la sirena o ver los destellos azules de un vehículo de bomberos en servicio urgente, ¿cómo deben actuar los conductores?",
+    "question_ru": "Услышав сирену или увидев синие проблесковые маячки пожарной машины на срочном вызове, как обязаны поступить водители?",
+    "options_es": [
+      "Facilitarle el paso apartándose normalmente a la derecha o deteniéndose si fuera preciso.",
+      "Mantener su trayectoria sin cambiar de carril para no estorbar.",
+      "Acelerar para despejar el tramo lo antes posible."
+    ],
+    "options_ru": [
+      "Облегчить проезд, обычно сместившись вправо или остановившись при необходимости.",
+      "Сохранять траекторию без перестроений, чтобы не мешать.",
+      "Ускориться, чтобы как можно быстрее освободить участок."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Tan pronto perciban las señales de un vehículo prioritario, los conductores deben facilitar el paso apartándose hacia la derecha o deteniéndose para dejar la vía expedita.",
+    "explanation_ru": "Водители обязаны немедленно принять вправо или остановиться, освобождая коридор движения спецтранспорту.",
+    "trap_warning": "В пробках на автострадах действует правило спасательного коридора: левый ряд смещается влево, правые — вправо!",
+    "linguistic_focus": "Obligación de facilitación: 'adoptar las medidas para facilitarles el paso, apartándose hacia su derecha o deteniéndose'.",
+    "vocabulary_hints": [
+      {
+        "word": "facilitar el paso",
+        "ru": "уступить дорогу / освободить проезд"
+      },
+      {
+        "word": "apartarse hacia la derecha",
+        "ru": "прижаться вправо"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s22",
+    "statement_id": "T06_S22",
+    "section_num": 6,
+    "question_es": "Un vehículo de policía se coloca detrás de un turismo y enciende una luz roja intermitente o destellante hacia adelante. ¿Qué debe hacer el conductor del turismo?",
+    "question_ru": "Полицейский автомобиль пристраивается позади легкового авто и включает красный проблесковый свет вперед. Что обязан сделать водитель?",
+    "options_es": [
+      "Detenerse inmediatamente en medio de la calzada y salir del coche con las manos en alto.",
+      "Acelerar inmediatamente porque la luz roja indica que la policía le ordena despejar la vía.",
+      "Detener el vehículo con precaución en el lado derecho delante del coche policial y permanecer en el interior."
+    ],
+    "options_ru": [
+      "Немедленно остановиться посреди дороги, выйти из машины и поднять руки вверх.",
+      "Немедленно ускориться, так как красный свет означает требование освободить полосу.",
+      "Осторожно остановить автомобиль на правой стороне дороги впереди полицейской машины и оставаться в салоне."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La luz roja hacia adelante del vehículo policial es una orden de detención: el conductor debe detenerse en el margen derecho DELANTE del vehículo policial y permanecer sentado en su interior.",
+    "explanation_ru": "Красный свет вперед от полиции — приказ остановиться на правой обочине впереди патруля и оставаться внутри машины, ожидая указаний по мегафону.",
+    "trap_warning": "Категорически запрещено выходить из машины самостоятельно — оставайтесь внутри салона!",
+    "linguistic_focus": "Orden policial imperativa: 'detenerlo en el lado derecho delante del vehículo policial y permanecer en su interior'.",
+    "vocabulary_hints": [
+      {
+        "word": "luz roja hacia adelante",
+        "ru": "красный свет вперед (приказ остановиться)"
+      },
+      {
+        "word": "permanecer en el interior",
+        "ru": "оставаться внутри автомобиля"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s23",
+    "statement_id": "T06_S23",
+    "section_num": 6,
+    "question_es": "Si en un caso de gravedad vital un turismo particular traslada a un herido grave al hospital usando el claxon y un pañuelo por la ventana, ¿puede saltarse un semáforo en rojo?",
+    "question_ru": "Если в экстренном случае частный легковой автомобиль везет раненого в больницу с клаксоном и платком в окне, может ли он проехать на красный свет?",
+    "options_es": [
+      "Sí, porque al advertir con el claxon y el pañuelo adquiere temporalmente los derechos de un vehículo prioritario.",
+      "Sí, si toca el claxon continuamente antes de entrar al cruce.",
+      "No, los vehículos no prioritarios deben respetar todas las normas y semáforos."
+    ],
+    "options_ru": [
+      "Да, так как сигнал клаксоном и платок временно дают права приоритетного транспортного средства.",
+      "Да, если непрерывно сигналить клаксоном перед въездом на перекресток.",
+      "Нет, неприоритетные ТС обязаны соблюдать все правила и сигналы светофоров."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Aunque un particular señalice una urgencia vital con claxon, emergencia o pañuelo, NO tiene la consideración de vehículo prioritario y está obligado a respetar todas las normas, especialmente semáforos y STOPs.",
+    "explanation_ru": "Частный автомобиль с платком НЕ становится спецмашиной: проезжать на красный сигнал светофора или игнорировать STOP ему строго запрещено!",
+    "trap_warning": "Топ-ловушка DGT: платок и аварийка лишь просят понимания других водителей, но НИКОГДА не дают права нарушать правила!",
+    "linguistic_focus": "Límite legal inquebrantable: 'en todo caso se deberán respetar las normas de circulación, sobre todo en intersecciones'.",
+    "vocabulary_hints": [
+      {
+        "word": "pañuelo por la ventanilla",
+        "ru": "платок в окне (сигнал срочной помощи)"
+      },
+      {
+        "word": "vehículo no prioritario",
+        "ru": "неприоритетное (обычное) ТС"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t6_s24",
+    "statement_id": "T06_S24",
+    "section_num": 7,
+    "question_es": "Al rebasar a un vehículo de auxilio (grúa) que se encuentra realizando tareas de asistencia en el arcén, ¿qué separación lateral mínima debe mantenerse?",
+    "question_ru": "При объезде автомобиля техпомощи (эвакуатора), работающего на обочине, какой минимальный боковой интервал обязан выдержать водитель?",
+    "options_es": [
+      "No se exige ninguna separación concreta siempre que no se pise la línea del arcén.",
+      "Reducir la velocidad y guardar una separación lateral de al menos 1,5 metros.",
+      "Exactamente 50 centímetros a velocidad moderada."
+    ],
+    "options_ru": [
+      "Никакого конкретного интервала не требуется, пока колеса не заезжают за сплошную линию.",
+      "Снизить скорость и выдержать боковой интервал не менее 1,5 метров.",
+      "Ровно 50 сантиметров при умеренной скорости."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La normativa de seguridad vial exige reducir la velocidad y dejar un margen de separación lateral mínimo de 1,5 metros al pasar junto a operarios y vehículos de auxilio prestando servicio.",
+    "explanation_ru": "Правила безопасности требуют обязательно снизить скорость и оставить боковой интервал не менее 1,5 метров при объезде машин техпомощи и людей на обочине.",
+    "trap_warning": "Интервал 1,5 метра обязателен не только для велосипедистов, но и для рабочих дорожных служб и эвакуаторов!",
+    "linguistic_focus": "Margen de seguridad obligatorio: 'reducir la velocidad y dejar al menos 1,5 metros de separación lateral'.",
+    "vocabulary_hints": [
+      {
+        "word": "vehículo de auxilio",
+        "ru": "автомобиль техпомощи / эвакуатор"
+      },
+      {
+        "word": "separación lateral de 1,5 m",
+        "ru": "боковой интервал 1,5 м"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s25",
+    "statement_id": "T06_S25",
+    "section_num": 8,
+    "question_es": "En un tramo estrecho señalizado con la señal circular R-5 (flecha derecha roja y flecha izquierda negra), ¿quién tiene prioridad?",
+    "question_ru": "На узком участке дороги, обозначенном круглым знаком R-5 (красная стрелка вправо, черная влево), кто имеет приоритет?",
+    "options_es": [
+      "El turismo frente a cualquier camión o autobús.",
+      "El conductor que encuentra la señal R-5, porque la flecha roja señala prioridad de paso en el estrechamiento.",
+      "El sentido contrario; quien encuentra la señal R-5 debe ceder el paso."
+    ],
+    "options_ru": [
+      "Легковой автомобиль перед любым грузовиком или автобусом.",
+      "Водитель перед знаком R-5, так как красная стрелка указывает преимущество проезда.",
+      "Встречное направление; тот, перед кем стоит знак R-5, обязан уступить дорогу."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La señal R-5 prohíbe el paso en estrechamientos si obliga a detenerse a los que vienen en sentido contrario (prioridad al sentido contrario). La señal contraria R-6 (cuadrada azul) da la prioridad.",
+    "explanation_ru": "Знак R-5 означает 'Приоритет встречного движения'. Красная стрелка с вашей стороны указывает на запрет проезда при наличии встречной машины.",
+    "trap_warning": "Круглый красный знак R-5 = уступи встречному! Квадратный синий знак R-6 = у тебя преимущество.",
+    "linguistic_focus": "Significado de señales de estrechamiento: 'R-5 prohíbe el paso si obliga a detenerse al sentido contrario'.",
+    "vocabulary_hints": [
+      {
+        "word": "señal R-5",
+        "ru": "знак приоритета встречного движения"
+      },
+      {
+        "word": "prioridad al sentido contrario",
+        "ru": "преимущество встречного потока"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s26",
+    "statement_id": "T06_S26",
+    "section_num": 8,
+    "question_es": "En un tramo estrecho sin señales de prioridad donde no pueden cruzarse dos vehículos, ¿cuál de ellos tiene preferencia de paso?",
+    "question_ru": "На узком участке без знаков, где два автомобиля не могут разъехаться, кто из них имеет преимущество?",
+    "options_es": [
+      "El vehículo que hubiere entrado primero en el tramo estrecho.",
+      "Siempre el vehículo más pesado, con independencia de cuándo haya llegado.",
+      "El vehículo que tenga que dar marcha atrás mayor distancia."
+    ],
+    "options_ru": [
+      "Транспортное средство, которое въехало в узкий участок первым.",
+      "Всегда более тяжелый автомобиль, независимо от времени подъезда.",
+      "Транспортное средство, которому придется сдавать назад большее расстояние."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Regla de oro de los estrechamientos sin señalizar: la preferencia de paso la tiene el que hubiere entrado primero. Sólo en caso de duda sobre quién entró primero se acude a la tabla de vehículos.",
+    "explanation_ru": "Главное правило нерегулируемого сужения: преимущество у того, кто ЗАЕХАЛ ПЕРВЫМ. Таблица типов машин применяется только при сомнениях (одновременном въезде)!",
+    "trap_warning": "Типичная ошибка: сразу смотреть таблицу ТС. Нет! Сначала проверяется, кто заехал первым.",
+    "linguistic_focus": "Criterio temporal prioritario: 'tendrá derecho de preferencia el que hubiere entrado primero'.",
+    "vocabulary_hints": [
+      {
+        "word": "el que hubiere entrado primero",
+        "ru": "тот, кто заехал первым"
+      },
+      {
+        "word": "estrechamiento sin señalizar",
+        "ru": "узкое место без знаков"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s27",
+    "statement_id": "T06_S27",
+    "section_num": 8,
+    "question_es": "En un estrechamiento no señalizado entran a la vez y existe duda sobre quién entró primero entre un camión y un turismo con remolque ligero (<= 750 kg). ¿Quién tiene preferencia?",
+    "question_ru": "В нерегулируемое узкое место одновременно въехали грузовик и легковой автомобиль с легким прицепом (до 750 кг). Кто имеет преимущество?",
+    "options_es": [
+      "El camión, por tener mayor masa máxima autorizada.",
+      "El vehículo que circule a mayor velocidad al llegar.",
+      "El turismo con remolque, que tiene mayor dificultad de maniobra que el camión."
+    ],
+    "options_ru": [
+      "Грузовик из-за большей максимально разрешенной массы.",
+      "Транспортное средство, ехавшее с большей скоростью при подъезде.",
+      "Легковой автомобиль с прицепом, имеющий большую сложность маневрирования, чем грузовик."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En el orden oficial de estrechamientos: 4. Turismos con remolque hasta 750 kg > 5. Autobuses > 6. Camiones rígidos. El turismo con remolque tiene prioridad sobre el camión.",
+    "explanation_ru": "По таблице DGT маневрировать задним ходом с прицепом сложнее: легковой авто с прицепом (4) имеет приоритет перед автобусом (5) и грузовиком (6)!",
+    "trap_warning": "Ловушка экзамена: многие думают, что тяжелый грузовик имеет приоритет перед легковой с прицепом. Наоборот, прицеп выше в списке!",
+    "linguistic_focus": "Orden de maniobrabilidad: 'turismos con remolque (4.º) prevalecen sobre autobuses (5.º) y camiones (6.º)'.",
+    "vocabulary_hints": [
+      {
+        "word": "turismo con remolque ligero",
+        "ru": "легковой автомобиль с легким прицепом"
+      },
+      {
+        "word": "dificultades de maniobra",
+        "ru": "сложности маневрирования"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='0' y='44' width='240' height='72' fill='%236b7280'/%3E%3Cpath d='M30 44 L120 68 L210 44 Z M30 116 L120 92 L210 116 Z' fill='%237fb069'/%3E%3Cpath d='M30 46 L120 70 L210 46 M30 114 L120 90 L210 114' stroke='%23ffffff' stroke-width='1.4' fill='none'/%3E%3Cg transform='translate(62 97) rotate(0)'%3E%3Crect x='-26' y='-9.5' width='36' height='19' rx='2' fill='%23f59e0b' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='10' y='-9' width='13' height='18' rx='3' fill='%23f59e0b' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='18' y='-6.5' width='3' height='13' rx='1' fill='%23dbeafe'/%3E%3C/g%3E%3Cg transform='translate(178 64) rotate(180)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(210 64) rotate(180)'%3E%3Crect x='-11' y='-7' width='22' height='14' rx='2' fill='%2394a3b8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='11' y='-1' width='6' height='2' fill='%23334155'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t6_s28",
+    "statement_id": "T06_S28",
+    "section_num": 8,
+    "question_es": "En un tramo estrecho sin señalizar donde existe duda sobre quién entró primero entre un autobús de viajeros y un camión, ¿cuál de los dos tiene prioridad?",
+    "question_ru": "В нерегулируемом узком месте при одновременном въезде автобуса и грузовика, кто из них пользуется преимуществом?",
+    "options_es": [
+      "El autobús, que precede al camión en el orden de preferencia.",
+      "El camión de mercancías, debido a su mayor masa máxima autorizada y menor visibilidad.",
+      "El vehículo cuyo conductor cuente con mayor antigüedad en el permiso de conducción."
+    ],
+    "options_ru": [
+      "Автобус, который стоит выше грузовика в порядке приоритета.",
+      "Грузовик из-за большей разрешенной массы и худшего обзора.",
+      "Транспортное средство, водитель которого имеет больший водительский стаж."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En la escala de preferencia de paso: 5. Vehículos destinados al transporte colectivo de viajeros (autobuses) tienen preferencia sobre 6. Camiones, tractocamiones y furgones.",
+    "explanation_ru": "В таблице очередности: автобусы (5) пропускаются вперед перед грузовиками (6). Пассажирский транспорт имеет приоритет перед грузовым.",
+    "trap_warning": "Автобус всегда имеет приоритет перед одиночным грузовиком при разъезде в узком месте!",
+    "linguistic_focus": "Prelación de transporte público: 'autobuses (5.º) prevalecen sobre camiones (6.º)'.",
+    "vocabulary_hints": [
+      {
+        "word": "transporte colectivo de viajeros",
+        "ru": "пассажирский транспорт (автобус)"
+      },
+      {
+        "word": "camión rígido",
+        "ru": "одиночный грузовик"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s29",
+    "statement_id": "T06_S29",
+    "section_num": 8,
+    "question_es": "En un estrechamiento no señalizado entran a la vez dos turismos exactamente iguales. ¿Cuál de los dos debe dar marcha atrás para dejar pasar al otro?",
+    "question_ru": "В узкое место без знаков одновременно въехали два абсолютно одинаковых легковых автомобиля. Кто из них обязан сдать назад, чтобы пропустить другого?",
+    "options_es": [
+      "El vehículo que tenga que dar marcha atrás una mayor distancia por seguridad.",
+      "El que tenga que dar marcha atrás menor distancia.",
+      "El vehículo que haya entrado en el estrechamiento por el lado derecho."
+    ],
+    "options_ru": [
+      "Автомобиль, которому придется сдавать назад большее расстояние ради безопасности.",
+      "Тот, кому нужно сдавать назад меньшее расстояние.",
+      "Автомобиль, въехавший на узкий участок с правой стороны."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Cuando entran a la vez dos vehículos del MISMO tipo, la preferencia es para el que tenga que retroceder mayor distancia; por tanto, debe dar marcha atrás el que tenga que recorrer MENOR distancia marcha atrás.",
+    "explanation_ru": "Если машины одинаковые, назад сдает тот, кому пятиться МЕНЬШЕ (а преимущество у того, кому пришлось бы сдавать назад больше).",
+    "trap_warning": "Внимательно читайте вопрос: преимущество у того, кому пятиться БОЛЬШЕ, а сдает назад тот, кому пятиться МЕНЬШЕ!",
+    "linguistic_focus": "Criterio de menor trayecto marcha atrás: 'tendrá preferencia el que deba retroceder mayor distancia'.",
+    "vocabulary_hints": [
+      {
+        "word": "vehículos del mismo tipo",
+        "ru": "автомобили одного типа"
+      },
+      {
+        "word": "menor distancia marcha atrás",
+        "ru": "меньшее расстояние задним ходом"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s30",
+    "statement_id": "T06_S30",
+    "section_num": 9,
+    "question_es": "En un tramo de gran pendiente (inclinación >= 7%) sin señalizar donde no pueden cruzarse dos vehículos, ¿quién tiene preferencia de paso?",
+    "question_ru": "На узком участке с крутым уклоном (не менее 7%) без знаков, где не могут разъехаться два автомобиля, кто имеет преимущество?",
+    "options_es": [
+      "El vehículo que desciende, por tener mayor inercia en la frenada.",
+      "El vehículo que sube, salvo que pueda llegar antes a un apartadero.",
+      "El vehículo más pesado según la tabla de estrechamientos en llano."
+    ],
+    "options_ru": [
+      "Спускающийся автомобиль из-за большей инерции при торможении.",
+      "Поднимающийся автомобиль, если только он не может раньше заехать в карман.",
+      "Более тяжелый автомобиль по таблице разъезда на равнине."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En tramos con gran pendiente (>= 7%), la preferencia es siempre del vehículo que sube (sentido ascendente), salvo que tenga un apartadero más cerca. Tropezar o arrancar en subida es mucho más complejo y peligroso.",
+    "explanation_ru": "На крутом уклоне (от 7%) преимущество ВСЕГДА у того, кто ЕДЕТ ВВЕРХ (на подъем). Тот, кто едет вниз, обязан остановиться и уступить дорогу.",
+    "trap_warning": "Золотое правило DGT и симулятора: на уклоне >= 7% преимущество ВСЕГДА у того, кто ПОДНИМАЕТСЯ (ascendente)!",
+    "linguistic_focus": "Preferencia ascendente: 'tendrá preferencia el vehículo que circule en sentido ascendente, salvo apartadero'.",
+    "vocabulary_hints": [
+      {
+        "word": "tramo de gran pendiente",
+        "ru": "участок с крутым уклоном (>= 7%)"
+      },
+      {
+        "word": "sentido ascendente",
+        "ru": "движение на подъем (вверх)"
+      }
+    ],
+    "is_trap": true,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23e7eef7'/%3E%3Cpath d='M0 132 L30 132 L210 70 L240 70 L240 160 L0 160 Z' fill='%23cfe0c3'/%3E%3Cpath d='M0 132 L30 132 L210 70 L240 70' stroke='%236b7280' stroke-width='9' fill='none'/%3E%3Cg transform='translate(92 100.04) rotate(-19)'%3E%3Cpath d='M-15 -4 L-10 -14 H7 L14 -4 Z' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='-7.5' y='-12.5' width='8' height='7' fill='%23dbeafe'/%3E%3Crect x='2.5' y='-12.5' width='3.6' height='7' fill='%23dbeafe'/%3E%3Crect x='-20' y='-5' width='40' height='11' rx='3.5' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='17.6' y='-3' width='2.4' height='3.4' rx='0.8' fill='%23fde68a'/%3E%3Ccircle cx='-12' cy='6' r='4.6' fill='%23111111'/%3E%3Ccircle cx='12' cy='6' r='4.6' fill='%23111111'/%3E%3Ccircle cx='-12' cy='6' r='1.9' fill='%23cbd5e1'/%3E%3Ccircle cx='12' cy='6' r='1.9' fill='%23cbd5e1'/%3E%3C/g%3E%3Cg transform='translate(151 79.72) rotate(-19) scale(-1 1)'%3E%3Cpath d='M-15 -4 L-10 -14 H7 L14 -4 Z' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='-7.5' y='-12.5' width='8' height='7' fill='%23dbeafe'/%3E%3Crect x='2.5' y='-12.5' width='3.6' height='7' fill='%23dbeafe'/%3E%3Crect x='-20' y='-5' width='40' height='11' rx='3.5' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='17.6' y='-3' width='2.4' height='3.4' rx='0.8' fill='%23fde68a'/%3E%3Ccircle cx='-12' cy='6' r='4.6' fill='%23111111'/%3E%3Ccircle cx='12' cy='6' r='4.6' fill='%23111111'/%3E%3Ccircle cx='-12' cy='6' r='1.9' fill='%23cbd5e1'/%3E%3Ccircle cx='12' cy='6' r='1.9' fill='%23cbd5e1'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t6_s31",
+    "statement_id": "T06_S31",
+    "section_num": 9,
+    "question_es": "En un puente cuya calzada tiene un ancho de 5,5 metros, ¿pueden cruzarse dos vehículos en régimen de transporte especial?",
+    "question_ru": "На мосту с шириной проезжей части 5,5 метров, разрешено ли разъехаться двум транспортным средствам негабаритного/тяжеловесного транспорта?",
+    "options_es": [
+      "Sí, siempre que no circulen peatones por el puente.",
+      "Sí, siempre que ambos vehículos reduzcan su velocidad por debajo de 20 km/h y enciendan la señal V-2.",
+      "No, no pueden cruzarse en puentes cuya calzada mida menos de 6 metros."
+    ],
+    "options_ru": [
+      "Да, при условии отсутствия пешеходов на мосту.",
+      "Да, если оба снизят скорость ниже 20 км/ч и включат проблесковый маячок V-2.",
+      "Нет, им запрещено разъезжаться на мостах с проезжей частью шириной менее 6 метров."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La ley prohíbe taxativamente que dos vehículos que necesiten autorización especial de circulación se crucen en puentes si el ancho de la calzada es inferior a 6 metros (al menos 3 metros por sentido).",
+    "explanation_ru": "Закон запрещает разъезд спецтранспорта на мостах шириной менее 6 метров (требуется не менее 3 метров на полосу).",
+    "trap_warning": "Критерий для мостов: минимум 6 метров ширины для безопасного разъезда негабаритов!",
+    "linguistic_focus": "Prohibición técnica en puentes: 'no podrán cruzarse en los puentes si el ancho es inferior a 6 metros'.",
+    "vocabulary_hints": [
+      {
+        "word": "puentes y obras de paso",
+        "ru": "мосты и путепроводы"
+      },
+      {
+        "word": "ancho inferior a 6 metros",
+        "ru": "ширина менее 6 метров"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s32",
+    "statement_id": "T06_S32",
+    "section_num": 9,
+    "question_es": "Al aproximarse a un tramo en obras donde hay vehículos detenidos esperando el paso alternativo, ¿cómo debe actuar el conductor?",
+    "question_ru": "При подъезде к участку дорожных работ с поочередным проездом, где стоят другие машины, как обязан поступить водитель?",
+    "options_es": [
+      "Adelantar a los vehículos detenidos para situarse el primero junto al personal de obra.",
+      "Colocarse detrás del último vehículo lo más arrimado posible a la derecha y seguir las indicaciones del personal de obra.",
+      "Dar la vuelta inmediatamente para buscar un camino alternativo no asfaltado."
+    ],
+    "options_ru": [
+      "Обогнать стоящие машины и встать первым рядом с рабочими.",
+      "Встать позади последнего автомобиля как можно ближе к правому краю и выполнять указания рабочих-регулировщиков.",
+      "Немедленно развернуться и искать объезд по грунтовке."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En obras, los vehículos deben colocarse en fila uno detrás de otro lo más arrimados posible al borde derecho sin adelantar, y seguir estrictamente las órdenes del personal de obra.",
+    "explanation_ru": "На дорожных работах запрещено обгонять очередь: нужно встать позади в ряд как можно правее и подчиняться командам рабочих.",
+    "trap_warning": "Указания дорожных рабочих со знаками/жезлами обязательны для выполнения всеми водителями!",
+    "linguistic_focus": "Disciplina de cola en obras: 'se colocará detrás de él lo más arrimado a la derecha y seguirá las indicaciones del personal de obra'.",
+    "vocabulary_hints": [
+      {
+        "word": "personal de obra",
+        "ru": "персонал дорожных работ"
+      },
+      {
+        "word": "lo más arrimado a la derecha",
+        "ru": "как можно ближе к правому краю"
+      }
+    ],
+    "is_trap": false,
+    "img": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 160' width='240' height='160'%3E%3Crect width='240' height='160' rx='8' fill='%23f3f5f8'/%3E%3Crect x='0' y='0' width='240' height='160' fill='%23cfe0c3'/%3E%3Crect x='0' y='24' width='240' height='112' fill='%236b7280'/%3E%3Cline x1='0' y1='28' x2='240' y2='28' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='132' x2='240' y2='132' stroke='%23ffffff' stroke-width='1.6'/%3E%3Cline x1='0' y1='80' x2='240' y2='80' stroke='%23ffffff' stroke-width='1.6' stroke-dasharray='9 7'/%3E%3Crect x='124' y='32' width='116' height='40' fill='%23eab308'/%3E%3Crect x='124' y='73' width='114' height='6' fill='%23ffffff'/%3E%3Cpath d='M124 76 H238' stroke='%23d0202f' stroke-width='6' stroke-dasharray='10 10'/%3E%3Cg transform='translate(104 46)'%3E%3Crect x='-7' y='12' width='5.5' height='13' fill='%23152a44'/%3E%3Crect x='1.5' y='12' width='5.5' height='13' fill='%23152a44'/%3E%3Cline x1='-6' y1='-3' x2='-10' y2='8' stroke='%231e3a5f' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='-10' cy='9' r='3.2' fill='%23ffffff' stroke='%2394a3b8' stroke-width='0.6'/%3E%3Cline x1='6' y1='-4' x2='10' y2='-38' stroke='%231e3a5f' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='10' cy='-41' r='3.2' fill='%23ffffff' stroke='%2394a3b8' stroke-width='0.6'/%3E%3Crect x='-8' y='-6' width='16' height='20' rx='3' fill='%231e3a5f'/%3E%3Crect x='-8' y='6' width='16' height='2.6' fill='%230b1626'/%3E%3Ccircle cy='-13.5' r='5.6' fill='%23e9b99a'/%3E%3Cpath d='M-8 -19 h16 l1.5 -3 h-19 z' fill='%230f2038'/%3E%3Crect x='-9.5' y='-19' width='19' height='3.4' rx='1.6' fill='%230f2038'/%3E%3C/g%3E%3Cg transform='translate(96 116) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%23b91c1c' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3Cg transform='translate(52 116) rotate(0)'%3E%3Crect x='-15' y='-8' width='30' height='16' rx='4' fill='%231d4ed8' stroke='%230f172a' stroke-width='1'/%3E%3Crect x='3' y='-5.5' width='4.5' height='11' rx='1' fill='%23dbeafe'/%3E%3Crect x='-12' y='-5.5' width='3.5' height='11' rx='1' fill='%23bfdbfe'/%3E%3Crect x='13.2' y='-6.5' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3Crect x='13.2' y='3.3' width='1.7' height='3.2' rx='0.6' fill='%23fde68a'/%3E%3C/g%3E%3C/svg%3E"
+  },
+  {
+    "id": "quiz_t6_s33",
+    "statement_id": "T06_S33",
+    "section_num": 10,
+    "question_es": "Al aproximarse a un paso a nivel cuyas barreras están en movimiento para cerrarse, ¿qué debe hacer el conductor?",
+    "question_ru": "При приближении к ж/д переезду, шлагбаумы которого начали опускаться, что обязан сделать водитель?",
+    "options_es": [
+      "Acelerar para despejar el paso a nivel antes de que las barreras completen el descenso.",
+      "Hacer sonar el claxon y cruzar con precaución si todavía no se ve acercarse el tren.",
+      "Detenerse en su carril sin penetrar en el paso a nivel."
+    ],
+    "options_ru": [
+      "Ускориться, чтобы проехать переезд до полного опускания шлагбаумов.",
+      "Посигналить и осторожно проехать, если поезд еще не виден.",
+      "Остановиться в своей полосе, не въезжая на переезд."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Está terminantemente prohibido penetrar en un paso a nivel cuando las barreras o semibarreras estén cerradas o en movimiento, o cuando el semáforo rojo lo prohíba.",
+    "explanation_ru": "Запрещено выезжать на пути, если шлагбаумы закрыты ИЛИ находятся в движении (начинают опускаться или подниматься).",
+    "trap_warning": "Движение шлагбаума (даже если он только шевельнулся) категорически запрещает въезд на рельсы!",
+    "linguistic_focus": "Prohibición taxativa: 'ningún usuario deberá penetrar cuyas barreras estén cerradas o en movimiento'.",
+    "vocabulary_hints": [
+      {
+        "word": "barreras en movimiento",
+        "ru": "шлагбаумы в движении"
+      },
+      {
+        "word": "cruce sin demora",
+        "ru": "пересечение путей без задержек"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s34",
+    "statement_id": "T06_S34",
+    "section_num": 10,
+    "question_es": "Si un vehículo queda inmovilizado por avería sobre las vías férreas de un paso a nivel, ¿cuál es la primera medida que debe tomar el conductor?",
+    "question_ru": "Если автомобиль заглох на путях железнодорожного переезда, какое первое действие обязан предпринять водитель?",
+    "options_es": [
+      "Desalojar rápidamente a todos los ocupantes del vehículo fuera de las vías.",
+      "Intentar arrancar el motor repetidamente durante varios minutos.",
+      "Colocar los triángulos de preseñalización a 50 metros sobre las vías del tren."
+    ],
+    "options_ru": [
+      "Быстро высадить (эвакуировать) всех пассажиров автомобиля за пределы путей.",
+      "Пытаться непрерывно заводить мотор в течение нескольких минут.",
+      "Пойти выставлять знаки аварийной остановки на рельсы за 50 метров."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La primera obligación ineludible es el rápido desalojo de los ocupantes para poner a salvo sus vidas. Después se intentará dejar el paso expedito y avisar a los maquinistas.",
+    "explanation_ru": "Первое и безусловное действие — спасение жизней: немедленно высадить всех пассажиров из машины и отвести от путей!",
+    "trap_warning": "Человеческая жизнь всегда важнее автомобиля: сначала высадка людей, потом попытки толкать машину!",
+    "linguistic_focus": "Prioridad de salvamento: 'rápido desalojo de los ocupantes del vehículo y dejar el paso expedito'.",
+    "vocabulary_hints": [
+      {
+        "word": "rápido desalojo",
+        "ru": "быстрая высадка/эвакуация"
+      },
+      {
+        "word": "dejar el paso expedito",
+        "ru": "освободить путь"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s35",
+    "statement_id": "T06_S35",
+    "section_num": 11,
+    "question_es": "En un túnel con un solo carril para cada sentido de circulación, ¿qué maniobras están expresamente prohibidas?",
+    "question_ru": "В тоннеле с одной полосой для каждого направления движения, какие маневры категорически запрещены?",
+    "options_es": [
+      "Adelantar y cambiar el sentido de la marcha, estando permitida la parada en el arcén.",
+      "Parar, estacionar, cambiar de sentido, dar marcha atrás y adelantar.",
+      "Circular con alumbrado de cruce de día y detenerse por avería mecánica en el interior."
+    ],
+    "options_ru": [
+      "Обгон и разворот, при этом остановка на обочине разрешена.",
+      "Остановка, стоянка, разворот, движение задним ходом и обгон.",
+      "Движение с ближним светом днем и вынужденная остановка при поломке внутри."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En túneles rige la prohibición rigurosa de parar, estacionar, cambiar el sentido, marcha atrás y adelantar si sólo hay un carril por sentido. Además es obligatorio encender la luz de cruce.",
+    "explanation_ru": "В тоннелях запрещены остановка, стоянка, разворот, задний ход и обгон (если по одной полосе). Ближний свет фар обязателен всегда.",
+    "trap_warning": "В тоннеле с 1 полосой запрещены ВСЕ маневры, меняющие траекторию или направление движения!",
+    "linguistic_focus": "Catálogo de prohibiciones en túnel: 'prohibición de parar, estacionar, cambiar el sentido, marcha hacia atrás y adelantar'.",
+    "vocabulary_hints": [
+      {
+        "word": "cambiar el sentido de la marcha",
+        "ru": "разворот на 180 градусов"
+      },
+      {
+        "word": "marchar hacia atrás",
+        "ru": "движение задним ходом"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s36",
+    "statement_id": "T06_S36",
+    "section_num": 11,
+    "question_es": "Dentro de un túnel, cuando no se pretenda adelantar, ¿qué distancia mínima de seguridad debe mantener un turismo con el vehículo que le precede?",
+    "question_ru": "Внутри тоннеля, если водитель не намерен совершать обгон, какую минимальную дистанцию безопасности обязан держать легковой автомобиль?",
+    "options_es": [
+      "50 metros o un intervalo de 2 segundos.",
+      "Al menos 100 metros o un intervalo mínimo de 4 segundos.",
+      "La distancia suficiente para no colisionar en frenazo, sin cifra fija."
+    ],
+    "options_ru": [
+      "50 метров или интервал 2 секунды.",
+      "Не менее 100 метров или временной интервал не менее 4 секунд.",
+      "Достаточную дистанцию, чтобы не врезаться, без точной цифры."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En túneles la distancia de seguridad está cuantificada por ley: mínimo 100 metros (4 segundos) para vehículos de hasta 3.500 kg, y mínimo 150 metros (6 segundos) para vehículos de más de 3.500 kg.",
+    "explanation_ru": "В тоннелях закон устанавливает жесткую дистанцию: для легковых авто — минимум 100 метров (4 секунды); для грузовиков >3,5 т — минимум 150 метров (6 секунд).",
+    "trap_warning": "Вне тоннеля дистанция в метрах не фиксирована, а ВНУТРИ ТОННЕЛЯ — жестко 100 метров для легковых авто!",
+    "linguistic_focus": "Cuantificación métrica reforzada en túneles: 'al menos 100 metros o un intervalo mínimo de cuatro segundos'.",
+    "vocabulary_hints": [
+      {
+        "word": "distancia en túnel: 100 m",
+        "ru": "дистанция в тоннеле 100 метров"
+      },
+      {
+        "word": "intervalo de 4 segundos",
+        "ru": "интервал 4 секунды"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s37",
+    "statement_id": "T06_S37",
+    "section_num": 11,
+    "question_es": "Si se produce un incendio en el vehículo dentro de un túnel y no es posible continuar la marcha, ¿qué debe hacer el conductor con las llaves y las puertas?",
+    "question_ru": "Если в автомобиле внутри тоннеля начался пожар и ехать дальше невозможно, что обязан сделать водитель с ключами и дверями?",
+    "options_es": [
+      "Cerrar el coche con llave y bloquear puertas para evitar robos.",
+      "Dejar las llaves puestas y las puertas abiertas sin seguro, apagar el motor y huir al refugio.",
+      "Llevarse las llaves consigo para que nadie pueda mover el coche."
+    ],
+    "options_ru": [
+      "Запереть автомобиль на ключ и заблокировать двери от кражи.",
+      "Оставить ключи в замке и двери незапертыми, заглушить мотор и бежать к убежищу.",
+      "Забрать ключи с собой, чтобы никто не мог сдвинуть автомобиль."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En incendio en túnel es vital dejar las llaves puestas y las puertas abiertas sin seguro para que los equipos de rescate y bomberos puedan desplazar el vehículo. Los ocupantes huyen a pie hacia la salida o refugio en sentido contrario al fuego.",
+    "explanation_ru": "При пожаре в тоннеле ключи ОСТАВЛЯЮТ В ЗАМКЕ, а двери НЕ ЗАПИРАЮТ, чтобы пожарные могли убрать машину с дороги. Люди бегут от огня к выходу.",
+    "trap_warning": "Ловушка экзамена: закрыть машину на ключ при пожаре в тоннеле категорически ЗАПРЕЩЕНО!",
+    "linguistic_focus": "Protocolo contra incendios en túnel: 'dejará la llave puesta y las puertas abiertas... en sentido contrario al fuego'.",
+    "vocabulary_hints": [
+      {
+        "word": "dejar la llave puesta",
+        "ru": "оставить ключ в замке зажигания"
+      },
+      {
+        "word": "puertas abiertas sin seguro",
+        "ru": "незапертые двери"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t6_s38",
+    "statement_id": "T06_S38",
+    "section_num": 11,
+    "question_es": "Cuando un conductor queda inmovilizado dentro de un túnel debido a una retención o atasco de tráfico, ¿debe abandonar el vehículo?",
+    "question_ru": "Когда водитель остановился внутри тоннеля из-за пробки (затора движения), должен ли он покидать автомобиль?",
+    "options_es": [
+      "Sí, los ocupantes deben salir a pie hacia la salida más próxima.",
+      "No, permanecerán dentro tras apagar el motor y dejar encendidas posición y emergencia.",
+      "Sí, para avisar desde el poste de socorro SOS más cercano."
+    ],
+    "options_ru": [
+      "Да, пассажиры должны выйти и пешком идти к ближайшему выходу.",
+      "Нет, оставаться внутри, заглушив мотор и оставив габариты и аварийную сигнализацию.",
+      "Да, чтобы сообщить о заторе через ближайший пост SOS."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Si la inmovilización es por tráfico (atasco), NO se abandona el vehículo por seguridad. Se debe apagar el motor para no acumular monóxido de carbono tóxico y mantener las luces de posición.",
+    "explanation_ru": "При пробке выходить из машины в тоннеле ЗАПРЕЩЕНО. Водитель глушит двигатель (чтобы не отравиться выхлопными газами) и оставляет габариты.",
+    "trap_warning": "Различие DGT: при пожаре/аварии машину покидают, при заторе/пробке — остаются внутри и глушат двигатель!",
+    "linguistic_focus": "Conducta en retención: 'no deberán abandonar el vehículo; apagará el motor y mantendrá luces de posición'.",
+    "vocabulary_hints": [
+      {
+        "word": "necesidades de la circulación (atasco)",
+        "ru": "затор / дорожная пробка"
+      },
+      {
+        "word": "no abandonar el vehículo",
+        "ru": "не покидать автомобиль"
+      }
+    ],
+    "is_trap": false
+  }
+]

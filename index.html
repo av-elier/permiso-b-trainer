@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>DGT Permiso B — Gamified Conductor Pro</title>
+    <link rel="stylesheet" href="app.css?v=3.1">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+    <!-- Header & Gamification Bar -->
+    <header>
+        <div class="brand">
+            <div class="brand-badge">B</div>
+            <div class="brand-title">
+                <h1>Conductor Pro: Permiso B</h1>
+                <p>Simulador de examen tipo DGT</p>
+            </div>
+        </div>
+
+        <div class="gamification-stats">
+            <div class="stat-item stat-item-level">
+                <span class="level-badge" id="header-level-badge">Nivel 1</span>
+                <span class="stat-text" id="header-level-title">🔰 Novato (L)</span>
+            </div>
+            <div class="stat-item stat-item-xp">
+                <span>⚡</span>
+                <span id="header-xp">120 XP</span>
+                <div class="xp-bar-container" id="header-xp-bar-container" title="120 / 150 XP (Nivel 1)">
+                    <div class="xp-bar-fill" id="header-xp-bar-fill" style="width: 80%;"></div>
+                </div>
+            </div>
+            <div class="stat-item stat-item-streak">
+                <span>🔥</span>
+                <span id="header-streak">3 días</span>
+            </div>
+            <button class="header-icon-btn" id="btn-open-telemetry-modal" title="Estadísticas, progreso y exportación JSON" aria-label="Abrir estadísticas y telemetría" aria-haspopup="dialog">📊</button>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="tab-nav">
+        <button class="tab-btn active" data-tab="topics">
+            <span class="tab-icon">🗺️</span>
+            <span class="tab-label">Ruta de Temas</span>
+            <span class="tab-label-short">Temas</span>
+        </button>
+        <button class="tab-btn" data-tab="quiz">
+            <span class="tab-icon">📋</span>
+            <span class="tab-label">Examen DGT</span>
+            <span class="tab-label-short">Examen</span>
+        </button>
+        <button class="tab-btn" data-tab="glossary">
+            <span class="tab-icon">📚</span>
+            <span class="tab-label">Glosario</span>
+            <span class="tab-label-short">Glosario</span>
+        </button>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="app-container">
+
+        <!-- 1. Topics Tab -->
+        <section id="tab-topics" class="tab-content active">
+            <div style="margin-bottom: 24px;">
+                <h2 style="font-size: 24px; font-weight: 800; color: #fff;">База знаний Permiso B</h2>
+                <p style="color: var(--text-muted); font-size: 14px;">
+                    Программа экзамена DGT: 14 структурированных тем. Текст на испанском, перевод скрыт и открывается при удерживании кнопки 🇷🇺.
+                </p>
+                <p style="color: var(--text-muted); font-size: 12px; margin-top: 4px;">
+                    App independiente para practicar como en el examen real. Sin relación con la DGT: las preguntas son de práctica, no las oficiales.
+                </p>
+            </div>
+
+            <!-- Daily Mission Hero (10 questions) + secondary Stream Infinito launch -->
+            <div class="stream-hero-card mission-hero-card" id="hero-stream-card">
+                <div class="shc-icon" id="hero-mission-icon">🎯</div>
+                <div class="shc-body">
+                    <div class="shc-badge" id="hero-mission-badge">MISIÓN DE HOY</div>
+                    <h3 class="shc-title" id="hero-mission-title">Misión de Hoy · 10 preguntas (~6 min)</h3>
+                    <p class="shc-desc" id="hero-mission-desc">
+                        10 preguntas elegidas para ti: tus fallos pendientes, los temas que van atrasados y 2 retos sin traducción.
+                    </p>
+                    <div class="mission-breakdown" id="mission-breakdown" aria-live="polite"></div>
+                    <div class="mission-hero-actions">
+                        <button class="btn-primary shc-btn" id="btn-launch-daily-mission">
+                            Empezar misión ➔
+                        </button>
+                        <button class="btn-secondary mission-stream-btn" id="btn-launch-stream-hero">
+                            ⚡ Stream Infinito
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3-Axis Readiness Widget (Preparación Real DGT) -->
+            <div class="readiness-widget" id="readiness-widget">
+                <div class="rw-header">
+                    <span class="rw-title">🎯 Preparación Real DGT</span>
+                    <span class="rw-sub" id="readiness-axes-summary">3 ejes · objetivo de examen</span>
+                </div>
+                <div class="rw-axes">
+                    <div class="rw-axis" id="readiness-axis-coverage" data-axis="coverage" data-target="85">
+                        <div class="rw-axis-head">
+                            <span class="rw-axis-label">Cobertura fría</span>
+                            <span class="rw-axis-value" id="readiness-coverage-value">0%</span>
+                        </div>
+                        <div class="rw-bar" aria-hidden="true">
+                            <div class="rw-bar-fill" id="readiness-coverage-fill"></div>
+                            <div class="rw-bar-target" style="left: 85%;" title="Objetivo: 85%"></div>
+                        </div>
+                        <div class="rw-axis-foot">
+                            <span id="readiness-coverage-detail">0 / 532 preguntas vistas</span>
+                            <span class="rw-target-label">Objetivo 85%</span>
+                        </div>
+                    </div>
+                    <div class="rw-axis" id="readiness-axis-accuracy" data-axis="accuracy" data-target="90">
+                        <div class="rw-axis-head">
+                            <span class="rw-axis-label">Precisión en frío</span>
+                            <span class="rw-axis-value" id="readiness-accuracy-value">—</span>
+                        </div>
+                        <div class="rw-bar" aria-hidden="true">
+                            <div class="rw-bar-fill" id="readiness-accuracy-fill"></div>
+                            <div class="rw-bar-target" style="left: 90%;" title="Objetivo: 90%"></div>
+                        </div>
+                        <div class="rw-axis-foot">
+                            <span id="readiness-accuracy-detail">Sin respuestas en frío todavía</span>
+                            <span class="rw-target-label">Objetivo 90%</span>
+                        </div>
+                    </div>
+                    <div class="rw-axis" id="readiness-axis-independence" data-axis="independence" data-target="85">
+                        <div class="rw-axis-head">
+                            <span class="rw-axis-label">Autonomía sin 🇷🇺</span>
+                            <span class="rw-axis-value" id="readiness-independence-value">—</span>
+                        </div>
+                        <div class="rw-bar" aria-hidden="true">
+                            <div class="rw-bar-fill" id="readiness-independence-fill"></div>
+                            <div class="rw-bar-target" style="left: 85%;" title="Objetivo: 85%"></div>
+                        </div>
+                        <div class="rw-axis-foot">
+                            <span id="readiness-independence-detail">Sin respuestas en frío todavía</span>
+                            <span class="rw-target-label">Objetivo 85%</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="rw-note">
+                    Progreso real contra los objetivos del examen, eje por eje. No hay veredicto automático: cada barra se mide por separado.
+                    Precisión y autonomía cuentan como «en objetivo» a partir de 30 respuestas en frío (un examen oficial).
+                </p>
+            </div>
+
+            <!-- Quick-Practice Strip (3 bite-sized modes, one tap away from the Ruta de Temas) -->
+            <div class="quick-modes-bar" id="quick-modes-bar" role="group" aria-label="Práctica rápida">
+                <button class="quick-mode-btn" id="btn-quick-stream" title="Preguntas infinitas adaptadas a tu ritmo">
+                    ⚡ Stream Infinito
+                </button>
+                <button class="quick-mode-btn" id="btn-quick-mistakes" title="Repasa tus fallos pendientes de todos los temas">
+                    ⚠️ Mis Fallos
+                    <span class="mistakes-count-badge zero-errors" id="mistakes-count-badge" title="Fallos pendientes">0</span>
+                </button>
+                <button class="quick-mode-btn" id="btn-quick-cifras" title="12 preguntas de cifras y plazos contra el reloj">
+                    🔢 Cifras y Plazos (3 min)
+                </button>
+            </div>
+
+            <div class="grid-topics" id="topics-grid">
+                <!-- Injected via app.js -->
+            </div>
+        </section>
+
+        <!-- 2. Quiz & Trap Hunter Tab -->
+        <section id="tab-quiz" class="tab-content">
+            <div style="margin-bottom: 16px; text-align: center;">
+                <h2 style="font-size: 24px; font-weight: 800; color: #fff;">Тренажер вопросов DGT</h2>
+                <p style="color: var(--text-muted); font-size: 14px;">
+                    Вопросы на чистом испанском языке. Перевод скрыт для языкового погружения — удерживайте флажок 🇷🇺, чтобы подсмотреть.
+                </p>
+            </div>
+
+            <div id="quiz-container">
+                <!-- Injected via app.js -->
+            </div>
+        </section>
+
+        <!-- 4. Glossary Tab -->
+        <section id="tab-glossary" class="tab-content">
+            <div style="margin-bottom: 16px;">
+                <h2 style="font-size: 24px; font-weight: 800; color: #fff;">Glosario Jurídico DGT · Permiso B</h2>
+                <p style="color: var(--text-muted); font-size: 14px;">
+                    Términos clave del examen oficial y tu mazo personal de palabras con mayor fricción.
+                </p>
+            </div>
+
+            <div class="glossary-filter-bar" id="glossary-filter-bar">
+                <div class="glossary-filter-pills">
+                    <button class="glossary-filter-pill active" id="btn-glossary-filter-all" data-glossary-filter="all">
+                        📚 Todos
+                    </button>
+                    <button class="glossary-filter-pill" id="btn-glossary-filter-weak" data-glossary-filter="weak">
+                        🔥 Mis palabras difíciles (<span id="weak-words-count">0</span>)
+                    </button>
+                </div>
+                <button class="btn-primary btn-sm glossary-drill-btn" id="btn-start-flashcard-drill">
+                    🃏 Practicar tarjetas
+                </button>
+            </div>
+
+            <div class="glossary-search-bar">
+                <input type="text" id="glossary-search" class="glossary-input" placeholder="🔍 Buscar término en español, traducción o categoría (ej.: glorieta, adelantamiento, luces)...">
+            </div>
+
+            <div class="glossary-grid" id="glossary-grid">
+                <!-- Injected via app.js -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Topic Reader Modal -->
+    <div id="reader-modal" class="reader-modal">
+        <div class="reader-content">
+            <div class="reader-header">
+                <div>
+                    <h2 id="reader-title" style="font-size: 18px; color: #fff; margin: 0;"></h2>
+                    <p id="reader-subtitle" style="font-size: 12px; color: var(--primary); margin: 0;"></p>
+                </div>
+                <button class="close-btn" id="close-reader">✕</button>
+            </div>
+            <div id="reader-body" class="reader-body">
+                <!-- Lesson content injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Canvas Simulator Modal (Laboratorio de Prioridad) — contextual entry points only;
+         z-index 1200 keeps it above #reader-modal when opened from inside a lesson -->
+    <div id="simulator-modal" class="reader-modal" role="dialog" aria-modal="true" aria-label="Laboratorio de Prioridad DGT">
+        <div class="reader-content simulator-modal-content">
+            <div class="reader-header">
+                <div>
+                    <h2 style="font-size: 18px; color: #fff; margin: 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                        Laboratorio de Prioridad DGT
+                        <span class="badge" style="background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3); font-size: 11px; padding: 2px 8px; border-radius: 999px;">Тренажер маневров</span>
+                    </h2>
+                    <p style="font-size: 12px; color: var(--text-muted); margin: 0;">
+                        Интерактивный разбор 10 ключевых дорожных ситуаций и ловушек DGT. Определяйте очередность проезда прямо на схеме перекрестка.
+                    </p>
+                </div>
+                <button class="close-btn" id="close-simulator-modal" aria-label="Cerrar simulador">✕</button>
+            </div>
+            <div class="reader-body simulator-modal-body">
+                <div class="simulator-toolbar">
+                    <button id="btn-random-scenario" class="btn-secondary" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; font-size: 13px; font-weight: 600;">
+                        <span>🎲 Caso Aleatorio</span>
+                    </button>
+                    <button id="btn-hint-scenario" class="btn-secondary" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; font-size: 13px; font-weight: 600; color: #fbbf24; border-color: rgba(245, 158, 11, 0.35); background: rgba(245, 158, 11, 0.12);">
+                        <span>💡 Pista DGT</span>
+                    </button>
+                </div>
+
+                <!-- Scenario Category Filters -->
+                <div class="scenario-category-bar" style="display: flex; gap: 6px; margin-bottom: 12px; overflow-x: auto; padding-bottom: 4px;">
+                    <button class="cat-pill active" data-cat="all">Все ситуации (10)</button>
+                    <button class="cat-pill" data-cat="intersections">🚦 Перекрестки и знаки</button>
+                    <button class="cat-pill" data-cat="roundabouts">🔄 Круговое движение</button>
+                    <button class="cat-pill" data-cat="emergencies">🚑 Спецслужбы и парковка</button>
+                    <button class="cat-pill" data-cat="slopes">⛰️ Уклон и узкие участки</button>
+                </div>
+
+                <div class="canvas-wrapper">
+                    <div class="canvas-container">
+                        <canvas id="roadCanvas" width="600" height="600"></canvas>
+                    </div>
+
+                    <div class="canvas-controls">
+                        <div class="scenario-tabs">
+                            <button class="scenario-btn active" data-scenario="0" data-cat="intersections">Перекресток без знаков</button>
+                            <button class="scenario-btn" data-scenario="1" data-cat="roundabouts">Круг (Glorieta: съезд)</button>
+                            <button class="scenario-btn" data-scenario="2" data-cat="intersections">Знаки STOP и Ceda</button>
+                            <button class="scenario-btn" data-scenario="3" data-cat="slopes">Уклон ≥ 7%</button>
+                            <button class="scenario-btn" data-scenario="4" data-cat="intersections">Vía sin pavimentar</button>
+                            <button class="scenario-btn" data-scenario="5" data-cat="emergencies">Incorporación (Парковка)</button>
+                            <button class="scenario-btn" data-scenario="6" data-cat="emergencies">Ambulancia V-1</button>
+                            <button class="scenario-btn" data-scenario="7" data-cat="intersections">Tranvía sobre raíles</button>
+                            <button class="scenario-btn" data-scenario="8" data-cat="slopes">Estrechamiento (Autobús)</button>
+                            <button class="scenario-btn" data-scenario="9" data-cat="roundabouts">Glorieta: Entrada</button>
+                        </div>
+
+                        <h3 id="scenario-title" style="font-size: 18px; color: var(--primary); margin-bottom: 8px;"></h3>
+                        <p id="scenario-desc" style="font-size: 13px; margin-bottom: 16px;"></p>
+
+                        <div style="margin-bottom: 12px; font-size: 13px; font-weight: 600; color: #cbd5e1;">
+                            ¿Quién pasa primero? (Нажимайте на автомобили на холсте):
+                        </div>
+                        <div id="vehicle-buttons">
+                            <!-- Injected via canvas_simulator.js -->
+                        </div>
+
+                        <div id="canvas-feedback" class="feedback-box info">
+                            Нажимайте прямо на автомобили на холсте в порядке очередности их движения.
+                        </div>
+
+                        <div style="margin-top: 16px; display: flex; gap: 10px;">
+                            <button class="btn-secondary" id="btn-reset-canvas">Сбросить выбор 🔄</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Telemetry & Export Modal (opened from the 📊 header button) -->
+    <div id="telemetry-modal" class="reader-modal" role="dialog" aria-modal="true" aria-label="Estadísticas y telemetría">
+        <div class="reader-content telemetry-modal-content">
+            <div class="reader-header">
+                <div>
+                    <h2 style="font-size: 18px; color: #fff; margin: 0;">Дашборд продакт-менеджера / Аналитика сессии</h2>
+                    <p style="font-size: 12px; color: var(--text-muted); margin: 0;">
+                        Телеметрия действий в реальном времени: отслеживание запросов слов, времени удержания переводов и слабых мест.
+                    </p>
+                </div>
+                <button class="close-btn" id="close-telemetry-modal" aria-label="Cerrar estadísticas">✕</button>
+            </div>
+            <div class="reader-body telemetry-modal-body">
+                <!-- KPI Cards -->
+                <div class="telemetry-metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-label">Всего событий</div>
+                        <div class="metric-value" id="metric-total-events">0</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Точность тестов</div>
+                        <div class="metric-value" id="metric-accuracy">0%</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Индекс автономности (без перевода)</div>
+                        <div class="metric-value" id="metric-independence" style="color:#10b981;">100%</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Подсмотрено переводов</div>
+                        <div class="metric-value" id="metric-peeks-count" style="color:#f59e0b;">0</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Попыток симулятора</div>
+                        <div class="metric-value" id="metric-canvas-attempts">0</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Время в сессии</div>
+                        <div class="metric-value" id="metric-duration">0 мин</div>
+                    </div>
+                </div>
+
+                <!-- Detailed Pain Points Grid -->
+                <div class="telemetry-pain-grid">
+                    <!-- Word Lookup Friction -->
+                    <div class="telemetry-panel">
+                        <h3 style="font-size: 16px; color: var(--primary); margin-bottom: 12px;">
+                            🔍 Самые частые запросы слов (Языковые барьеры)
+                        </h3>
+                        <div id="top-queried-words">
+                            <!-- Injected via app.js -->
+                        </div>
+                    </div>
+
+                    <!-- Topic Error Distribution -->
+                    <div class="telemetry-panel">
+                        <h3 style="font-size: 16px; color: var(--danger); margin-bottom: 12px;">
+                            ⚠️ Темы с наибольшим числом ошибок
+                        </h3>
+                        <div id="top-error-topics">
+                            <!-- Injected via app.js -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Raw results by topic: data for self-assessment, no readiness verdict -->
+                <div class="topic-results-card">
+                    <h3 style="font-size: 16px; color: var(--primary); margin-bottom: 8px;">
+                        Результаты по темам (сырые данные)
+                    </h3>
+                    <p style="color: var(--text-muted); font-size: 13px; margin-bottom: 12px;">
+                        Счетчики ответов по каждой теме: за все время, с первой попытки и за последние окна. Здесь нет вердикта «готов / не готов» — скачайте JSON и оцените доказательства самостоятельно.
+                    </p>
+                    <div class="log-table-container">
+                        <table class="log-table topic-results-table">
+                            <thead>
+                                <tr>
+                                    <th>Tema</th>
+                                    <th class="num">Изучено</th>
+                                    <th class="num">Все ответы</th>
+                                    <th class="num">С 1-й попытки</th>
+                                    <th class="num" id="topic-results-recent-answers-label">Последние 10</th>
+                                    <th class="num" id="topic-results-recent-days-label">За 7 дней</th>
+                                    <th class="num">Экзамен</th>
+                                    <th>Последний ответ</th>
+                                </tr>
+                            </thead>
+                            <tbody id="topic-results-table-body">
+                                <!-- Injected via app.js -->
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="telemetry-actions" style="margin: 16px 0 0;">
+                        <button class="btn-primary" id="btn-export-topic-results">
+                            Скачать результаты по темам (JSON)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="telemetry-actions">
+                    <button class="btn-primary" id="btn-export-telemetry">
+                        <span>📥</span> Скачать полный лог сессии (JSON)
+                    </button>
+                    <button class="btn-secondary" id="btn-reset-telemetry">
+                        <span>🗑️</span> Сбросить статистику
+                    </button>
+                </div>
+
+                <!-- Live Events Table (collapsed: technical debugging view) -->
+                <details class="telemetry-debug-details" id="telemetry-debug-details">
+                    <summary>⚙️ Registro técnico de eventos (depuración)</summary>
+                    <div class="log-table-container">
+                        <table class="log-table">
+                            <thead>
+                                <tr>
+                                    <th style="width: 120px;">Время</th>
+                                    <th style="width: 180px;">Тип события</th>
+                                    <th>Детали полезной нагрузки (Payload)</th>
+                                </tr>
+                            </thead>
+                            <tbody id="log-table-body">
+                                <!-- Injected via app.js -->
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stream Mode Stats & Mastery Radar Modal -->
+    <div id="stream-stats-modal" class="reader-modal">
+        <div class="reader-content stream-stats-content">
+            <div class="reader-header">
+                <div>
+                    <h2 style="font-size: 18px; color: #fff; margin: 0;">📊 Прогресс и Радар тем (Stream Infinito)</h2>
+                    <p style="font-size: 12px; color: var(--primary); margin: 0;">Адаптивная статистика освоения 532 вопросов DGT</p>
+                </div>
+                <button class="close-btn" id="close-stream-stats">✕</button>
+            </div>
+            <div id="stream-stats-body" class="reader-body">
+                <!-- Injected dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Personal Weak-Words Flashcard Drill Modal -->
+    <div id="flashcard-drill-modal" class="reader-modal">
+        <div class="reader-content flashcard-modal-content">
+            <div class="reader-header">
+                <div>
+                    <h2 id="flashcard-modal-title" style="font-size: 18px; color: #fff; margin: 0;">🃏 Practicar tarjetas · Mis palabras difíciles</h2>
+                    <p id="flashcard-modal-subtitle" style="font-size: 12px; color: var(--primary); margin: 0;">Primero piensa el significado en español · Revela 🇷🇺 solo al comprobar</p>
+                </div>
+                <button class="close-btn" id="close-flashcard-drill" aria-label="Cerrar">✕</button>
+            </div>
+            <div id="flashcard-drill-body" class="reader-body flashcard-drill-body">
+                <!-- Injected dynamically via app.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Level Up Celebration Modal -->
+    <div id="level-up-modal" class="level-up-modal">
+        <div class="level-up-card">
+            <div class="level-up-confetti">🎉 ⚡ 🚗 🏆</div>
+            <div class="level-up-badge-large" id="level-up-badge">NIVEL 2</div>
+            <h2 style="color:#fff; margin:8px 0 4px; font-size:22px;">¡SUBIDA DE NIVEL!</h2>
+            <p style="color:#94a3b8; font-size:13px; margin:0 0 14px;">Has avanzado en tu preparación hacia el Permiso B:</p>
+            <div class="level-up-title-box">
+                <span class="level-up-icon" id="level-up-icon" style="font-size:32px;">🚗</span>
+                <div style="text-align:left;">
+                    <h3 id="level-up-title" style="margin:0; font-size:17px; color:#38bdf8;">Alumno Práctico</h3>
+                    <div style="font-size:12px; color:#cbd5e1; margin-top:2px;" id="level-up-desc">Desbloqueas más seguridad en las normas del RGC</div>
+                </div>
+            </div>
+            <div style="margin:14px 0 18px; background:rgba(30,41,59,0.8); border-radius:8px; padding:10px 14px; font-size:12px; color:#94a3b8;">
+                XP total acumulado: <strong id="level-up-xp" style="color:#fbbf24;">150 XP</strong>
+            </div>
+            <button class="btn-primary" id="btn-close-level-up" style="width:100%; justify-content:center; padding:12px; font-weight:800; font-size:15px;">
+                ¡Continuar aprendiendo! ➔
+            </button>
+        </div>
+    </div>
+
+    <!-- Global Floating Tooltip for Interactive Vocabulary -->
+    <div id="global-tooltip"></div>
+
+    <!-- Scripts -->
+    <script src="data.js?v=3.1"></script>
+    <script src="telemetry.js?v=3.1"></script>
+    <script src="canvas_simulator.js?v=3.1"></script>
+    <script src="app.js?v=3.1"></script>
+</body>
+</html>

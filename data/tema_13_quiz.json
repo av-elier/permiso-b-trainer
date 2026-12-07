@@ -1,0 +1,1256 @@
+[
+  {
+    "id": "quiz_t13_s01",
+    "statement_id": "T13_S01",
+    "section_num": 1,
+    "question_es": "¿Cuál es el objetivo primordial de la conducción preventiva o defensiva?",
+    "question_ru": "Какова основная цель защитного (превентивного) вождения?",
+    "options_es": [
+      "Anticipar peligros del entorno o ajenos para evitar accidentes.",
+      "Llegar al destino en el menor tiempo posible circulando preferentemente por el carril izquierdo.",
+      "Mantener siempre una velocidad inferior a la mínima reglamentaria para reducir riesgos."
+    ],
+    "options_ru": [
+      "Заранее предвидеть опасности среды или других участников, чтобы избежать ДТП.",
+      "Добраться до цели за минимальное время, двигаясь преимущественно по левой полосе.",
+      "Всегда ехать ниже минимальной скорости для снижения дорожных рисков."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La conducción preventiva se fundamenta en la anticipación activa de los peligros del tráfico para tener margen de reacción y no depender de la suerte.",
+    "explanation_ru": "Главная цель защитного вождения — предвидеть опасность заранее и реагировать вовремя, исключая фактор неожиданности.",
+    "trap_warning": "Защитное вождение — это предвидение и безопасность, а не скорость или агрессия!",
+    "linguistic_focus": "Conducción preventiva: anticipar peligros y adaptar el comportamiento para evitar siniestros.",
+    "vocabulary_hints": [
+      {
+        "word": "conducción preventiva",
+        "ru": "защитное вождение"
+      },
+      {
+        "word": "anticipar peligros",
+        "ru": "предвидеть опасности"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s02",
+    "statement_id": "T13_S02",
+    "section_num": 1,
+    "question_es": "Dentro de las técnicas de visión de la conducción preventiva, ¿hacia dónde debe dirigir preferentemente la mirada el conductor?",
+    "question_ru": "В рамках техники обзора при защитном вождении, куда водитель должен преимущественно направлять взгляд?",
+    "options_es": [
+      "Hacia el parachoques trasero del vehículo que circula inmediatamente delante.",
+      "Hacia el borde derecho de la calzada fijando la vista en la línea del arcén.",
+      "Lejos hacia el horizonte (15 a 20 segundos por delante)."
+    ],
+    "options_ru": [
+      "На задний бампер автомобиля, движущегося непосредственно впереди.",
+      "На правый край проезжей части, фиксируя взгляд на линии обочины.",
+      "Далеко к горизонту (на 15–20 секунд вперед)."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Mirar a lo lejos (15 a 20 segundos hacia adelante) permite ver retenciones, peatones y curvas con antelación, dando tiempo a frenar con suavidad.",
+    "explanation_ru": "Правило DGT: смотреть вдаль на 15–20 секунд вперед, а не утыкаться взглядом в бампер передней машины!",
+    "trap_warning": "Ловушка: никогда не фиксируйте взгляд только на машине впереди — смотрите на 15–20 секунд вперед!",
+    "linguistic_focus": "Técnica de visión: mirar a lo lejos (15-20 segundos hacia adelante).",
+    "vocabulary_hints": [
+      {
+        "word": "mirar a lo lejos",
+        "ru": "смотреть вдаль"
+      },
+      {
+        "word": "15 a 20 segundos",
+        "ru": "15–20 секунд вперед"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s03",
+    "statement_id": "T13_S03",
+    "section_num": 1,
+    "question_es": "¿Con qué frecuencia aproximada debe observar los retrovisores un conductor mientras circula por una vía urbana congestionada?",
+    "question_ru": "С какой примерной частотой водитель должен контролировать зеркала при движении по загруженной городской улице?",
+    "options_es": [
+      "Cada dos o tres minutos en vías urbanas y al iniciar maniobras de estacionamiento.",
+      "Cuando se escuche una sirena o se vaya a realizar un adelantamiento en carretera.",
+      "Cada 5 a 10 segundos y antes de frenar o maniobrar."
+    ],
+    "options_ru": [
+      "Каждые две-три минуты на городских улицах и при начале парковки.",
+      "Когда слышна сирена или планируется обгон на загородной дороге.",
+      "Каждые 5–10 секунд и перед торможением или маневром."
+    ],
+    "correct_index": 2,
+    "explanation_es": "En ciudad el entorno es muy dinámico (motos, peatones, bicis). Se deben mirar los espejos cada 5-10 segundos y antes de cualquier frenada.",
+    "explanation_ru": "В городе зеркала проверяют каждые 5–10 секунд (на трассе каждые 10–15 секунд), и ВСЕГДА перед торможением!",
+    "trap_warning": "Частота зеркал: в городе каждые 5–10 секунд; на трассе каждые 10–15 секунд!",
+    "linguistic_focus": "Retrovisores en ciudad: consultar cada 5 a 10 segundos y antes de frenar.",
+    "vocabulary_hints": [
+      {
+        "word": "cada 5 a 10 segundos",
+        "ru": "каждые 5–10 секунд"
+      },
+      {
+        "word": "vía urbana congestionada",
+        "ru": "загруженная городская улица"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s04",
+    "statement_id": "T13_S04",
+    "section_num": 1,
+    "question_es": "Al acercarse a una intersección o paso de peatones, ¿cómo debe aplicar el conductor la técnica de barrido visual?",
+    "question_ru": "При приближении к перекрестку или пешеходному переходу, как водитель должен применять технику визуального сканирования?",
+    "options_es": [
+      "Mantener la mirada fija al frente sobre el centro del cruce sin girar la cabeza hacia los lados.",
+      "Mover ojos y cabeza explorando los laterales de izquierda a derecha.",
+      "Observar el espejo interior y el velocímetro al cruzar."
+    ],
+    "options_ru": [
+      "Держать взгляд строго прямо на центре перекрестка, не поворачивая головы в стороны.",
+      "Двигать глазами и головой, осматривая стороны слева направо.",
+      "Смотреть в салонное зеркало и на спидометр при проезде."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El barrido visual implica mover ojos y cabeza para ver de izquierda a derecha y detectar peatones ocultos tras coches o vehículos en calles transversales.",
+    "explanation_ru": "Перед перекрестком и переходами обязательно сканируют стороны слева направо, поворачивая глаза и голову.",
+    "trap_warning": "Не застывайте взглядом: делайте активный barrido visual de izquierda a derecha!",
+    "linguistic_focus": "Barrido visual: de izquierda a derecha antes de alcanzar la intersección.",
+    "vocabulary_hints": [
+      {
+        "word": "barrido visual",
+        "ru": "визуальный осмотр"
+      },
+      {
+        "word": "de izquierda a derecha",
+        "ru": "слева направо"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s05",
+    "statement_id": "T13_S05",
+    "section_num": 1,
+    "question_es": "¿Qué peligroso efecto perceptivo provoca fijar la mirada rígidamente en un solo punto cercano al circular a alta velocidad?",
+    "question_ru": "Какой опасный зрительный эффект вызывает неподвижный взгляд в одну точку при движении на высокой скорости?",
+    "options_es": [
+      "Un aumento progresivo de la agudeza periférica que mejora el cálculo de distancias en autopista.",
+      "El efecto túnel, que estrecha la visión periférica e impide ver peligros laterales.",
+      "Una fatiga visual que solo afecta en conducción nocturna."
+    ],
+    "options_ru": [
+      "Постепенное усиление периферической остроты, улучшающее оценку дистанции на автостраде.",
+      "Эффект туннельного зрения, сужающий периферический обзор и скрывающий боковые угрозы.",
+      "Зрительную усталость, проявляющуюся только ночью."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El efecto túnel estrecha el ángulo de visión con la velocidad (de 110º a menos de 30º a 130 km/h), haciendo invisibles las señales y peatones de los laterales.",
+    "explanation_ru": "Эффект туннельного зрения (efecto túnel) сжимает угол обзора на скорости: боковые опасности просто перестают восприниматься мозгом.",
+    "trap_warning": "Скорость сужает поле зрения — это 'efecto túnel'!",
+    "linguistic_focus": "Efecto túnel: estrechamiento del campo visual periférico con el aumento de velocidad.",
+    "vocabulary_hints": [
+      {
+        "word": "efecto túnel",
+        "ru": "туннельное зрение"
+      },
+      {
+        "word": "campo visual periférico",
+        "ru": "периферическое поле зрения"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s06",
+    "statement_id": "T13_S06",
+    "section_num": 2,
+    "question_es": "En la conducción preventiva, ¿en qué consiste la regla de anticipación basada en el principio de desconfianza?",
+    "question_ru": "В защитном вождении, в чем заключается правило предвидения, основанное на принципе здорового недоверия?",
+    "options_es": [
+      "Confiar en que todos los conductores respetarán las señales de prioridad.",
+      "Ceder el paso incluso cuando se disponga de preferencia en todo cruce.",
+      "Prever que otros usuarios pueden cometer errores o infracciones, preparando una vía de escape."
+    ],
+    "options_ru": [
+      "Полагаться на то, что все водители будут соблюдать знаки приоритета.",
+      "Уступать дорогу даже при наличии приоритета на каждом перекрестке.",
+      "Предвидеть, что другие участники могут ошибиться или нарушить, готовя путь уклонения."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El principio de desconfianza implica esperar lo inesperado: no asumir que el otro cederá el paso y tener siempre un hueco o plan de frenada preparado.",
+    "explanation_ru": "Принцип здорового недоверия: исходить из того, что другие могут ошибиться (проехать на красный, шагнуть под колеса), и иметь путь отхода.",
+    "trap_warning": "Никогда не надейтесь слепо на правоту — всегда просчитывайте чужую ошибку и путь отхода (vía de escape)!",
+    "linguistic_focus": "Principio de desconfianza: prever errores ajenos y preparar una vía de escape.",
+    "vocabulary_hints": [
+      {
+        "word": "principio de desconfianza",
+        "ru": "принцип здорового недоверия"
+      },
+      {
+        "word": "vía de escape",
+        "ru": "путь уклонения"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s07",
+    "statement_id": "T13_S07",
+    "section_num": 2,
+    "question_es": "¿Qué medida activa de comunicación debe aplicar el conductor para facilitar la anticipación de los usuarios que le siguen?",
+    "question_ru": "Какую активную меру предупреждения должен применять водитель, чтобы помочь сзади едущим заранее понять его действия?",
+    "options_es": [
+      "Accionar el claxon brevemente antes de cada cambio de carril o frenada en poblado.",
+      "Señalizar con antelación usando intermitentes y luces de freno.",
+      "Encender las luces de emergencia al reducir la velocidad ante cualquier semáforo."
+    ],
+    "options_ru": [
+      "Кратковременно подавать звуковой сигнал перед каждым перестроением или торможением в городе.",
+      "Заранее предупреждать с помощью поворотников и стоп-сигналов.",
+      "Включать аварийную сигнализацию при снижении скорости перед каждым светофором."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La comunicación óptica mediante intermitentes y toques suaves de freno permite a los coches que vienen detrás anticipar nuestra deceleración sin sorpresa.",
+    "explanation_ru": "Включение поворотников заранее и легкие касания тормоза дают сзади едущим время плавно сбросить скорость.",
+    "trap_warning": "Поворотники включают ДО начала маневра (con suficiente antelación), а не во время поворота!",
+    "linguistic_focus": "Comunicación activa: señalizar con suficiente antelación con intermitentes y luces de freno.",
+    "vocabulary_hints": [
+      {
+        "word": "suficiente antelación",
+        "ru": "достаточная заблаговременность"
+      },
+      {
+        "word": "intermitentes",
+        "ru": "указатели поворота"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s08",
+    "statement_id": "T13_S08",
+    "section_num": 2,
+    "question_es": "Si advertimos la presencia de un grupo de niños jugando en la acera junto a la calzada, ¿cuál es la conducta preventiva más adecuada?",
+    "question_ru": "Если мы видим группу детей, играющих на тротуаре у края дороги, каково самое грамотное превентивное действие?",
+    "options_es": [
+      "Tocar el claxon con firmeza y acelerar para rebasarlos cuanto antes.",
+      "Moderar la velocidad y colocar el pie sobre el freno sin pisarlo, reduciendo el tiempo de reacción.",
+      "Mantener la velocidad genérica apartándose hacia el centro del carril."
+    ],
+    "options_ru": [
+      "Уверенно посигналить и ускориться, чтобы быстрее проехать мимо.",
+      "Снизить скорость и занести ногу над тормозом, не нажимая, сокращая время реакции.",
+      "Сохранять общую скорость, сместившись к центру полосы."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Llevar el pie suspendido sobre el freno elimina los 0,75 segundos del tiempo de traslado del pie, ahorrando metros vitales si un niño invade la calzada.",
+    "explanation_ru": "Занесение ноги над педалью тормоза убирает время на перенос ноги и спасает жизнь, если ребенок неожиданно шагнет на дорогу.",
+    "trap_warning": "Рядом с детьми: сбросить газ и держать ногу НАД педалью тормоза наготове!",
+    "linguistic_focus": "Usuarios vulnerables: pie suspendido sobre el freno para suprimir el tiempo de reacción.",
+    "vocabulary_hints": [
+      {
+        "word": "pie sobre el freno",
+        "ru": "нога над педалью тормоза"
+      },
+      {
+        "word": "reducir tiempo de reacción",
+        "ru": "сократить время реакции"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s09",
+    "statement_id": "T13_S09",
+    "section_num": 2,
+    "question_es": "¿Cómo se debe actuar preventivamente si un vehículo en sentido contrario invade parcialmente nuestro carril en una carretera convencional?",
+    "question_ru": "Как действовать превентивно, если встречный автомобиль частично выезжает на нашу полосу на обычной дороге?",
+    "options_es": [
+      "Desviarse hacia el carril contrario para esquivarlo por la izquierda.",
+      "Acelerar a fondo para pasar antes de que invada por completo el carril.",
+      "Ceñirse al borde derecho, frenar progresivamente y advertir con ráfagas o claxon."
+    ],
+    "options_ru": [
+      "Выехать на встречную полосу, чтобы объехать его слева.",
+      "Резко ускориться, чтобы проскочить до полного выезда на полосу.",
+      "Прижаться к правому краю, плавно тормозить и предупредить миганием фар или клаксоном."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Ante una invasión contraria, ceñirse a la derecha abre espacio y frena progresivamente. Nunca esquivar por la izquierda, pues chocaríamos si el otro rectifica.",
+    "explanation_ru": "При встречном разъезде: только вправо к обочине и тормозить! Уклоняться влево на встречку смертельно опасно.",
+    "trap_warning": "При встречной опасности ВСЕГДА прижимайтесь ВПРАВО (ceñirse al borde derecho)!",
+    "linguistic_focus": "Invasión contraria: ceñirse a la derecha, frenar progresivamente y avisar con ráfagas.",
+    "vocabulary_hints": [
+      {
+        "word": "ceñirse a la derecha",
+        "ru": "прижаться вправо"
+      },
+      {
+        "word": "frenar progresivamente",
+        "ru": "плавно тормозить"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s10",
+    "statement_id": "T13_S10",
+    "section_num": 3,
+    "question_es": "¿En qué consiste y cuánto dura la distancia frontal mínima de seguridad en condiciones climatológicas idóneas según la regla práctica recomendada por la DGT?",
+    "question_ru": "В чем заключается и сколько составляет минимальная безопасная дистанция спереди в идеальных условиях по правилу DGT?",
+    "options_es": [
+      "Mantener siempre diez metros fijos con independencia de la velocidad.",
+      "La regla de los dos segundos desde que el precedente pasa un punto fijo hasta que lo alcanzamos.",
+      "Dejar un segundo en carreteras convencionales y medio en poblado."
+    ],
+    "options_ru": [
+      "Держать фиксированные десять метров независимо от скорости.",
+      "Правило двух секунд от проезда ориентира передней машиной до нашего проезда.",
+      "Оставлять одну секунду на обычных дорогах и полсекунды в городе."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En condiciones idóneas (seco, visibilidad perfecta) la distancia mínima frontal de seguridad equivale a un intervalo temporal de al menos dos segundos.",
+    "explanation_ru": "В хорошую погоду минимальная безопасная дистанция — ровно 2 секунды (regla de los 2 segundos: 1001, 1002).",
+    "trap_warning": "Дистанция в секундах автоматически масштабируется со скоростью: 2 секунды на сухом асфальте!",
+    "linguistic_focus": "Regla de los 2 segundos: intervalo temporal mínimo frontal en condiciones óptimas.",
+    "vocabulary_hints": [
+      {
+        "word": "regla de los 2 segundos",
+        "ru": "правило двух секунд"
+      },
+      {
+        "word": "punto de referencia fijo",
+        "ru": "неподвижный ориентир"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s11",
+    "statement_id": "T13_S11",
+    "section_num": 3,
+    "question_es": "Si comienza a llover con intensidad y el pavimento se encuentra mojado, ¿cómo debe ajustarse la distancia frontal de seguridad con el vehículo precedente?",
+    "question_ru": "Если начался сильный дождь и асфальт мокрый, как следует скорректировать безопасную дистанцию спереди?",
+    "options_es": [
+      "Reducirla ligeramente para aprovechar la rodada seca que dejan los neumáticos del coche delantero.",
+      "Aumentarla al menos a 3 o 4 segundos por la mayor distancia de frenado.",
+      "Mantener exactamente 2 segundos si el coche lleva ABS."
+    ],
+    "options_ru": [
+      "Слегка сократить, чтобы ехать по более сухой колее от шин впереди идущего автомобиля.",
+      "Увеличить минимум до 3–4 секунд из-за возросшего тормозного пути.",
+      "Держать ровно 2 секунды, если машина оснащена ABS."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Con asfalto mojado la distancia de frenado puede duplicarse; por ello, la distancia de seguridad debe elevarse a 3 o 4 segundos como mínimo.",
+    "explanation_ru": "В дождь и на мокрой дороге тормозной путь вырастает вдвое, поэтому дистанцию увеличивают до 3–4 секунд!",
+    "trap_warning": "На мокром асфальте: увеличивать дистанцию до 3–4 секунд (en mojado: 3-4 segundos)!",
+    "linguistic_focus": "Calzada mojada: ampliar la distancia de seguridad a 3 o 4 segundos.",
+    "vocabulary_hints": [
+      {
+        "word": "pavimento mojado",
+        "ru": "мокрый асфальт"
+      },
+      {
+        "word": "3 o 4 segundos",
+        "ru": "3 или 4 секунды"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s12",
+    "statement_id": "T13_S12",
+    "section_num": 3,
+    "question_es": "Si advertimos por el retrovisor que un vehículo circula pegado de forma peligrosa e insistente a nuestra parte trasera, ¿cómo debemos gestionar el espacio?",
+    "question_ru": "Если в зеркало видно, что сзади идущий автомобиль опасно и упорно «висит на хвосте», как правильно управлять пространством?",
+    "options_es": [
+      "Aumentar la distancia con el vehículo delantero para frenar con suavidad y facilitar que adelante.",
+      "Encender la luz antiniebla trasera fija hasta que reduzca la velocidad.",
+      "Dar un frenazo breve para advertirle de que aumente su separación."
+    ],
+    "options_ru": [
+      "Увеличить дистанцию до передней машины для плавного торможения и облегчения обгона.",
+      "Включить задний противотуманный фонарь, пока он не снизит скорость.",
+      "Сделать короткое резкое торможение, чтобы предупредить его увеличить дистанцию."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Si alguien nos acosa por detrás, frenar de golpe es una temeridad que provocará que nos embista. La técnica correcta es ampliar el hueco delantero para frenar muy suavemente y dejarle pasar.",
+    "explanation_ru": "Классическая ловушка DGT: если сзади жмут, увеличьте дистанцию СПЕРЕДИ! Это позволит тормозить плавно без риска удара в спину.",
+    "trap_warning": "Никогда не тормозите резко назло сзади идущему — увеличьте дистанцию спереди (aumentar distancia delantera)!",
+    "linguistic_focus": "Vehículo pegado detrás: aumentar distancia delantera y facilitar el adelantamiento.",
+    "vocabulary_hints": [
+      {
+        "word": "vehículo pegado detrás",
+        "ru": "автомобиль, прижавшийся сзади"
+      },
+      {
+        "word": "aumentar distancia delantera",
+        "ru": "увеличить дистанцию спереди"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t13_s13",
+    "statement_id": "T13_S13",
+    "section_num": 3,
+    "question_es": "Al detenernos en una caravana o semáforo detrás de otro turismo, ¿qué referencia visual garantiza una distancia de seguridad suficiente?",
+    "question_ru": "При остановке в пробке или на светофоре за другой машиной, какой визуальный ориентир гарантирует безопасную дистанцию?",
+    "options_es": [
+      "Aproximarse hasta no distinguir el parachoques trasero para optimizar el espacio del carril.",
+      "Ver las ruedas traseras del coche delantero tocando el suelo.",
+      "Mantener una separación fija de al menos diez metros respecto al vehículo precedente."
+    ],
+    "options_ru": [
+      "Подъехать вплотную, пока не скроется задний бампер, для экономии места в ряду.",
+      "Видеть задние колеса передней машины, стоящие на асфальте.",
+      "Выдерживать фиксированную дистанцию не менее десяти метров до передней машины."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Ver las ruedas traseras del coche de delante apoyadas en el asfalto asegura unos 2-3 metros de margen para maniobrar si se avería y evita que nos aplasten en un golpe por detrás.",
+    "explanation_ru": "Золотое правило остановки: вы должны видеть задние колеса впереди стоящей машины на асфальте (около 2–3 метров дистанции).",
+    "trap_warning": "В очереди на светофоре останавливайтесь так, чтобы видеть задние колеса переднего автомобиля!",
+    "linguistic_focus": "Detención en semáforo: ver ruedas traseras del vehículo precedente apoyadas en el suelo.",
+    "vocabulary_hints": [
+      {
+        "word": "ruedas traseras apoyadas",
+        "ru": "задние колеса на асфальте"
+      },
+      {
+        "word": "margen de seguridad",
+        "ru": "запас безопасности"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s14",
+    "statement_id": "T13_S14",
+    "section_num": 4,
+    "question_es": "¿Cómo se define técnicamente la 'distancia de detención' o 'distancia de parada técnica' de un vehículo?",
+    "question_ru": "Как технически определяется «остановочный путь» (distancia de detención) транспортного средства?",
+    "options_es": [
+      "La distancia recorrida exclusivamente desde que el pie acciona el pedal de freno hasta la parada total.",
+      "La distancia mínima legal entre vehículos en túneles.",
+      "La distancia total desde que se percibe el peligro hasta detenerse (reacción + frenado)."
+    ],
+    "options_ru": [
+      "Расстояние, пройденное исключительно с момента нажатия на тормоз до полной остановки.",
+      "Минимальная законная дистанция между машинами в тоннелях.",
+      "Полный путь от обнаружения опасности до полной остановки (реакция + торможение)."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Distancia de detención total = Distancia recorrida durante el tiempo de reacción + Distancia de frenado sobre el asfalto.",
+    "explanation_ru": "Остановочный путь = путь реакции водителя + чистый тормозной путь машины.",
+    "trap_warning": "Не путайте дистанцию торможения (distancia de frenado) с полной дистанцией остановки (distancia de detención)!",
+    "linguistic_focus": "Distancia de detención = distancia de reacción + distancia de frenado.",
+    "vocabulary_hints": [
+      {
+        "word": "distancia de detención",
+        "ru": "остановочный путь"
+      },
+      {
+        "word": "reacción + frenado",
+        "ru": "реакция + торможение"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s15",
+    "statement_id": "T13_S15",
+    "section_num": 4,
+    "question_es": "En el contexto de la conducción preventiva, ¿qué se entiende por mantener un 'colchón de seguridad'?",
+    "question_ru": "В контексте защитного вождения, что понимается под сохранением «подушки безопасности» (colchón de seguridad)?",
+    "options_es": [
+      "Circular pegado al carril izquierdo para evitar incorporaciones laterales.",
+      "Dejar espacio únicamente por delante, sin vigilar los laterales.",
+      "Mantener espacio libre alrededor del vehículo (delante, detrás y a los lados) como zona de escape."
+    ],
+    "options_ru": [
+      "Ехать по левой полосе во избежание боковых выездов.",
+      "Оставлять запас пространства только спереди, не следя за боками.",
+      "Сохранять свободное пространство вокруг авто (спереди, сзади и по бокам) как зону уклонения."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El 'colchón de seguridad' es el perímetro libre que rodea al coche. Permite tener siempre un hueco donde esquivar un peligro si alguien frena o se cruza.",
+    "explanation_ru": "«Подушка безопасности» (colchón de seguridad) — это свободное пространство вокруг всей машины (спереди, сзади, по бокам), готовое стать зоной спасения.",
+    "trap_warning": "Colchón de seguridad — это свободное пространство вокруг машины, а не надувная подушка в салоне!",
+    "linguistic_focus": "Colchón de seguridad: espacio libre perimetral alrededor del vehículo como zona de escape.",
+    "vocabulary_hints": [
+      {
+        "word": "colchón de seguridad",
+        "ru": "пространственный буфер"
+      },
+      {
+        "word": "zona de escape",
+        "ru": "зона для маневра"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s16",
+    "statement_id": "T13_S16",
+    "section_num": 4,
+    "question_es": "¿Por qué desaconseja la conducción preventiva circular en paralelo prolongado junto a otro vehículo en vías de varios carriles?",
+    "question_ru": "Почему защитное вождение не рекомендует долго ехать бок о бок с другим автомобилем на многополосных дорогах?",
+    "options_es": [
+      "Porque podemos quedar en su ángulo muerto y no vernos si cambia de carril.",
+      "Porque la normativa prohíbe circular dos vehículos a la misma altura en vías de varios carriles.",
+      "Porque incrementa el consumo por turbulencias aerodinámicas."
+    ],
+    "options_ru": [
+      "Потому что можно оказаться в его слепой зоне при смене полосы.",
+      "Потому что правила запрещают двум машинам ехать на одном уровне на многополосных дорогах.",
+      "Потому что возрастает расход из-за аэродинамических завихрений."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Circular en paralelo nos sitúa en el ángulo muerto de los retrovisores del otro vehículo. Se debe acelerar o decelerar para no permanecer en su punto ciego.",
+    "explanation_ru": "Езда бок о бок опасна тем, что вы попадаете в слепую зону зеркал соседа. Либо опередите его, либо отстаньте!",
+    "trap_warning": "Не висите в слепой зоне соседа — избегайте длительной параллельной езды!",
+    "linguistic_focus": "Circular en paralelo: riesgo de permanecer en el ángulo muerto ajeno.",
+    "vocabulary_hints": [
+      {
+        "word": "circular en paralelo",
+        "ru": "ехать параллельно бок о бок"
+      },
+      {
+        "word": "ángulo muerto",
+        "ru": "слепая/мертвая зона"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s17",
+    "statement_id": "T13_S17",
+    "section_num": 4,
+    "question_es": "Al circular junto a una hilera de coches estacionados en una calle urbana, ¿qué precaución preventiva de espacio debe adoptarse?",
+    "question_ru": "При проезде вдоль ряда припаркованных машин на городской улице, какую меру предосторожности следует соблюдать?",
+    "options_es": [
+      "Ceñirse a los vehículos estacionados para dejar libre el centro de la calzada.",
+      "Tocar el claxon de forma preventiva al acercarse a cada bloque de coches.",
+      "Guardar separación lateral (al menos un metro) y moderar velocidad por si se abre una puerta o sale alguien."
+    ],
+    "options_ru": [
+      "Прижиматься к припаркованным машинам, освобождая середину улицы.",
+      "Профилактически сигналить при приближении к каждому ряду машин.",
+      "Держать боковой интервал (минимум метр) и снизить скорость на случай открытия двери или выхода пешехода."
+    ],
+    "correct_index": 2,
+    "explanation_es": "Dejar al menos 1 metro de distancia lateral respecto a los coches aparcados evita colisionar si alguien abre una puerta sin mirar o si un peatón cruza entre coches.",
+    "explanation_ru": "Боковой интервал не менее 1 метра защищает от внезапно распахнутой двери и выскочившего из-за машин пешехода.",
+    "trap_warning": "Около припаркованных машин держите боковой интервал не менее 1 метра!",
+    "linguistic_focus": "Vehículos estacionados: margen lateral de al menos un metro ante puertas y peatones.",
+    "vocabulary_hints": [
+      {
+        "word": "separación lateral",
+        "ru": "боковой интервал"
+      },
+      {
+        "word": "apertura súbita de puerta",
+        "ru": "внезапное открытие двери"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s18",
+    "statement_id": "T13_S18",
+    "section_num": 5,
+    "question_es": "¿Cuáles son las ventajas demostradas que reporta la práctica habitual de la conducción eficiente o ecológica?",
+    "question_ru": "Каковы доказанные преимущества регулярной практики экологичного (эффективного) вождения?",
+    "options_es": [
+      "Reduce únicamente las emisiones sin afectar al consumo ni al desgaste.",
+      "Reduce el consumo un 15-20%, disminuye emisiones y ruido, y baja el desgaste mecánico y el estrés.",
+      "Permite alargar al doble los intervalos de inspección ITV obligatoria."
+    ],
+    "options_ru": [
+      "Снижает только выбросы, не влияя на расход и износ деталей.",
+      "Снижает расход на 15–20%, уменьшает выбросы и шум, снижает износ и уровень стресса.",
+      "Позволяет вдвое увеличить интервалы обязательного техосмотра ITV."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La conducción eficiente ahorra un 15-20% de carburante, reduce emisiones de CO2 y desgastes mecánicos, aumentando la tranquilidad del viaje.",
+    "explanation_ru": "Эко-вождение дает реальную экономию топлива 15–20%, снижает токсичность выхлопа, бережет колодки и снижает стресс.",
+    "trap_warning": "Цифра экономии DGT: от 15% до 20% снижения расхода топлива!",
+    "linguistic_focus": "Conducción eficiente: ahorro de carburante (15-20%), menos emisiones y menor desgaste.",
+    "vocabulary_hints": [
+      {
+        "word": "conducción eficiente",
+        "ru": "эффективное вождение"
+      },
+      {
+        "word": "ahorro de carburante",
+        "ru": "экономия топлива"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s19",
+    "statement_id": "T13_S19",
+    "section_num": 5,
+    "question_es": "En los automóviles modernos con sistema de inyección electrónica, ¿cómo se debe arrancar el motor térmico?",
+    "question_ru": "В современных автомобилях с электронным впрыском, как следует производить запуск двигателя?",
+    "options_es": [
+      "Sin pisar el acelerador, dejándolo a la inyección electrónica.",
+      "Pisando el acelerador hasta la mitad del recorrido para estabilizar el ralentí en frío.",
+      "Bombeando dos o tres veces el acelerador antes de girar la llave de contacto."
+    ],
+    "options_ru": [
+      "Не нажимая на газ, доверяя управление электронному впрыску.",
+      "Нажав педаль газа до половины хода для стабилизации холодного пуска.",
+      "Нажав два-три раза на газ перед поворотом ключа зажигания."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Los motores modernos regulan la mezcla por centralita. Pisar el acelerador al arrancar solo malgasta combustible y contamina sin aportar nada.",
+    "explanation_ru": "В современных машинах запуск мотора производится СТРОГО БЕЗ НАЖАТИЯ НА ГАЗ!",
+    "trap_warning": "Никогда не нажимайте на педаль газа при запуске современного автомобиля!",
+    "linguistic_focus": "Arranque moderno: sin pisar el acelerador bajo ningún concepto.",
+    "vocabulary_hints": [
+      {
+        "word": "sin pisar el acelerador",
+        "ru": "не нажимая на газ"
+      },
+      {
+        "word": "inyección electrónica",
+        "ru": "электронный впрыск"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s20",
+    "statement_id": "T13_S20",
+    "section_num": 5,
+    "question_es": "¿Qué diferencia existe en la puesta en marcha de un motor diésel frente a uno de gasolina según la técnica de conducción eficiente?",
+    "question_ru": "В чем разница при начале движения на дизельном двигателе по сравнению с бензиновым по правилам эко-вождения?",
+    "options_es": [
+      "En gasolina se inicia la marcha de inmediato; en diésel conviene esperar unos segundos para lubricar.",
+      "En gasolina conviene calentar al ralentí dos minutos y en diésel salir de inmediato.",
+      "En ambos motores debe mantenerse el ralentí cinco minutos antes de moverse."
+    ],
+    "options_ru": [
+      "На бензине трогаются сразу; на дизеле лучше подождать несколько секунд для смазки.",
+      "На бензине лучше греть на холостых две минуты, а на дизеле трогаться сразу.",
+      "На обоих моторах нужно держать холостой ход пять минут перед началом движения."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En gasolina se avanza al instante. En diésel con turbo, esperar 3-5 segundos al ralentí garantiza que el aceite llegue al eje de la turbina antes de exigirle esfuerzo.",
+    "explanation_ru": "На бензиновом авто трогаются сразу плавно. На дизеле ждут 3–5 секунд, чтобы масло дошло до турбины.",
+    "trap_warning": "Бензин: сразу плавно в путь. Дизель: подождать 3–5 секунд для смазки турбины!",
+    "linguistic_focus": "Inicio de marcha: inmediato en gasolina; esperar 3-5 s en diésel por el turbo.",
+    "vocabulary_hints": [
+      {
+        "word": "iniciar de inmediato",
+        "ru": "начинать сразу"
+      },
+      {
+        "word": "esperar 3-5 segundos",
+        "ru": "подождать 3–5 секунд"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s21",
+    "statement_id": "T13_S21",
+    "section_num": 5,
+    "question_es": "¿Durante cuánto tiempo o distancia debe utilizarse la primera velocidad al iniciar la marcha en una conducción eficiente?",
+    "question_ru": "Сколько времени или какое расстояние следует использовать первую передачу при начале движения по технике эко-вождения?",
+    "options_es": [
+      "Hasta alcanzar unos 30 km/h o 50 metros recorridos para asegurar suficiente empuje del motor.",
+      "Durante los primeros 200 metros con el motor frío.",
+      "Solo para iniciar la marcha, pasando a 2ª a los 2 segundos o 6 metros."
+    ],
+    "options_ru": [
+      "До достижения примерно 30 км/ч или 50 метров пути для уверенной тяги двигателя.",
+      "На протяжении первых 200 метров при холодном двигателе.",
+      "Только для страгивания, переходя на 2-ю примерно через 2 секунды или 6 метров."
+    ],
+    "correct_index": 2,
+    "explanation_es": "La primera velocidad es muy corta y de altísimo consumo. Solo sirve para romper la inercia; a los 2 segundos o 6 metros se debe meter segunda.",
+    "explanation_ru": "Первая передача — только для трогания! Переключаться на 2-ю передачу нужно уже через 2 секунды или 5–6 метров.",
+    "trap_warning": "Первая передача: только тронуться (2 секунды или 5-6 метров)!",
+    "linguistic_focus": "Primera marcha: cambiar a 2ª a los 2 segundos o 5-6 metros.",
+    "vocabulary_hints": [
+      {
+        "word": "primera velocidad",
+        "ru": "первая передача"
+      },
+      {
+        "word": "2 segundos o 6 metros",
+        "ru": "2 секунды или 6 метров"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s22",
+    "statement_id": "T13_S22",
+    "section_num": 6,
+    "question_es": "¿Cuál es la pauta básica relativa a la utilización del cambio de marchas en la conducción eficiente?",
+    "question_ru": "Каково базовое правило переключения передач в экологичном вождении?",
+    "options_es": [
+      "Circular el mayor tiempo en marchas largas y bajas revoluciones, con suavidad.",
+      "Mantener marchas cortas (2ª o 3ª) a revoluciones altas para obtener mejor respuesta inmediata.",
+      "Acelerar rápido en cada marcha y luego circular en punto muerto."
+    ],
+    "options_ru": [
+      "Ехать как можно дольше на высоких передачах и низких оборотах, плавно.",
+      "Держать пониженные передачи (2-ю или 3-ю) на высоких оборотах для лучшего отклика.",
+      "Быстро разгоняться на каждой передаче и затем катиться на нейтрали."
+    ],
+    "correct_index": 0,
+    "explanation_es": "La regla de oro del bajo consumo es marchas largas y bajas revoluciones. Cuanto más alta la marcha, menos vueltas da el motor por metro recorrido.",
+    "explanation_ru": "Золотое правило эко-вождения: высокие передачи (marchas largas) и низкие обороты двигателя!",
+    "trap_warning": "Marchas largas a bajas revoluciones = максимальная экономия топлива!",
+    "linguistic_focus": "Cambio de marchas eficiente: marchas largas y bajas revoluciones con aceleraciones progresivas.",
+    "vocabulary_hints": [
+      {
+        "word": "marchas largas",
+        "ru": "высокие передачи"
+      },
+      {
+        "word": "bajas revoluciones",
+        "ru": "низкие обороты"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s23",
+    "statement_id": "T13_S23",
+    "section_num": 6,
+    "question_es": "En un turismo con motor de gasolina, ¿a qué régimen de giro del motor se aconseja cambiar a una marcha superior para optimizar el consumo?",
+    "question_ru": "В автомобиле с бензиновым двигателем, при каких оборотах рекомендуется переключаться вверх для экономии топлива?",
+    "options_es": [
+      "Entre 2.000 y 2.500 revoluciones por minuto (rpm).",
+      "A las 5.000 revoluciones por minuto para limpiar las válvulas.",
+      "A menos de 800 revoluciones por minuto haciendo que el motor vibre fuertemente."
+    ],
+    "options_ru": [
+      "В диапазоне от 2000 до 2500 оборотов в минуту (об/мин).",
+      "На 5000 об/мин для прочистки клапанов.",
+      "Менее чем на 800 об/мин с сильной вибрацией мотора."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En motores de gasolina el cambio hacia arriba se realiza entre 2.000 y 2.500 rpm para aprovechar el rendimiento sin quemar combustible extra.",
+    "explanation_ru": "На бензиновом двигателе передачу вверх переключают между 2000 и 2500 об/мин.",
+    "trap_warning": "Бензин: переключение между 2.000 и 2.500 rpm!",
+    "linguistic_focus": "Motores gasolina: cambio a marcha superior entre 2.000 y 2.500 rpm.",
+    "vocabulary_hints": [
+      {
+        "word": "gasolina",
+        "ru": "бензин"
+      },
+      {
+        "word": "2.000 a 2.500 rpm",
+        "ru": "от 2000 до 2500 об/мин"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s24",
+    "statement_id": "T13_S24",
+    "section_num": 6,
+    "question_es": "En un vehículo con motor diésel, ¿entre qué márgenes de revoluciones por minuto se recomienda cambiar a una marcha superior?",
+    "question_ru": "В автомобиле с дизельным двигателем, в каких пределах оборотов рекомендуется переключаться вверх?",
+    "options_es": [
+      "Entre 3.000 y 3.500 revoluciones por minuto en cualquier marcha.",
+      "Entre 2.500 y 3.000 rpm para evitar la acumulación de carbonilla.",
+      "Entre 1.500 y 2.000 rpm."
+    ],
+    "options_ru": [
+      "Между 3000 и 3500 оборотами в минуту на любой передаче.",
+      "Между 2500 и 3000 об/мин во избежание накопления нагара.",
+      "В диапазоне 1500–2000 об/мин."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El motor diésel tiene mucho empuje a bajo régimen; por ello, se debe cambiar antes que en gasolina: entre 1.500 y 2.000 rpm.",
+    "explanation_ru": "На дизеле переключаются еще раньше, чем на бензине: в диапазоне 1500–2000 об/мин.",
+    "trap_warning": "Дизель: переключение между 1.500 и 2.000 rpm!",
+    "linguistic_focus": "Motores diésel: cambio a marcha superior entre 1.500 y 2.000 rpm.",
+    "vocabulary_hints": [
+      {
+        "word": "diésel",
+        "ru": "дизель"
+      },
+      {
+        "word": "1.500 a 2.000 rpm",
+        "ru": "от 1500 до 2000 об/мин"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s25",
+    "statement_id": "T13_S25",
+    "section_num": 6,
+    "question_es": "Si circulando en quinta marcha a 80 km/h levantamos el pie del pedal del acelerador sin tocar el embrague ni sacar la marcha, ¿cuánto combustible consume el motor en ese tramo?",
+    "question_ru": "Если при движении на 5-й передаче со скоростью 80 км/ч мы снимем ногу с педали газа, не трогая сцепление и не выключая передачу, каков расход топлива?",
+    "options_es": [
+      "El mismo consumo que circulando en punto muerto al ralentí (unos 0,8 l/hora).",
+      "0,0 l/100 km, al cortar la inyección durante la retención.",
+      "Aproximadamente el doble de lo normal debido a la resistencia del freno motor."
+    ],
+    "options_ru": [
+      "Такой же расход, как на нейтральной передаче на холостом ходу (около 0,8 л/час).",
+      "0,0 л/100 км, так как подача топлива отсекается при торможении двигателем.",
+      "Примерно вдвое больше нормы из-за сопротивления торможения двигателем."
+    ],
+    "correct_index": 1,
+    "explanation_es": "En retención (marcha metida y sin acelerar por encima de ralentí), los inyectores se cierran totalmente: el consumo es estrictamente CERO.",
+    "explanation_ru": "При торможении двигателем (педаль газа отпущена, передача включена) подача топлива ПОЛНОСТЬЮ ПРЕКРАЩАЕТСЯ: расход строго 0.0 л/100км!",
+    "trap_warning": "На передаче без газа расход равен ровно 0,0 л/100 км (cut-off de inyección)!",
+    "linguistic_focus": "Retención en marcha: corte de inyección y consumo instantáneo de 0,0 l/100 km.",
+    "vocabulary_hints": [
+      {
+        "word": "0,0 litros / 100 km",
+        "ru": "0.0 л / 100 км (расход ноль)"
+      },
+      {
+        "word": "corte de inyección",
+        "ru": "отсечка топлива"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t13_s26",
+    "statement_id": "T13_S26",
+    "section_num": 6,
+    "question_es": "¿Por qué razón técnica y de seguridad vial no se debe bajar nunca una pendiente en punto muerto o con el embrague pisado?",
+    "question_ru": "По какой причине категорически нельзя спускаться под уклон на нейтралке или с выжатым сцеплением?",
+    "options_es": [
+      "Se pierde el freno motor (sobrecalentando frenos) y consume carburante al ralentí.",
+      "Porque en punto muerto el motor corta totalmente la inyección y bloquea la servodirección asistida.",
+      "Porque la caja de cambios se sobrecalienta al girar sin marcha."
+    ],
+    "options_ru": [
+      "Теряется торможение двигателем (перегрев тормозов) и тратится топливо на холостой ход.",
+      "Потому что на нейтрали мотор полностью отсекает впрыск и блокирует усилитель руля.",
+      "Потому что коробка передач перегревается при вращении без передачи."
+    ],
+    "correct_index": 0,
+    "explanation_es": "En punto muerto el motor gasta combustible al ralentí (0,5-1 l/h) y no retiene, sobrecalentando los frenos y arriesgando un 'fading'.",
+    "explanation_ru": "Спуск на нейтралке опасен (перегрев тормозов) и НЕ экономит топливо (мотор жжет бензин на холостых вместо нуля на передаче)!",
+    "trap_warning": "Спуск на нейтралке опасен и тратит бензин (на передаче расход 0.0, на нейтралке 0.5-1.0 л/ч)!",
+    "linguistic_focus": "Punto muerto en bajada: peligroso por anular freno motor y más consumidor que retener.",
+    "vocabulary_hints": [
+      {
+        "word": "punto muerto en bajada",
+        "ru": "нейтралка на спуске"
+      },
+      {
+        "word": "anular freno motor",
+        "ru": "отключить торможение двигателем"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t13_s27",
+    "statement_id": "T13_S27",
+    "section_num": 7,
+    "question_es": "Al divisar a 100 metros un semáforo en rojo, ¿cuál es la técnica de frenado y deceleración más eficiente?",
+    "question_ru": "Заметив в 100 метрах красный сигнал светофора, какова наиболее эффективная техника замедления?",
+    "options_es": [
+      "Levantar el acelerador dejando rodar con la marcha engranada y frenar suave sin reducir hasta el final.",
+      "Reducir progresivamente todas las marchas hasta primera desde los 100 metros.",
+      "Poner punto muerto enseguida y detenerse frenando fuerte al final."
+    ],
+    "options_ru": [
+      "Отпустить газ, катясь на текущей передаче, и плавно тормозить без раннего переключения вниз.",
+      "Последовательно перебирать все передачи вниз до первой уже за 100 метров.",
+      "Сразу включить нейтраль и остановиться резким торможением в конце."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Soltar el acelerador con antelación rueda a coste cero (0,0 l/100km). Se frena suave y no se reduce marcha hasta casi estar parado.",
+    "explanation_ru": "Самый экономичный способ: бросить газ заранее (расход 0.0), катиться на текущей передаче и плавно тормозить перед остановкой.",
+    "trap_warning": "Не перебирайте передачи вниз попусту: катитесь на текущей передаче без газа с расходом 0.0!",
+    "linguistic_focus": "Frenado eficiente: soltar acelerador con antelación y postergar la reducción de marchas.",
+    "vocabulary_hints": [
+      {
+        "word": "soltar el acelerador",
+        "ru": "отпустить педаль газа"
+      },
+      {
+        "word": "rodar con la marcha que lleva",
+        "ru": "катиться на включенной передаче"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s28",
+    "statement_id": "T13_S28",
+    "section_num": 7,
+    "question_es": "¿A partir de qué tiempo estimado de inmovilización en una detención en la vía se aconseja apagar el motor del vehículo para ahorrar combustible?",
+    "question_ru": "Начиная с какого расчетного времени неподвижности при остановке рекомендуется глушить двигатель для экономии топлива?",
+    "options_es": [
+      "Al superar los diez segundos en cualquier semáforo o paso de peatones.",
+      "Cuando la detención supere los cinco minutos continuados en vías urbanas.",
+      "En detenciones superiores a unos 60 segundos."
+    ],
+    "options_ru": [
+      "При превышении десяти секунд на любом светофоре или пешеходном переходе.",
+      "Когда остановка превышает пять минут подряд на городских улицах.",
+      "При остановках длительностью более ~60 секунд."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El protocolo de eficiencia DGT establece que en detenciones de más de 60 segundos (atasco parado, paso a nivel) conviene apagar el motor.",
+    "explanation_ru": "Правило DGT: глушить двигатель при остановках длительностью БОЛЕЕ 60 СЕКУНД (retenciones > 60 s).",
+    "trap_warning": "Золотой порог глушения двигателя: более 60 секунд (más de 60 segundos)!",
+    "linguistic_focus": "Detenciones de más de 60 segundos: apagar el motor para ahorrar combustible.",
+    "vocabulary_hints": [
+      {
+        "word": "más de 60 segundos",
+        "ru": "более 60 секунд"
+      },
+      {
+        "word": "apagar el motor",
+        "ru": "глушить двигатель"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s29",
+    "statement_id": "T13_S29",
+    "section_num": 7,
+    "question_es": "¿Cuál es el impacto sobre el consumo de carburante de circular dando continuos acelerones y frenazos frente a mantener una velocidad constante?",
+    "question_ru": "Как влияют постоянные резкие ускорения и торможения на расход топлива по сравнению с равномерной скоростью?",
+    "options_es": [
+      "Aumenta notablemente el consumo (hasta un 30% más) y el desgaste mecánico.",
+      "Apenas modifica el gasto de carburante en motores modernos equipados con inyección electrónica.",
+      "Reduce el consumo medio al aprovechar la inercia."
+    ],
+    "options_ru": [
+      "Заметно повышает расход топлива (до +30%) и механический износ.",
+      "Почти не меняет расход топлива в современных моторах с электронным впрыском.",
+      "Снижает средний расход за счет использования инерции."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Los cambios bruscos de ritmo son el mayor enemigo de la eficiencia: acelerar gasta combustible y frenar disipa esa energía en calor.",
+    "explanation_ru": "Рваный темп езды (газ-тормоз) увеличивает расход топлива до 30% и ускоренно убивает тормоза и резину.",
+    "trap_warning": "Рваная езда увеличивает расход топлива до 30%!",
+    "linguistic_focus": "Velocidad constante: evita acelerones y frenazos que disparan el consumo hasta un 30%.",
+    "vocabulary_hints": [
+      {
+        "word": "acelerones y frenazos",
+        "ru": "резкие разгоны и торможения"
+      },
+      {
+        "word": "hasta un 30% más",
+        "ru": "вплоть до 30% больше"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s30",
+    "statement_id": "T13_S30",
+    "section_num": 8,
+    "question_es": "¿Cómo influye la activación del sistema de aire acondicionado o climatizador en el rendimiento del vehículo?",
+    "question_ru": "Как влияет включение кондиционера или климат-контроля на работу автомобиля?",
+    "options_es": [
+      "Aumenta la potencia útil del motor al refrigerar el aire que entra en la admisión.",
+      "No influye en el consumo de combustible porque funciona únicamente con la batería.",
+      "Aumenta el consumo entre un 5% y un 20% y resta algo de potencia."
+    ],
+    "options_ru": [
+      "Повышает полезную мощность двигателя за счет охлаждения поступающего воздуха.",
+      "Не влияет на расход топлива, так как питается только от аккумулятора.",
+      "Увеличивает расход на 5–20% и отбирает часть мощности."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El compresor de aire acondicionado es accionado por el motor y consume potencia, lo que eleva el gasto de gasolina entre un 5% y un 20%.",
+    "explanation_ru": "Кондиционер приводится ремнем от мотора и отбирает мощность, увеличивая расход топлива на 5–20%.",
+    "trap_warning": "Кондиционер увеличивает расход топлива на 5–20%!",
+    "linguistic_focus": "Aire acondicionado: incrementa el consumo de combustible entre un 5% y un 20%.",
+    "vocabulary_hints": [
+      {
+        "word": "aire acondicionado",
+        "ru": "кондиционер"
+      },
+      {
+        "word": "incremento de 5% a 20%",
+        "ru": "прирост от 5% до 20%"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s31",
+    "statement_id": "T13_S31",
+    "section_num": 8,
+    "question_es": "Al viajar a 120 km/h por autopista en verano, ¿qué opción es más eficiente y económica para refrigerar el habitáculo?",
+    "question_ru": "При движении со скоростью 120 км/ч по трассе летом, какой вариант экономичнее для охлаждения салона?",
+    "options_es": [
+      "Abrir todas las ventanillas unos cinco centímetros.",
+      "Bajar las ventanillas delanteras y apagar por completo el aire acondicionado para ahorrar combustible.",
+      "Usar el aire acondicionado con las ventanillas cerradas por aerodinámica."
+    ],
+    "options_ru": [
+      "Приоткрыть все окна примерно на пять сантиметров.",
+      "Опустить передние стекла и полностью выключить кондиционер для экономии топлива.",
+      "Включить кондиционер при закрытых окнах ради аэродинамики."
+    ],
+    "correct_index": 2,
+    "explanation_es": "A alta velocidad (> 80-90 km/h), las ventanillas abiertas crean un freno aerodinámico brutal que gasta más gasolina que el compresor del aire acondicionado.",
+    "explanation_ru": "На скорости свыше 80–90 км/ч открытые окна превращаются в «парашют». На трассе кондиционер с закрытыми окнами экономичнее!",
+    "trap_warning": "На трассе (120 км/ч) экономичнее кондиционер с закрытыми окнами, чем опущенные стекла!",
+    "linguistic_focus": "Alta velocidad en autopista: ventanillas cerradas con aire acondicionado es más eficiente.",
+    "vocabulary_hints": [
+      {
+        "word": "alta velocidad",
+        "ru": "высокая скорость (> 80-90 км/ч)"
+      },
+      {
+        "word": "ventanillas cerradas con aire",
+        "ru": "закрытые окна с кондиционером"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t13_s32",
+    "statement_id": "T13_S32",
+    "section_num": 8,
+    "question_es": "¿Qué efecto produce sobre el consumo de combustible llevar instalada una baca o barras portaequipajes en el techo del turismo cuando no se transporta carga?",
+    "question_ru": "Какой эффект на расход топлива оказывает багажник на крыше, когда на нем нет груза (пустой багажник)?",
+    "options_es": [
+      "Mejora el reparto aerodinámico del flujo superior reduciendo el consumo en vías rápidas.",
+      "Aumenta la resistencia al aire y el consumo (10-25%); conviene retirarla.",
+      "No influye en el consumo si viaja vacía y sin bultos."
+    ],
+    "options_ru": [
+      "Улучшает аэродинамическое распределение верхнего потока, снижая расход на трассе.",
+      "Увеличивает сопротивление воздуха и расход (10–25%); ее лучше снять.",
+      "Не влияет на расход, если едет пустой и без груза."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Incluso vacía, la baca rompe el flujo aerodinámico y aumenta el consumo hasta un 10-25%. Cuando no se use, debe desmontarse.",
+    "explanation_ru": "Даже ПУСТОЙ багажник на крыше увеличивает расход топлива на 10–25%! Его обязательно нужно снимать, когда он не нужен.",
+    "trap_warning": "Ловушка DGT: пустая багажная дуга на крыше ТОЖЕ увеличивает расход на 10-25%!",
+    "linguistic_focus": "Baca portaequipajes vacía: incrementa el consumo hasta un 10-25%, debe desmontarse.",
+    "vocabulary_hints": [
+      {
+        "word": "baca vacía",
+        "ru": "пустой багажник на крыше"
+      },
+      {
+        "word": "incremento de 10% a 25%",
+        "ru": "прирост расхода от 10% до 25%"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s33",
+    "statement_id": "T13_S33",
+    "section_num": 9,
+    "question_es": "¿Dónde es más aconsejable ubicar el equipaje pesado para no perjudicar el consumo ni la estabilidad dinámica del turismo?",
+    "question_ru": "Где правильнее всего размещать тяжелый багаж, чтобы не ухудшать расход топлива и устойчивость легкового автомобиля?",
+    "options_es": [
+      "Distribuido sobre la baca del techo bien sujeto para mantener liberado el eje trasero.",
+      "En el maletero, lo más pesado abajo y pegado al respaldo trasero.",
+      "En los asientos traseros sujetos con el cinturón."
+    ],
+    "options_ru": [
+      "Распределенным на багажнике крыши для разгрузки задней оси.",
+      "В багажнике: самое тяжелое внизу и вплотную к задней спинке.",
+      "На задних сиденьях, пристегнутым ремнями."
+    ],
+    "correct_index": 1,
+    "explanation_es": "La carga debe ir en el maletero (sin estropear la aerodinámica). Lo más pesado abajo y pegado al respaldo para mantener bajo el centro de gravedad.",
+    "explanation_ru": "Тяжелый груз — только в багажник, на самое дно и вплотную к спинке сидений, чтобы центр тяжести оставался внизу.",
+    "trap_warning": "Тяжелый багаж кладут в багажник на дно и к спинке сидений (fondo y pegado al respaldo)!",
+    "linguistic_focus": "Estiba de equipaje: en el maletero, lo más pesado abajo y pegado al respaldo.",
+    "vocabulary_hints": [
+      {
+        "word": "bultos más pesados en el fondo",
+        "ru": "тяжелые вещи на дно"
+      },
+      {
+        "word": "respaldo de los asientos",
+        "ru": "спинка задних сидений"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s34",
+    "statement_id": "T13_S34",
+    "section_num": 9,
+    "question_es": "¿Cuál es la finalidad esencial de los sistemas avanzados de asistencia a la conducción conocidos como ADAS?",
+    "question_ru": "Какова главная цель передовых систем помощи водителю, известных как ADAS?",
+    "options_es": [
+      "Asistir al conductor y reducir el riesgo de siniestro detectando peligros y ayudando en el control.",
+      "Permitir al conductor desentenderse de la dirección en autopistas y autovías.",
+      "Sustituir las normas de prioridad y velocidad en vías urbanas."
+    ],
+    "options_ru": [
+      "Помогать водителю и снижать риск ДТП, распознавая опасности и помогая в управлении.",
+      "Позволить водителю не следить за управлением на автомагистралях.",
+      "Заменять правила приоритета и ограничения скорости в городе."
+    ],
+    "correct_index": 0,
+    "explanation_es": "Los ADAS son asistentes de seguridad activa (frenado automático, mantenimiento de carril, etc.) diseñados para mitigar errores humanos y evitar choques.",
+    "explanation_ru": "Системы ADAS — это электронные помощники безопасности, созданные для компенсации человеческих ошибок и предотвращения аварий.",
+    "trap_warning": "ADAS помогают водителю, но не заменяют его и не разрешают отвлекаться от дороги!",
+    "linguistic_focus": "Sistemas ADAS: asistencia activa al conductor para mitigar el error humano.",
+    "vocabulary_hints": [
+      {
+        "word": "sistemas ADAS",
+        "ru": "системы ADAS"
+      },
+      {
+        "word": "mitigar el error humano",
+        "ru": "снижать человеческие ошибки"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s35",
+    "statement_id": "T13_S35",
+    "section_num": 9,
+    "question_es": "Si un vehículo equipado con sistema ADAS de frenado autónomo colisiona contra otro por no llegar a frenar a tiempo, ¿sobre quién recae la responsabilidad jurídica del accidente?",
+    "question_ru": "Если автомобиль с системой автоматического торможения ADAS врезался в другой из-за нехватки тормозного пути, на ком лежит юридическая ответственность?",
+    "options_es": [
+      "Sobre el fabricante del vehículo o del software si el sistema estaba activado.",
+      "Sobre el conductor, pues los ADAS son solo ayudas.",
+      "Se reparte al 50% entre el conductor y la entidad aseguradora del vehículo."
+    ],
+    "options_ru": [
+      "На производителе автомобиля или ПО, если система была включена.",
+      "На водителе, так как системы ADAS — лишь помощники.",
+      "Распределяется поровну (50/50) между водителем и страховой компанией."
+    ],
+    "correct_index": 1,
+    "explanation_es": "Principio legal inmutable: los ADAS son asistentes de apoyo; el conductor es en todo momento el único responsable de la conducción y del siniestro.",
+    "explanation_ru": "Юридическая ответственность ВСЕГДА лежит ТОЛЬКО НА ВОДИТЕЛЕ. Системы ADAS не освобождают от вины!",
+    "trap_warning": "Вина за ДТП всегда лежит на водителе, даже если система ADAS не успела затормозить!",
+    "linguistic_focus": "Responsabilidad legal: siempre del conductor, los sistemas ADAS no eximen de culpa.",
+    "vocabulary_hints": [
+      {
+        "word": "responsabilidad exclusiva del conductor",
+        "ru": "исключительная ответственность водителя"
+      },
+      {
+        "word": "no exime de culpa",
+        "ru": "не освобождает от вины"
+      }
+    ],
+    "is_trap": true
+  },
+  {
+    "id": "quiz_t13_s36",
+    "statement_id": "T13_S36",
+    "section_num": 10,
+    "question_es": "¿Cómo actúa el sistema ADAS de Frenado Autónomo de Emergencia (AEB) ante un peligro inminente de alcance trasero?",
+    "question_ru": "Как действует система автоматического экстренного торможения AEB при угрозе попутного столкновения?",
+    "options_es": [
+      "Advierte acústica y visualmente y, si el conductor no reacciona, aplica el frenado automáticamente.",
+      "Gira automáticamente el volante hacia el arcén sin accionar los frenos.",
+      "Desconecta el motor térmico y activa las luces antiniebla delanteras."
+    ],
+    "options_ru": [
+      "Предупреждает звуком и светом, а если водитель не реагирует — тормозит автоматически.",
+      "Автоматически поворачивает руль на обочину без задействования тормозов.",
+      "Глушит двигатель и включает передние противотуманные фары."
+    ],
+    "correct_index": 0,
+    "explanation_es": "El AEB detecta la colisión inminente; avisa al conductor y, si este no pisa el freno, frena a fondo por sí solo para evitar el impacto o reducir su violencia.",
+    "explanation_ru": "Система AEB сначала сигналит водителю, а при отсутствии реакции сама бьет по тормозам со всей силы до остановки.",
+    "trap_warning": "AEB: сначала предупреждает (alerta), а если реакции нет — тормозит сам на полную мощность!",
+    "linguistic_focus": "Sistema AEB: alerta y frena a fondo automáticamente ante colisión inminente.",
+    "vocabulary_hints": [
+      {
+        "word": "frenado autónomo (AEB)",
+        "ru": "автоматическое экстренное торможение"
+      },
+      {
+        "word": "mitigar el impacto",
+        "ru": "смягчить удар"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s37",
+    "statement_id": "T13_S37",
+    "section_num": 10,
+    "question_es": "¿Qué función cumple en los vehículos modernos el sistema ADAS denominado Asistente Inteligente de Velocidad (ISA)?",
+    "question_ru": "Какую функцию выполняет интеллектуальный ассистент контроля скорости (ISA)?",
+    "options_es": [
+      "Aumenta automáticamente la velocidad para facilitar los adelantamientos.",
+      "Mantiene el vehículo a la velocidad máxima legal incluso con lluvia o niebla.",
+      "Reconoce límites de velocidad por cámara y GPS, advirtiendo o asistiendo si se supera el límite."
+    ],
+    "options_ru": [
+      "Автоматически повышает скорость для облегчения обгонов.",
+      "Поддерживает максимальную скорость дороги даже в дождь или туман.",
+      "Распознает лимиты скорости по камере и GPS, предупреждая или помогая при превышении."
+    ],
+    "correct_index": 2,
+    "explanation_es": "El ISA lee las señales de tráfico con cámaras y mapa GPS; avisa si vas a más velocidad de la permitida y ayuda a no sobrepasar el límite.",
+    "explanation_ru": "Ассистент ISA считывает знаки скорости камерами и по GPS, предупреждая о превышении лимита.",
+    "trap_warning": "ISA — это ассистент распознавания знаков скорости и предупреждения о превышении!",
+    "linguistic_focus": "Sistema ISA: reconocimiento de señales de velocidad y advertencia de exceso de velocidad.",
+    "vocabulary_hints": [
+      {
+        "word": "asistente ISA",
+        "ru": "ассистент скорости ISA"
+      },
+      {
+        "word": "reconocer señales de límite",
+        "ru": "распознавать знаки ограничений"
+      }
+    ],
+    "is_trap": false
+  },
+  {
+    "id": "quiz_t13_s38",
+    "statement_id": "T13_S38",
+    "section_num": 10,
+    "question_es": "¿Qué aviso visual muestra característicamente el cuadro de mandos cuando el detector de fatiga ADAS identifica síntomas de somnolencia al volante?",
+    "question_ru": "Какой визуальный символ появляется на приборной панели, когда детектор усталости ADAS замечает сонливость водителя?",
+    "options_es": [
+      "Un triángulo rojo intermitente en el tablero que reduce automáticamente la velocidad del coche.",
+      "Icono de una taza de café acompañado de señal acústica y aviso de descanso.",
+      "Un testigo verde que indica activar el control de crucero."
+    ],
+    "options_ru": [
+      "Мигающий красный треугольник на панели, автоматически снижающий скорость авто.",
+      "Значок чашки кофе со звуковым сигналом и предложением отдохнуть.",
+      "Зеленый индикатор, предлагающий включить круиз-контроль."
+    ],
+    "correct_index": 1,
+    "explanation_es": "El detector de fatiga analiza movimientos del volante y parpadeo; si detecta sueño o más de 2 horas de marcha, enciende una taza de café invitando a parar.",
+    "explanation_ru": "Детектор усталости показывает значок чашки кофе (taza de café) со звуковым сигналом, призывая водителя остановиться и отдохнуть.",
+    "trap_warning": "Значок детектора усталости — чашка кофе (taza de café)!",
+    "linguistic_focus": "Detector de fatiga: icono de taza de café humeante para instar a descansar.",
+    "vocabulary_hints": [
+      {
+        "word": "taza de café",
+        "ru": "чашка кофе"
+      },
+      {
+        "word": "detector de fatiga",
+        "ru": "детектор усталости"
+      }
+    ],
+    "is_trap": false
+  }
+]

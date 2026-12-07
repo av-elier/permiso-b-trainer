@@ -1,0 +1,1761 @@
+[
+  {
+    "id": "T02_S01",
+    "section_num": 0,
+    "section_title_es": "0. Límites generales de personas",
+    "section_title_ru": "0. Общие ограничения по числу пассажиров",
+    "source_text_es": "El número de personas transportadas en un vehículo no podrá ser superior al de las plazas que tenga autorizadas.",
+    "translation_ru": "Количество перевозимых в транспортном средстве людей не может превышать количество мест, на которое оно имеет разрешение.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración simple enunciativa negativa con perífrasis modal de posibilidad/prohibición ('no podrá ser superior a').",
+      "deontic_modality": "PROHIBITION / LIMIT",
+      "modality_marker": "no podrá ser superior",
+      "subject_target": "Número de personas transportadas en el vehículo",
+      "scope_categories": [
+        "Todo tipo de vehículos a motor y remolques",
+        "Permiso de circulación y ficha técnica"
+      ],
+      "action_predicate": "Limitación estricta al número de plazas homologadas en la ficha técnica",
+      "conditions_exceptions": "Ninguna; no se permite rebasar el número de plazas bajo ningún concepto ni para trayectos cortos",
+      "legal_consequences": "Infracción grave o muy grave por exceso de ocupación (> 50% de las plazas autorizadas conlleva inmovilización del vehículo y retirada de puntos)",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "не может превышать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "personas transportadas",
+        "pos": "sustantivo + participio",
+        "translation_ru": "перевозимые лица / пассажиры",
+        "note": "Включает водителя и всех пассажиров независимо от возраста"
+      },
+      {
+        "term": "las plazas que tenga autorizadas",
+        "pos": "oración de relativo en subjuntivo",
+        "translation_ru": "количество мест, на которое оно имеет разрешение",
+        "note": "Число мест определяется документацией транспортного средства"
+      },
+      {
+        "term": "no podrá ser superior",
+        "pos": "perífrasis modal negativa",
+        "translation_ru": "не может быть больше",
+        "note": "Категорический юридический запрет превышения"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T02_S02",
+    "section_num": 0,
+    "section_title_es": "0. Límite de Masa Máxima Autorizada",
+    "section_title_ru": "0. Ограничение разрешенной максимальной массы",
+    "source_text_es": "En ningún caso podrá sobrepasarse, entre viajeros y equipaje, la masa máxima autorizada para el vehículo.",
+    "translation_ru": "Ни в коем случае не может превышаться, с учётом пассажиров и багажа, разрешённая максимальная масса транспортного средства.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Locución adverbial enfática de negación absoluta antepuesta ('En ningún caso') + pasiva refleja modal ('podrá sobrepasarse') con inciso preposicional ('entre viajeros y equipaje').",
+      "deontic_modality": "PROHIBITION",
+      "modality_marker": "En ningún caso podrá sobrepasarse",
+      "subject_target": "Conductor y titular del vehículo",
+      "scope_categories": [
+        "Masa Máxima Autorizada (MMA)",
+        "Cómputo combinado de ocupantes y carga"
+      ],
+      "action_predicate": "Prohibición de circular con sobrecarga respecto a la MMA homologada",
+      "conditions_exceptions": "Sin excepciones; la MMA es el límite técnico y legal infranqueable",
+      "legal_consequences": "Sanción económica e inmovilización inmediata del vehículo si se detecta exceso de peso en báscula",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "Ни в коем случае не может превышаться"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "en ningún caso",
+        "pos": "locución adverbial",
+        "translation_ru": "ни в коем случае",
+        "note": "Маркер абсолютного запрета без исключений"
+      },
+      {
+        "term": "masa máxima autorizada",
+        "pos": "sintagma nominal",
+        "translation_ru": "разрешённая максимальная масса (MMA)",
+        "note": "Предел массы транспортного средства с грузом; фиксируется в документах"
+      },
+      {
+        "term": "sobrepasar",
+        "pos": "verbo transitivo",
+        "translation_ru": "превышать",
+        "note": "Превосходить лимит массы"
+      },
+      {
+        "term": "sobrepasarse",
+        "pos": "infinitivo pronominal",
+        "translation_ru": "превышаться",
+        "note": "Пассивная конструкция 'podrá sobrepasarse' выражает запрет"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T02_S03",
+    "section_num": 1,
+    "section_title_es": "1. Uso universal de sistemas de retención",
+    "section_title_ru": "1. Всеобщее использование систем безопасности",
+    "source_text_es": "El conductor y los ocupantes de los vehículos estarán obligados a utilizar, debidamente abrochados, los cinturones de seguridad homologados, tanto en la circulación por vías urbanas como interurbanas.",
+    "translation_ru": "Водитель и пассажиры транспортных средств обязаны использовать надлежащим образом пристёгнутые омологированные ремни безопасности как при движении по городским, так и по междугородным дорогам.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Perífrasis pasiva de obligación ('estarán obligados a utilizar') con sujeto coordinado ('El conductor y los ocupantes') y correlación distributiva de ámbito ('tanto en la circulación por vías urbanas como interurbanas').",
+      "deontic_modality": "OBLIGATION",
+      "modality_marker": "estarán obligados a utilizar",
+      "subject_target": "Todos los ocupantes del vehículo (conductor y pasajeros)",
+      "scope_categories": [
+        "Cinturón de seguridad de tres puntos",
+        "Sistemas de retención infantil (SRI) homologados"
+      ],
+      "action_predicate": "Uso obligatorio, correcto y abrochado de sistemas de sujeción homologados",
+      "conditions_exceptions": "Adaptación estricta a la talla y el peso del ocupante; exenciones médicas acreditadas",
+      "legal_consequences": "Infracción grave: multa de 200 € y retirada de 4 puntos al conductor (si no lo lleva el conductor; los pasajeros responden de su propia multa sin puntos)",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязаны использовать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "estarán obligados a",
+        "pos": "perífrasis pasiva de obligación",
+        "translation_ru": "быть обязанным",
+        "note": "'estarán obligados a' — маркер долженствования (RGC, ст. 117.1)"
+      },
+      {
+        "term": "debidamente abrochados",
+        "pos": "adverbio + participio",
+        "translation_ru": "надлежащим образом пристёгнутые",
+        "note": "Ремень должен не просто быть, а быть застёгнутым"
+      },
+      {
+        "term": "cinturones de seguridad homologados",
+        "pos": "sintagma nominal con participio",
+        "translation_ru": "омологированные ремни безопасности",
+        "note": "Обязательны для водителя и всех пассажиров на городских и междугородных дорогах"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T02_S04",
+    "section_num": 1,
+    "section_title_es": "1. Regla de oro de menores: estatura <= 1,35 m y plazas traseras",
+    "section_title_ru": "1. Золотое правило детей: рост <= 1,35 м и задние сиденья",
+    "source_text_es": "En todo caso, los menores de edad de estatura igual o inferior a 135 centímetros deberán utilizar sistemas de retención infantil y situarse en el vehículo de acuerdo con lo dispuesto en los apartados siguientes. Dichos ocupantes deberán utilizar sistemas de retención infantil homologados debidamente adaptados a su talla y peso y deberán situarse en los asientos traseros.",
+    "translation_ru": "В любом случае несовершеннолетние ростом 135 сантиметров или менее обязаны пользоваться детскими удерживающими устройствами и размещаться в транспортном средстве в соответствии с положениями следующих пунктов. Такие пассажиры обязаны пользоваться омологированными детскими удерживающими устройствами, надлежащим образом подобранными под их рост и вес, и должны располагаться на задних сиденьях.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Locución adverbial de refuerzo ('En todo caso') + oración de relativo especificativa con cuantificador de umbral ('de estatura igual o inferior a 135 centímetros') y perífrasis modal obligativa ('deberán utilizar... y situarse...'), seguida de segunda oración con anaforía ('Dichos ocupantes') y repetición del modal.",
+      "deontic_modality": "OBLIGATION / DGT GOLDEN RULE",
+      "modality_marker": "deberán utilizar / deberán situarse",
+      "subject_target": "Menores de edad con estatura <= 135 cm",
+      "scope_categories": [
+        "Asientos traseros",
+        "Dispositivos de Retención Infantil (SRI)"
+      ],
+      "action_predicate": "Obligación de viajar en plazas traseras con silla homologada adaptada",
+      "conditions_exceptions": "Únicamente 3 excepciones tasadas reglamentariamente",
+      "legal_consequences": "Multa de 200 €, retirada de 4 puntos al conductor e inmovilización cautelar del vehículo si viaja sin SRI",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязаны пользоваться",
+        "должны располагаться"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "estatura igual o inferior a 135 centímetros",
+        "pos": "sintagma nominal comparativo",
+        "translation_ru": "рост 135 сантиметров или менее",
+        "note": "Порог, ниже которого обязательны детские удерживающие устройства (RGC, ст. 117.1)"
+      },
+      {
+        "term": "sistemas de retención infantil",
+        "pos": "sintagma nominal",
+        "translation_ru": "детские удерживающие устройства",
+        "note": "Одобренные устройства, адаптированные под рост и вес ребёнка"
+      },
+      {
+        "term": "asientos traseros",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "задние сиденья",
+        "note": "Самое безопасное место для ребенка в автомобиле"
+      },
+      {
+        "term": "deberán utilizar",
+        "pos": "futuro simple deóntico + infinitivo",
+        "translation_ru": "обязаны использовать",
+        "note": "Маркер долженствования"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T02_S05",
+    "section_num": 1,
+    "section_title_es": "1. Excepción 1 asiento delantero: Vehículo sin asientos traseros",
+    "section_title_ru": "1. Исключение 1 для переднего сиденья: Автомобиль без задних мест",
+    "source_text_es": "Excepcionalmente, los menores de estatura igual o inferior a 1,35 m podrán viajar en el asiento delantero si el vehículo no dispone de asientos traseros.",
+    "translation_ru": "В порядке исключения дети ростом 1,35 м и менее могут ехать на переднем сиденье, если в транспортном средстве нет задних сидений.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración concesiva/excepcional con adverbio inicial ('Excepcionalmente') y prótasis condicional ('si el vehículo no dispone de...').",
+      "deontic_modality": "PERMISSION / EXCEPTION",
+      "modality_marker": "Excepcionalmente... podrán",
+      "subject_target": "Menores de estatura <= 1,35 m en vehículos biplaza o furgonetas sin plazas traseras",
+      "scope_categories": [
+        "Asiento del copiloto",
+        "Vehículos biplaza",
+        "Vehículos comerciales"
+      ],
+      "action_predicate": "Permisión legal de instalar el SRI en el asiento del copiloto",
+      "conditions_exceptions": "Que el vehículo carezca por diseño de plazas traseras homologadas",
+      "legal_consequences": "Uso legal del asiento delantero siempre que se use el SRI correspondiente y se observe la norma del airbag",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "В порядке исключения",
+        "могут ехать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "excepcionalmente",
+        "pos": "adverbio modal",
+        "translation_ru": "в виде исключения",
+        "note": "Допускается только при невозможности соблюсти общее правило"
+      },
+      {
+        "term": "no dispone de asientos traseros",
+        "pos": "cláusula negativa",
+        "translation_ru": "не имеет задних сидений",
+        "note": "Например, спортивный двухместный автомобиль или коммерческий фургон"
+      },
+      {
+        "term": "podrán viajar",
+        "pos": "perífrasis modal de permiso",
+        "translation_ru": "могут ехать",
+        "note": "Право, а не обязанность"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T02_S06",
+    "section_num": 1,
+    "section_title_es": "1. Excepción 2 asiento delantero: Plazas traseras ocupadas por otros menores",
+    "section_title_ru": "1. Исключение 2 для переднего сиденья: Задние места заняты другими детьми",
+    "source_text_es": "Podrán ocupar el asiento delantero cuando todas las plazas traseras estén ya ocupadas por otros menores de edad en las mismas condiciones (con su correspondiente sistema de retención).",
+    "translation_ru": "Они могут занять переднее сиденье, когда все задние места уже заняты другими несовершеннолетними в тех же условиях (со своими детскими креслами).",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración subordinada temporal-condicional ('cuando todas las plazas traseras estén ya ocupadas...').",
+      "deontic_modality": "PERMISSION / EXCEPTION",
+      "modality_marker": "Podrán ocupar cuando estén ocupadas",
+      "subject_target": "Menor adicional que no cabe atrás con silla homologada",
+      "scope_categories": [
+        "Familias numerosas",
+        "Vehículos con 3 o más niños pequeños"
+      ],
+      "action_predicate": "Ubicación del menor en el asiento delantero con su SRI",
+      "conditions_exceptions": "Todas las plazas traseras deben estar efectivamente ocupadas por menores con sus sillitas",
+      "legal_consequences": "Conducción conforme a la norma sin sanción",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "могут занять"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "plazas traseras ocupadas",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "занятые задние места",
+        "note": "Должны быть заняты именно детьми в креслах, а не багажом!"
+      },
+      {
+        "term": "en las mismas condiciones",
+        "pos": "locución adverbial",
+        "translation_ru": "в тех же условиях",
+        "note": "Рост <= 1,35 м и использование детского кресла"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T02_S07",
+    "section_num": 1,
+    "section_title_es": "1. Excepción 3 asiento delantero: Imposibilidad técnica de instalar SRI atrás",
+    "section_title_ru": "1. Исключение 3 для переднего сиденья: Техническая невозможность установки кресла сзади",
+    "source_text_es": "Podrán viajar en el asiento delantero cuando no sea posible instalar en los asientos traseros todos los sistemas de retención infantil necesarios.",
+    "translation_ru": "Они могут ехать на переднем сиденье, когда на задних сиденьях невозможно установить все необходимые детские удерживающие системы.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración subordinada adverbial con predicado de imposibilidad física/técnica ('cuando no sea posible instalar...').",
+      "deontic_modality": "PERMISSION / EXCEPTION",
+      "modality_marker": "Podrán viajar cuando no sea posible",
+      "subject_target": "Menor de estatura <= 1,35 m",
+      "scope_categories": [
+        "Incompatibilidad de anchura del asiento trasero",
+        "Falta de cinturones de seguridad o anclajes Isofix traseros"
+      ],
+      "action_predicate": "Autorización para colocar el SRI en la plaza delantera",
+      "conditions_exceptions": "Imposibilidad real y demostrable de encajar todas las sillitas en la banqueta trasera",
+      "legal_consequences": "Permite la circulación legal sin infracción",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "могут ехать",
+        "невозможно установить"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "no sea posible instalar",
+        "pos": "cláusula modal de imposibilidad",
+        "translation_ru": "невозможно установить",
+        "note": "Техническая или физическая несовместимость (например, 3 кресла не помещаются по ширине)"
+      },
+      {
+        "term": "sistemas de retención infantil (SRI)",
+        "pos": "locución sustantiva técnica",
+        "translation_ru": "детские удерживающие системы (ДУУ)",
+        "note": "Официальное обозначение автокресел и бустеров"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T02_S08",
+    "section_num": 1,
+    "section_title_es": "1. Airbag frontal y sentido contrario a la marcha",
+    "section_title_ru": "1. Фронтальная подушка безопасности и кресло против хода движения",
+    "source_text_es": "En caso de que ocupen los asientos delanteros y el vehículo disponga de airbag frontal, únicamente podrán utilizar sistemas de retención orientados hacia atrás si el airbag ha sido desactivado.",
+    "translation_ru": "В случае если они занимают передние сиденья и автомобиль оснащен фронтальной подушкой безопасности, использовать кресла против хода движения разрешается исключительно при условии отключения подушки.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Estructura condicional compleja ('En caso de que...') con operador restrictivo exclusivo ('únicamente podrán... si...').",
+      "deontic_modality": "CONDITIONAL PERMISSION / CRITICAL SAFETY PROHIBITION",
+      "modality_marker": "únicamente podrán... si el airbag ha sido desactivado",
+      "subject_target": "Menor en asiento delantero con sillita a contramarcha",
+      "scope_categories": [
+        "Airbag frontal de pasajero",
+        "Sistemas en sentido contrario a la marcha (Grupo 0 / 0+)"
+      ],
+      "action_predicate": "Desconexión obligatoria del airbag antes de colocar la silla hacia atrás",
+      "conditions_exceptions": "Si el airbag no se puede desactivar, está TERMINANTEMENTE PROHIBIDO poner la silla a contramarcha delante",
+      "legal_consequences": "Peligro mortal para el menor en caso de colisión; infracción muy grave con responsabilidad del conductor",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "разрешается исключительно"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "orientados hacia atrás",
+        "pos": "adjetivo participial + locución adverbial",
+        "translation_ru": "направленные против хода движения (спиной вперед)",
+        "note": "Положение 'a contramarcha' — самое безопасное для шеи младенцев"
+      },
+      {
+        "term": "airbag frontal desactivado",
+        "pos": "sustantivo + adjetivo + participio",
+        "translation_ru": "отключенная фронтальная подушка безопасности",
+        "note": "Срабатывание подушки при ударе ломает корпус кресла и приводит к гибели ребенка"
+      },
+      {
+        "term": "únicamente",
+        "pos": "adverbio de exclusión",
+        "translation_ru": "исключительно / только",
+        "note": "Строгое непреложное условие"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T02_S09",
+    "section_num": 1,
+    "section_title_es": "1. Menores con estatura superior a 1,35 m",
+    "section_title_ru": "1. Дети ростом более 1,35 м",
+    "source_text_es": "Los menores de edad de estatura superior a 135 centímetros no están obligados a utilizar sistemas de retención infantil ni a situarse en los asientos traseros. En todo caso, deberán utilizar, debidamente abrochado, el cinturón de seguridad homologado.",
+    "translation_ru": "Несовершеннолетние ростом выше 135 сантиметров не обязаны пользоваться детскими удерживающими устройствами y размещаться на задних сиденьях. В любом случае они обязаны использовать надлежащим образом пристёгнутый омологированный ремень безопасности.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración con perífrasis pasiva de obligación en forma negativa ('no están obligados a utilizar... ni a situarse...') con umbral superado ('de estatura superior a 135 centímetros'), seguida de obligación general en futuro ('En todo caso, deberán utilizar...').",
+      "deontic_modality": "PERMISSION / LEGAL THRESHOLD",
+      "modality_marker": "no están obligados a / deberán utilizar",
+      "subject_target": "Menores de estatura > 1,35 m (hasta 1,50 m recomendable)",
+      "scope_categories": [
+        "Asiento delantero o trasero",
+        "Cinturón de seguridad para adultos"
+      ],
+      "action_predicate": "Habilitación legal para prescindir del SRI y utilizar el cinturón estándar delante",
+      "conditions_exceptions": "Aunque es legal el cinturón directo a partir de 1,36 m, la DGT recomienda continuar usando elevador con respaldo hasta 1,50 m",
+      "legal_consequences": "Uso plenamente legal del cinturón de adultos en cualquier plaza del vehículo",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "не обязаны пользоваться",
+        "обязаны использовать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "estatura superior a 135 centímetros",
+        "pos": "sintagma nominal comparativo",
+        "translation_ru": "рост выше 135 сантиметров",
+        "note": "Порог, после которого детские удерживающие устройства перестают быть обязательными"
+      },
+      {
+        "term": "cinturón de seguridad homologado",
+        "pos": "sintagma nominal con participio",
+        "translation_ru": "омологированный ремень безопасности",
+        "note": "Для детей выше 135 см достаточно обычного ремня"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T02_S10",
+    "section_num": 1,
+    "section_title_es": "1. Prohibición de transporte en emplazamientos indebidos",
+    "section_title_ru": "1. Запрет перевозки людей в непредназначенных местах",
+    "source_text_es": "Está prohibido transportar personas en emplazamiento distinto al destinado y acondicionado para ellas en los vehículos.",
+    "translation_ru": "Запрещено перевозить людей в местах, отличных от предназначенных и оборудованных для них в транспортных средствах.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración impersonal con predicado pasivo de prohibición categórica ('Está prohibido transportar...').",
+      "deontic_modality": "PROHIBITION",
+      "modality_marker": "Está prohibido",
+      "subject_target": "Conductor del vehículo",
+      "scope_categories": [
+        "Maleteros",
+        "Cajas abiertas de camionetas o camiones",
+        "Techos, capós o remolques de carga"
+      ],
+      "action_predicate": "Prohibición radical de llevar personas fuera de los asientos homologados",
+      "conditions_exceptions": "Ninguna en turismos y furgonetas corrientes",
+      "legal_consequences": "Infracción grave o muy grave por conducción temeraria e inmovilización cautelar",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "Запрещено"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "emplazamiento distinto",
+        "pos": "sintagma nominal con adjetivo",
+        "translation_ru": "иное место, отличное от предназначенного",
+        "note": "Багажник, открытый кузов, капот — не предназначены для перевозки людей"
+      },
+      {
+        "term": "acondicionado para ellas",
+        "pos": "participio + prep + pronombre",
+        "translation_ru": "оборудованные для них",
+        "note": "Оснащенные сиденьями и ремнями безопасности"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T02_S11",
+    "section_num": 1,
+    "section_title_es": "1. Protección adecuada entre carga y ocupantes en vehículos mixtos",
+    "section_title_ru": "1. Защитная перегородка между грузом и людьми в грузопассажирских авто",
+    "source_text_es": "Los vehículos autorizados a transportar simultáneamente personas y carga deberán estar provistos de una protección adecuada a la carga que transporten, de manera que no estorbe a los ocupantes ni pueda dañarlos en caso de ser proyectada.",
+    "translation_ru": "Транспортные средства, допущенные к одновременной перевозке людей и груза, должны быть оснащены защитой, соответствующей перевозимому грузу, так чтобы груз не мешал находящимся в транспортном средстве людям и не мог нанести им ущерб в случае, если он будет отброшен.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración de relativo especificativa ('autorizados a transportar simultáneamente personas y carga') + perífrasis de deber ('deberán estar provistos de') + consecutiva-final ('de manera que no estorbe a los ocupantes ni pueda dañarlos').",
+      "deontic_modality": "OBLIGATION / PHYSICAL SAFETY",
+      "modality_marker": "deberán estar provistos",
+      "subject_target": "Vehículos mixtos adaptables y derivados de turismo",
+      "scope_categories": [
+        "Rejas divisorias",
+        "Redes de contención homologadas",
+        "Carga en maletero contiguo a asientos"
+      ],
+      "action_predicate": "Instalación de barrera de protección entre espacio de carga y habitáculo de pasajeros",
+      "conditions_exceptions": "Obligatorio siempre que se comparta habitáculo con bultos pesados",
+      "legal_consequences": "Infracción grave por acondicionamiento deficiente de la carga con riesgo para la integridad física",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "должны быть оснащены"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "transportar simultáneamente personas y carga",
+        "pos": "infinitivo + adverbio + objetos coordinados",
+        "translation_ru": "одновременно перевозить людей и груз",
+        "note": "Смешанные перевозки требуют защитной перегородки"
+      },
+      {
+        "term": "protección adecuada",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "надлежащая защита (сетка, решетка)",
+        "note": "Предотвращает эффект 'снаряда' при экстренном торможении"
+      },
+      {
+        "term": "en caso de ser proyectada",
+        "pos": "locución preposicional + infinitivo",
+        "translation_ru": "в случае, если груз будет отброшен",
+        "note": "Защита должна выдерживать смещение груза при резком торможении"
+      }
+    ],
+    "deontic_class": "dato"
+  },
+  {
+    "id": "T02_S12",
+    "section_num": 2,
+    "section_title_es": "2. Ocupantes en bicicletas: menor de hasta 7 años",
+    "section_title_ru": "2. Пассажиры на велосипеде: ребенок до 7 лет",
+    "source_text_es": "Los ciclos no podrán ser ocupados por más de una persona cuando hayan sido construidos para una sola. Aunque podrán transportar, cuando el conductor sea mayor de edad, un menor de hasta siete años en un asiento adicional homologado.",
+    "translation_ru": "Велосипеды не могут быть заняты более чем одним человеком, если они сконструированы для одного. Однако совершеннолетний водитель может перевозить ребенка в возрасте до семи лет на дополнительном омологированном сиденье.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración compuesta adversativa-concesiva ('no podrán... Aunque podrán transportar... cuando el conductor sea mayor de edad...').",
+      "deontic_modality": "PROHIBITION WITH EXCEPTION",
+      "modality_marker": "no podrán... Aunque podrán transportar cuando",
+      "subject_target": "Conductores de bicicletas y ciclos",
+      "scope_categories": [
+        "Ciclos monoplaza",
+        "Asiento adicional infantil homologado"
+      ],
+      "action_predicate": "Autorización condicionada para llevar a un niño de hasta 7 años",
+      "conditions_exceptions": "1) Conductor mayor de edad (>= 18 años); 2) Menor de hasta 7 años; 3) Asiento adicional homologado",
+      "legal_consequences": "Multa si el conductor es menor de edad, si el niño supera los 7 años o si el asiento no está homologado",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "не могут быть заняты",
+        "может перевозить"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "menor de hasta siete años",
+        "pos": "sintagma cuantitativo",
+        "translation_ru": "ребенок в возрасте до 7 лет (включительно)",
+        "note": "Точный возрастной предел для велосипеда (не 12 лет!)"
+      },
+      {
+        "term": "conductor mayor de edad",
+        "pos": "sustantivo + locución adjetival",
+        "translation_ru": "совершеннолетний водитель (от 18 лет)",
+        "note": "Подросток 16-17 лет не имеет права везти ребенка на велосипеде"
+      },
+      {
+        "term": "asiento adicional homologado",
+        "pos": "sustantivo + adjetivos",
+        "translation_ru": "дополнительное омологированное сиденье (велокресло)",
+        "note": "Кресло с ремнями и защитой для ног от спиц"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T02_S13",
+    "section_num": 2,
+    "section_title_es": "2. Casco en vehículos a motor y ciclomotores",
+    "section_title_ru": "2. Шлем на моторных ТС и мопедах",
+    "source_text_es": "El conductor y ocupantes de vehículos a motor y ciclomotores están obligados a utilizar el cinturón de seguridad, el casco y demás elementos de protección en los términos que reglamentariamente se determine.",
+    "translation_ru": "Водитель и пассажиры механических транспортных средств и мопедов обязаны использовать ремень безопасности, шлем и другие защитные элементы в соответствии с правилами.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración pasiva con adjetivo participial deóntico ('están obligados a utilizar...') y coordinación copulativa de elementos.",
+      "deontic_modality": "OBLIGATION",
+      "modality_marker": "están obligados a utilizar",
+      "subject_target": "Conductor y pasajeros de motos, ciclomotores, quads y automóviles",
+      "scope_categories": [
+        "Casco de protección homologado",
+        "Cinturón de seguridad"
+      ],
+      "action_predicate": "Uso obligatorio del casco abrochado en motos y ciclomotores (o cinturón si tiene estructura de autoprotección)",
+      "conditions_exceptions": "Motos con cabina o estructura de autoprotección y cinturón están exentas de casco",
+      "legal_consequences": "Multa de 200 € y pérdida de 4 puntos para el conductor de moto/ciclomotor sin casco o mal abrochado",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязаны использовать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "están obligados",
+        "pos": "perífrasis de obligación",
+        "translation_ru": "обязаны",
+        "note": "Прямая безусловная обязанность"
+      },
+      {
+        "term": "casco de protección",
+        "pos": "sustantivo compuesto",
+        "translation_ru": "защитный шлем",
+        "note": "Обязан быть правильно застегнут (abrochado)"
+      },
+      {
+        "term": "elementos de protección",
+        "pos": "sustantivo + prep + sustantivo",
+        "translation_ru": "элементы защиты",
+        "note": "Перчатки, куртки, очки"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T02_S14",
+    "section_num": 2,
+    "section_title_es": "2. Casco en Vehículos de Movilidad Personal (VMP)",
+    "section_title_ru": "2. Шлем на электросамокатах (VMP)",
+    "source_text_es": "El conductor de un vehículo de movilidad personal estará obligado a utilizar casco de protección en los términos que reglamentariamente se determine.",
+    "translation_ru": "Водитель средства персональной мобильности (электросамоката) обязан использовать защитный шлем на условиях, определенных нормативными актами.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración deóntica en futuro legal ('estará obligado a utilizar casco...').",
+      "deontic_modality": "OBLIGATION",
+      "modality_marker": "estará obligado a utilizar",
+      "subject_target": "Conductor de patinete eléctrico / VMP",
+      "scope_categories": [
+        "VMP (patinetes de 1 o más ruedas)",
+        "Ordenanzas municipales y normativa DGT"
+      ],
+      "action_predicate": "Uso obligatorio de casco al circular en patinete eléctrico",
+      "conditions_exceptions": "Regulado por la Ley de Tráfico y concretado por las ordenanzas de cada ayuntamiento",
+      "legal_consequences": "Multa de 200 € por circular sin casco en los municipios donde es preceptivo e inmovilización cautelar",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязан использовать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "vehículo de movilidad personal (VMP)",
+        "pos": "locución sustantiva legal",
+        "translation_ru": "средство персональной мобильности (электросамокат)",
+        "note": "Одноместное ТС с электроприводом со скоростью 6-25 км/ч"
+      },
+      {
+        "term": "estará obligado",
+        "pos": "futuro de obligación jurídica",
+        "translation_ru": "будет обязан / обязан",
+        "note": "Правовая норма Закона о дорожном движении"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T02_S15",
+    "section_num": 2,
+    "section_title_es": "2. Regulación del casco en bicicletas",
+    "section_title_ru": "2. Правила ношения шлема велосипедистами",
+    "source_text_es": "El conductor y, en su caso, los ocupantes de bicicletas estarán obligados a utilizar el casco de protección en las vías interurbanas, y siempre en cualquier vía los menores de dieciséis años.",
+    "translation_ru": "Водитель и пассажиры велосипедов обязаны использовать защитный шлем на загородных дорогах, а несовершеннолетние младше шестнадцати лет — всегда на любых дорогах.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Coordinación de regímenes espaciales y de edad ('en vías interurbanas, y siempre en cualquier vía los menores de 16 años').",
+      "deontic_modality": "OBLIGATION / DUAL REGIME",
+      "modality_marker": "estarán obligados... siempre... menores de 16",
+      "subject_target": "Ciclistas (adultos y menores)",
+      "scope_categories": [
+        "Vías interurbanas (todos)",
+        "Vías urbanas (menores de 16 obligados; mayores recomendable)"
+      ],
+      "action_predicate": "Uso de casco ciclista homologado",
+      "conditions_exceptions": "En vías interurbanas los adultos pueden no usarlo por: 1) rampas ascendentes prolongadas; 2) calor extremo; 3) razones médicas justificadas",
+      "legal_consequences": "Multa de 200 € sin pérdida de puntos (la infracción de menores la abonan los padres)",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязаны использовать",
+        "всегда"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "menores de dieciséis años",
+        "pos": "sintagma de edad",
+        "translation_ru": "лица моложе 16 лет",
+        "note": "Обязаны носить шлем ВЕЗДЕ, включая город и велодорожки!"
+      },
+      {
+        "term": "vías interurbanas",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "загородные (междугородные) дороги",
+        "note": "Вне города шлем обязателен для всех велосипедистов"
+      },
+      {
+        "term": "rampas prolongadas",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "затяжные подъемы",
+        "note": "Одно из трех исключений для взрослых на трассе"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T02_S16",
+    "section_num": 2,
+    "section_title_es": "2. Pasajero en moto y ciclomotor: regla general de 12 años",
+    "section_title_ru": "2. Пассажир мотоцикла и мопеда: общее правило 12 лет",
+    "source_text_es": "En ciclomotores y motocicletas puede viajar, siempre que así conste en su permiso de circulación, un pasajero mayor de 12 años, con casco, a horcajadas, con los pies en los reposapiés laterales y en el asiento correspondiente detrás del conductor.",
+    "translation_ru": "На мопедах и мотоциклах может ехать (при условии, что это указано в свидетельстве о регистрации) пассажир старше 12 лет, в шлеме, верхом, с ногами на боковых подножках и на соответствующем сиденье позади водителя.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración permisiva condicionada con enumeración acumulativa de 5 requisitos técnicos y posturales indispensables.",
+      "deontic_modality": "PERMISSION WITH RIGID CONDITIONS",
+      "modality_marker": "puede viajar, siempre que...",
+      "subject_target": "Pasajero en ciclomotor o motocicleta",
+      "scope_categories": [
+        "Permiso de circulación (2 plazas)",
+        "Postura y seguridad del acompañante"
+      ],
+      "action_predicate": "Transporte legal de un segundo ocupante en vehículo de 2 ruedas",
+      "conditions_exceptions": "5 condiciones: 1) Homologado para 2 plazas; 2) > 12 años; 3) Casco; 4) A horcajadas detrás; 5) Pies en reposapiés",
+      "legal_consequences": "Infracción grave por transportar pasajeros sin cumplir los requisitos reglamentarios",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "может ехать",
+        "при условии, что"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "mayor de doce años",
+        "pos": "sintagma de edad",
+        "translation_ru": "старше 12 лет",
+        "note": "Базовый возрастной порог пассажира двухколесного ТС"
+      },
+      {
+        "term": "a horcajadas",
+        "pos": "locución adverbial",
+        "translation_ru": "верхом (ноги по обе стороны сиденья)",
+        "note": "Категорически запрещено сидеть боком"
+      },
+      {
+        "term": "reposapiés laterales",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "боковые подножки",
+        "note": "Ноги обязаны твердо стоять на подножках"
+      },
+      {
+        "term": "detrás del conductor",
+        "pos": "locución preposicional",
+        "translation_ru": "позади водителя",
+        "note": "Единственно разрешенное место пассажира"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T02_S17",
+    "section_num": 2,
+    "section_title_es": "2. Prohibición de pasajero intermedio en motos",
+    "section_title_ru": "2. Запрет нахождения пассажира между водителем и рулем",
+    "source_text_es": "En ningún caso podrá situarse el pasajero en lugar intermedio entre la persona que conduce y el manillar de dirección del ciclomotor o motocicleta.",
+    "translation_ru": "Ни в коем случае пассажир не может располагаться на промежуточном месте между водителем и рулем мопеда или мотоцикла.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración enfática con locución de negación radical ('En ningún caso podrá situarse...') y régimen locativo ('entre... y...').",
+      "deontic_modality": "ABSOLUTE PROHIBITION",
+      "modality_marker": "En ningún caso podrá situarse",
+      "subject_target": "Pasajero (especialmente niños pequeños)",
+      "scope_categories": [
+        "Ciclomotores y motocicletas",
+        "Puesto de conducción"
+      ],
+      "action_predicate": "Prohibición tajante de sentar al niño o adulto entre el conductor y el manillar",
+      "conditions_exceptions": "Cero excepciones; altamente peligroso por interferir con el manejo de la dirección",
+      "legal_consequences": "Infracción muy grave por negligencia severa y riesgo inminente de accidente",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "Ни в коем случае",
+        "не может располагаться"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "lugar intermedio",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "промежуточное место (между водителем и рулем)",
+        "note": "Типичная опасная привычка, строго преследуемая DGT"
+      },
+      {
+        "term": "manillar de dirección",
+        "pos": "sustantivo + prep + sustantivo",
+        "translation_ru": "руль мотоцикла/мопеда",
+        "note": "Орган управления направлением движения"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T02_S18",
+    "section_num": 2,
+    "section_title_es": "2. Excepción de 7 años para hijos en motos",
+    "section_title_ru": "2. Исключение: дети от 7 лет при поездке с родителями на мотоцикле",
+    "source_text_es": "Excepcionalmente, los mayores de siete años podrán circular en motocicletas o ciclomotores conducidos por su padre, madre, tutor o personas mayores de edad autorizadas por ellos, siempre que utilicen casco homologado y se cumplan los demás requisitos.",
+    "translation_ru": "В порядке исключения дети старше семи лет могут ехать на мотоциклах или мопедах под управлением отца, матери, опекуна или уполномоченных ими совершеннолетних лиц, при условии использования омологированного шлема и соблюдения остальных требований.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración concesiva con sujeto cuantificado ('mayores de siete años') y cláusula condicional compuesta ('siempre que utilicen... y se cumplan...').",
+      "deontic_modality": "PERMISSION / EXCEPTION",
+      "modality_marker": "Excepcionalmente... podrán circular... siempre que",
+      "subject_target": "Menores de 7 a 11 años",
+      "scope_categories": [
+        "Padres, tutores o adultos autorizados",
+        "Ciclomotores y motocicletas de 2 plazas"
+      ],
+      "action_predicate": "Rebaja de la edad de 12 a 7 años para hijos o pupilos",
+      "conditions_exceptions": "1) Conductor: padre, madre, tutor o mayor autorizado; 2) Casco homologado; 3) Llegar a los reposapiés; 4) Sentado detrás a horcajadas",
+      "legal_consequences": "Si no llega a los reposapiés con los pies, no puede viajar aunque tenga más de 7 años",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "В порядке исключения",
+        "могут ехать",
+        "при условии"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "mayores de siete años",
+        "pos": "sintagma de edad",
+        "translation_ru": "дети старше 7 лет",
+        "note": "Минимальный абсолютный возраст для мотоцикла даже с родителями"
+      },
+      {
+        "term": "padre, madre o tutor",
+        "pos": "coordinación sustantiva",
+        "translation_ru": "отец, мать или опекун",
+        "note": "Круг лиц с родительскими правами"
+      },
+      {
+        "term": "personas autorizadas",
+        "pos": "sustantivo + participio",
+        "translation_ru": "уполномоченные лица",
+        "note": "Обязательно совершеннолетние (mayores de edad)"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T02_S19",
+    "section_num": 2,
+    "section_title_es": "2. Arrastre de remolque por motos, ciclomotores y bicicletas",
+    "section_title_ru": "2. Буксировка прицепа мотоциклами, мопедами и велосипедами",
+    "source_text_es": "Las motocicletas, ciclomotores y bicicletas podrán arrastrar un remolque o semirremolque, siempre que no superen el 50 por ciento de la masa en vacío del vehículo tractor, circulen de día y con buena visibilidad, reduzcan la velocidad un 10 por ciento y no transporten personas en él.",
+    "translation_ru": "Мотоциклы, мопеды и велосипеды могут буксировать прицеп или полуприцеп при условии, что его масса не превышает 50 процентов массы порожнего тягача, движение осуществляется днем и в условиях хорошей видимости, скорость снижена на 10 процентов и в прицепе не перевозятся люди.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración habilitadora con cuádruple restricción coordinada ('siempre que no superen el 50%... circulen de día... reduzcan... y no transporten personas').",
+      "deontic_modality": "CONDITIONAL AUTHORIZATION",
+      "modality_marker": "podrán arrastrar... siempre que",
+      "subject_target": "Vehículos de 2 ruedas (motos, ciclomotores, bicis)",
+      "scope_categories": [
+        "Remolques ligeros de moto",
+        "Normas de circulación diurna"
+      ],
+      "action_predicate": "Autorización de arrastrar remolque con 4 condiciones cumulativas",
+      "conditions_exceptions": "1) Remolque <= 50% masa en vacío del tractor; 2) Solo de DÍA y con buena visibilidad (NUNCA de noche); 3) Velocidad máxima -10%; 4) Prohibido transportar personas",
+      "legal_consequences": "Prohibición estricta de arrastrar remolque de noche o con niebla",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "могут буксировать",
+        "при условии, что"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "masa en vacío",
+        "pos": "locución sustantiva",
+        "translation_ru": "масса без нагрузки (тара)",
+        "note": "База для расчета 50% веса прицепа"
+      },
+      {
+        "term": "reducida en un 10 por ciento",
+        "pos": "participio + sintagma cuantitativo",
+        "translation_ru": "снижена на 10 процентов",
+        "note": "Например, если лимит трассы 90, лимит с прицепом = 81 км/ч"
+      },
+      {
+        "term": "en ningún caso personas",
+        "pos": "locución negativa absoluta",
+        "translation_ru": "ни в коем случае не перевозить людей в прицепе",
+        "note": "Частая ловушка экзаменационных тестов!"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T02_S20",
+    "section_num": 2,
+    "section_title_es": "2. Remolques de dos ruedas en vías urbanas",
+    "section_title_ru": "2. Прицепы для двухколесных ТС на городских улицах",
+    "source_text_es": "En circulación urbana para el arrastre de remolques por motocicletas, ciclomotores y ciclos se estará a lo dispuesto por las ordenanzas municipales correspondientes.",
+    "translation_ru": "При движении по городу касательно буксировки прицепов мотоциклами, мопедами и велосипедами применяются положения соответствующих муниципальных постановлений.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Fórmula de remisión competencial ('se estará a lo dispuesto por las ordenanzas municipales').",
+      "deontic_modality": "LEGAL DELEGATION / MUNICIPAL SCOPE",
+      "modality_marker": "se estará a lo dispuesto",
+      "subject_target": "Motos y bicis con remolque en poblado",
+      "scope_categories": [
+        "Vías urbanas",
+        "Ordenanzas de Movilidad Municipal"
+      ],
+      "action_predicate": "Sujeción a la normativa local de cada ayuntamiento",
+      "conditions_exceptions": "El municipio puede restringir o regular específicamente el uso de remolques urbanos",
+      "legal_consequences": "Posible sanción local si la ordenanza municipal prohíbe remolques en determinadas calles peatonales",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "применяются положения"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "ordenanzas municipales",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "муниципальные постановления (местные законы города)",
+        "note": "Регулируют детали движения внутри конкретного населенного пункта"
+      },
+      {
+        "term": "circulación urbana",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "городское движение (в черте города)",
+        "note": "Дороги внутри знаков 'Poblado'"
+      }
+    ],
+    "deontic_class": "definicion"
+  },
+  {
+    "id": "T02_S21",
+    "section_num": 3,
+    "section_title_es": "3. Anchura máxima autorizada de los vehículos",
+    "section_title_ru": "3. Максимальная разрешенная ширина транспортных средств",
+    "source_text_es": "Como norma general, la anchura máxima autorizada para los vehículos, incluida la carga, es de 2,55 metros, excepto para los vehículos acondicionados que es de 2,60 metros.",
+    "translation_ru": "Как общее правило, максимальная разрешенная ширина транспортных средств с учетом груза составляет 2,55 метра, за исключением изотермических (рефрижераторных) ТС, для которых она составляет 2,60 метра.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración copulativa atributiva con locución modal generalizadora ('Como norma general...') y excepción cualificada ('excepto...').",
+      "deontic_modality": "TECHNICAL STANDARD / NUMERICAL LIMIT",
+      "modality_marker": "Como norma general... es de 2,55 m, excepto... 2,60 m",
+      "subject_target": "Todos los vehículos a motor y remolques (incluida la carga)",
+      "scope_categories": [
+        "Anchura general: 2,55 metros",
+        "Vehículos acondicionados (frigoríficos, caloríficos): 2,60 metros"
+      ],
+      "action_predicate": "Prohibición de rebasar la cota lateral reglamentaria",
+      "conditions_exceptions": "Vehículos acondicionados con paredes aislantes >= 45 mm pueden medir hasta 2,60 m",
+      "legal_consequences": "Requiere autorización especial de transporte especial si supera estas dimensiones",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "Как общее правило",
+        "за исключением"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "anchura máxima autorizada",
+        "pos": "sustantivo + adjetivos",
+        "translation_ru": "максимальная разрешенная ширина",
+        "note": "Стандарт: 2,55 метра"
+      },
+      {
+        "term": "vehículos acondicionados",
+        "pos": "sustantivo + participio",
+        "translation_ru": "изотермические / рефрижераторные ТС",
+        "note": "С толщиной стенок от 45 мм имеют лимит 2,60 м"
+      },
+      {
+        "term": "incluida la carga",
+        "pos": "participio + sustantivo",
+        "translation_ru": "включая груз",
+        "note": "Груз не дает права превышать этот предел"
+      }
+    ],
+    "deontic_class": "dato"
+  },
+  {
+    "id": "T02_S22",
+    "section_num": 3,
+    "section_title_es": "3. Altura máxima autorizada de los vehículos",
+    "section_title_ru": "3. Максимальная разрешенная высота транспортных средств",
+    "source_text_es": "La altura máxima incluida la carga, como norma general, es de 4 metros, excepto autobuses urbanos (4,20 metros) y vehículos portavehículos, grúas o contenedores homologados (4,50 metros).",
+    "translation_ru": "Максимальная высота с учетом груза, как общее правило, составляет 4 метра, за исключением городских автобусов (4,20 метра) и автовозов, эвакуаторов или омологированных контейнеровозов (4,50 метра).",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración copulativa de límite métrico con enumeración de excepciones tarifadas ('4 m, excepto 4,20 m y 4,50 m').",
+      "deontic_modality": "TECHNICAL STANDARD / NUMERICAL LIMIT",
+      "modality_marker": "como norma general es de 4 metros, excepto...",
+      "subject_target": "Cualquier vehículo que circule por las vías públicas",
+      "scope_categories": [
+        "Altura estándar: 4,00 m",
+        "Autobuses urbanos: 4,20 m",
+        "Portavehículos y contenedores: 4,50 m"
+      ],
+      "action_predicate": "Respeto del gálibo vertical bajo puentes, catenarias y túneles",
+      "conditions_exceptions": "Transportes especiales que requieren escolta y permiso",
+      "legal_consequences": "Infracción grave e inmovilización inmediata por riesgo de impacto con puentes y pasos elevados",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "как общее правило",
+        "за исключением"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "altura máxima",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "максимальная высота",
+        "note": "Общий стандарт: 4,00 метра"
+      },
+      {
+        "term": "autobuses urbanos",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "городские автобусы",
+        "note": "Исключение: до 4,20 м"
+      },
+      {
+        "term": "portavehículos",
+        "pos": "sustantivo compuesto",
+        "translation_ru": "автовозы",
+        "note": "Исключение: до 4,50 м"
+      }
+    ],
+    "deontic_class": "dato"
+  },
+  {
+    "id": "T02_S23",
+    "section_num": 3,
+    "section_title_es": "3. Longitudes máximas de vehículos y conjuntos",
+    "section_title_ru": "3. Максимальная длина транспортных средств и автопоездов",
+    "source_text_es": "La longitud máxima autorizada es de 12 metros para vehículos rígidos de motor, 16,50 metros para vehículos articulados (tráiler) y 18,75 metros para trenes de carretera.",
+    "translation_ru": "Максимальная разрешенная длина составляет 12 метров для одиночных жестких моторных ТС, 16,50 метров для сочлененных ТС (тягач с полуприцепом / трейлер) и 18,75 метров для автопоездов.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración atributiva con coordinación tripartita de tipologías vehiculares y sus correspondientes límites lineales.",
+      "deontic_modality": "TECHNICAL STANDARD / LENGTH LIMIT",
+      "modality_marker": "longitud máxima autorizada es de...",
+      "subject_target": "Vehículos pesados de transporte de mercancías y viajeros",
+      "scope_categories": [
+        "Camiones rígidos: 12 m",
+        "Vehículos articulados: 16,50 m",
+        "Trenes de carretera: 18,75 m"
+      ],
+      "action_predicate": "Control de la envolvente de giro y longitud máxima sobre la calzada",
+      "conditions_exceptions": "Autobuses articulados: 18,75 m; megacamiones especiales (EMS) con permiso especial hasta 25,25 m",
+      "legal_consequences": "Prohibición de circular sin autorización complementaria de circulación",
+      "deontic_class": "dato",
+      "modality_markers_ru": [
+        "составляет"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "vehículos rígidos",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "одиночные жесткие ТС",
+        "note": "Предел длины: 12 метров"
+      },
+      {
+        "term": "vehículo articulado",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "сочлененное ТС (седельный тягач + полуприцеп)",
+        "note": "Предел длины: 16,50 метра"
+      },
+      {
+        "term": "tren de carretera",
+        "pos": "locución sustantiva",
+        "translation_ru": "автопоезд (грузовик + прицеп)",
+        "note": "Предел длины: 18,75 метра"
+      }
+    ],
+    "deontic_class": "dato"
+  },
+  {
+    "id": "T02_S24",
+    "section_num": 3,
+    "section_title_es": "3. Señalización V-6 para vehículos de longitud > 12 metros",
+    "section_title_ru": "3. Знак V-6 для транспортных средств длиной более 12 метров",
+    "source_text_es": "Los vehículos o conjuntos de vehículos cuya longitud rebase los 12 metros estarán obligados a llevar en su parte posterior la placa V-6 (fondo amarillo reflectante con borde rojo fluorescente).",
+    "translation_ru": "Транспортные средства или автопоезда, длина которых превышает 12 метров, обязаны нести в задней части табличку V-6 (светоотражающий желтый фон с флуоресцентной красной каймой).",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración deóntica relativa ('cuya longitud rebase los 12 metros estarán obligados a llevar...').",
+      "deontic_modality": "OBLIGATION / SIGNPOSTING",
+      "modality_marker": "estarán obligados a llevar la placa V-6",
+      "subject_target": "Vehículos y conjuntos de más de 12 metros",
+      "scope_categories": [
+        "Señal V-6",
+        "Seguridad en adelantamientos"
+      ],
+      "action_predicate": "Advertencia a los conductores que circulan detrás de la gran longitud del vehículo",
+      "conditions_exceptions": "Puede llevar 1 placa centrada de 1.300 x 250 mm o 2 placas de 500 mm simétricas en los extremos",
+      "legal_consequences": "Infracción grave por circular sin la señalización reglamentaria de dimensiones",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "обязаны нести"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "rebase los doce metros",
+        "pos": "verbo subjuntivo + numeral",
+        "translation_ru": "превышает 12 метров",
+        "note": "Критерий обязательности знака V-6"
+      },
+      {
+        "term": "placa V-6",
+        "pos": "nombre técnico de señal",
+        "translation_ru": "табличка 'Длинномерное ТС' (V-6)",
+        "note": "Желтый светоотражающий фон + красная рамка"
+      },
+      {
+        "term": "borde rojo fluorescente",
+        "pos": "sustantivo + adjetivos",
+        "translation_ru": "красная флуоресцентная кайма",
+        "note": "Ширина каймы 40 мм"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T02_S25",
+    "section_num": 4,
+    "section_title_es": "4. Límite estricto de peso en carga (por vehículo, ejes y vía)",
+    "section_title_ru": "4. Строгий лимит фактической массы (по ТС, осям и дороге)",
+    "source_text_es": "En ningún caso podrá sobrepasarse la masa máxima autorizada para el vehículo, que es la masa máxima para la utilización de un vehículo con carga en circulación por las vías públicas, ni la masa máxima autorizada por eje, que es la masa máxima de un eje o grupo de ejes con carga para utilización en circulación por las vías públicas.",
+    "translation_ru": "Ни в коем случае не может превышаться ни разрешённая максимальная масса транспортного средства, то есть максимальная масса для использования транспортного средства с грузом при движении по общественным дорогам, ни разрешённая максимальная масса на ось, то есть максимальная масса оси или группы осей с нагрузкой для использования при движении по общественным дорогам.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Locución adverbial de negación absoluta ('En ningún caso') + pasiva refleja modal ('podrá sobrepasarse') con objeto directo doble coordinado por 'ni', cada uno seguido de una subordinada de relativo explicativa con verbo copulativo ('que es la masa máxima...').",
+      "deontic_modality": "PROHIBITION",
+      "modality_marker": "En ningún caso podrá sobrepasarse",
+      "subject_target": "Todos los vehículos de transporte de viajeros o mercancías",
+      "scope_categories": [
+        "MMA del vehículo",
+        "Masa máxima por eje",
+        "Limitación específica de la vía (puentes/calles)"
+      ],
+      "action_predicate": "Imposibilidad jurídica de sobrecargar el vehículo o sus componentes mecánicos",
+      "conditions_exceptions": "Cero excepciones sin autorización especial de transporte",
+      "legal_consequences": "Sanciones escalonadas según el porcentaje de exceso de peso e inmovilización forzosa",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "Ни в коем случае не может превышаться"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "masa máxima autorizada",
+        "pos": "sintagma nominal",
+        "translation_ru": "разрешённая максимальная масса",
+        "note": "Определение из Reglamento General de Vehículos, приложение I, п. 1.6: максимальная масса ТС с грузом"
+      },
+      {
+        "term": "masa máxima autorizada por eje",
+        "pos": "sintagma nominal con complemento preposicional",
+        "translation_ru": "разрешённая максимальная масса на ось",
+        "note": "Определение из Reglamento General de Vehículos, приложение I, п. 1.8"
+      },
+      {
+        "term": "grupo de ejes",
+        "pos": "sintagma nominal con complemento preposicional",
+        "translation_ru": "группа осей",
+        "note": "Несколько осей, работающих вместе (например, сдвоенные оси грузовика)"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T02_S26",
+    "section_num": 5,
+    "section_title_es": "5. Acondicionamiento y sujeción segura de la carga",
+    "section_title_ru": "5. Безопасное размещение и крепление груза",
+    "source_text_es": "La carga debe estar dispuesta y sujeta de tal forma que no pueda arrastrar, caer, comprometer la estabilidad del vehículo, producir ruidos o molestias ni ocultar luces o matrículas.",
+    "translation_ru": "Груз должен быть размещен и закреплен таким образом, чтобы он не мог волочиться, падать, нарушать устойчивость автомобиля, создавать шум или неудобства, а также закрывать световые приборы или номерные знаки.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Estructura deóntica de finalidad preventiva coordinada negativa ('de tal forma que no pueda arrastrar, caer, comprometer ni ocultar...').",
+      "deontic_modality": "OBLIGATION / DANGER PREVENTION",
+      "modality_marker": "debe estar dispuesta y sujeta de tal forma que no pueda",
+      "subject_target": "Conductor y persona que realiza la estiba",
+      "scope_categories": [
+        "Estabilidad dinámica",
+        "Visibilidad de matrículas y luces",
+        "Integridad del tráfico"
+      ],
+      "action_predicate": "Estiba, amarre y equilibrado correcto de todos los bultos",
+      "conditions_exceptions": "Afecta a todo vehículo: turismos con baca, furgones, remolques y camiones",
+      "legal_consequences": "Multa de 200 € e inmovilización si la carga corre peligro inminente de caída",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "должен быть",
+        "не мог"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "dispuesta y sujeta",
+        "pos": "participios adjetivales",
+        "translation_ru": "размещен и закреплен",
+        "note": "Два обязательных условия правильной перевозки груза"
+      },
+      {
+        "term": "comprometer la estabilidad",
+        "pos": "verbo + sustantivo",
+        "translation_ru": "нарушать устойчивость (опрокидывание)",
+        "note": "Опасность смещения центра тяжести в поворотах"
+      },
+      {
+        "term": "ocultar los dispositivos de alumbrado",
+        "pos": "verbo + sintagma nominal",
+        "translation_ru": "закрывать световые приборы",
+        "note": "Требует дублирования световых приборов на внешнем багажнике"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T02_S27",
+    "section_num": 5,
+    "section_title_es": "5. Transporte de materias pulverulentas cubiertas totalmente",
+    "section_title_ru": "5. Перевозка сыпучих и пылящих грузов под тентом",
+    "source_text_es": "El transporte de materias que produzcan polvo o puedan caer se efectuará siempre cubriéndolas total y eficazmente.",
+    "translation_ru": "Перевозка материалов, которые образуют пыль или могут выпасть, всегда должна осуществляться с их полным и эффективным укрытием.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración con sujeto de relativo en subjuntivo ('materias que produzcan polvo o puedan caer') + futuro directivo con adverbio de universalidad ('se efectuará siempre') y gerundio modal con adverbios coordinados ('cubriéndolas total y eficazmente').",
+      "deontic_modality": "OBLIGATION",
+      "modality_marker": "se efectuará siempre cubriéndolas",
+      "subject_target": "Camiones y remolques de transporte de arena, tierra, escombros o grano",
+      "scope_categories": [
+        "Materias pulverulentas",
+        "Lonas y toldos de estiba"
+      ],
+      "action_predicate": "Cubrición hermética de la caja con lona homologada",
+      "conditions_exceptions": "Siempre que el material pueda despedir polvo o fragmentos que golpeen a otros vehículos",
+      "legal_consequences": "Infracción grave por poner en peligro la seguridad vial por desprendimiento de objetos",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "всегда должна осуществляться"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "materias que produzcan polvo",
+        "pos": "sustantivo + relativa",
+        "translation_ru": "пылящие материалы (песок, цемент, гравий)",
+        "note": "Опасны ослеплением водителей сзади и загрязнением"
+      },
+      {
+        "term": "cubriéndolas total y eficazmente",
+        "pos": "gerundio + adverbios coordinados",
+        "translation_ru": "полностью и эффективно укрывая их",
+        "note": "Gerundio de modo: полное укрытие груза обязательно"
+      },
+      {
+        "term": "puedan caer",
+        "pos": "perífrasis modal en subjuntivo",
+        "translation_ru": "могут выпасть",
+        "note": "Материалы, которые могут упасть, нужно укрывать всегда"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T02_S28",
+    "section_num": 6,
+    "section_title_es": "6. Regla general: Prohibición de sobresalir de la planta del vehículo",
+    "section_title_ru": "6. Общее правило: запрет выступания груза за габариты ТС",
+    "source_text_es": "Como norma general, la carga no sobresaldrá de la proyección en planta del vehículo, salvo en los casos y condiciones expresamente previstos.",
+    "translation_ru": "Как общее правило, груз не должен выступать за пределы проекции транспортного средства в плане, кроме прямо предусмотренных случаев и условий.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración de futuro negativo prohibitivo ('no sobresaldrá...') con cláusula de salvedad reglamentaria ('salvo en los casos y condiciones...').",
+      "deontic_modality": "GENERAL PROHIBITION WITH EXCEPTIONS",
+      "modality_marker": "no sobresaldrá... salvo en los casos previstos",
+      "subject_target": "Todo tipo de carga en cualquier vehículo",
+      "scope_categories": [
+        "Proyección en planta (perímetro del vehículo)",
+        "Casos reglamentarios tasados"
+      ],
+      "action_predicate": "Contención del bulto dentro de las medidas exteriores del coche o camión",
+      "conditions_exceptions": "Solo se tolera sobresalir en las cuantías milimétricas autorizadas según la clase de vehículo",
+      "legal_consequences": "Sanción económica por carga que sobresale antirreglamentariamente",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "Как общее правило",
+        "не должен выступать",
+        "кроме"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "proyección en planta",
+        "pos": "locución técnica geométrica",
+        "translation_ru": "проекция в плане (вид сверху / габариты кузова)",
+        "note": "Границы кузова и бамперов автомобиля"
+      },
+      {
+        "term": "no sobresaldrá",
+        "pos": "futuro negativo de prohibición",
+        "translation_ru": "не должен выступать",
+        "note": "Категорическое требование"
+      },
+      {
+        "term": "salvo en los casos previstos",
+        "pos": "locución preposicional exceptiva",
+        "translation_ru": "за исключением предусмотренных случаев",
+        "note": "Отсылает к точным цифрам для легковых, грузовых и мотоциклов"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T02_S29",
+    "section_num": 6,
+    "section_title_es": "6. Carga en turismos: nada delante/lados, 10% divisible o 15% indivisible detrás",
+    "section_title_ru": "6. Груз на легковых авто: 0 спереди/по бокам, сзади 10% (делимый) или 15% (неделимый)",
+    "source_text_es": "En los turismos y vehículos no destinados exclusivamente al transporte de mercancías, la carga no podrá sobresalir nada por delante ni por los laterales; por detrás podrá sobresalir hasta un 10 por ciento de su longitud si fuera divisible, o un 15 por ciento si fuera indivisible.",
+    "translation_ru": "В легковых автомобилях и ТС, не предназначенных исключительно для перевозки грузов, груз не может выступать спереди и по бокам ни на сколько; сзади он может выступать до 10 процентов длины ТС, если он делимый, или 15 процентов, если неделимый.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Estructura bimembre coordinada: prohibición total frontal/lateral ('no podrá sobresalir nada') + permisión cuantitativa posterior condicional ('10% si divisible, o 15% si indivisible').",
+      "deontic_modality": "DGT GOLDEN RULE / ASYMMETRIC PERMISSION",
+      "modality_marker": "no podrá sobresalir nada... podrá sobresalir hasta 10%... o 15%",
+      "subject_target": "Turismos, vehículos mixtos particulares, autocaravanas",
+      "scope_categories": [
+        "Delante: 0 cm",
+        "Laterales: 0 cm",
+        "Detrás divisible: 10%",
+        "Detrás indivisible: 15%"
+      ],
+      "action_predicate": "Cálculo matemático exacto del saliente posterior (ej. coche de 4 m -> máx. 40 cm o 60 cm)",
+      "conditions_exceptions": "Carga indivisible (p. ej. bicicleta en portabicis trasero o tabla de surf) permite hasta el 15%",
+      "legal_consequences": "Multa de 200 € si sobresale por delante o supera los porcentajes por detrás",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "не может выступать",
+        "может выступать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "vehículos no destinados exclusivamente",
+        "pos": "sintagma clasificatorio",
+        "translation_ru": "ТС, не предназначенные исключительно для перевозки грузов (легковые авто)",
+        "note": "Ключевая формулировка билетов DGT"
+      },
+      {
+        "term": "carga divisible",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "делимый груз (можно разобрать на части)",
+        "note": "Предел сзади: ровно 10% длины"
+      },
+      {
+        "term": "carga indivisible",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "неделимый груз (монолит: велосипед, лодка)",
+        "note": "Предел сзади: ровно 15% длины"
+      },
+      {
+        "term": "por los laterales nada",
+        "pos": "sintagma prohibitivo",
+        "translation_ru": "по бокам ни на сколько",
+        "note": "Частая ловушка: на легковом авто груз сбоку выступать НЕ МОЖЕТ!"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T02_S30",
+    "section_num": 6,
+    "section_title_es": "6. Mercancías exclusivas > 5 m: 2 m delante y 3 m detrás",
+    "section_title_ru": "6. Грузовики длиной > 5 м: 2 м спереди и 3 м сзади",
+    "source_text_es": "En vehículos destinados exclusivamente al transporte de mercancías con longitud superior a 5 metros, las cargas indivisibles podrán sobresalir 2 metros por la parte anterior y 3 metros por la posterior.",
+    "translation_ru": "На транспортных средствах, предназначенных исключительно для перевозки грузов, длиной более 5 метров, неделимые грузы могут выступать на 2 метра спереди и на 3 метра сзади.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración atributiva con limitación métrica absoluta ('podrán sobresalir 2 metros por la parte anterior y 3 metros por la posterior').",
+      "deontic_modality": "TECHNICAL PERMISSION",
+      "modality_marker": "podrán sobresalir 2 m... y 3 m...",
+      "subject_target": "Camiones de mercancías > 5 metros",
+      "scope_categories": [
+        "Parte anterior: 2 metros",
+        "Parte posterior: 3 metros",
+        "Cargas de longitud indivisible (postes, vigas, tubos)"
+      ],
+      "action_predicate": "Transporte de elementos largos en camiones de gran porte",
+      "conditions_exceptions": "Solo para cargas indivisibles y cumpliendo las condiciones de estiba y señalización luminosa/reflectante",
+      "legal_consequences": "Infracción grave por rebasar las cotas sin autorización de transporte especial",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "могут выступать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "longitud superior a cinco metros",
+        "pos": "sintagma métrico condicional",
+        "translation_ru": "длина более 5 метров",
+        "note": "Критерий применения правила '2 м спереди / 3 м сзади'"
+      },
+      {
+        "term": "parte anterior",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "передняя часть (спереди)",
+        "note": "Максимум 2 метра"
+      },
+      {
+        "term": "parte posterior",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "задняя часть (сзади)",
+        "note": "Максимум 3 метра"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T02_S31",
+    "section_num": 6,
+    "section_title_es": "6. Mercancías exclusivas <= 5 m: 1/3 de la longitud delante y detrás",
+    "section_title_ru": "6. Грузовики длиной <= 5 м: 1/3 длины спереди и сзади",
+    "source_text_es": "En vehículos destinados exclusivamente al transporte de mercancías con longitud igual o inferior a 5 metros, la carga indivisible podrá sobresalir un tercio de la longitud del vehículo por cada extremo, anterior y posterior.",
+    "translation_ru": "На транспортных средствах, предназначенных исключительно для перевозки грузов, длиной 5 метров или менее, неделимый груз может выступать на одну треть длины автомобиля с каждого конца: переднего и заднего.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración de permisión fraccionaria simétrica ('podrá sobresalir un tercio de la longitud... por cada extremo, anterior y posterior').",
+      "deontic_modality": "TECHNICAL PERMISSION",
+      "modality_marker": "podrá sobresalir un tercio... por cada extremo",
+      "subject_target": "Camionetas y furgones pequeños de mercancías (<= 5 m)",
+      "scope_categories": [
+        "Delante: 1/3 de la longitud",
+        "Detrás: 1/3 de la longitud"
+      ],
+      "action_predicate": "Fórmula de tercio simétrico para vehículos de mercancías cortos",
+      "conditions_exceptions": "Carga indivisible exclusivamente",
+      "legal_consequences": "Exceder el tercio invalida la legalidad del transporte",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "может выступать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "igual o inferior a cinco metros",
+        "pos": "sintagma comparativo",
+        "translation_ru": "равно или менее 5 метров",
+        "note": "Критерий применения правила 'одной трети'"
+      },
+      {
+        "term": "un tercio de la longitud",
+        "pos": "fracción cuantitativa",
+        "translation_ru": "одна треть длины ТС (1/3)",
+        "note": "Спереди 1/3 и сзади 1/3"
+      },
+      {
+        "term": "por cada extremo",
+        "pos": "locución distributiva",
+        "translation_ru": "с каждого конца (спереди и сзади)",
+        "note": "Одинаковая пропорция для обоих свесов"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T02_S32",
+    "section_num": 6,
+    "section_title_es": "6. Mercancías exclusivas: saliente lateral de 40 cm hasta 2,55 m",
+    "section_title_ru": "6. Грузовики: боковой вылет 40 см при ширине до 2,55 м",
+    "source_text_es": "En vehículos de mercancías, si la dimensión menor de la carga indivisible es superior al ancho del vehículo, podrá sobresalir hasta 40 centímetros por cada lateral, siempre que el ancho total no supere 2,55 metros.",
+    "translation_ru": "На грузовых автомобилях, если наименьший размер неделимого груза превышает ширину ТС, он может выступать до 40 сантиметров с каждого бока, при условии что общая ширина не превысит 2,55 метра.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Estructura condicional técnica con doble cota ('podrá sobresalir hasta 40 cm por cada lateral, siempre que el ancho total no supere 2,55 m').",
+      "deontic_modality": "TECHNICAL PERMISSION WITH CEILING",
+      "modality_marker": "podrá sobresalir hasta 40 cm... siempre que no supere 2,55 m",
+      "subject_target": "Vehículos exclusivos de mercancías",
+      "scope_categories": [
+        "Saliente lateral: 40 cm máx. por lado",
+        "Ancho total tope: 2,55 metros"
+      ],
+      "action_predicate": "Tolerancia lateral para planchas o piezas anchas indivisibles",
+      "conditions_exceptions": "Jamás puede superar los 2,55 m totales reglamentarios",
+      "legal_consequences": "Si la suma excede 2,55 m, requiere autorización y señalización especial de vehículo especial",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "может выступать",
+        "при условии что"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "cuarenta centímetros por cada lateral",
+        "pos": "sintagma métrico distributivo",
+        "translation_ru": "до 40 см с каждого бока",
+        "note": "Только для грузовых, никогда для легковых!"
+      },
+      {
+        "term": "ancho total no supere 2,55 metros",
+        "pos": "cláusula limitativa",
+        "translation_ru": "общая ширина не превышает 2,55 м",
+        "note": "Жесткий потолок габарита дороги"
+      }
+    ],
+    "deontic_class": "excepcion"
+  },
+  {
+    "id": "T02_S33",
+    "section_num": 6,
+    "section_title_es": "6. Carga en vehículos de anchura < 1 m (motos): 0 delante, 25 cm detrás, 50 cm lados",
+    "section_title_ru": "6. Груз на мотоциклах (ширина < 1 м): 0 спереди, 25 см сзади, 50 см от оси по бокам",
+    "source_text_es": "En vehículos de anchura inferior a 1 metro, la carga no podrá sobresalir por delante; por detrás podrá sobresalir un máximo de 25 centímetros; y por los laterales no más de 50 centímetros a cada lado del eje longitudinal del vehículo.",
+    "translation_ru": "На транспортных средствах шириной менее 1 метра груз не может выступать спереди; сзади он может выступать максимум на 25 сантиметров; а по бокам — не более 50 сантиметров в каждую сторону от продольной оси ТС.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Regulación tripartita específica para vehículos estrechos: frontal nulo, posterior métrico (25 cm) y lateral desde el eje central (50 cm).",
+      "deontic_modality": "SPECIFIC TECHNICAL REGIME",
+      "modality_marker": "no podrá sobresalir por delante... máximo 25 cm detrás... no más de 50 cm lados",
+      "subject_target": "Motocicletas, ciclomotores, vehículos de 3 ruedas estrechos y bicicletas",
+      "scope_categories": [
+        "Delante: 0 cm",
+        "Detrás: 25 cm",
+        "Laterales: 50 cm desde el eje longitudinal central"
+      ],
+      "action_predicate": "Fijación estricta de bultos en portaequipajes de motos y bicicletas",
+      "conditions_exceptions": "El cálculo lateral se mide DESDE EL EJE CENTRAL (eje longitudinal), no desde el borde exterior",
+      "legal_consequences": "Infracción grave por inestabilidad del vehículo de dos ruedas",
+      "deontic_class": "definicion",
+      "modality_markers_ru": [
+        "не может выступать",
+        "может выступать"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "anchura inferior a un metro",
+        "pos": "sintagma cuantitativo",
+        "translation_ru": "ширина менее 1 метра",
+        "note": "Категория мотоциклов и мопедов"
+      },
+      {
+        "term": "veinticinco centímetros por la posterior",
+        "pos": "sintagma métrico",
+        "translation_ru": "25 см сзади",
+        "note": "Максимальный выступ сзади на мотоцикле"
+      },
+      {
+        "term": "cincuenta centímetros del eje longitudinal",
+        "pos": "sintagma métrico referencial",
+        "translation_ru": "50 см от продольной оси",
+        "note": "От центральной линии мотоцикла вправо и влево (общая ширина груза до 1 м)"
+      }
+    ],
+    "deontic_class": "definicion"
+  },
+  {
+    "id": "T02_S34",
+    "section_num": 6,
+    "section_title_es": "6. Señalización de la carga sobresaliente con panel V-20",
+    "section_title_ru": "6. Обозначение выступающего сзади груза знаком V-20",
+    "source_text_es": "Siempre que la carga sobresalga por detrás del vehículo (excepto los de anchura inferior a 1 metro), deberá ser señalizada obligatoriamente por medio de un panel V-20 de 50 por 50 centímetros con franjas diagonales rojas y blancas.",
+    "translation_ru": "Всегда, когда груз выступает позади автомобиля (кроме ТС шириной менее 1 метра), он должен быть обязательно обозначен панелью V-20 размером 50 на 50 сантиметров с диагональными красно-белыми полосами.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración de obligación universal condicionada ('Siempre que la carga sobresalga... deberá ser señalizada obligatoriamente...').",
+      "deontic_modality": "OBLIGATION / SIGNPOSTING",
+      "modality_marker": "Siempre que... deberá ser señalizada obligatoriamente",
+      "subject_target": "Turismos, furgonetas y camiones con carga sobresaliente por detrás",
+      "scope_categories": [
+        "Panel V-20 (50 x 50 cm)",
+        "Colocación perpendicular al eje del vehículo en el extremo de la carga"
+      ],
+      "action_predicate": "Instalación del panel de franjas diagonales alternas rojas y blancas",
+      "conditions_exceptions": "Exentos los vehículos de anchura inferior a 1 m (motos/bicis sin carrocería)",
+      "legal_consequences": "Multa de 80 € a 200 € por circular con carga sobresaliente sin la preceptiva placa V-20",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "Всегда, когда",
+        "должен быть обязательно обозначен"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "panel V-20",
+        "pos": "nombre propio técnico de señal",
+        "translation_ru": "панель V-20",
+        "note": "Квадрат 50x50 см, красно-белые светоотражающие диагональные полосы"
+      },
+      {
+        "term": "franjas diagonales rojas y blancas",
+        "pos": "sustantivo + adjetivos",
+        "translation_ru": "красно-белые диагональные полосы",
+        "note": "Характерный рисунок предупреждающего щита"
+      },
+      {
+        "term": "perpendicular al eje del vehículo",
+        "pos": "locución adverbial espacial",
+        "translation_ru": "перпендикулярно продольной оси ТС",
+        "note": "Лицевой стороной строго назад к попутным водителям"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T02_S35",
+    "section_num": 6,
+    "section_title_es": "6. Dos paneles V-20 en V invertida cuando sobresale por todo el ancho",
+    "section_title_ru": "6. Два знака V-20 в виде перевернутой буквы V на всю ширину",
+    "source_text_es": "Cuando la carga sobresalga longitudinalmente por toda la anchura de la parte posterior del vehículo, se colocarán transversalmente dos paneles V-20, uno en cada extremo de la carga, formando una geometría de V invertida.",
+    "translation_ru": "Когда груз выступает продольно по всей ширине задней части автомобиля, поперечно устанавливаются две панели V-20: по одной на каждом краю груза, образуя геометрию перевернутой буквы V.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración prescriptiva pasiva refleja con distribución dual ('se colocarán transversalmente dos paneles V-20... formando una V invertida').",
+      "deontic_modality": "OBLIGATION / DUAL SIGNPOSTING",
+      "modality_marker": "se colocarán dos paneles V-20 formando una V invertida",
+      "subject_target": "Vehículos con carga ancha sobresaliente (ej. turismos con portabicicletas ancho)",
+      "scope_categories": [
+        "Dos paneles V-20",
+        "Geometría de franjas en V invertida (/)"
+      ],
+      "action_predicate": "Colocación de dos paneles en los extremos izquierdo y derecho",
+      "conditions_exceptions": "Obligatorio cuando el bulto ocupa todo el ancho posterior del vehículo",
+      "legal_consequences": "Infracción por señalización incompleta o incorrecta de la carga",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "устанавливаются"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "toda la anchura",
+        "pos": "sintagma de cobertura total",
+        "translation_ru": "вся ширина задней части",
+        "note": "Критерий необходимости двух панелей вместо одной"
+      },
+      {
+        "term": "dos paneles V-20",
+        "pos": "numeral + sustantivo",
+        "translation_ru": "две панели V-20",
+        "note": "По одной на каждом внешнем крае груза"
+      },
+      {
+        "term": "V invertida",
+        "pos": "sustantivo + participio",
+        "translation_ru": "перевернутая буква V (знак шеврона /\\)",
+        "note": "Полосы обоих знаков должны сходиться кверху"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T02_S36",
+    "section_num": 6,
+    "section_title_es": "6. Señalización nocturna de la carga: luces rojas y blancas",
+    "section_title_ru": "6. Обозначение груза в темное время: красные и белые огни",
+    "source_text_es": "Entre la puesta y la salida del sol o con visibilidad reducida, la carga sobresaliente deberá señalizarse además con una luz roja por detrás; y si sobresale por delante, con una luz blanca y un reflectante blanco.",
+    "translation_ru": "В период между заходом и восходом солнца или при сниженной видимости выступающий груз должен быть дополнительно обозначен красным огнем сзади; а если он выступает спереди — белым огнем и белым катафотом.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Condición temporal-ambiental combinada ('Entre la puesta y salida del sol o...') con prescripción lumínica cromática diferenciada (rojo atrás, blanco delante).",
+      "deontic_modality": "OBLIGATION / NIGHT VISIBILITY",
+      "modality_marker": "deberá señalizarse además con luz roja... y luz blanca",
+      "subject_target": "Cualquier vehículo con carga sobresaliente de noche o con niebla/lluvia",
+      "scope_categories": [
+        "Noche / baja visibilidad",
+        "Detrás: luz roja + catadióptrico rojo + V-20",
+        "Delante: luz blanca + catadióptrico blanco"
+      ],
+      "action_predicate": "Iluminación activa y reflectante de las extremidades salientes",
+      "conditions_exceptions": "También si sobresale lateralmente más de 40 cm respecto a las luces de posición",
+      "legal_consequences": "Infracción grave por peligro extremo de colisión por alcance en oscuridad",
+      "deontic_class": "obligacion",
+      "modality_markers_ru": [
+        "должен быть дополнительно обозначен"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "entre la puesta y salida del sol",
+        "pos": "locución temporal",
+        "translation_ru": "между заходом и восходом солнца (ночью)",
+        "note": "Официальный временной интервал ночного режима движения"
+      },
+      {
+        "term": "luz roja por detrás",
+        "pos": "sustantivo + adjetivo + locución",
+        "translation_ru": "красный свет сзади",
+        "note": "Никогда не белый сзади!"
+      },
+      {
+        "term": "luz blanca por delante",
+        "pos": "sustantivo + adjetivo + locución",
+        "translation_ru": "белый свет спереди",
+        "note": "Стандарт передних огней"
+      }
+    ],
+    "deontic_class": "obligacion"
+  },
+  {
+    "id": "T02_S37",
+    "section_num": 7,
+    "section_title_es": "7. Operaciones de carga y descarga: fuera de la vía y sin depositar en calzada",
+    "section_title_ru": "7. Погрузка и разгрузка: вне дороги и без оставления груза на проезжей части",
+    "source_text_es": "Las operaciones de carga y descarga deberán realizarse fuera de la vía pública; excepcionalmente en la vía se harán por el lado más próximo al borde de la calzada, con rapidez, evitando ruidos y quedando prohibido depositar la mercancía en la calzada, arcén y aceras.",
+    "translation_ru": "Погрузочно-разгрузочные работы должны осуществляться вне проезжей части дороги; в виде исключения на дороге они производятся со стороны, ближайшей к краю проезжей части, быстро, без шума, при этом запрещается складывать груз на проезжую часть, обочину и тротуары.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración de principio general imperativo ('deberán realizarse fuera...') con excepción reglamentada y prohibición final absoluta ('quedando prohibido depositar...').",
+      "deontic_modality": "OBLIGATION / ABSOLUTE PROHIBITION OF DEPOSIT",
+      "modality_marker": "deberán realizarse fuera... quedando prohibido depositar",
+      "subject_target": "Transportistas, repartidores y conductores",
+      "scope_categories": [
+        "Fuera de la vía como regla",
+        "Lado del borde de la calzada",
+        "Prohibición de dejar bultos en el suelo público"
+      ],
+      "action_predicate": "Prohibición tajante de acopiar cajas o mercancías en la calzada, acera o arcén",
+      "conditions_exceptions": "La mercancía debe pasar directamente del vehículo al inmueble o viceversa",
+      "legal_consequences": "Multa por obstaculización de la vía pública y desobediencia a las ordenanzas de carga y descarga",
+      "deontic_class": "prohibicion",
+      "modality_markers_ru": [
+        "должны осуществляться",
+        "в виде исключения",
+        "запрещается"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "fuera de la vía pública",
+        "pos": "locución preposicional",
+        "translation_ru": "вне дороги общего пользования (во дворах, разгрузочных доках)",
+        "note": "Главное базовое требование DGT"
+      },
+      {
+        "term": "lado más próximo al borde",
+        "pos": "sustantivo + adjetivos",
+        "translation_ru": "сторона, ближайшая к краю проезжей части",
+        "note": "Для защиты грузчика от потока попутных машин"
+      },
+      {
+        "term": "queda prohibido depositar la mercancía",
+        "pos": "perífrasis pasiva de prohibición",
+        "translation_ru": "запрещено складывать груз на асфальт/тротуар",
+        "note": "Частая ловушка: нельзя выгружать паллеты на тротуар 'на пару минут'!"
+      }
+    ],
+    "deontic_class": "prohibicion"
+  },
+  {
+    "id": "T02_S38",
+    "section_num": 9,
+    "section_title_es": "9. Señal voluntaria de advertencia de ángulos muertos",
+    "section_title_ru": "9. Добровольный знак предупреждения о слепых зонах",
+    "source_text_es": "La señal de advertencia de peligro de ángulos muertos en vehículos comerciales y pesados identifica zonas no visibles para proteger usuarios vulnerables; su colocación es voluntaria y consta de tres señales colocadas en laterales y parte trasera.",
+    "translation_ru": "Знак предупреждения об опасности слепых (мертвых) зон на коммерческих и тяжелых ТС указывает невидимые зоны для защиты уязвимых участников движения; его установка является добровольной и состоит из трех знаков, размещаемых по бокам и сзади.",
+    "linguistic_breakdown": {
+      "syntax_pattern": "Oración informativa-dispositiva con cláusula de carácter no vinculante ('su colocación es voluntaria y consta de tres señales...').",
+      "deontic_modality": "VOLUNTARY STANDARD / OPTIONAL SAFETY MEASURE",
+      "modality_marker": "su uso es voluntario, no obligatorio",
+      "subject_target": "Vehículos pesados de mercancías, furgones y autobuses de más de 9 plazas",
+      "scope_categories": [
+        "Señal de ángulos muertos (DGT)",
+        "Protección de peatones y ciclistas urbanos"
+      ],
+      "action_predicate": "Alerta visual a los usuarios vulnerables para evitar que se posicionen en puntos ciegos",
+      "conditions_exceptions": "En España su colocación es voluntaria (a diferencia de Francia, donde es obligatoria)",
+      "legal_consequences": "Si se instala, debe cumplir estrictamente las especificaciones técnicas y no tapar luces ni placas",
+      "deontic_class": "excepcion",
+      "modality_markers_ru": [
+        "является добровольной"
+      ]
+    },
+    "key_vocabulary": [
+      {
+        "term": "ángulos muertos",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "слепые / мертвые зоны",
+        "note": "Сектора вокруг ТС, не просматриваемые водителем в зеркала"
+      },
+      {
+        "term": "uso voluntario",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "добровольное использование (не обязательное!)",
+        "note": "Ключевая экзаменационная ловушка DGT: в Испании это НЕ обязательно"
+      },
+      {
+        "term": "usuarios vulnerables",
+        "pos": "sustantivo + adjetivo",
+        "translation_ru": "уязвимые участники движения",
+        "note": "Пешеходы, велосипедисты, владельцы самокатов (VMP), мотоциклисты"
+      }
+    ],
+    "deontic_class": "excepcion"
+  }
+]
