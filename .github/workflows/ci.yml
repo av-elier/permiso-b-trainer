@@ -39,12 +39,21 @@ jobs:
     permissions:
       contents: read
       packages: write
+      id-token: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
+
+      - name: Install Cosign
+        uses: sigstore/cosign-installer@v4
+        with:
+          # v2.x is pinned on purpose: it keeps the legacy sha256-<digest>.sig
+          # layout that Kyverno verifyImages can discover on GHCR. cosign 3.x
+          # defaults to an OCI referrer bundle format that Kyverno misses there.
+          cosign-release: 'v2.6.6'
 
       - name: Log in to GitHub Container Registry
         uses: docker/login-action@v3
@@ -62,6 +71,7 @@ jobs:
           echo "latest_tag=ghcr.io/av-elier/permiso-b-trainer:latest" >> "$GITHUB_OUTPUT"
 
       - name: Build and push container image
+        id: image
         uses: docker/build-push-action@v6
         with:
           context: .
@@ -78,6 +88,22 @@ jobs:
           cache-to: type=gha,mode=max
           provenance: false
           sbom: false
+
+      - name: Sign container image by digest
+        env:
+          IMAGE_DIGEST: ${{ steps.image.outputs.digest }}
+        run: |
+          cosign sign --yes "ghcr.io/av-elier/permiso-b-trainer@${IMAGE_DIGEST}"
+
+      - name: Verify container image signature
+        env:
+          IMAGE_DIGEST: ${{ steps.image.outputs.digest }}
+          CERTIFICATE_IDENTITY: https://github.com/${{ github.repository }}/.github/workflows/ci.yml@${{ github.ref }}
+        run: |
+          cosign verify \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            --certificate-identity "${CERTIFICATE_IDENTITY}" \
+            "ghcr.io/av-elier/permiso-b-trainer@${IMAGE_DIGEST}"
 
       - name: Clean up old GHCR package versions
         uses: actions/delete-package-versions@v5
