@@ -532,15 +532,86 @@ async function runTests() {
         assert(mobileRunner.docScrollWidth <= 390 && mobileRunner.bodyScrollWidth <= 390 && mobileRunner.cardWidth <= 390,
             `Mission runner has zero horizontal overflow on 390px (card ${mobileRunner.cardWidth}px)`);
 
+        // Mobile mission run: the question and its options share one screen with the compact bar
+        await page.evaluate(() => window.scrollTo(0, 0));
+        await sleep(150);
+        const mobileRunStart = await page.evaluate(() => {
+            const box = (sel) => document.querySelector(sel).getBoundingClientRect();
+            const shown = (sel) => getComputedStyle(document.querySelector(sel)).display !== 'none';
+            return {
+                headerShown: shown('header'),
+                introShown: shown('#tab-quiz > div:first-child'),
+                hudShown: shown('.mission-hud'),
+                barTitleShown: shown('.practice-runner-title'),
+                segments: document.querySelectorAll('.mission-seg').length,
+                currentSegments: document.querySelectorAll('.mission-seg.is-current').length,
+                cardTop: Math.round(box('#mission-question-card').top),
+                lastOptionBottom: Math.round(box('.quiz-options .option-btn:last-child').bottom),
+                navVisibility: getComputedStyle(document.querySelector('nav.tab-nav')).visibility
+            };
+        });
+        assert(!mobileRunStart.headerShown && !mobileRunStart.introShown && !mobileRunStart.hudShown && !mobileRunStart.barTitleShown,
+            'On mobile a mission question replaces the app header, tab intro, mission HUD and bar title with the compact bar');
+        assert(mobileRunStart.segments === 10 && mobileRunStart.currentSegments === 1,
+            `Compact bar shows one segment per question with the current one marked (${mobileRunStart.segments} segments, ${mobileRunStart.currentSegments} current)`);
+        assert(mobileRunStart.cardTop > 0 && mobileRunStart.cardTop < 110,
+            `Question card starts right below the compact bar (top ${mobileRunStart.cardTop}px)`);
+        assert(mobileRunStart.lastOptionBottom <= 844,
+            `All answer options are visible without scrolling (last option ends at ${mobileRunStart.lastOptionBottom}px of 844px)`);
+        assert(mobileRunStart.navVisibility === 'visible', 'Bottom tab bar stays available while the question is unanswered');
+
+        await page.evaluate(PAGE_HELPERS);
+        await page.click('#mission-question-card .option-btn');
+        await sleep(150);
+        await page.evaluate(() => window.__dismissLevelUp());
+        const mobileAnswered = await page.evaluate(() => {
+            const next = document.getElementById('btn-mission-next').getBoundingClientRect();
+            const heights = Array.from(document.querySelectorAll('#mission-question-card .option-btn')).map(el => Math.round(el.getBoundingClientRect().height));
+            return {
+                nextPosition: getComputedStyle(document.querySelector('#mission-question-card .stream-next-bar')).position,
+                nextInsideViewport: next.top >= 0 && next.bottom <= 844,
+                navVisibility: getComputedStyle(document.querySelector('nav.tab-nav')).visibility,
+                answeredSegments: document.querySelectorAll('.mission-seg.is-correct, .mission-seg.is-wrong').length,
+                hitAtNextCentre: (document.elementFromPoint(next.left + next.width / 2, next.top + next.height / 2) || {}).id === 'btn-mission-next',
+                shortestOption: Math.min(...heights),
+                tallestOption: Math.max(...heights)
+            };
+        });
+        assert(mobileAnswered.nextPosition === 'fixed' && mobileAnswered.nextInsideViewport,
+            'Answered: "Siguiente" is pinned inside the viewport without scrolling');
+        assert(mobileAnswered.navVisibility === 'hidden', 'Answered: the pinned action takes the place of the bottom tab bar');
+        assert(mobileAnswered.hitAtNextCentre, 'Answered: a tap on the centre of "Siguiente" reaches the button, not the hidden tab bar or another layer');
+        assert(mobileAnswered.answeredSegments === 1, `Answered: the segment of the answered question is coloured (${mobileAnswered.answeredSegments})`);
+        assert(mobileAnswered.tallestOption - mobileAnswered.shortestOption >= 20,
+            `Answered: the options that were not picked fold to a single line (${mobileAnswered.shortestOption}px vs ${mobileAnswered.tallestOption}px)`);
+
+        // The explanation makes the page longer than the screen: the bar must stay on top
+        const stickyBar = await page.evaluate(async () => {
+            window.scrollTo(0, document.documentElement.scrollHeight);
+            await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+            const result = {
+                scrolled: Math.round(window.scrollY),
+                barTop: Math.round(document.querySelector('.practice-runner-bar[data-runner-mode="mission"]').getBoundingClientRect().top)
+            };
+            window.scrollTo(0, 0);
+            return result;
+        });
+        assert(stickyBar.scrolled > 0 && stickyBar.barTop === 0,
+            `Compact bar stays pinned to the top while the explanation scrolls underneath (top ${stickyBar.barTop}px after scrolling ${stickyBar.scrolled}px)`);
+
+        // The first question is already answered above: its step only presses "Siguiente"
         await runMissionViaUi(page, { expectChallengeLock: false });
         const mobileComplete = await page.evaluate(() => ({
             docScrollWidth: document.documentElement.scrollWidth,
             bodyScrollWidth: document.body.scrollWidth,
             cardWidth: Math.round(document.getElementById('mission-complete-card').getBoundingClientRect().width),
-            statWidths: Array.from(document.querySelectorAll('.mc-stat')).map(el => Math.round(el.getBoundingClientRect().width))
+            statWidths: Array.from(document.querySelectorAll('.mc-stat')).map(el => Math.round(el.getBoundingClientRect().width)),
+            headerShown: getComputedStyle(document.querySelector('header')).display !== 'none',
+            navVisibility: getComputedStyle(document.querySelector('nav.tab-nav')).visibility
         }));
         assert(mobileComplete.docScrollWidth <= 390 && mobileComplete.bodyScrollWidth <= 390 && mobileComplete.cardWidth <= 390,
             `Mission Complete card has zero horizontal overflow on 390px (card ${mobileComplete.cardWidth}px)`);
+        assert(mobileComplete.headerShown && mobileComplete.navVisibility === 'visible', 'Leaving the questions for the results card brings back the app header and the bottom tab bar');
 
         // ----------------------------------------------------
         // SUITE 6: Offline file:// autonomy

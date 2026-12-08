@@ -1240,7 +1240,8 @@ table.log-table th {
 @media (max-width: 768px) {
     /* 1. Global & Viewport Ergonomics */
     html, body {
-        overflow-x: hidden;
+        /* clip, not hidden: hidden turns <body> into a scroll container and position: sticky stops working */
+        overflow-x: clip;
         -webkit-text-size-adjust: 100%;
         touch-action: manipulation;
     }
@@ -3600,6 +3601,167 @@ table.log-table th {
     color: #fbbf24;
     background: rgba(245, 158, 11, 0.14);
     border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+/* Mission mobile run: one screen per question.
+   Desktop keeps the full runner bar and the mission HUD. */
+.mission-bar-progress,
+.mission-bar-count,
+.mission-bar-tag {
+    display: none;
+}
+
+.mission-seg {
+    flex: 1 1 0;
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(148, 163, 184, 0.18);
+}
+
+.mission-seg.is-correct {
+    background: var(--success);
+}
+
+.mission-seg.is-wrong {
+    background: var(--danger);
+}
+
+.mission-seg.is-current {
+    outline: 2px solid var(--primary);
+    outline-offset: 1px;
+}
+
+@media (max-width: 768px) {
+    /* While a mission question is on screen, the app chrome gives way to the question */
+    body:has(#mission-question-card) header {
+        display: none;
+    }
+
+    #tab-quiz:has(#mission-question-card) > div:first-child {
+        display: none;
+    }
+
+    body:has(#mission-question-card) main.app-container {
+        padding-top: 8px;
+    }
+
+    /* Below the level-up modal (300): it must stay above the question and its actions */
+    .practice-runner-bar[data-runner-mode="mission"] {
+        position: sticky;
+        top: 0;
+        z-index: 290;
+        flex-wrap: nowrap;
+        gap: 8px;
+        margin-bottom: 10px;
+        padding: 6px 8px;
+    }
+
+    .practice-runner-bar[data-runner-mode="mission"] .practice-runner-back-btn {
+        flex: 0 0 auto;
+        min-width: 44px;
+        min-height: 44px;
+        padding: 6px 12px;
+        font-size: 0;
+    }
+
+    .practice-runner-bar[data-runner-mode="mission"] .practice-runner-back-btn::before {
+        content: '←';
+        font-size: 18px;
+        line-height: 1;
+    }
+
+    .practice-runner-bar[data-runner-mode="mission"] .practice-runner-title {
+        display: none;
+    }
+
+    .mission-bar-progress {
+        display: flex;
+        flex: 1 1 auto;
+        align-items: center;
+        gap: 3px;
+        min-width: 0;
+    }
+
+    .mission-bar-count {
+        display: inline-block;
+        flex: 0 0 auto;
+        font-size: 12px;
+        font-weight: 800;
+        color: #fff;
+        white-space: nowrap;
+    }
+
+    .mission-bar-tag {
+        display: inline-flex;
+        flex: 0 1 auto;
+        min-width: 0;
+        font-size: 10px;
+        padding: 2px 7px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .practice-runner-bar[data-runner-mode="mission"] + .mission-hud {
+        display: none;
+    }
+
+    #mission-question-card {
+        padding: 12px;
+    }
+
+    #mission-question-card .quiz-header {
+        display: none;
+    }
+
+    #mission-question-card .quiz-body-layout {
+        margin-bottom: 12px;
+    }
+
+    #mission-question-card .quiz-options {
+        margin-bottom: 0;
+    }
+
+    /* Answered: the options that were not picked fold to a single line */
+    #mission-question-card .option-btn[aria-disabled="true"]:not(.correct):not(.wrong) {
+        min-height: 0;
+        padding: 6px 12px;
+        opacity: 0.55;
+    }
+
+    #mission-question-card .option-btn[aria-disabled="true"]:not(.correct):not(.wrong) .opt-es {
+        display: -webkit-box;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    #mission-question-card .option-btn[aria-disabled="true"]:not(.correct):not(.wrong) .translation-peek-badge {
+        min-height: 24px;
+        padding: 2px 8px;
+    }
+
+    /* Answered: the Next button takes the place of the bottom tab bar */
+    body:has(#mission-question-card .stream-next-bar) nav.tab-nav {
+        visibility: hidden;
+        pointer-events: none;
+    }
+
+    #mission-question-card .stream-next-bar {
+        position: fixed;
+        left: 14px;
+        right: 14px;
+        bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+        z-index: 290;
+        justify-content: stretch;
+        margin: 0;
+    }
+
+    #mission-question-card .stream-next-btn {
+        flex: 1 1 auto;
+        justify-content: center;
+        min-height: 48px;
+        box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.45);
+    }
 }
 
 /* Mission Complete summary */

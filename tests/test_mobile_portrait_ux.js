@@ -135,6 +135,16 @@ async function runMobileTests() {
         });
         assert(headerBox.width <= 390, `Header width (${headerBox.width}px) fits mobile screen`);
 
+        // The header sticks to the top while the page scrolls
+        const stickyHeaderTop = await page.evaluate(async () => {
+            window.scrollTo(0, 300);
+            await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+            const top = Math.round(document.querySelector('header').getBoundingClientRect().top);
+            window.scrollTo(0, 0);
+            return top;
+        });
+        assert(stickyHeaderTop === 0, `Header stays pinned to the top while scrolling (top ${stickyHeaderTop}px at scroll 300)`);
+
         // Bottom Navigation Bar
         const navStyle = await page.$eval('nav.tab-nav', el => {
             const computed = window.getComputedStyle(el);

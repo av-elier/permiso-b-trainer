@@ -532,6 +532,15 @@ async function runTests() {
         const mobileSprintOverflow = await mobilePage.evaluate(() => document.documentElement.scrollWidth <= 390);
         assert(mobileSprintOverflow, 'Topic Sprints view has zero horizontal overflow at 390px mobile portrait');
 
+        const mobileSprintChrome = await mobilePage.evaluate(() => ({
+            headerShown: getComputedStyle(document.querySelector('header')).display !== 'none',
+            navVisibility: getComputedStyle(document.querySelector('nav.tab-nav')).visibility,
+            barTitle: document.querySelector('.practice-runner-title').innerText.trim(),
+            missionSegments: document.querySelectorAll('.mission-seg').length
+        }));
+        assert(mobileSprintChrome.headerShown && mobileSprintChrome.navVisibility === 'visible' && mobileSprintChrome.barTitle.length > 0 && mobileSprintChrome.missionSegments === 0,
+            'Topic Sprint keeps the app header, the bottom tab bar and the full runner bar on mobile (the compact bar belongs to the mission only)');
+
         // Launch Mis Fallos from the Home quick-practice strip after leaving the sprint
         await mobilePage.click('#btn-runner-back-topics');
         await delay(200);

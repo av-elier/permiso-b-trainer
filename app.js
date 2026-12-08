@@ -2736,13 +2736,47 @@ document.addEventListener('DOMContentLoaded', () => {
         cifras: '🔢 Cifras y Plazos (3 min)'
     };
 
-    function practiceRunnerBarHtml(mode, title = '') {
+    function practiceRunnerBarHtml(mode, title = '', extraHtml = '') {
         return `
             <div class="practice-runner-bar" data-runner-mode="${mode}">
                 <button class="practice-runner-back-btn" id="btn-runner-back-topics" title="Volver a la Ruta de Temas">← Volver a Ruta</button>
+                ${extraHtml}
                 <span class="practice-runner-title">${title || PRACTICE_RUNNER_TITLES[mode] || ''}</span>
             </div>
         `;
+    }
+
+    // Mobile mission bar: one segment per question, coloured by the recorded answer
+    function missionBarExtraHtml(mission) {
+        const total = mission.slots.length;
+        const position = Math.min(mission.index + 1, total);
+        const segments = mission.slots.map((slotItem, i) => {
+            const recorded = mission.answers[i];
+            let stateClass = '';
+            if (recorded) stateClass = recorded.isCorrect ? ' is-correct' : ' is-wrong';
+            else if (i === mission.index) stateClass = ' is-current';
+            return `<i class="mission-seg${stateClass}"></i>`;
+        }).join('');
+        const slot = mission.slots[mission.index];
+        return `
+            <span class="mission-bar-progress" role="progressbar" aria-label="Progreso de la Misión de Hoy" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${Math.min(mission.index, total)}">${segments}</span>
+            <span class="mission-bar-count" aria-label="Pregunta ${position} de ${total}">${position}/${total}</span>
+            ${slot ? `<span class="mission-slot-tag slot-${slot.slot} mission-bar-tag">${MISSION_SLOT_META[slot.slot]}</span>` : ''}
+        `;
+    }
+
+    // After an answer the explanation opens below the chosen option; on small screens
+    // shift the page just enough to bring the verdict line into view.
+    function revealMissionVerdict() {
+        const feedbackBox = document.getElementById('quiz-feedback-box');
+        const nextBar = document.querySelector('#mission-question-card .stream-next-bar');
+        if (!feedbackBox || feedbackBox.style.display === 'none' || !nextBar) return;
+        if (!window.matchMedia('(max-width: 768px)').matches) return;
+        const visibleBottom = nextBar.getBoundingClientRect().top - 96;
+        const feedbackTop = feedbackBox.getBoundingClientRect().top;
+        if (feedbackTop > visibleBottom) {
+            window.scrollBy({ top: Math.round(feedbackTop - visibleBottom), behavior: 'smooth' });
+        }
     }
 
     function wirePracticeRunnerBar(container) {
@@ -2840,7 +2874,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const progressPercent = Math.round(((isAnswered ? position : mission.index) / total) * 100);
 
         container.innerHTML = `
-            ${practiceRunnerBarHtml('mission')}
+            ${practiceRunnerBarHtml('mission', '', missionBarExtraHtml(mission))}
             <div class="mission-hud">
                 <div class="mission-hud-top">
                     <span class="mission-title" id="mission-title">Misión de Hoy · Pregunta ${position} / ${total}</span>
@@ -3013,6 +3047,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 renderHomeDashboard();
                 renderQuiz();
+                revealMissionVerdict();
             };
         });
 
