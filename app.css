@@ -3645,15 +3645,20 @@ table.log-table th {
         padding-top: 8px;
     }
 
-    /* Below the level-up modal (300): it must stay above the question and its actions */
+    /* Above the page content, below the lesson reader (200) and the level-up modal (300). The bar is
+       opaque and full-bleed: the question scrolling under it must not show through. */
     .practice-runner-bar[data-runner-mode="mission"] {
         position: sticky;
         top: 0;
-        z-index: 290;
+        z-index: 150;
         flex-wrap: nowrap;
         gap: 8px;
-        margin-bottom: 10px;
-        padding: 6px 8px;
+        margin: 0 -14px 14px;
+        padding: 6px 22px;
+        background: #0f172a;
+        border-top: 0;
+        border-radius: 0 0 12px 12px;
+        box-shadow: 0 -10px 0 #0f172a;
     }
 
     .practice-runner-bar[data-runner-mode="mission"] .practice-runner-back-btn {
@@ -3706,7 +3711,13 @@ table.log-table th {
     }
 
     #mission-question-card {
+        position: relative;
         padding: 12px;
+    }
+
+    /* The topic sits on the top border of the card, so it costs no line above the question */
+    #mission-question-card .mission-topic-legend {
+        display: block;
     }
 
     #mission-question-card .quiz-header {
@@ -3751,7 +3762,7 @@ table.log-table th {
         left: 14px;
         right: 14px;
         bottom: calc(10px + env(safe-area-inset-bottom, 0px));
-        z-index: 290;
+        z-index: 150;
         justify-content: stretch;
         margin: 0;
     }
@@ -3762,6 +3773,288 @@ table.log-table th {
         min-height: 48px;
         box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.45);
     }
+
+    /* The Enter hint is for keyboards */
+    #mission-question-card .stream-key-hint {
+        display: none;
+    }
+}
+
+/* Topic of the mission question on the card border (phones only, see the block above) */
+.mission-topic-legend {
+    display: none;
+    position: absolute;
+    top: -10px;
+    left: 16px;
+    max-width: calc(100% - 32px);
+    height: 20px;
+    line-height: 20px;
+    padding: 0 8px;
+    background: var(--bg-dark);
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    pointer-events: none;
+}
+
+.mission-topic-legend .mission-trap-mark {
+    font-style: normal;
+    margin-left: 6px;
+}
+
+/* Mission: the norm behind the answer opens once the answer is given. It sits in the action bar next to
+   Next, so on phones it stays within reach whatever the length of the explanation. */
+.btn-mission-norm {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(56, 189, 248, 0.7);
+    background: #0c4a6e;
+    color: var(--primary);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+#mission-question-card .stream-next-bar {
+    align-items: stretch;
+    gap: 10px;
+}
+
+@media (max-width: 768px) {
+    #mission-question-card .stream-next-bar {
+        gap: 8px;
+    }
+
+    #mission-question-card .stream-next-btn {
+        padding-left: 12px;
+        padding-right: 12px;
+        white-space: nowrap;
+    }
+
+    #mission-question-card .btn-mission-norm {
+        padding-left: 12px;
+        padding-right: 12px;
+        box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.45);
+    }
+}
+
+@media (max-width: 350px) {
+    #mission-question-card .stream-next-bar {
+        gap: 6px;
+    }
+
+    #mission-question-card .stream-next-btn,
+    #mission-question-card .btn-mission-norm {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+}
+
+/* Mission results: "Para repasar", built by the app from the answers of this mission */
+.mission-review {
+    text-align: left;
+    margin-bottom: 18px;
+    padding: 12px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.7);
+    border: 1px solid var(--border-color);
+}
+
+.mission-review.is-empty {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.mrv-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.mrv-head-title {
+    font-size: 14px;
+    font-weight: 800;
+    color: #fff;
+}
+
+.mrv-count {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.mrv-empty {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--success);
+}
+
+.mrv-list {
+    list-style: none;
+    margin: 0 0 10px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.mrv-item {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 10px;
+    padding: 8px 10px;
+    text-align: left;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-main);
+    background: #0f172a;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.mrv-code {
+    flex: 0 0 auto;
+    font-family: monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: #a5b4fc;
+}
+
+.mrv-topic {
+    flex: 1 1 0;
+    min-width: 0;
+    color: var(--text-muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.mrv-reasons {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: 0 0 auto;
+    margin-left: auto;
+}
+
+/* Phone: the norm and its reasons share the first line, the topic name goes below */
+@media (max-width: 768px) {
+    .mrv-item {
+        gap: 2px 10px;
+    }
+
+    .mrv-topic {
+        flex: 1 1 100%;
+        order: 1;
+    }
+}
+
+.mrv-reason {
+    padding: 2px 7px;
+    border-radius: 999px;
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.mrv-reason.is-wrong {
+    color: #f87171;
+    border-color: rgba(239, 68, 68, 0.45);
+}
+
+.mrv-reason.is-peek {
+    color: #fbbf24;
+    border-color: rgba(245, 158, 11, 0.45);
+}
+
+.mrv-reason.is-vocab {
+    color: #c4b5fd;
+    border-color: rgba(167, 139, 250, 0.45);
+}
+
+.mrv-start {
+    width: 100%;
+    justify-content: center;
+}
+
+/* Lesson opened on one norm: the way back to the mission, or the place in "Para repasar" */
+.reader-context {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    padding: 8px 14px;
+    background: #0f172a;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.reader-context[hidden] {
+    display: none;
+}
+
+.reader-context-label {
+    font-size: 12px;
+    font-weight: 800;
+    color: #fbbf24;
+}
+
+.reader-context-reasons {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.reader-context-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.reader-context-btn {
+    min-height: 40px;
+    padding: 0 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(56, 189, 248, 0.6);
+    background: rgba(56, 189, 248, 0.14);
+    color: var(--primary);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.reader-context-btn.is-primary {
+    background: var(--primary);
+    color: #0f172a;
+}
+
+/* While the lesson is scrolled to one norm, its cards get their real layout so the position holds */
+.reader-body.reader-focus-layout .stmt-card {
+    content-visibility: visible;
 }
 
 /* Mission Complete summary */
