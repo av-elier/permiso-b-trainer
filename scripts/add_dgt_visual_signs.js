@@ -10,6 +10,9 @@
  *    no Russian text, and no label that reveals the correct answer.
  *  - Only authentic pictogram content may carry text (STOP, 50, 5,5 t, 4 km, 1-15, BUS).
  *  - Each SVG has its own light backdrop card so it stays crisp on the dark app shell.
+ *  - A scene shows the situation before the driver's decision, never its outcome. No vehicle is drawn
+ *    where the correct answer puts it (at a stop or give-way line, in a queue, on the hard shoulder,
+ *    on the named side of an island) and no series of panels is laid out in approach order.
  *  - `options_es`, `options_ru`, `correct_index` and `is_trap` are never touched.
  */
 
@@ -493,11 +496,11 @@ const VISUALS = {
         [41, 47, 53].map((yy) => [86, 96, 106, 116, 126, 136, 146].map((xx) => `<circle cx='${xx}' cy='${yy}' r='2' fill='#f59e0b'/>`).join('')).join('')
     ); },
     'quiz_t9_s13': () => wrap(roadRect(0, 112, 240, 48, GRASS) + pole(120, 84, 116) + pedLight(120, 70, true)),
-    'quiz_t9_s14': () => { traffic('two-way', 120, 80); return wrap(
+    'quiz_t9_s14': () => wrap(
         roadRect(0, 0, 240, 160, GRASS) + roadRect(98, 0, 44, 160) + lineV(100, 0, 160) + lineV(140, 0, 160) +
         `<path d='M102 92 H138' stroke='${W}' stroke-width='12' stroke-dasharray='4 4'/>` +
-        stopLine(121, 139, 106) + pole(166, 76, 98) + trafficLight(166, 50, 'red') + car(131, 125, -90, ME)
-    ); },
+        stopLine(121, 139, 106) + pole(166, 76, 98) + trafficLight(166, 50, 'red')
+    ),
     'quiz_t9_s15': () => { scene.view = 'side'; return wrap(sideRoad() + pole(70, 92, 112) + pole(170, 92, 112) + trafficLight(70, 66, 'amber') + trafficLight(170, 66, 'amber', 6.5, true)); },
     'quiz_t9_s16': () => { traffic('two-way', 120, 80); return wrap(
         roadRect(0, 0, 240, 160, GRASS) + roadRect(98, 0, 44, 160) + lineV(100, 0, 160) + lineV(140, 0, 160) + lineV(120, 0, 90, true) +
@@ -523,7 +526,7 @@ const VISUALS = {
         dangerSign(70, 126, 20, bendArrowGlyph(70, 128, 6.5)) + pole(70, 136, 152) + car(22, 92, 0, ME)
     ); },
     'quiz_t9_s20': () => { traffic('two-way', 120, 80); return wrap(crossroads(120, 52, 80, 52) + pole(172, 134, 156) + dangerSign(172, 128, 18, crossGlyph(172, 129, 8, 3.2)) + car(133, 140, -90, ME) + car(204, 67, 180, OTHER)); },
-    'quiz_t9_s21': () => wrap(roadRect(0, 118, 240, 42, GRASS) + [3, 2, 1].map((n, i) => {
+    'quiz_t9_s21': () => wrap(roadRect(0, 118, 240, 42, GRASS) + [3, 1, 2].map((n, i) => {
         const x = 60 + i * 60;
         const stripes = Array.from({ length: n }, (_, k) => {
             const yc = 58 + (k - (n - 1) / 2) * 15;
@@ -531,7 +534,7 @@ const VISUALS = {
         }).join('');
         return pole(x, 86, 124) + `<rect x='${x - 8}' y='30' width='16' height='56' rx='2' fill='${W}' stroke='#334155'/>` + stripes;
     }).join('')),
-    'quiz_t9_s22': () => { traffic('two-way', 120, 80); return wrap(crossroads(120, 52, 80, 52, false) + stopLine(121, 145, 122) + car(133, 141, -90, ME) + pole(164, 141, 158) + stopSign(164, 124, 18)); },
+    'quiz_t9_s22': () => { traffic('two-way', 120, 64); return wrap(crossroads(120, 52, 64, 52, false) + stopLine(121, 145, 106) + car(133, 140, -90, ME) + pole(164, 125, 150) + stopSign(164, 108, 18)); },
     'quiz_t9_s23': () => { traffic('single-lane'); return wrap(
         roadRect(0, 0, 240, 160, GRASS) + roadRect(0, 58, 240, 44) + roadRect(0, 46, 240, 12, '#7fb069') + roadRect(0, 102, 240, 12, '#7fb069') +
         car(56, 80, 0, ME) + car(184, 80, 180, OTHER) + pole(120, 146, 158) + prohib(120, 126, 21, narrowGlyph(120, 126, 17))
@@ -568,7 +571,7 @@ const VISUALS = {
         roadRect(0, 20, 240, 120) + lineH(0, 240, 24, false) + lineH(0, 240, 116, false) +
         lineH(0, 240, 79.2, false, W, 3) + lineH(0, 240, 76.2, true, W, 3) + car(120, 98, 0, ME) + car(84, 46, 180, OTHER)
     ); },
-    'quiz_t9_s37': () => { traffic('two-way', 120, 80); return wrap(crossroads(120, 52, 80, 52, false) + `<path d='M122 112 H145' stroke='${W}' stroke-width='5' stroke-dasharray='5 4'/>` + car(133, 134, -90, ME) + car(198, 67, 180, OTHER)); },
+    'quiz_t9_s37': () => { traffic('two-way', 120, 74); return wrap(crossroads(120, 52, 74, 52, false) + `<path d='M122 106 H145' stroke='${W}' stroke-width='5' stroke-dasharray='5 4'/>` + car(133, 140, -90, ME) + car(198, 61, 180, OTHER)); },
     'quiz_t9_s38': () => wrap(crossroads(120, 56, 80, 56, false) + roadRect(92, 52, 56, 56) + hatch(92, 52, 56, 7, YEL, 1.4) + `<rect x='92' y='52' width='56' height='56' fill='none' stroke='${YEL}' stroke-width='2'/>`),
 
     // ------------------------------------------------------------ TEMA 6
@@ -579,12 +582,12 @@ const VISUALS = {
     ); },
     'quiz_t6_s06': () => { traffic('two-way', 120, 80); return wrap(crossroads(120, 52, 80, 52) + lineH(0, 240, 74, false, '#bfc7d1', 1) + lineH(0, 240, 86, false, '#bfc7d1', 1) +
         tram(44, 80, 0) + car(131, 136, -90, ME)); },
-    'quiz_t6_s07': () => { traffic('two-way', 120, 80); return wrap(
-        roadRect(0, 0, 240, 160, GRASS) + roadRect(0, 58, 76, 44) + roadRect(164, 58, 76, 44) + roadRect(98, 0, 44, 76) + roadRect(98, 84, 44, 76) +
-        `<circle cx='120' cy='80' r='50' fill='${ASPH}'/><circle cx='120' cy='80' r='26' fill='${GRASS}' stroke='${W}' stroke-width='1.4'/>` +
-        `<circle cx='120' cy='80' r='50' fill='none' stroke='${W}' stroke-width='1.4' pathLength='360' stroke-dasharray='38.4 51.6' stroke-dashoffset='-25.8'/>` +
-        lineH(0, 68, 80, true) + lineH(172, 240, 80, true) + lineV(120, 0, 28, true) + lineV(120, 132, 160, true) +
-        yieldRow(121, 141, 115, true) + car(131, 143, -90, ME) + car(147, 107, -45, OTHER)
+    'quiz_t6_s07': () => { traffic('two-way', 120, 66); return wrap(
+        roadRect(0, 0, 240, 160, GRASS) + roadRect(0, 44, 76, 44) + roadRect(164, 44, 76, 44) + roadRect(98, 0, 44, 62) + roadRect(98, 70, 44, 90) +
+        `<circle cx='120' cy='66' r='50' fill='${ASPH}'/><circle cx='120' cy='66' r='26' fill='${GRASS}' stroke='${W}' stroke-width='1.4'/>` +
+        `<circle cx='120' cy='66' r='50' fill='none' stroke='${W}' stroke-width='1.4' pathLength='360' stroke-dasharray='38.4 51.6' stroke-dashoffset='-25.8'/>` +
+        lineH(0, 68, 66, true) + lineH(172, 240, 66, true) + lineV(120, 0, 14, true) + lineV(120, 118, 160, true) +
+        yieldRow(121, 141, 101, true) + car(131, 141, -90, ME) + car(147, 93, -45, OTHER)
     ); },
     'quiz_t6_s08': () => { traffic('one-way'); return wrap(
         roadRect(0, 0, 240, 160, GRASS) + roadRect(0, 34, 240, 64) +
@@ -595,10 +598,10 @@ const VISUALS = {
         laneArrowDir(40, 52, 90) + laneArrowDir(112, 116, 90) + mergeArrow(140, 118) + chevron(182, 96, 116) + chevron(196, 96, 107) +
         car(80, 116, 0, ME) + car(158, 80, 0, OTHER)
     ); },
-    'quiz_t6_s12': () => { traffic('two-way', 120, 80); return wrap(
-        roadRect(0, 0, 240, 160, GRASS) + roadRect(0, 54, 240, 52) + roadRect(94, 106, 52, 54) + lineV(96, 106, 160) + lineV(144, 106, 160) +
-        building(4, 112, 82, 46) + building(192, 112, 44, 46) +
-        pole(170, 138, 154) + stopSign(170, 124, 16) + stopLine(121, 143, 120) + car(133, 139, -90, ME) + car(30, 93, 0, OTHER)
+    'quiz_t6_s12': () => { traffic('two-way', 120, 66); return wrap(
+        roadRect(0, 0, 240, 160, GRASS) + roadRect(0, 40, 240, 52) + roadRect(94, 92, 52, 68) + lineV(96, 92, 160) + lineV(144, 92, 160) +
+        building(4, 98, 82, 46) + building(192, 98, 44, 46) +
+        pole(170, 124, 150) + stopSign(170, 110, 16) + stopLine(121, 143, 106) + car(133, 140, -90, ME) + car(30, 79, 0, OTHER)
     ); },
     'quiz_t6_s19': () => { traffic('two-way', 118, 80); return wrap(
         roadRect(0, 0, 240, 160, GRASS) + roadRect(70, 0, 8, 160, '#dfe3e8') + roadRect(158, 0, 8, 160, '#dfe3e8') +
@@ -620,16 +623,16 @@ const VISUALS = {
     ); },
     'quiz_t6_s32': () => { traffic('two-way', 120, 80); return wrap(
         roadBand(24, 136) + lineH(0, 240, 28) + lineH(0, 240, 132) + lineH(0, 240, 80, true) +
-        roadRect(124, 32, 116, 40, '#eab308') + barrier(124, 238, 76) + agent(104, 46, 'stop') + car(96, 116, 0, OTHER) + car(52, 116, 0, ME)
+        roadRect(124, 32, 116, 40, '#eab308') + barrier(124, 238, 76) + agent(104, 46, 'stop') + car(96, 116, 0, OTHER) + car(26, 116, 0, ME)
     ); },
 
     // ------------------------------------------------------------ TEMA 4
-    'quiz_t4_s12': () => { traffic('two-way', 120, 70); return wrap(
+    'quiz_t4_s12': () => wrap(
         roadBand(20, 120) + lineH(0, 240, 24, false) + lineH(0, 240, 116, false) +
         `<path d='M80 70 q0 -12 14 -12 h52 q14 0 14 12 q0 12 -14 12 h-52 q-14 0 -14 -12 z' fill='${W}' stroke='#334155'/>` +
         [98, 106, 114, 122, 130, 138].map((x) => `<path d='M${x - 5} 76 L${x + 5} 64 M${x + 5} 76 L${x - 5} 64' stroke='#334155' stroke-width='1'/>`).join('') +
-        laneArrowDir(62, 41, -90) + laneArrowDir(62, 99, 90) + car(32, 99, 0, ME) + car(196, 41, 180, OTHER)
-    ); },
+        laneArrowDir(62, 41, -90) + laneArrowDir(62, 99, 90)
+    ),
     'quiz_t4_s19': () => { traffic('two-way', 120, 80); return wrap(
         roadBand(44, 132, GRASS, '#8b93a3') + roadRect(0, 44, 240, 72) + lineH(0, 240, 48, false) + lineH(0, 240, 116, false) + lineH(0, 240, 80, true) +
         truck(124, 98, 0) + car(60, 98, 0, ME) + car(176, 62, 180, OTHER)
@@ -664,7 +667,7 @@ const VISUALS = {
     ); },
     'quiz_t4_s37': () => { traffic('two-way', 120, 82); return wrap(
         roadBand(44, 134, GRASS, '#8b93a3') + roadRect(0, 44, 240, 76) + lineH(0, 240, 48, false) + lineH(0, 240, 120, false) + lineH(0, 240, 82, true) +
-        bike(150, 127, 0, 1.5) + car(60, 102, 0, ME) + car(150, 64, 180, OTHER)
+        car(60, 102, 0, ME) + car(150, 64, 180, OTHER)
     ); },
 };
 
