@@ -7,7 +7,7 @@
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>DGT Permiso B — Gamified Conductor Pro</title>
-    <link rel="stylesheet" href="app.css?v=3.2">
+    <link rel="stylesheet" href="app.css?v=3.3">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -231,6 +231,8 @@
                 </div>
                 <button class="close-btn" id="close-reader">✕</button>
             </div>
+            <!-- Filled only when the lesson was opened on one norm: way back to the mission, or "Para repasar" position -->
+            <div id="reader-context" class="reader-context" hidden></div>
             <div id="reader-body" class="reader-body">
                 <!-- Lesson content injected here -->
             </div>
@@ -506,6 +508,6 @@
     <script src="data.js?v=3.1"></script>
     <script src="telemetry.js?v=3.1"></script>
     <script src="canvas_simulator.js?v=3.1"></script>
-    <script src="app.js?v=3.2"></script>
+    <script src="app.js?v=3.3"></script>
 </body>
 </html>

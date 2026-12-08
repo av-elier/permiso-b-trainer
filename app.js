@@ -140,17 +140,13 @@ document.addEventListener('DOMContentLoaded', () => {
         if (desc) desc.innerText = levelInfo.desc;
         if (xpEl) xpEl.innerText = `${state.xp} XP`;
 
-        modal.classList.add('active');
+        levelUpLayer.open();
 
         const closeBtn = document.getElementById('btn-close-level-up');
-        if (closeBtn) {
-            closeBtn.onclick = () => {
-                modal.classList.remove('active');
-            };
-        }
+        if (closeBtn) closeBtn.onclick = () => levelUpLayer.close();
         modal.onclick = (e) => {
             if (e.target === modal) {
-                modal.classList.remove('active');
+                levelUpLayer.close();
             }
         };
     }
@@ -1547,6 +1543,12 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    // Translation badges of the inline quizzes inside a lesson are open-book reading: they never mark a
+    // question as peeked, so a later cold answer on the same question is judged on its own.
+    function isInlineReaderPeek(badge) {
+        return badge.dataset.inlineReader === 'true';
+    }
+
     function consumeQuestionPeekState(questionId) {
         if (!questionId) return false;
         let usedPeek = activeQuestionPeekState.peekedQuestionIds.has(questionId);
@@ -2040,6 +2042,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } else if (targetTab === 'topics') {
             renderTopics();
         }
+        reconcileMissionLayer();
 
         if (window.telemetry) {
             window.telemetry.logEvent('tab_switched', { tab: targetTab });
@@ -2089,9 +2092,7 @@ document.addEventListener('DOMContentLoaded', () => {
         state.topicQuizViewSeq += 1;
         resetExamAttemptTracking();
 
-        if (readerModal) {
-            readerModal.classList.remove('active');
-        }
+        closeTopicReader();
 
         switchToTab('quiz');
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -2296,14 +2297,151 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // =========================================================
+    // 1a. BROWSER HISTORY LAYERS (the system Back closes what the user opened)
+    // =========================================================
+    // A layer is anything opened over the page content: a mission run, the lesson reader, a modal.
+    // Each one adds a same-URL history entry, so the system Back gesture closes that layer instead of
+    // leaving the app. A layer closed from the UI closes at once; its entry is consumed right after.
+    const navLayers = (() => {
+        const stack = []; // [{ kind, close }], bottom first
+        // The entry the document was loaded on keeps its state: it tells which layer was open before a reload
+        const loadedEntry = (history.state && history.state.dgtNav) || null;
+        let seq = loadedEntry ? loadedEntry.seq : 0;
+        let pendingBacks = 0;
+        let pendingScrollY = null;
+        let supported = true;
+        const entryState = () => (history.state && history.state.dgtNav) || null;
+        const write = (method, kind) => {
+            try {
+                history[method]({ dgtNav: { seq: ++seq, depth: stack.length, kind } }, '');
+            } catch (e) {
+                supported = false;
+            }
+        };
+        if (!loadedEntry) write('replaceState', 'root');
+
+        return {
+            loadedEntry() {
+                return loadedEntry;
+            },
+            push(kind, close) {
+                const layer = { kind, close };
+                stack.push(layer);
+                write('pushState', kind);
+                return layer;
+            },
+            // Takes over the entry the browser already holds for this layer (reload while it was open)
+            adopt(kind, close) {
+                const layer = { kind, close };
+                stack.push(layer);
+                return layer;
+            },
+            dismiss(layer) {
+                const i = stack.indexOf(layer);
+                if (i === -1) return false;
+                stack.splice(i, 1);
+                if (supported && entryState() && entryState().depth > stack.length) {
+                    pendingBacks += 1;
+                    pendingScrollY = window.scrollY;
+                    history.back();
+                }
+                return true;
+            },
+            dismissKind(kind) {
+                for (let i = stack.length - 1; i >= 0; i--) {
+                    if (stack[i].kind === kind) return this.dismiss(stack[i]);
+                }
+                return false;
+            },
+            has(kind) {
+                return stack.some(layer => layer.kind === kind);
+            },
+            onPopState() {
+                if (pendingBacks > 0) {
+                    pendingBacks -= 1;
+                    // Going back makes the browser restore the scroll saved when the layer opened. The page
+                    // underneath keeps the place it was scrolled to meanwhile (e.g. to the answer's verdict).
+                    if (pendingBacks === 0 && pendingScrollY !== null) {
+                        const y = pendingScrollY;
+                        pendingScrollY = null;
+                        const hold = () => {
+                            if (Math.abs(window.scrollY - y) > 1) window.scrollTo({ top: y, behavior: 'instant' });
+                        };
+                        hold();
+                        requestAnimationFrame(() => {
+                            hold();
+                            requestAnimationFrame(hold);
+                        });
+                    }
+                    return;
+                }
+                const entry = entryState();
+                const depth = entry ? entry.depth : 0;
+                if (depth < stack.length) {
+                    while (stack.length > depth) {
+                        const layer = stack.pop();
+                        if (layer) layer.close();
+                    }
+                    return;
+                }
+                // Entries whose layer is already gone (Forward into a closed one, or layers that were
+                // open before a reload): step back out of them; a mission entry reopens its mission.
+                if (depth > stack.length) {
+                    if (entry && entry.kind === 'mission' && restoreMissionLayer()) return;
+                    if (depth > 0) history.back();
+                }
+            }
+        };
+    })();
+    window.addEventListener('popstate', () => navLayers.onPopState());
+
+    // Makes a modal a history layer: opening it adds an entry, closing it from the UI hides the modal at
+    // once and consumes that entry, and the system Back hides it the same way.
+    function createModalLayer(kind, modal, afterClose) {
+        let layer = null;
+        const hide = () => {
+            layer = null;
+            if (modal) modal.classList.remove('active');
+            if (afterClose) afterClose();
+        };
+        return {
+            open() {
+                if (modal) modal.classList.add('active');
+                if (!layer) layer = navLayers.push(kind, hide);
+            },
+            close() {
+                if (layer) {
+                    const opened = layer;
+                    layer = null;
+                    navLayers.dismiss(opened);
+                }
+                if (modal) modal.classList.remove('active');
+                if (afterClose) afterClose();
+            },
+            isOpen() {
+                return Boolean(modal && modal.classList.contains('active'));
+            }
+        };
+    }
+    const levelUpLayer = createModalLayer('level-up', document.getElementById('level-up-modal'), null);
+    const streamStatsLayer = createModalLayer('stream-stats', document.getElementById('stream-stats-modal'), null);
+    const flashcardLayer = createModalLayer('flashcards', document.getElementById('flashcard-drill-modal'), null);
+    const telemetryLayer = createModalLayer('telemetry', document.getElementById('telemetry-modal'), null);
+    const simulatorLayer = createModalLayer('simulator', document.getElementById('simulator-modal'), null);
+
+    // =========================================================
     // 1b. DAILY MISSION (Misión de Hoy · 10 preguntas) & 3-AXIS READINESS
     // =========================================================
     const DAILY_MISSION_STORAGE_KEY = 'dgt_daily_mission_v1';
+    // Schema 2 of the same key adds the in-progress mission to the day log kept by schema 1
+    const DAILY_MISSION_SCHEMA_VERSION = 2;
     const DAILY_MISSION_SIZE = 10;
     const DAILY_MISSION_ERROR_SLOTS = 3;
     const DAILY_MISSION_LAGGING_SLOTS = 5;
     const DAILY_MISSION_CHALLENGE_SLOTS = 2;
     const DAILY_MISSION_BONUS_XP = 50;
+    // An answer that still took this long while the tab was visible is a hesitant one for "Para repasar"
+    const MISSION_SLOW_ANSWER_MS = 60000;
     const LAGGING_TOPIC_THRESHOLD = 0.25;
     const READINESS_MIN_COLD_ANSWERS = 30;
 
@@ -2313,6 +2451,84 @@ document.addEventListener('DOMContentLoaded', () => {
         fresh: '🆕 Pregunta nueva',
         challenge: '🇪🇸 Reto sin 🇷🇺'
     };
+
+    // Why a norm lands in "Para repasar" after a mission. The list is built by the app from what the
+    // learner did, so nobody has to save norms by hand.
+    const MISSION_REVIEW_REASONS = {
+        wrong: { label: 'Fallo', className: 'is-wrong' },
+        peek: { label: 'Con traducción', className: 'is-peek' },
+        vocab: { label: 'Vocabulario', className: 'is-vocab' },
+        slow: { label: 'Más de 1 min', className: 'is-slow' }
+    };
+
+    function buildMissionReviewQueue(mission) {
+        const queue = [];
+        if (!mission || !Array.isArray(mission.slots)) return queue;
+        mission.slots.forEach((slot, i) => {
+            const answer = mission.answers[i];
+            const q = answer && streamEngine ? streamEngine.questionMap.get(slot.questionId) : null;
+            if (!answer || !q || !q.statement_id) return;
+            const reasons = [];
+            if (!answer.isCorrect) reasons.push('wrong');
+            if (answer.usedPeek) reasons.push('peek');
+            if (answer.usedVocab) reasons.push('vocab');
+            if (answer.responseMs >= MISSION_SLOW_ANSWER_MS) reasons.push('slow');
+            if (reasons.length > 0) queue.push({ statementId: q.statement_id, topicId: q.topic_id, reasons });
+        });
+        return queue;
+    }
+
+    function openMissionReview(index) {
+        const queue = buildMissionReviewQueue(state.dailyMission);
+        if (queue.length === 0) return;
+        const i = Math.max(0, Math.min(index || 0, queue.length - 1));
+        if (window.telemetry) {
+            const reasonCounts = {};
+            queue.forEach(item => item.reasons.forEach(reason => { reasonCounts[reason] = (reasonCounts[reason] || 0) + 1; }));
+            window.telemetry.logEvent('mission_review_opened', { norms: queue.length, reason_counts: reasonCounts });
+        }
+        const item = queue[i];
+        openTopicReader(item.topicId, { focusStatementId: item.statementId, reviewQueue: queue, reviewIndex: i });
+    }
+
+    // Clock of the current mission question. It runs only while the tab is visible; re-rendering the same
+    // unanswered question (tab switch, translation peek) keeps it running instead of restarting it.
+    const missionAnswerClock = {
+        key: '',
+        startedAt: 0,
+        accumulated: 0,
+        usedVocab: false,
+        start(key) {
+            if (this.key === key) {
+                this.resume();
+                return;
+            }
+            this.key = key;
+            this.accumulated = 0;
+            this.usedVocab = false;
+            this.startedAt = document.hidden ? 0 : Date.now();
+        },
+        pause() {
+            if (!this.startedAt) return;
+            this.accumulated += Date.now() - this.startedAt;
+            this.startedAt = 0;
+        },
+        resume() {
+            if (!this.startedAt && this.key) this.startedAt = Date.now();
+        },
+        // Stops the clock and returns the active milliseconds spent on the question (0 when never started)
+        finish() {
+            this.pause();
+            const elapsed = this.accumulated;
+            this.key = '';
+            this.accumulated = 0;
+            return elapsed;
+        }
+    };
+    document.addEventListener('visibilitychange', () => {
+        if (document.hidden) missionAnswerClock.pause();
+        else missionAnswerClock.resume();
+    });
 
     function getDayKey(ms = Date.now()) {
         return new Date(ms).toISOString().slice(0, 10);
@@ -2331,17 +2547,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function loadDailyMissionLog() {
         if (dailyMissionLogCache) return dailyMissionLogCache;
-        let log = { version: 1, days: {} };
+        let log = { version: DAILY_MISSION_SCHEMA_VERSION, days: {}, activeMission: null };
+        let upgraded = false;
         try {
             const raw = localStorage.getItem(DAILY_MISSION_STORAGE_KEY);
             const parsed = raw ? JSON.parse(raw) : null;
             if (parsed && typeof parsed === 'object' && parsed.days && typeof parsed.days === 'object') {
-                log = { version: 1, days: parsed.days };
+                log = {
+                    version: DAILY_MISSION_SCHEMA_VERSION,
+                    days: parsed.days,
+                    activeMission: parsed.activeMission && typeof parsed.activeMission === 'object' ? parsed.activeMission : null
+                };
+                upgraded = parsed.version !== DAILY_MISSION_SCHEMA_VERSION;
             }
         } catch (e) {
             console.warn('Failed to load daily mission log', e);
         }
         dailyMissionLogCache = log;
+        // A log saved by an earlier version is written back in the current shape at once
+        if (upgraded) saveDailyMissionLog();
         return log;
     }
 
@@ -2351,6 +2575,42 @@ document.addEventListener('DOMContentLoaded', () => {
         } catch (e) {
             console.warn('Failed to save daily mission log', e);
         }
+    }
+
+    function isValidActiveMission(mission) {
+        if (!mission || mission.completed || !Array.isArray(mission.slots) || !Array.isArray(mission.answers)) return false;
+        if (mission.slots.length === 0 || mission.slots.length > DAILY_MISSION_SIZE) return false;
+        if (!(mission.index >= 0 && mission.index < mission.slots.length)) return false;
+        return mission.slots.every(slot => slot && streamEngine && streamEngine.questionMap.has(slot.questionId));
+    }
+
+    // The in-progress mission is saved after every answer and every move, so a reload or a closed tab
+    // brings the learner back to the same question instead of building a new mission.
+    function saveActiveMission() {
+        const log = loadDailyMissionLog();
+        const mission = state.dailyMission;
+        log.activeMission = isValidActiveMission(mission)
+            ? { day: mission.day, slots: mission.slots, index: mission.index, answers: mission.answers, completed: false, bonusXp: mission.bonusXp }
+            : null;
+        saveDailyMissionLog();
+    }
+
+    function restoreActiveMission() {
+        const active = loadDailyMissionLog().activeMission;
+        if (!active) return;
+        if (active.day !== getDayKey() || !isValidActiveMission(active)) {
+            loadDailyMissionLog().activeMission = null;
+            saveDailyMissionLog();
+            return;
+        }
+        state.dailyMission = {
+            day: active.day,
+            slots: active.slots,
+            index: active.index,
+            answers: active.answers,
+            completed: false,
+            bonusXp: active.bonusXp || 0
+        };
     }
 
     function getDailyMissionDayRecord(day) {
@@ -2436,11 +2696,16 @@ document.addEventListener('DOMContentLoaded', () => {
         // 2. Unseen questions from lagging topics
         pickBalancedUnseen(DAILY_MISSION_LAGGING_SLOTS, 'lagging', t => coverageByTopic.get(t).coverageRatio < LAGGING_TOPIC_THRESHOLD);
 
-        // 3. No-translation challenges: clean reviews waiting for a clean answer first
+        // 3. No-translation challenges: at most DAILY_MISSION_CHALLENGE_SLOTS clean reviews (due ones first),
+        // skipping questions answered moments ago like the error slots do, then fresh unseen questions
         const cleanReviews = streamEngine.getDueCleanReviews();
         const byDueOrder = (a, b) => (a.dueAfterAnswers || 0) - (b.dueAfterAnswers || 0);
-        cleanReviews.filter(r => r.isDue).sort(byDueOrder).forEach(r => take(r.question, 'challenge', { origin: 'clean_review' }));
-        cleanReviews.filter(r => !r.isDue).sort(byDueOrder).forEach(r => take(r.question, 'challenge', { origin: 'clean_review' }));
+        const cleanReviewOrder = cleanReviews.filter(r => r.isDue).sort(byDueOrder).concat(cleanReviews.filter(r => !r.isDue).sort(byDueOrder));
+        for (const r of cleanReviewOrder) {
+            if (groups.challenge.length >= DAILY_MISSION_CHALLENGE_SLOTS) break;
+            if (recentIds.has(r.questionId)) continue;
+            take(r.question, 'challenge', { origin: 'clean_review' });
+        }
         pickBalancedUnseen(DAILY_MISSION_CHALLENGE_SLOTS - groups.challenge.length, 'challenge');
 
         // 4. Backfill with balanced unseen questions from any topic
@@ -2617,11 +2882,54 @@ document.addEventListener('DOMContentLoaded', () => {
         renderReadinessWidget();
     }
 
+    // System Back on a mission question pauses the run and returns to the home tab
+    function closeMissionLayer() {
+        if (state.currentTab === 'quiz' && state.quizMode === 'mission') switchToTab('topics');
+    }
+
+    // A mission in progress opened again: from the home button or by the browser (reload, Forward)
+    function logMissionResumed(source) {
+        if (!window.telemetry) return;
+        const mission = state.dailyMission;
+        window.telemetry.logEvent('daily_mission_resumed', {
+            mission_day: mission.day,
+            question_index: mission.index,
+            total_questions: mission.slots.length,
+            source
+        });
+    }
+
+    // Reload or Forward onto the history entry of a mission run: reopen that run on its current question
+    function restoreMissionLayer() {
+        const mission = state.dailyMission;
+        if (!mission || mission.completed || mission.day !== getDayKey()) return false;
+        navLayers.adopt('mission', closeMissionLayer);
+        showMissionRunner();
+        logMissionResumed('history');
+        return true;
+    }
+
+    // Leaving the mission by any other way than Back drops its entry, so one Back still leaves the app
+    function reconcileMissionLayer() {
+        const missionOnScreen = state.currentTab === 'quiz' && state.quizMode === 'mission' && Boolean(state.dailyMission);
+        if (!missionOnScreen) navLayers.dismissKind('mission');
+    }
+
+    function showMissionRunner() {
+        state.quizMode = 'mission';
+        state.activeTopicQuizId = null;
+        if (readerLayer.isOpen()) closeTopicReader();
+        switchToTab('quiz');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (!navLayers.has('mission')) navLayers.push('mission', closeMissionLayer);
+    }
+
     function startDailyMission() {
         clearCifrasTimer();
         stopSimulacroTimer();
         const today = getDayKey();
         const current = state.dailyMission;
+        let isNewMission = false;
         if (!current || current.day !== today || current.completed) {
             const composition = buildDailyMissionComposition();
             composition.slots.forEach(s => clearQuestionPeekState(s.questionId));
@@ -2633,23 +2941,25 @@ document.addEventListener('DOMContentLoaded', () => {
                 completed: false,
                 bonusXp: 0
             };
+            saveActiveMission();
+            isNewMission = true;
         }
 
-        state.quizMode = 'mission';
-        state.activeTopicQuizId = null;
-        if (readerModal) readerModal.classList.remove('active');
-        switchToTab('quiz');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        showMissionRunner();
 
         if (window.telemetry) {
-            window.telemetry.logEvent('daily_mission_started', {
-                mission_day: today,
-                total_questions: state.dailyMission.slots.length,
-                slot_counts: state.dailyMission.slots.reduce((acc, s) => {
-                    acc[s.slot] = (acc[s.slot] || 0) + 1;
-                    return acc;
-                }, {})
-            });
+            if (isNewMission) {
+                window.telemetry.logEvent('daily_mission_started', {
+                    mission_day: today,
+                    total_questions: state.dailyMission.slots.length,
+                    slot_counts: state.dailyMission.slots.reduce((acc, s) => {
+                        acc[s.slot] = (acc[s.slot] || 0) + 1;
+                        return acc;
+                    }, {})
+                });
+            } else {
+                logMissionResumed('button');
+            }
         }
     }
 
@@ -2658,6 +2968,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!mission || mission.completed) return;
         mission.completed = true;
         mission.completedAt = Date.now();
+        saveActiveMission();
 
         const answers = mission.answers.filter(Boolean);
         const correct = answers.filter(a => a.isCorrect).length;
@@ -2705,6 +3016,8 @@ document.addEventListener('DOMContentLoaded', () => {
         mission.index += 1;
         if (mission.index >= mission.slots.length) {
             completeDailyMission();
+        } else {
+            saveActiveMission();
         }
         renderQuiz();
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -2816,6 +3129,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <span>Bonus diario</span>
                     </div>
                 </div>
+                ${renderMissionReview(mission)}
                 <ul class="mission-recap">${renderMissionRecap(mission)}</ul>
                 <div class="mc-actions">
                     <button class="stream-next-btn" id="btn-mission-continue-stream">Seguir en Stream Infinito ➔</button>
@@ -2826,7 +3140,49 @@ document.addEventListener('DOMContentLoaded', () => {
 
         document.getElementById('btn-mission-continue-stream').onclick = () => switchToStreamMode();
         document.getElementById('btn-mission-back-topics').onclick = () => switchToTab('topics');
+        const reviewBtn = document.getElementById('btn-mission-review');
+        if (reviewBtn) reviewBtn.onclick = () => openMissionReview(0);
+        container.querySelectorAll('.mrv-item').forEach(btn => {
+            btn.onclick = () => openMissionReview(parseInt(btn.dataset.reviewIndex, 10));
+        });
         wirePracticeRunnerBar(container);
+    }
+
+    // "Para repasar" on the results card: the norms of this mission that were missed, answered with the
+    // translation or with a vocabulary lookup, or thought over for a long time
+    function renderMissionReview(mission) {
+        const queue = buildMissionReviewQueue(mission);
+        if (queue.length === 0) {
+            return `
+                <div class="mission-review is-empty" id="mission-review">
+                    <span class="mrv-head-title">Para repasar</span>
+                    <span class="mrv-empty">Sin normas pendientes de repasar</span>
+                </div>`;
+        }
+        const rows = queue.map((item, i) => {
+            const topic = data.topics && data.topics.find(t => t.id === item.topicId);
+            const reasons = item.reasons.map(reason => {
+                const meta = MISSION_REVIEW_REASONS[reason];
+                return meta ? `<span class="mrv-reason ${meta.className}">${meta.label}</span>` : '';
+            }).join('');
+            return `
+                <li>
+                    <button type="button" class="mrv-item" data-review-index="${i}">
+                        <span class="mrv-code">${item.statementId}</span>
+                        <span class="mrv-topic">Tema ${item.topicId}${topic ? ` · ${topic.title_es}` : ''}</span>
+                        <span class="mrv-reasons">${reasons}</span>
+                    </button>
+                </li>`;
+        }).join('');
+        return `
+            <div class="mission-review" id="mission-review">
+                <div class="mrv-head">
+                    <span class="mrv-head-title">Para repasar</span>
+                    <span class="mrv-count">${queue.length} ${queue.length === 1 ? 'norma' : 'normas'}</span>
+                </div>
+                <ul class="mrv-list">${rows}</ul>
+                <button type="button" class="stream-next-btn mrv-start" id="btn-mission-review">Repasar ahora ➔</button>
+            </div>`;
     }
 
     function renderDailyMissionQuiz(container) {
@@ -2872,6 +3228,11 @@ document.addEventListener('DOMContentLoaded', () => {
         const activeTopic = data.topics && data.topics.find(t => t.id === q.topic_id);
         const optionOrder = getShuffledOptionOrder(`mission:${mission.day}:${mission.index}:${q.id}`, (q.options_es || []).length);
         const progressPercent = Math.round(((isAnswered ? position : mission.index) / total) * 100);
+        // On a phone the action bar also holds the norm button, so Next keeps to a short label
+        const shortNextLabel = window.matchMedia('(max-width: 768px)').matches && Boolean(q.statement_id);
+        const nextLabel = position >= total
+            ? (shortNextLabel ? 'Resultado' : 'Ver resultado')
+            : (shortNextLabel ? 'Siguiente' : 'Siguiente Pregunta');
 
         container.innerHTML = `
             ${practiceRunnerBarHtml('mission', '', missionBarExtraHtml(mission))}
@@ -2890,6 +3251,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
 
             <div class="quiz-card mission-card" id="mission-question-card" data-question-id="${q.id}" data-slot="${slot.slot}" data-peek-locked="${allowPeek ? 'false' : 'true'}">
+                <span class="mission-topic-legend">${activeTopic ? `Tema ${activeTopic.id} · ${escapeHtml(activeTopic.title_es)}` : 'Examen tipo DGT'}${q.is_trap ? '<i class="mission-trap-mark" title="Trampa DGT">⚠️</i>' : ''}</span>
                 <div class="quiz-header">
                     <div style="display:flex; align-items:center; flex-wrap:wrap; gap:6px;">
                         <span class="qmh-badge" style="background:rgba(56,189,248,0.2); color:var(--primary); font-size:12px;">🎯 MISIÓN DE HOY</span>
@@ -2982,8 +3344,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 ${isAnswered ? `
                     <div class="stream-next-bar">
+                        ${q.statement_id ? `
+                            <button type="button" class="btn-mission-norm" id="btn-mission-ver-norma" data-statement-id="${q.statement_id}" title="Abrir la norma ${q.statement_id} en la lección">
+                                Ver norma ${q.statement_id}
+                            </button>
+                        ` : ''}
                         <button class="stream-next-btn" id="btn-mission-next">
-                            ${position >= total ? 'Ver resultado ➔' : 'Siguiente Pregunta ➔'}
+                            ${nextLabel} ➔
                             <span class="stream-key-hint">Enter ↵</span>
                         </button>
                     </div>
@@ -2994,6 +3361,13 @@ document.addEventListener('DOMContentLoaded', () => {
         attachVocabListeners();
         attachPeekTranslationListeners();
         wirePracticeRunnerBar(container);
+
+        const card = document.getElementById('mission-question-card');
+        if (!isAnswered) missionAnswerClock.start(`${mission.day}:${mission.index}:${q.id}`);
+        // Capture phase: the word's own handler stops the click before it bubbles up to the card
+        card.addEventListener('click', (e) => {
+            if (e.target.closest('.vocab-token')) missionAnswerClock.usedVocab = true;
+        }, true);
 
         container.querySelectorAll('.option-btn').forEach(btn => {
             btn.onclick = (e) => {
@@ -3009,14 +3383,18 @@ document.addEventListener('DOMContentLoaded', () => {
                     usedPeek
                 });
                 const xpAwarded = isCorrect ? (usedPeek ? 20 : 30) : 0;
+                const responseMs = missionAnswerClock.finish();
 
                 mission.answers[mission.index] = {
                     questionId: q.id,
                     pickedIndex,
                     isCorrect,
                     usedPeek,
+                    usedVocab: missionAnswerClock.usedVocab,
+                    responseMs,
                     xpAwarded
                 };
+                saveActiveMission();
 
                 if (isCorrect) {
                     addXp(xpAwarded, usedPeek ? `Misión de Hoy: ${q.id}` : `Misión de Hoy sin traducción: ${q.id}`);
@@ -3034,6 +3412,8 @@ document.addEventListener('DOMContentLoaded', () => {
                         display_pick: displayPick,
                         option_order: optionOrder,
                         used_peek: usedPeek,
+                        used_vocab: mission.answers[mission.index].usedVocab,
+                        response_ms: responseMs,
                         xp_awarded: xpAwarded,
                         is_correct: isCorrect,
                         is_error_conquered: recordRes.isErrorConquered,
@@ -3054,6 +3434,13 @@ document.addEventListener('DOMContentLoaded', () => {
         const nextBtn = document.getElementById('btn-mission-next');
         if (nextBtn) {
             nextBtn.onclick = () => advanceDailyMission();
+        }
+        const verNormaBtn = document.getElementById('btn-mission-ver-norma');
+        if (verNormaBtn) {
+            verNormaBtn.onclick = () => openTopicReader(q.topic_id, {
+                focusStatementId: q.statement_id,
+                returnLabel: '← Volver a la misión'
+            });
         }
     }
 
@@ -3167,10 +3554,10 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
         `;
 
-        modal.classList.add('active');
+        streamStatsLayer.open();
 
         const closeBtn = document.getElementById('btn-close-stats-modal');
-        if (closeBtn) closeBtn.onclick = () => modal.classList.remove('active');
+        if (closeBtn) closeBtn.onclick = () => streamStatsLayer.close();
 
         const resetBtn = document.getElementById('btn-reset-stream-data');
         if (resetBtn) {
@@ -3179,8 +3566,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     streamEngine.resetProgress();
                     state.streamAnswerState = null;
                     state.dailyMission = null;
+                    saveActiveMission();
                     selectNextStreamQuestion();
-                    modal.classList.remove('active');
+                    streamStatsLayer.close();
                     renderHomeDashboard();
                     renderQuiz();
                 }
@@ -3190,10 +3578,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const closeStatsX = document.getElementById('close-stream-stats');
     if (closeStatsX) {
-        closeStatsX.onclick = () => {
-            const modal = document.getElementById('stream-stats-modal');
-            if (modal) modal.classList.remove('active');
-        };
+        closeStatsX.onclick = () => streamStatsLayer.close();
     }
 
 
@@ -3639,13 +4024,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const readerSubTitle = document.getElementById('reader-subtitle');
     const readerBody = document.getElementById('reader-body');
     const closeReaderBtn = document.getElementById('close-reader');
+    const readerLayer = createModalLayer('reader', readerModal, () => renderTopics()); // Refresh mastery bars on grid
 
-    if (closeReaderBtn) {
-        closeReaderBtn.onclick = () => {
-            if (readerModal) readerModal.classList.remove('active');
-            renderTopics(); // Refresh mastery bars on grid
-        };
+    function closeTopicReader() {
+        const wasOpen = readerLayer.isOpen();
+        readerLayer.close();
+        return wasOpen;
     }
+    if (closeReaderBtn) closeReaderBtn.onclick = () => closeTopicReader();
 
     function openTopicReader(topicId, options = {}) {
         const topic = data.topics.find(t => t.id === topicId);
@@ -3653,6 +4039,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         state.activeTopicId = topicId;
         state.readerViewSeq += 1;
+        if (readerBody) readerBody.classList.remove('reader-focus-layout');
         readerTitle.innerText = `Tema ${topic.id}: ${topic.title_es}`;
         readerSubTitle.innerText = topic.title_ru;
 
@@ -4069,7 +4456,7 @@ document.addEventListener('DOMContentLoaded', () => {
                                     ` : ''}
                                     <div class="siq-question-header">
                                         <p class="siq-question-text">${escapeHtml(quiz.question_es)}</p>
-                                        <span class="translation-peek-badge" data-target-id="quiz-q-trans-${norm.id}" data-peek-text="${escapeHtml(quiz.question_ru)}" data-stmt-id="${norm.id}" data-question-id="${quiz.id}" title="Перевод вопроса">
+                                        <span class="translation-peek-badge" data-target-id="quiz-q-trans-${norm.id}" data-peek-text="${escapeHtml(quiz.question_ru)}" data-stmt-id="${norm.id}" data-question-id="${quiz.id}" data-inline-reader="true" title="Перевод вопроса">
                                             <span class="flag-icon">🇷🇺</span>
                                         </span>
                                     </div>
@@ -4085,7 +4472,7 @@ document.addEventListener('DOMContentLoaded', () => {
                                                     <span class="siq-opt-letter">${letter}</span>
                                                     <span style="flex:1;">${escapeHtml(optEs)}</span>
                                                     ${optRu ? `
-                                                        <span class="translation-peek-badge" data-target-id="quiz-opt-trans-${norm.id}-${displayIdx}" data-target-type="option_${canonicalIdx}" data-peek-text="${escapeHtml(optRu)}" data-stmt-id="${norm.id}" data-question-id="${quiz.id}">
+                                                        <span class="translation-peek-badge" data-target-id="quiz-opt-trans-${norm.id}-${displayIdx}" data-target-type="option_${canonicalIdx}" data-peek-text="${escapeHtml(optRu)}" data-stmt-id="${norm.id}" data-question-id="${quiz.id}" data-inline-reader="true">
                                                             <span class="flag-icon">🇷🇺</span>
                                                         </span>
                                                     ` : ''}
@@ -4106,24 +4493,28 @@ document.addEventListener('DOMContentLoaded', () => {
             html += `</div>`; // Close stmt-section-group
         });
 
-        // 5. BOTTOM CTA: Full Topic Test
-        html += `
-            <div style="background:rgba(15, 23, 42, 0.95); border:1px solid rgba(56, 189, 248, 0.4); border-radius:14px; padding:24px; text-align:center; margin-top:36px;">
-                <h3 style="color:#fff; margin-top:0; margin-bottom:8px; font-size:18px;">¿Preparado para el test completo de este tema? 🎓</h3>
-                <p style="color:#94a3b8; font-size:13.5px; margin-bottom:18px; max-width:600px; margin-left:auto; margin-right:auto;">
-                    Ponte a prueba con las 38 preguntas tipo examen calibradas con análisis lingüístico 1:1 y simulación real de tiempo.
-                </p>
-                <button class="btn-primary" id="btn-reader-quiz" style="padding:12px 28px; font-size:15px; font-weight:700;">
-                    Comenzar Test Completo del Tema ${topic.id} (38 preguntas) ➔
-                </button>
-            </div>
-        `;
+        // 5. BOTTOM CTA: Full Topic Test (not while the lesson was opened on one norm from a mission)
+        if (!options.focusStatementId) {
+            html += `
+                <div style="background:rgba(15, 23, 42, 0.95); border:1px solid rgba(56, 189, 248, 0.4); border-radius:14px; padding:24px; text-align:center; margin-top:36px;">
+                    <h3 style="color:#fff; margin-top:0; margin-bottom:8px; font-size:18px;">¿Preparado para el test completo de este tema? 🎓</h3>
+                    <p style="color:#94a3b8; font-size:13.5px; margin-bottom:18px; max-width:600px; margin-left:auto; margin-right:auto;">
+                        Ponte a prueba con las 38 preguntas tipo examen calibradas con análisis lingüístico 1:1 y simulación real de tiempo.
+                    </p>
+                    <button class="btn-primary" id="btn-reader-quiz" style="padding:12px 28px; font-size:15px; font-weight:700;">
+                        Comenzar Test Completo del Tema ${topic.id} (38 preguntas) ➔
+                    </button>
+                </div>
+            `;
+        }
 
         readerBody.innerHTML = html;
-        readerModal.classList.add('active');
+        readerLayer.open();
 
         // Apply filters immediately
         applyReaderFilters();
+        renderReaderContextBar(topicId, options);
+        if (options.focusStatementId) focusReaderStatement(options.focusStatementId);
 
         // -------------------------------------------------------------
         // WIRE EVENT LISTENERS
@@ -4382,7 +4773,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const fullQuizBtn = document.getElementById('btn-reader-quiz') || document.getElementById('btn-reader-full-quiz');
         if (fullQuizBtn) {
             fullQuizBtn.onclick = () => {
-                if (readerModal) readerModal.classList.remove('active');
+                closeTopicReader();
                 startTopicQuiz(topicId);
             };
         }
@@ -4403,6 +4794,87 @@ document.addEventListener('DOMContentLoaded', () => {
                 title: topic.title_es
             });
         }
+        if (options.focusStatementId && window.telemetry) {
+            window.telemetry.logEvent('reader_norm_focused', {
+                topic_id: topicId,
+                statement_id: options.focusStatementId,
+                source: Array.isArray(options.reviewQueue) ? 'mission_review' : 'daily_mission'
+            });
+        }
+    }
+
+    // Bar between the lesson header and its content: the way back to the mission, or the position in the
+    // "Para repasar" list with the reason why the norm is in it
+    function renderReaderContextBar(topicId, options) {
+        const bar = document.getElementById('reader-context');
+        if (!bar) return;
+        const queue = Array.isArray(options.reviewQueue) ? options.reviewQueue : null;
+        let html = '';
+        if (queue && queue.length > 0) {
+            const index = Math.max(0, Math.min(options.reviewIndex || 0, queue.length - 1));
+            const reasons = (queue[index].reasons || []).map(reason => {
+                const meta = MISSION_REVIEW_REASONS[reason];
+                return meta ? `<span class="mrv-reason ${meta.className}">${meta.label}</span>` : '';
+            }).join('');
+            html = `
+                <span class="reader-context-label">Para repasar · ${index + 1} / ${queue.length}</span>
+                <span class="reader-context-reasons">${reasons}</span>
+                <span class="reader-context-actions">
+                    ${index > 0 ? '<button type="button" class="reader-context-btn" id="btn-review-prev">← Anterior</button>' : ''}
+                    ${index < queue.length - 1
+                        ? '<button type="button" class="reader-context-btn is-primary" id="btn-review-next">Siguiente norma ➔</button>'
+                        : '<button type="button" class="reader-context-btn is-primary" id="btn-review-done">Listo</button>'}
+                </span>`;
+        } else if (options.returnLabel) {
+            html = `<button type="button" class="reader-context-btn is-primary" id="btn-reader-return">${escapeHtml(options.returnLabel)}</button>`;
+        }
+        bar.innerHTML = html;
+        bar.hidden = html === '';
+
+        const step = (delta) => {
+            const index = Math.max(0, Math.min((options.reviewIndex || 0) + delta, queue.length - 1));
+            const item = queue[index];
+            openTopicReader(item.topicId, { focusStatementId: item.statementId, reviewQueue: queue, reviewIndex: index });
+        };
+        const prevBtn = document.getElementById('btn-review-prev');
+        if (prevBtn) prevBtn.onclick = () => step(-1);
+        const nextBtn = document.getElementById('btn-review-next');
+        if (nextBtn) nextBtn.onclick = () => step(1);
+        const doneBtn = document.getElementById('btn-review-done');
+        if (doneBtn) doneBtn.onclick = () => closeTopicReader();
+        const returnBtn = document.getElementById('btn-reader-return');
+        if (returnBtn) returnBtn.onclick = () => closeTopicReader();
+    }
+
+    // Opens the lesson on one norm: on its section title when that sits close above, otherwise on the
+    // norm card itself. Cards outside the viewport skip their layout (content-visibility), so the
+    // position is measured with that switched off and re-applied while lazy pictures load.
+    function focusReaderStatement(stmtId) {
+        const card = document.getElementById(`stmt-${stmtId}`);
+        if (!card || !readerBody) return false;
+        readerBody.classList.add('reader-focus-layout');
+        const sectionGroup = card.closest('.stmt-section-group');
+        const sectionHeader = sectionGroup ? sectionGroup.querySelector('.stmt-section-header') : null;
+        const toolbar = readerBody.querySelector('.reader-sticky-toolbar');
+
+        const place = () => {
+            if (!card.isConnected) return;
+            let target = card;
+            if (sectionHeader && card.getBoundingClientRect().top - sectionHeader.getBoundingClientRect().top <= window.innerHeight * 0.5) {
+                target = sectionHeader;
+            }
+            const toolbarHeight = toolbar && getComputedStyle(toolbar).position === 'sticky' ? toolbar.getBoundingClientRect().height : 0;
+            readerBody.scrollTop += target.getBoundingClientRect().top - readerBody.getBoundingClientRect().top - toolbarHeight - 12;
+        };
+        place();
+        card.classList.remove('highlight-flash');
+        void card.offsetWidth;
+        card.classList.add('highlight-flash');
+        setTimeout(() => card.classList.remove('highlight-flash'), 2000);
+        const reapply = () => place();
+        readerBody.addEventListener('load', reapply, true);
+        setTimeout(() => readerBody.removeEventListener('load', reapply, true), 4000);
+        return true;
     }
 
     // Helper: Refresh reader Dominio progress bar
@@ -4550,6 +5022,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Tooltip for Vocabulary
     const tooltip = document.getElementById('global-tooltip');
+    // The card of a word tapped on a phone is a history layer too: Back closes it and nothing else
+    const vocabSheetLayer = createModalLayer('vocab-sheet', null, () => {
+        if (tooltip) tooltip.style.display = 'none';
+    });
+
+    function hideVocabTooltip() {
+        vocabSheetLayer.close();
+    }
 
     function showVocabTooltip(span, clientX, clientY, isTap = false) {
         const termId = span.dataset.termId;
@@ -4576,6 +5056,7 @@ document.addEventListener('DOMContentLoaded', () => {
             tooltip.style.top = 'auto';
             tooltip.style.maxWidth = 'calc(100% - 32px)';
             tooltip.style.pointerEvents = 'auto';
+            vocabSheetLayer.open();
         } else {
             tooltip.classList.remove('mobile-vocab-sheet');
             tooltip.style.right = 'auto';
@@ -4590,7 +5071,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (closeBtn) {
             closeBtn.onclick = (e) => {
                 e.stopPropagation();
-                tooltip.style.display = 'none';
+                hideVocabTooltip();
             };
         }
 
@@ -4610,7 +5091,7 @@ document.addEventListener('DOMContentLoaded', () => {
         document.addEventListener('click', (e) => {
             if (tooltip && tooltip.style.display === 'block') {
                 if (!tooltip.contains(e.target) && !e.target.closest('.vocab-token')) {
-                    tooltip.style.display = 'none';
+                    hideVocabTooltip();
                 }
             }
         });
@@ -4630,7 +5111,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             span.addEventListener('mouseleave', () => {
                 if (window.innerWidth > 768 && tooltip && !tooltip.classList.contains('mobile-vocab-sheet')) {
-                    tooltip.style.display = 'none';
+                    hideVocabTooltip();
                 }
             });
 
@@ -4697,7 +5178,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
                 const qId = badge.dataset.questionId;
                 const targetType = badge.dataset.targetType || 'unknown';
-                if (qId && qId !== 'general' && targetType !== 'explanation') {
+                if (qId && qId !== 'general' && targetType !== 'explanation' && !isInlineReaderPeek(badge)) {
                     if (!activeQuestionPeekState.activePeeks.has(badge)) {
                         activeQuestionPeekState.activePeeks.set(badge, {
                             questionId: qId,
@@ -4740,10 +5221,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (dwellMs >= 250) {
                     const qId = badge.dataset.questionId || 'general';
                     const targetType = badge.dataset.targetType || 'unknown';
-                    if (qId !== 'general' && targetType !== 'explanation') {
+                    if (qId !== 'general' && targetType !== 'explanation' && !isInlineReaderPeek(badge)) {
                         activeQuestionPeekState.peekedQuestionIds.add(qId);
                     }
-                    recordExamAttemptPeek(qId);
+                    if (!isInlineReaderPeek(badge)) recordExamAttemptPeek(qId);
                     if (window.telemetry) {
                         window.telemetry.logEvent('translation_peek', {
                             question_id: qId,
@@ -5686,6 +6167,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function renderQuiz() {
         const container = document.getElementById('quiz-container');
         if (!container) return;
+        reconcileMissionLayer();
 
         if (state.quizMode === 'mission') {
             renderDailyMissionQuiz(container);
@@ -6971,7 +7453,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 ? '🃏 Practicar tarjetas · Términos trampa DGT (Vista previa)'
                 : '🃏 Practicar tarjetas · Mis palabras difíciles';
         }
-        if (modal) modal.classList.add('active');
+        if (modal) flashcardLayer.open();
 
         renderFlashcardDrill();
 
@@ -6985,8 +7467,7 @@ document.addEventListener('DOMContentLoaded', () => {
     window.openFlashcardDrill = openFlashcardDrill;
 
     function closeFlashcardDrill() {
-        const modal = document.getElementById('flashcard-drill-modal');
-        if (modal) modal.classList.remove('active');
+        flashcardLayer.close();
     }
 
     function renderFlashcardDrill() {
@@ -7244,14 +7725,13 @@ document.addEventListener('DOMContentLoaded', () => {
     function openTelemetryModal() {
         const modal = document.getElementById('telemetry-modal');
         if (!modal) return;
-        modal.classList.add('active');
+        telemetryLayer.open();
         updateTelemetryView();
     }
     window.openTelemetryModal = openTelemetryModal;
 
     function closeTelemetryModal() {
-        const modal = document.getElementById('telemetry-modal');
-        if (modal) modal.classList.remove('active');
+        telemetryLayer.close();
     }
     window.closeTelemetryModal = closeTelemetryModal;
 
@@ -7855,7 +8335,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function openSimulatorModal(scenarioIdx) {
         const modal = document.getElementById('simulator-modal');
         if (!modal || !roadSim) return;
-        modal.classList.add('active');
+        simulatorLayer.open();
         if (typeof scenarioIdx === 'number') {
             roadSim.setScenario(scenarioIdx);
             syncSimulatorScenarioControls(roadSim.currentScenarioIndex);
@@ -7873,8 +8353,7 @@ document.addEventListener('DOMContentLoaded', () => {
     window.openSimulatorModal = openSimulatorModal;
 
     function closeSimulatorModal() {
-        const modal = document.getElementById('simulator-modal');
-        if (modal) modal.classList.remove('active');
+        simulatorLayer.close();
     }
     window.closeSimulatorModal = closeSimulatorModal;
 
@@ -7903,7 +8382,25 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (telemetryModalEl && telemetryModalEl.classList.contains('active')) {
             closeTelemetryModal();
+            return;
         }
+        if (tooltip && tooltip.style.display === 'block' && tooltip.classList.contains('mobile-vocab-sheet')) {
+            hideVocabTooltip();
+            return;
+        }
+        if (levelUpLayer.isOpen()) {
+            levelUpLayer.close();
+            return;
+        }
+        if (readerLayer.isOpen()) {
+            closeTopicReader();
+            return;
+        }
+        if (streamStatsLayer.isOpen()) {
+            streamStatsLayer.close();
+            return;
+        }
+        if (flashcardLayer.isOpen()) flashcardLayer.close();
     });
 
     // Canvas Simulator Scenario buttons
@@ -8019,12 +8516,23 @@ document.addEventListener('DOMContentLoaded', () => {
         if (streakEl) streakEl.innerText = `${state.streak} días`;
     }
 
+    // After a reload the browser still holds the entries of the layers that were open. The entry of a
+    // mission run reopens that run; entries of layers that cannot be reopened are stepped over.
+    function syncHistoryAfterLoad() {
+        const entry = navLayers.loadedEntry();
+        if (!entry || !entry.depth) return;
+        if (entry.kind === 'mission' && restoreMissionLayer()) return;
+        history.back();
+    }
+
     // Initial render
+    restoreActiveMission();
     renderTopics();
     renderQuiz();
     renderGlossaryView();
     updateHeaderStats();
     updateMistakesBadge();
+    syncHistoryAfterLoad();
 
     const levelStatItem = document.querySelector('.stat-item-level');
     if (levelStatItem) {
