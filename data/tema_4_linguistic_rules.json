@@ -976,7 +976,7 @@
       "deontic_modality": "PROHIBICIÓN RADICAL Y PERMISIÓN EXCLUSIVA SUBORDINADA",
       "modality_markers": [
         "EXCLUSIVAMENTE para adelantar y cambiar de dirección a la izquierda",
-        "TERMINANTEMENTE PROHIBIDO circular por el carril situado más a la izquierda"
+        "TERMINANTEMENTE PROHIBIDO"
       ],
       "subject_target": "Todos los conductores en calzadas de tres carriles compartidos",
       "scope_categories": [
@@ -1072,10 +1072,9 @@
       "syntax_pattern": "Prescripción limitativa dirigida a vehículos pesados y largos con doble umbral técnico (MMA > 3.500 kg o longitud > 7 metros) y clausura del carril izquierdo.",
       "deontic_modality": "PROHIBICIÓN TAXATIVA POR CONDICIÓN TÉCNICA",
       "modality_markers": [
-        "Fuera de poblado",
         "superior a 3.500 kg",
-        "deben circular por la derecha y sólo pueden usar el carril contiguo",
-        "quedándoles prohibido el tercer carril y sucesivos"
+        "deben circular por la derecha",
+        "quedándoles prohibido el tercer carril"
       ],
       "subject_target": "Camiones > 3.500 kg, vehículos especiales pesados y conjuntos de vehículos > 7 metros",
       "scope_categories": [
@@ -1172,7 +1171,7 @@
       "syntax_pattern": "Definición señalética descriptiva con mandato prescriptivo de alumbrado sin excepción horaria ('tanto de día como de noche').",
       "deontic_modality": "OBLIGACIÓN INSTRUMENTAL DE ALUMBRADO INDEPENDIENTE DE LA HORA",
       "modality_markers": [
-        "están obligados a llevar encendida la luz de corto alcance o cruce",
+        "están obligados a llevar encendida",
         "tanto de día como de noche"
       ],
       "subject_target": "Todos los conductores autorizados que circulen por carril reversible",
@@ -1377,8 +1376,7 @@
       "deontic_modality": "AUTORIZACIÓN RESTRINGIDA Y PROHIBICIÓN FORMAL TAXATIVA",
       "modality_markers": [
         "puede ser utilizado exclusivamente",
-        "está expresamente prohibido al resto de vehículos",
-        "incluyendo turismos con remolque"
+        "está expresamente prohibido"
       ],
       "subject_target": "Todos los conductores",
       "scope_categories": [
@@ -1475,8 +1473,8 @@
       "syntax_pattern": "Estructura preceptiva escalonada con umbral cinemático mínimo condicionante para los carriles de la izquierda.",
       "deontic_modality": "FACULTAD CONDICIONADA A VELOCIDAD MÍNIMA OBLIGATORIA",
       "modality_markers": [
-        "sólo podrán ser utilizados por aquellos que circulen",
-        "una velocidad igual o superior a la indicada en la señal",
+        "sólo podrán ser utilizados",
+        "igual o superior a la indicada en la señal",
         "debiendo volver a la derecha"
       ],
       "subject_target": "Todos los conductores en pendientes ascendentes señalizadas",
@@ -1528,7 +1526,6 @@
       "deontic_modality": "PROHIBICIÓN CON PERMISIÓN RESTRINGIDA SUBORDINADA",
       "modality_markers": [
         "reservado exclusivamente",
-        "cuando la línea delimitadora sea discontinua",
         "únicamente para maniobras de cambio de dirección",
         "tajantemente prohibido",
         "cediendo siempre el paso"
@@ -1677,9 +1674,9 @@
       "syntax_pattern": "Conjunto imperativo cumulativo con prescripción de luces, banda de velocidad vinculante (60-80 km/h) e interdicción de maniobras laterales.",
       "deontic_modality": "OBLIGACIÓN TRIPLE CUMULATIVA CON PROHIBICIÓN DE ADELANTAR",
       "modality_markers": [
-        "luz de cruce o corto alcance día y noche",
-        "60 km/h (mínima) y 80 km/h (máxima)",
-        "tienen prohibido desplazarse lateralmente o adelantar"
+        "deben llevar encendida la luz de cruce o corto alcance día y noche",
+        "entre 60 km/h (mínima) y 80 km/h (máxima)",
+        "tienen prohibido"
       ],
       "subject_target": "Usuarios que circulan por carril en sentido contrario al habitual",
       "scope_categories": [
@@ -1730,7 +1727,6 @@
       "deontic_modality": "OBLIGACIÓN CONDICIONAL DE ALUMBRADO Y VELOCIDAD",
       "modality_markers": [
         "deben llevar encendida la luz de cruce día y noche",
-        "si disponen de un solo carril",
         "un máximo de 80 km/h y un mínimo de 60 km/h"
       ],
       "subject_target": "Conductores que marchan en el sentido normal en el carril contiguo",
@@ -1829,8 +1825,8 @@
       "deontic_modality": "OBLIGACIÓN DISYUNTIVA CONDICIONADA A PERTURBACIÓN GRAVE",
       "modality_markers": [
         "perturbando gravemente la circulación",
-        "deberá circular por el arcén derecho",
-        "si no perturba gravemente",
+        "3.500 kg",
+        "deberá circular por el arcén",
         "deberá continuar por la calzada"
       ],
       "subject_target": "Conductores de turismos y vehículos ligeros en emergencia mecánica",

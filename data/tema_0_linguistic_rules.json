@@ -277,7 +277,7 @@
         "una única plaza",
         "exclusivamente por motores eléctricos",
         "entre 6 y 25 km/h",
-        "solo puede tener asiento si dispone de sistema de autoequilibrado",
+        "solo puede tener asiento",
         "terminantemente prohibido circular"
       ],
       "target_subjects": [
@@ -439,8 +439,8 @@
       "deontic_modality": "Definición legal con fines asistenciales y exclusión formal",
       "modality_markers": [
         "personas con disfunción o incapacidad física",
-        "tara no supera los 350 kg",
-        "no sobrepasa los 45 km/h",
+        "350 kg",
+        "45 km/h",
         "careciendo de la consideración legal de vehículo de motor"
       ],
       "target_subjects": [
@@ -494,7 +494,7 @@
         "marcha por raíles",
         "no se clasifica como vehículo de motor",
         "ostenta prioridad de paso sobre el resto de usuarios",
-        "señalización vertical o luminosa"
+        "salvo que"
       ],
       "target_subjects": [
         "tranvías",
@@ -701,9 +701,9 @@
       "syntax_pattern": "Definición de subclase ('El cuatriciclo pesado es un automóvil de cuatro ruedas...') + Restricción de masa dual ('cuya masa... no excede de 450 kg o 550 kg...') + Restricción de potencia ('potencia máxima neta ≤ 15 kW') + Gerundio de asimilación jurídica ('teniendo la consideración legal de vehículo de tres ruedas')",
       "deontic_modality": "Definición reglamentaria y asimilación competencial",
       "modality_markers": [
-        "no excede de 450 kg",
+        "450 kg",
         "550 kg para vehículos destinados al transporte de mercancías",
-        "inferior o igual a 15 kW",
+        "15 kW",
         "consideración legal de vehículo de tres ruedas"
       ],
       "target_subjects": [
@@ -756,7 +756,7 @@
       "deontic_modality": "Definición esencial y umbral numérico estricto",
       "modality_markers": [
         "por lo menos, cuatro ruedas",
-        "un máximo de nueve plazas autorizadas",
+        "máximo de nueve plazas",
         "incluida la del conductor"
       ],
       "target_subjects": [
@@ -910,9 +910,9 @@
       "syntax_pattern": "Definición de transporte colectivo ('El autobús o autocar es el automóvil concebido y construido para...') + Umbral cuantitativo de plazas ('más de nueve plazas autorizadas incluida la del conductor') + Inclusión asimilada expresa ('quedando incluido en este concepto el trolebús conectado...')",
       "deontic_modality": "Definición reglamentaria de transporte colectivo",
       "modality_markers": [
-        "más de nueve plazas autorizadas",
+        "más de nueve plazas",
         "incluida la del conductor",
-        "quedando incluido en este concepto el trolebús"
+        "incluido en este concepto el trolebús"
       ],
       "target_subjects": [
         "autobuses",
@@ -1119,7 +1119,7 @@
       "syntax_pattern": "Definición funcional ('El tractocamión es el automóvil concebido y construido para...') + Adverbio de enfoque primario ('principalmente el arrastre de un semirremolque') + Gerundios de acoplamiento y carencia ('apoyando este sobre su quinta rueda y careciendo por sí mismo de caja propia...')",
       "deontic_modality": "Definición de tracción y diseño vehicular",
       "modality_markers": [
-        "realizar principalmente el arrastre de un semirremolque",
+        "arrastre de un semirremolque",
         "careciendo por sí mismo de caja propia"
       ],
       "target_subjects": [
@@ -1169,8 +1169,8 @@
       "deontic_modality": "Clasificación normativa imperativa y régimen registral",
       "modality_markers": [
         "vehículo no autopropulsado",
-        "Masa Máxima Autorizada no superior a 750 kg",
-        "Masa Máxima Autorizada superior a 750 kg, que exige matrícula roja propia",
+        "no superior a 750 kg",
+        "superior a 750 kg, que exige matrícula roja propia",
         "seguro independiente"
       ],
       "target_subjects": [
@@ -1326,8 +1326,8 @@
       "deontic_modality": "Autorización de uso restringida a estacionamiento y prohibición absoluta en marcha",
       "modality_markers": [
         "únicamente cuando el vehículo se encuentre totalmente estacionado",
-        "terminantemente prohibido transportar pasajeros",
-        "mientras esté en movimiento"
+        "terminantemente prohibido",
+        "en movimiento"
       ],
       "target_subjects": [
         "conductores y usuarios de caravanas"
@@ -1535,7 +1535,7 @@
       "deontic_modality": "Definición metrológica y estandarización reglamentaria",
       "modality_markers": [
         "sin conductor, pasajeros ni carga",
-        "combustible (al 90%)",
+        "al 90%",
         "añadir a la tara una masa estándar legal de 75 kg"
       ],
       "target_subjects": [
@@ -1588,8 +1588,7 @@
       "modality_markers": [
         "masa efectiva real",
         "no puede superar bajo ningún concepto",
-        "Masa Máxima Autorizada (MMA)",
-        "masa máxima legal permitida para circular por las vías públicas"
+        "masa máxima legal permitida"
       ],
       "target_subjects": [
         "conductores",
@@ -1747,7 +1746,7 @@
       "syntax_pattern": "Definición de Titular ('El titular es la persona a cuyo nombre figura inscrito...') + Obligación jurídica instrumental deóntica ('sobre quien recae la obligación legal de identificar fehacientemente al conductor infractor...') + Conector de contraste funcional ('mientras que el tomador del seguro es quien suscribe el contrato...')",
       "deontic_modality": "Obligación de identificación e imputación registral",
       "modality_markers": [
-        "inscrito el vehículo en el Registro de Vehículos de la DGT",
+        "Registro de Vehículos de la DGT",
         "obligación legal de identificar fehacientemente",
         "suscribe el contrato de seguro obligatorio"
       ],
@@ -1800,7 +1799,7 @@
       "deontic_modality": "Definición técnica de infraestructura de alta capacidad",
       "modality_markers": [
         "exclusiva circulación de automóviles",
-        "calzadas separadas para cada sentido mediante mediana",
+        "calzadas separadas",
         "sin cruces a nivel",
         "sin acceso directo a las propiedades colindantes",
         "salvo que"
@@ -1909,8 +1908,8 @@
       "deontic_modality": "Sometimiento normativo urbano sobre tramo carretero y excepción clasificatoria",
       "modality_markers": [
         "discurre por poblado",
-        "señales de entrada y salida de poblado",
-        "rigiéndose por las normas de circulación aplicables a las vías urbanas",
+        "señales de entrada y salida",
+        "rigiéndose por las normas de circulación",
         "excepto las travesías"
       ],
       "target_subjects": [
@@ -1963,7 +1962,7 @@
       "modality_markers": [
         "formada por la calzada y los arcenes",
         "anchura suficiente para una fila de automóviles",
-        "franja lateral contigua a la calzada no destinada al uso ordinario",
+        "no destinada al uso ordinario",
         "franja longitudinal no transitable"
       ],
       "target_subjects": [

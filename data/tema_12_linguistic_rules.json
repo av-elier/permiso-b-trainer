@@ -761,7 +761,7 @@
       "deontic_modality": "Mandato de técnica preventiva de conducción",
       "modality_markers": [
         "provoca el fenómeno del 'fading' o desvanecimiento",
-        "debiendo prevenirse utilizando marchas cortas y el freno motor"
+        "debiendo prevenirse utilizando marchas cortas"
       ],
       "target_subjects": [
         "conductores"
@@ -860,7 +860,7 @@
       "modality_markers": [
         "debiendo el conductor mantener la máxima presión",
         "pisando a fondo y de forma continua",
-        "sin soltar jamás el pedal"
+        "sin soltar jamás"
       ],
       "target_subjects": [
         "conductores"
@@ -960,7 +960,7 @@
       "deontic_modality": "Criterio visual obligatorio de reemplazo",
       "modality_markers": [
         "quedar enrasada y al mismo nivel que dichos resaltes",
-        "el límite de 1,6 mm",
+        "1,6 mm",
         "debe sustituirse de inmediato"
       ],
       "target_subjects": [
@@ -1108,9 +1108,10 @@
       "syntax_pattern": "Sujeto ('La presión de inflado') + Perífrasis de obligación ('debe comprobarse periódicamente') + Periodicidad temporal ('al menos una vez al mes') + Circunstancial modal de condición inmutable ('realizándose siempre con el neumático frío')",
       "deontic_modality": "Prescripción de mantenimiento periódico sistemático",
       "modality_markers": [
-        "debe comprobarse periódicamente",
+        "debe comprobarse",
         "al menos una vez al mes",
-        "realizándose siempre con el neumático frío"
+        "siempre con el neumático frío",
+        "3 kilómetros"
       ],
       "target_subjects": [
         "conductores"
@@ -1208,7 +1209,7 @@
       "syntax_pattern": "Sujeto sustantivado de acción ('Circular con una presión inferior...') + Verbo activo múltiple ('provoca un desgaste...', 'eleva...', 'incrementa...', 'sobrecalienta...') + Enumeración coordinada de consecuencias mecánicas y dinámicas",
       "deontic_modality": "Advertencia técnica imperativa",
       "modality_markers": [
-        "presión de inflado inferior a la recomendada por el fabricante",
+        "inferior a la recomendada por el fabricante",
         "desgaste acelerado y prematuro en los bordes u hombros exteriores"
       ],
       "target_subjects": [
@@ -1753,7 +1754,7 @@
       "deontic_modality": "Principio diagnóstico técnico",
       "modality_markers": [
         "salida continua de humo espeso de color azulado o blanco-azulado",
-        "denota que el motor está quemando aceite lubricante"
+        "el motor está quemando aceite lubricante"
       ],
       "target_subjects": [
         "conductores"
@@ -1803,8 +1804,7 @@
       "modality_markers": [
         "emisión acusada de humo negro",
         "combustión incompleta del carburante",
-        "una mezcla excesivamente rica",
-        "filtro de aire sucio u obstruido"
+        "filtro de aire sucio"
       ],
       "target_subjects": [
         "conductores"

@@ -395,7 +395,7 @@
       "deontic_modality": "OBLIGACIÓN DE POSICIONAMIENTO GEOMÉTRICO PREVENTIVO",
       "modality_markers": [
         "advertirá su propósito con suficiente antelación",
-        "lo más ceñido posible al borde derecho de la calzada"
+        "lo más ceñido posible al borde derecho"
       ],
       "subject_target": "Conductor que realiza un giro a la derecha",
       "scope_categories": [
@@ -733,9 +733,7 @@
       "deontic_modality": "PROHIBICIÓN GENERAL CON EXCEPCIÓN TAXATIVA BINARIA",
       "modality_markers": [
         "se prohíbe circular marcha atrás",
-        "Por excepción, se permite únicamente",
-        "fondo de saco sin salida",
-        "maniobra complementaria de la parada"
+        "Por excepción, se permite únicamente en dos supuestos"
       ],
       "subject_target": "Todos los conductores de vehículos a motor y ciclomotores",
       "scope_categories": [
@@ -786,7 +784,6 @@
       "deontic_modality": "PERMISIÓN EXCEPCIONAL EXTENDIDA POR IMPOSIBILIDAD",
       "modality_markers": [
         "podrá efectuarse",
-        "con el recorrido indispensable",
         "no existiendo en este caso limitación de distancia",
         "pudiendo invadir un cruce de vías"
       ],
@@ -888,7 +885,7 @@
       "deontic_modality": "PROHIBICIÓN ABSOLUTA IMPERATIVA",
       "modality_markers": [
         "marcha atrás",
-        "está terminantemente prohibida en autopistas y autovías bajo cualquier circunstancia o pretexto"
+        "está terminantemente prohibida"
       ],
       "subject_target": "Todos los conductores en autopistas y autovías",
       "scope_categories": [
@@ -1182,7 +1179,6 @@
       "syntax_pattern": "Obligación de distanciamiento métrico mínimo con usuarios frágiles ('estará obligado a guardar una separación lateral no inferior a 1,50 metros, ocupando parte o totalidad del carril contiguo').",
       "deontic_modality": "OBLIGACIÓN TAXATIVA DE DISTANCIA MÉTRICA MÍNIMA DE SEGURIDAD",
       "modality_markers": [
-        "Al adelantar fuera de poblado a peatones",
         "estará obligado a guardar una separación lateral",
         "no inferior a 1,50 metros"
       ],
@@ -1328,9 +1324,9 @@
       "syntax_pattern": "Mandato diferencial urbano entre régimen métrico fijo para dos ruedas y régimen proporcional para los demás ('a ciclos... no inferior a 1,50 metros; a otros... proporcional a la velocidad y anchura').",
       "deontic_modality": "OBLIGACIÓN DUAL: MÉTRICA FIJA PARA CICLOS Y PROPORCIONAL GENERAL",
       "modality_markers": [
-        "deberán mantener siempre una separación lateral de seguridad",
+        "deberán mantener",
         "no inferior a 1,50 metros",
-        "la separación será proporcional a la velocidad"
+        "será proporcional"
       ],
       "subject_target": "Conductores en vías urbanas",
       "scope_categories": [
@@ -1535,8 +1531,6 @@
       "deontic_modality": "PROHIBICIÓN CON SALVEDAD DE NO INVASIÓN FRONTAL",
       "modality_markers": [
         "Se prohíbe adelantar",
-        "en las curvas y cambios de rasante de visibilidad reducida",
-        "donde la visibilidad no sea suficiente",
         "a no ser que"
       ],
       "subject_target": "Todos los conductores en tramos sin visibilidad",
@@ -1588,8 +1582,6 @@
       "deontic_modality": "PROHIBICIÓN CON EXCEPCIONES TÉCNICAS ESPECÍFICAS",
       "modality_markers": [
         "Se prohíbe adelantar",
-        "en pasos para peatones señalizados",
-        "pasos a nivel y sus proximidades",
         "no será aplicable la prohibición en pasos para peatones"
       ],
       "subject_target": "Todos los conductores ante pasos de peatones o vías férreas",
@@ -1641,7 +1633,6 @@
       "deontic_modality": "PROHIBICIÓN GENERAL CON CUATRO EXCEPCIONES TASADAS",
       "modality_markers": [
         "Se prohíbe adelantar",
-        "en las intersecciones y sus proximidades",
         "salvo en cuatro supuestos exclusivos",
         "el adelantamiento deba efectuarse por la derecha"
       ],
@@ -1694,10 +1685,7 @@
       "syntax_pattern": "Tripartición conceptual con criterios temporales y de presencia física ('La parada es... inferior a 2 minutos sin abandonarlo; El estacionamiento es... superior a 2 minutos o abandonándolo; La detención es involuntaria...').",
       "deontic_modality": "DEFINICIÓN NORMATIVA TRIPARTITA TAXATIVA",
       "modality_markers": [
-        "inferior a dos minutos",
-        "sin que el conductor pueda abandonarlo",
-        "igual o superior a dos minutos",
-        "inmovilización involuntaria"
+        "sin que el conductor pueda abandonarlo"
       ],
       "subject_target": "Todos los usuarios de vehículos",
       "scope_categories": [
@@ -1747,10 +1735,7 @@
       "syntax_pattern": "Régimen locativo disyuntivo interurbano/urbano con reserva espacial métrica ('interurbanas: fuera de la calzada y del arcén transitable en lado derecho... urbanas: doble sentido lado derecho, sentido único ambos lados... dejando al menos 3 metros libres').",
       "deontic_modality": "OBLIGACIÓN GEOMÉTRICA DE EMPLAZAMIENTO",
       "modality_markers": [
-        "vías interurbanas",
         "deberán realizarse siempre fuera de la calzada",
-        "únicamente en el lado derecho",
-        "cualquiera de los dos lados",
         "dejando siempre al menos 3 metros libres"
       ],
       "subject_target": "Conductores que estacionan o paran",
@@ -1851,7 +1836,6 @@
       "deontic_modality": "OBLIGACIÓN DE PROTECCIÓN TECNOLÓGICA Y PROHIBICIÓN DE EXPOSICIÓN PEATONAL",
       "modality_markers": [
         "el conductor colocará",
-        "dispositivo de preseñalización de peligro V-16",
         "deberán abandonar el vehículo únicamente si existe un lugar seguro",
         "se prohíbe terminantemente rellenar el parte de accidente"
       ],

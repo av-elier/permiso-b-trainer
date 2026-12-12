@@ -12,11 +12,8 @@
       "modality_markers": [
         "autoriza a conducir",
         "no exceda de 3.500 kg",
-        "no exceda de nueve",
         "se puede llevar enganchado un remolque ligero",
-        "MMA no superior a 750 kg",
         "no sobrepase los 3.500 kg",
-        "conjuntos de hasta 4.250 kg",
         "se requiere la autorización B-96"
       ],
       "subject_target": "Titulares del permiso de conducción de la clase B",
@@ -72,9 +69,7 @@
       "deontic_modality": "HABILITACIÓN CONDICIONAL DIFERIDA Y RESTRICCIÓN TERRITORIAL",
       "modality_markers": [
         "con una antigüedad superior a tres años autoriza a conducir",
-        "exclusivamente dentro del territorio nacional",
-        "las motocicletas",
-        "permiso de la clase A1"
+        "exclusivamente dentro del territorio nacional"
       ],
       "subject_target": "Conductores con permiso B de más de 3 años de experiencia",
       "scope_categories": [
@@ -125,11 +120,7 @@
       "syntax_pattern": "Escala escalonada de habilitación progresiva etaria y experiencial ('el permiso AM a los 15 años... A1 a los 16... A2 a los 18... el permiso A a los 20 exigiendo ser titular previo de A2 al menos dos años').",
       "deontic_modality": "RÉGIMEN ESCALONADO DE ACCESO VEHICULAR",
       "modality_markers": [
-        "a partir de los 15 años",
         "autoriza a conducir ciclomotores",
-        "a los 16 años",
-        "a los 18 años",
-        "a los 20 años cumplidos",
         "autoriza a conducir motocicletas de cualquier potencia",
         "exigiendo ser titular previo del permiso A2 con al menos dos años de antigüedad"
       ],
@@ -185,8 +176,8 @@
       "modality_markers": [
         "período de vigencia ordinario de diez años",
         "A partir de los 65 años",
-        "la vigencia se reduce a cinco años",
-        "pudiendo renovarse sin necesidad de repetir los exámenes teóricos o prácticos"
+        "se reduce a cinco años",
+        "sin necesidad de repetir los exámenes"
       ],
       "subject_target": "Todos los titulares de permisos de conducción del grupo 1 (B, A)",
       "scope_categories": [
@@ -238,10 +229,9 @@
       "syntax_pattern": "Contraste normativo categórico entre ilícito administrativo por caducidad formal e ilícito penal por ausencia de título habilitante ('Conducir con permiso caducado es una infracción grave de 200 euros... Por el contrario, conducir sin haber obtenido nunca permiso constituye un delito en el Código Penal').",
       "deontic_modality": "SANCIONABILIDAD ADMINISTRATIVA FRENTE A TIPIFICACIÓN PENAL",
       "modality_markers": [
-        "castigada con una sanción económica de 200 euros",
+        "sanción económica de 200 euros",
         "no conlleva pérdida de puntos",
-        "sin haber obtenido nunca un permiso de conducción",
-        "constituye un delito tipificado en el Código Penal"
+        "constituye un delito"
       ],
       "subject_target": "Conductores con título vencido frente a personas sin título administrativo",
       "scope_categories": [
@@ -393,10 +383,8 @@
       "syntax_pattern": "Precepto toxicológico dual con asimetría temporal respecto a la señalización visual e interdicción absoluta etaria ('Durante los dos primeros años... tasa máxima de 0,15 mg/l en aire... dura dos años... para menores rige Tasa Cero estrictamente 0,0').",
       "deontic_modality": "PROHIBICIÓN ESTRICTA DE ALCOHOLEMIA CON LIMITACIÓN TEMPORAL AMPLIADA",
       "modality_markers": [
-        "los dos primeros años",
         "0,15 miligramos de alcohol por litro de aire espirado",
         "dura DOS años",
-        "los conductores menores de edad",
         "rige la Tasa Cero",
         "estrictamente 0,0 mg/l"
       ],
@@ -498,10 +486,8 @@
       "syntax_pattern": "Asignación cuantitativa inicial condicionada con progresión automática bienal ('inician con un saldo de 8 puntos... quienes obtengan nuevo permiso tras perder todos también partirán con 8... si en dos años no comete infracción pasa de 8 a 12 puntos').",
       "deontic_modality": "ASIGNACIÓN LEGAL Y REGLA DE BONIFICACIÓN BIENAL",
       "modality_markers": [
-        "inician su permiso de conducción con un saldo de 8 puntos",
-        "partirán con un saldo inicial de 8 puntos",
-        "período de dos años continuados",
-        "el saldo pasa automáticamente de 8 a 12 puntos"
+        "saldo inicial de 8 puntos",
+        "pasa automáticamente de 8 a 12 puntos"
       ],
       "subject_target": "Conductores nóveles y conductores rehabilitados tras pérdida de vigencia",
       "scope_categories": [
@@ -551,8 +537,7 @@
       "syntax_pattern": "Régimen premial trienal escalonado con techo absoluto tasado ('mantengan 12 puntos durante tres años recibirán dos puntos alcanzando 14... transcurren otros tres años recibirán un punto más, alcanzando el máximo de 15 puntos').",
       "deontic_modality": "SISTEMA PREMIAL DE BONIFICACIÓN PROGRESIVA",
       "modality_markers": [
-        "tres años consecutivos",
-        "recibirán una bonificación de dos puntos adicionales",
+        "bonificación de dos puntos adicionales",
         "recibirán un punto más",
         "máximo absoluto legal permitido por la ley, que es de 15 puntos"
       ],
@@ -606,8 +591,8 @@
       "syntax_pattern": "Enumeración taxativa excluyente de tramos punitivos discretos ('solo contempla la pérdida de 2, 3, 4 o 6 puntos... no existiendo en ningún caso detracciones de 1 o 5 puntos').",
       "deontic_modality": "TIPIFICACIÓN TASADA DE SANCIONES DE PUNTOS",
       "modality_markers": [
-        "solo contempla la pérdida de 2, 3, 4 o 6 puntos por cada infracción",
-        "no existiendo en ningún caso detracciones de 1 o 5 puntos"
+        "solo contempla la pérdida de 2, 3, 4 o 6 puntos",
+        "no existiendo en ningún caso"
       ],
       "subject_target": "Conductores infractores de normas graves o muy graves",
       "scope_categories": [
@@ -856,9 +841,9 @@
       "syntax_pattern": "Mecanismo premial pedagógico con cláusula de tope absoluto ('La superación de cursos... bonifica con la suma de dos puntos... sin que se pueda sobrepasar el techo de 15 puntos').",
       "deontic_modality": "BONIFICACIÓN FORMATIVA EXTRAORDINARIA",
       "modality_markers": [
-        "bonifica al conductor con la recuperación o suma de dos puntos",
+        "recuperación o suma de dos puntos",
         "sin que en ningún caso se pueda sobrepasar",
-        "el techo máximo legal de 15 puntos"
+        "15 puntos"
       ],
       "subject_target": "Conductores que realizan cursos avanzados de conducción segura",
       "scope_categories": [
@@ -908,9 +893,8 @@
       "syntax_pattern": "Caducidad extintiva del demérito con restitución universal al umbral base ('Transcurridos dos años continuados sin haber sido sancionado en firme... recuperarán de forma automática la totalidad de 12 puntos, con independencia de la gravedad').",
       "deontic_modality": "RESTITUCIÓN AUTOMÁTICA UNIVERSAL POR TIEMPO",
       "modality_markers": [
-        "Transcurridos dos años continuados sin haber sido sancionado en firme en vía administrativa",
-        "recuperarán de forma automática",
-        "la totalidad del saldo inicial ordinario de 12 puntos"
+        "Transcurridos dos años continuados",
+        "recuperarán de forma automática la totalidad del saldo inicial ordinario de 12 puntos"
       ],
       "subject_target": "Todos los conductores que han perdido puntos pero no la vigencia total",
       "scope_categories": [
@@ -961,9 +945,8 @@
       "syntax_pattern": "Secuencia procedimental declarativa con inhabilitación sobrevenida y deber de entrega ('Cuando agota la totalidad de puntos... se inicia procedimiento para declarar pérdida de vigencia... queda legalmente inhabilitado debiendo entregar físicamente su permiso').",
       "deontic_modality": "INHABILITACIÓN REGLAMENTARIA Y DEBER DE DEVOLUCIÓN DE TÍTULO",
       "modality_markers": [
-        "Cuando un conductor agota la totalidad de su saldo de puntos",
         "queda legalmente inhabilitado para conducir",
-        "debiendo entregar físicamente su permiso"
+        "debiendo entregar físicamente"
       ],
       "subject_target": "Conductores con saldo cero de puntos",
       "scope_categories": [
@@ -1015,10 +998,9 @@
       "deontic_modality": "INTERDICCIÓN TEMPORAL TASADA DE REHABILITACIÓN",
       "modality_markers": [
         "no podrá obtener un nuevo permiso hasta que transcurra",
-        "un período de inhabilitación de seis meses",
-        "reducido a tres meses para los conductores profesionales",
-        "En caso de reincidencia",
-        "se eleva a doce meses para conductores ordinarios"
+        "inhabilitación de seis meses",
+        "reducido a tres meses",
+        "se eleva a doce meses"
       ],
       "subject_target": "Conductores inhabilitados por saldo cero",
       "scope_categories": [
@@ -1125,9 +1107,9 @@
       "syntax_pattern": "Definición funcional y registral vinculante de habilitación estática ('El permiso de circulación es el documento que acredita que el vehículo se encuentra matriculado y autoriza la circulación... figuran datos del vehículo y titular').",
       "deontic_modality": "TÍTULO REGISTRAL PÚBLICO OBLIGATORIO",
       "modality_markers": [
-        "acredita que el vehículo se encuentra debidamente matriculado",
-        "autoriza la circulación del vehículo por las vías públicas",
-        "figuran los datos identificativos del vehículo"
+        "acredita que",
+        "autoriza la circulación del vehículo",
+        "figuran los datos identificativos"
       ],
       "subject_target": "Titulares y conductores de vehículos de motor, remolques y semirremolques",
       "scope_categories": [
@@ -1231,10 +1213,10 @@
       "syntax_pattern": "Obligación bilateral cruzada con plazos asimétricos escalonados ('vendedor obligado a comunicar en el plazo de 10 días... adquirente obligado a solicitar permiso en el plazo de 30 días').",
       "deontic_modality": "OBLIGACIÓN DUAL DE REGULARIZACIÓN DE TITULARIDAD",
       "modality_markers": [
-        "está legalmente obligado a comunicar la venta",
-        "en el plazo máximo de 10 días",
-        "está obligado a solicitar a su nombre",
-        "en el plazo máximo de 30 días naturales"
+        "está legalmente obligado a comunicar",
+        "plazo máximo de 10 días",
+        "está obligado a solicitar",
+        "plazo máximo de 30 días naturales"
       ],
       "subject_target": "Vendedor y comprador de vehículos de segunda mano",
       "scope_categories": [
@@ -1287,8 +1269,8 @@
       "syntax_pattern": "Definición acreditativa de idoneidad mecánica e imperativo de convalidación de modificaciones ('acredita que el vehículo reúne las condiciones técnicas... se anotan las inspecciones y reformas de importancia las cuales deben ser expresamente homologadas').",
       "deontic_modality": "ACREDITACIÓN DE APTITUD TÉCNICA Y OBLIGACIÓN DE HOMOLOGACIÓN",
       "modality_markers": [
-        "acredita que el vehículo reúne las condiciones técnicas de seguridad y medioambientales",
-        "deben ser expresamente homologadas e inscritas en la ITV"
+        "acredita que",
+        "deben ser expresamente homologadas"
       ],
       "subject_target": "Todos los propietarios de vehículos a motor y remolques",
       "scope_categories": [
@@ -1393,9 +1375,9 @@
       "syntax_pattern": "Contraste comparativo entre regímenes de inspección ciclomotor versus motocicleta con perennidad bienal ('ciclomotores exentos hasta tres años y luego cada dos años... motocicletas exentas hasta cuatro años y luego cada dos años').",
       "deontic_modality": "REGULACIÓN DIFERENCIADA POR CATEGORÍA DE DOS RUEDAS",
       "modality_markers": [
-        "ciclomotores de dos ruedas están exentos hasta los tres años de antigüedad",
+        "están exentos hasta los tres años",
         "deben pasar la ITV cada dos años",
-        "las motocicletas están exentas durante los primeros cuatro años"
+        "están exentas durante los primeros cuatro años"
       ],
       "subject_target": "Titulares de ciclomotores y motocicletas",
       "scope_categories": [
@@ -1447,7 +1429,6 @@
       "deontic_modality": "OBLIGACIÓN TAXATIVA DE EXHIBICIÓN VISUAL EXTERNA",
       "modality_markers": [
         "deberá colocarse obligatoriamente",
-        "en el ángulo superior derecho del parabrisas por su cara interior",
         "deberá colocarse en un sitio bien visible"
       ],
       "subject_target": "Todos los conductores de vehículos que han pasado favorablemente la ITV",
@@ -1500,8 +1481,8 @@
       "deontic_modality": "PROHIBICIÓN GENERAL DE CIRCULACIÓN CON SALVEDAD DE ITINERARIO DE TALLER",
       "modality_markers": [
         "queda inhabilitado para circular por las vías públicas",
-        "quedando autorizado exclusivamente a circular para trasladarse al taller para su reparación",
-        "en un plazo máximo de dos meses"
+        "autorizado exclusivamente a circular para trasladarse al taller",
+        "plazo máximo de dos meses"
       ],
       "subject_target": "Vehículos con inspección desfavorable",
       "scope_categories": [
@@ -1662,7 +1643,6 @@
       "deontic_modality": "DELIMITACIÓN INDEMNIZATORIA LEGAL CON EXCLUSIÓN DE DAÑOS PROPIOS",
       "modality_markers": [
         "cubre los daños corporales y materiales",
-        "a terceras personas",
         "quedan expresamente excluidos"
       ],
       "subject_target": "Aseguradoras, tomadores y víctimas de accidentes",
@@ -1714,9 +1694,8 @@
       "syntax_pattern": "Exención de carga física documental documental mediante verificación remota telemática ('Ya no es obligatorio llevar a bordo el recibo de pago... puesto que los agentes comprueban de forma telemática a través del FIVA').",
       "deontic_modality": "EXENCIÓN DE PORTE FÍSICO DE RECIBO Y VINCULACIÓN DE VIGENCIA DE FONDO",
       "modality_markers": [
-        "Ya no es obligatorio",
-        "el recibo de pago de la póliza de seguro",
-        "sigue estando legalmente obligado a tener la póliza formalizada y en vigor"
+        "Ya no es obligatorio llevar a bordo",
+        "sigue estando legalmente obligado a tener la póliza"
       ],
       "subject_target": "Conductores durante controles de tráfico",
       "scope_categories": [
@@ -1923,9 +1902,8 @@
       "modality_markers": [
         "es estrictamente obligatorio llevar dos espejos retrovisores",
         "al menos 60 metros de longitud por 20 metros de anchura",
-        "El espejo retrovisor exterior derecho es opcional",
-        "pasará a ser OBLIGATORIO",
-        "si el espejo retrovisor interior central queda inutilizado"
+        "es opcional",
+        "pasará a ser OBLIGATORIO"
       ],
       "subject_target": "Conductores y titulares de turismos",
       "scope_categories": [

@@ -201,9 +201,7 @@
       "deontic_modality": "EXCEPCIÓN TAXATIVA A LA PRIORIDAD DE LA DERECHA",
       "modality_markers": [
         "Como excepción",
-        "tendrán derecho de preferencia de paso",
-        "vía pavimentada",
-        "vía sin pavimentar"
+        "tendrán derecho de preferencia de paso"
       ],
       "subject_target": "Conductores que circulan por vías pavimentadas y conductores que salen de caminos de tierra",
       "scope_categories": [
@@ -300,8 +298,8 @@
       "syntax_pattern": "Oración distributiva de inversión de preferencia ('los que se hallen dentro... preferencia sobre los que pretendan acceder').",
       "deontic_modality": "PREVALENCIA DE LA CIRCULACIÓN GIRATORIA INTERNA",
       "modality_markers": [
-        "tendrán preferencia de paso",
-        "salvo que exista señalización que establezca lo contrario"
+        "tendrán preferencia",
+        "señalización que establezca lo contrario"
       ],
       "subject_target": "Conductores dentro del anillo y conductores que acceden a la glorieta",
       "scope_categories": [
@@ -447,8 +445,6 @@
       "syntax_pattern": "Oración atributiva de otorgamiento explícito de prioridad ('tendrán prioridad de paso sobre los que circulen por la otra vía').",
       "deontic_modality": "CONCESIÓN POSITIVA DE PREFERENCIA DE PASO",
       "modality_markers": [
-        "señal de calzada con prioridad (R-3)",
-        "señal de peligro con prioridad",
         "tendrán prioridad de paso"
       ],
       "subject_target": "Conductores que transitan por el eje principal señalizado",
@@ -499,8 +495,7 @@
       "syntax_pattern": "Oración declarativa de tipología de señalización preventiva ('indica la proximidad de una intersección en la que rige la regla general...').",
       "deontic_modality": "ADVERTENCIA NORMATIVA DE APLICACIÓN DE LA REGLA GENERAL",
       "modality_markers": [
-        "rige la regla general de prioridad de paso",
-        "para los vehículos que vengan por la derecha"
+        "rige la regla general de prioridad de paso"
       ],
       "subject_target": "Todos los conductores que avistan la señal P-2",
       "scope_categories": [
@@ -550,10 +545,8 @@
       "deontic_modality": "OBLIGACIÓN TAXATIVA ABSOLUTA DE DETENCIÓN FÍSICA (STOP)",
       "modality_markers": [
         "deben ceder el paso",
-        "desde ambos lados",
         "es SIEMPRE obligatoria",
-        "aunque no se aproxime ningún vehículo",
-        "debiendo realizarse ante la línea de detención"
+        "debiendo realizarse"
       ],
       "subject_target": "Todos los conductores que encuentran la señal R-1 o R-2",
       "scope_categories": [
@@ -604,8 +597,8 @@
       "syntax_pattern": "Oración adversativa binaria ('Como norma general... Sin embargo, los peatones tienen preferencia absoluta en...').",
       "deontic_modality": "REGLA GENERAL CON EXCEPCIÓN ESPACIAL ABSOLUTA",
       "modality_markers": [
-        "los conductores tienen prioridad de paso respecto de los peatones",
-        "los peatones tienen preferencia absoluta"
+        "tienen prioridad de paso",
+        "tienen preferencia absoluta"
       ],
       "subject_target": "Conductores y peatones",
       "scope_categories": [
@@ -655,9 +648,7 @@
       "syntax_pattern": "Oración prescriptiva distributiva con dos hipótesis legales de protección reforzada ('1) cuando vayan a girar... aunque no exista paso; 2) cuando vayan a subir o hayan bajado...').",
       "deontic_modality": "OBLIGACIÓN TAXATIVA DE PROTECCIÓN CIRCUNSTANCIAL",
       "modality_markers": [
-        "deben ceder el paso a los peatones",
-        "cuando vayan a girar",
-        "autobús en una parada señalizada"
+        "deben ceder el paso"
       ],
       "subject_target": "Todos los conductores que efectúan giros o pasan junto a paradas de autobús",
       "scope_categories": [
@@ -902,9 +893,7 @@
       "syntax_pattern": "Oración preceptiva con subordinada condicional circunstancial ('cuando para entrar en otra vía giren... y haya un ciclista en sus proximidades').",
       "deontic_modality": "OBLIGACIÓN PREVENTIVA DE CESIÓN EN MANIOBRAS DE GIRO",
       "modality_markers": [
-        "deberán ceder el paso",
-        "a los ciclistas",
-        "giren a derecha o izquierda"
+        "deberán ceder el paso"
       ],
       "subject_target": "Conductores de vehículos a motor que ejecutan giros transversales",
       "scope_categories": [
@@ -954,7 +943,6 @@
       "deontic_modality": "HABILITACIÓN EXCEPCIONAL CON DEBER DE CAUTELA REFORZADA",
       "modality_markers": [
         "tendrán prioridad de paso",
-        "cuando se hallen en servicio urgente",
         "Lo advertirán",
         "Podrán circular por encima",
         "harán uso ponderado de su régimen"
@@ -1111,7 +1099,6 @@
       "syntax_pattern": "Oración condicional con advertencia instrumental acumulativa ('utilizando claxon intermitente, luz de emergencia o agitando un pañuelo') complementada con mandato restrictivo inquebrantable ('En todo caso deberá respetar rigurosamente las normas de circulación').",
       "deontic_modality": "TOLERANCIA DE PREAVISO CON OBLIGACIÓN ESTRICTA DE LEGALIDAD",
       "modality_markers": [
-        "Si por causa de gravedad extrema",
         "advertirá su situación",
         "En todo caso deberá respetar rigurosamente las normas de circulación"
       ],
@@ -1163,7 +1150,6 @@
       "syntax_pattern": "Oración atributiva compleja de régimen operacional de rescate con condiciones cumulativas de señalización diferenciada.",
       "deontic_modality": "HABILITACIÓN OPERATIVA ESPECIAL DE AUXILIO",
       "modality_markers": [
-        "comunicada a la autoridad de tráfico",
         "tendrán preferencia de paso",
         "podrán parar o estacionar en la calzada o arcén",
         "en rescate únicamente señal luminosa"
@@ -1266,8 +1252,7 @@
       "syntax_pattern": "Oración prescriptiva residual basada en la prioridad temporal cronológica ('tendrá derecho de prioridad el que hubiere entrado primero').",
       "deontic_modality": "PREFERENCIA POR PRELACIÓN TEMPORAL EFECTIVA",
       "modality_markers": [
-        "tendrá derecho de prioridad de paso",
-        "el vehículo que hubiere entrado primero en el estrechamiento"
+        "tendrá derecho de prioridad de paso"
       ],
       "subject_target": "Vehículos que se aproximan simultáneamente o sucesivamente a un tramo estrecho",
       "scope_categories": [
@@ -1364,9 +1349,7 @@
       "syntax_pattern": "Oración ordinal progresiva que define la prelación de los vehículos comerciales y de turismo (5. Autobús > 6. Camión > 7. Turismo).",
       "deontic_modality": "ORDEN DE PRELACIÓN TAXATIVO INTERMEDIO",
       "modality_markers": [
-        "quinto lugar tienen preferencia los autobuses",
-        "sexto lugar, los camiones",
-        "séptimo lugar, los turismos"
+        "el orden de preferencia en estrechamientos"
       ],
       "subject_target": "Conductores de autobuses, camiones y turismos",
       "scope_categories": [
@@ -1415,9 +1398,7 @@
       "syntax_pattern": "Oración ordinal descendente de cierre de catálogo legal (8. Cuadriciclos > 9. Tres ruedas/Sidecar > 10. Motos 2 ruedas y bicicletas).",
       "deontic_modality": "ORDEN RESIDUAL DE MENOR DIFICULTAD DE MANIOBRA",
       "modality_markers": [
-        "orden de preferencia en estrechamientos",
-        "vehículos especiales",
-        "motocicletas de dos ruedas, ciclomotores y bicicletas"
+        "las últimas posiciones del orden de preferencia en estrechamientos"
       ],
       "subject_target": "Conductores de motos, ciclomotores y bicicletas",
       "scope_categories": [
@@ -1466,9 +1447,9 @@
       "syntax_pattern": "Oración prescriptiva condicional con definición técnica porcentual ('inclinación mínima del 7%') y excepción topográfica específica ('salvo si pudiera llegar antes a un apartadero').",
       "deontic_modality": "OBLIGACIÓN DE PRIORIDAD ASCENDENTE CON SALVEDAD DE APARTADERO",
       "modality_markers": [
-        "inclinación mínima del 7 por ciento",
-        "tendrá siempre el vehículo que circule en sentido ascendente",
-        "salvo si éste pudiera llegar antes a un apartadero"
+        "la preferencia de paso la tendrá siempre",
+        "salvo si",
+        "7 por ciento"
       ],
       "subject_target": "Vehículos que se cruzan en pendientes pronunciadas",
       "scope_categories": [
@@ -1519,10 +1500,9 @@
       "syntax_pattern": "Oración prescriptiva combinada con prohibición técnica métrica dimensional ('no podrán cruzarse en los puentes si el ancho es inferior a 6 metros').",
       "deontic_modality": "PROHIBICIÓN ESTRUCTURAL DIMENSIONAL EN PUENTES",
       "modality_markers": [
-        "conforme a la señalización que lo regule",
-        "vehículos que necesiten autorización especial",
-        "no podrán cruzarse en los puentes",
-        "si el ancho de la calzada es inferior a 6 metros"
+        "se realizará conforme a la señalización",
+        "no podrán cruzarse",
+        "inferior a 6 metros"
       ],
       "subject_target": "Transportes especiales y conductores en puentes estrechos",
       "scope_categories": [
@@ -1575,7 +1555,7 @@
       "modality_markers": [
         "se colocará detrás de él",
         "sin intentar adelantar",
-        "están obligados a seguir estrictamente las indicaciones del personal de obra"
+        "están obligados a seguir estrictamente las indicaciones"
       ],
       "subject_target": "Todos los conductores que atraviesan obras viales",
       "scope_categories": [
@@ -1628,7 +1608,6 @@
       "modality_markers": [
         "deben extremar la prudencia",
         "Está terminantemente prohibido penetrar",
-        "si las barreras están cerradas, moviéndose o los semáforos en rojo",
         "debe realizarse sin demora"
       ],
       "subject_target": "Todos los conductores que cruzan vías férreas o puentes móviles",
@@ -1729,8 +1708,7 @@
       "syntax_pattern": "Oración prohibitiva acumulativa con catálogo cerrado de maniobras vetadas ('parar, estacionar, cambiar sentido, marcha atrás, adelantar') coordinada con mandato de alumbrado activo.",
       "deontic_modality": "CATÁLOGO DE PROHIBICIONES Y OBLIGACIÓN FORMAL DE ALUMBRADO",
       "modality_markers": [
-        "está terminantemente prohibido parar, estacionar",
-        "adelantar si sólo hay un carril por sentido",
+        "está terminantemente prohibido",
         "es obligatorio encender en todo momento"
       ],
       "subject_target": "Todos los conductores que acceden o circulan por túneles",
@@ -1783,10 +1761,10 @@
       "modality_markers": [
         "se deberá mantener en todo momento",
         "al menos 100 metros",
-        "un intervalo mínimo de 4 segundos",
+        "4 segundos",
         "la separación mínima será",
         "al menos 150 metros",
-        "un intervalo mínimo de 6 segundos"
+        "6 segundos"
       ],
       "subject_target": "Todos los conductores en túneles (diferenciados por masa <=3.500 kg y >3.500 kg)",
       "scope_categories": [
@@ -1845,7 +1823,6 @@
         "debe apagar el motor",
         "arrimará el vehículo a la derecha",
         "apagará el motor",
-        "dejará las llaves puestas y las puertas abiertas",
         "abandonarán el vehículo"
       ],
       "subject_target": "Ocupantes de vehículos atrapados por avería o incendio en túneles",

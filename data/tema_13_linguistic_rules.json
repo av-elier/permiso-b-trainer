@@ -362,7 +362,7 @@
       "deontic_modality": "Obligación de alerta preventiva ante usuarios vulnerables",
       "modality_markers": [
         "debe moderar preventivamente la velocidad",
-        "colocándolo suspendido sobre el pedal de freno",
+        "sobre el pedal de freno",
         "para suprimir el tiempo de reacción mecánica"
       ],
       "target_subjects": [
@@ -614,7 +614,7 @@
       "deontic_modality": "Prescripción de referencia visual en detención",
       "modality_markers": [
         "debe guardar una distancia de seguridad suficiente",
-        "ver apoyadas sobre el pavimento las ruedas traseras",
+        "permita ver",
         "aproximadamente 2 a 3 metros"
       ],
       "target_subjects": [
@@ -664,10 +664,9 @@
       "syntax_pattern": "Definición conceptual ('La distancia de detención es el espacio que recorre...') + Intervalo temporal origen-fin ('desde que percibe... hasta que queda detenido') + Fórmula aditiva constitutiva ('componiéndose de la suma estricta de distancia de reacción + distancia de frenado')",
       "deontic_modality": "Definición física y técnica obligatoria",
       "modality_markers": [
-        "La distancia total de detención o parada técnica",
+        "La distancia total de detención",
         "queda completamente detenido",
-        "suma estricta",
-        "distancia de reacción más la distancia de frenado"
+        "componiéndose de la suma estricta"
       ],
       "target_subjects": [
         "conductores"
@@ -966,10 +965,9 @@
       "syntax_pattern": "Oración coordinada adversativa que contrapone gasolina ('Tras el arranque de motor de gasolina se debe iniciar de manera inmediata...') frente a diésel ('en motores diésel se aconseja esperar unos segundos al ralentí...') + Justificación de lubricación ('para permitir que el aceite alcance el turbocompresor')",
       "deontic_modality": "Prescripción diferenciada por tipo de combustible",
       "modality_markers": [
-        "gasolina",
         "se debe iniciar la marcha de manera inmediata",
-        "diésel sobrealimentados",
-        "se aconseja esperar unos segundos (aproximadamente entre 3 y 5 segundos)"
+        "se aconseja esperar unos segundos",
+        "entre 3 y 5 segundos"
       ],
       "target_subjects": [
         "conductores"
@@ -1069,7 +1067,7 @@
       "deontic_modality": "Regla de oro de la técnica de cambio y aceleración",
       "modality_markers": [
         "pauta fundamental",
-        "circular el mayor tiempo posible en las marchas más largas posibles",
+        "el mayor tiempo posible en las marchas más largas posibles",
         "bajas revoluciones"
       ],
       "target_subjects": [
@@ -1268,7 +1266,6 @@
       "syntax_pattern": "Sujeto sustantivado de error ('Descender una pendiente en punto muerto...') + Juicio de valor técnico-legal ('es una práctica sumamente peligrosa e ineficiente') + Doble consecuencia lesiva coordinada ('desactiva el freno motor sobrecalentando frenos... y consume carburante al ralentí')",
       "deontic_modality": "Prohibición técnica categórica por riesgo y derroche",
       "modality_markers": [
-        "en punto muerto",
         "sumamente peligrosa e ineficiente",
         "desactiva el freno motor",
         "consume carburante al obligar al motor a mantenerse encendido al ralentí"
@@ -1321,7 +1318,7 @@
       "deontic_modality": "Técnica obligatoria de deceleración eficiente",
       "modality_markers": [
         "se debe levantar con antelación el pie del acelerador",
-        "aprovechando la inercia del vehículo en la marcha que se lleva",
+        "aprovechando la inercia del vehículo",
         "postergando la reducción de marchas"
       ],
       "target_subjects": [
@@ -1421,8 +1418,8 @@
       "syntax_pattern": "Sujeto sustantivado ('Mantener una velocidad constante y uniforme') + Afirmación copulativa ('constituye uno de los pilares del ahorro...') + Causal técnica explicativa ('ya que las fluctuaciones continuas con aceleraciones bruscas... son responsables de disparar el consumo hasta un 30%')",
       "deontic_modality": "Principio de uniformidad de marcha",
       "modality_markers": [
-        "Mantener una velocidad constante y uniforme",
-        "aceleraciones bruscas y frenazos innecesarios",
+        "constituye uno de los pilares",
+        "son las responsables directas",
         "hasta en un 30%"
       ],
       "target_subjects": [
@@ -1472,10 +1469,10 @@
       "syntax_pattern": "Sujeto ('El funcionamiento del aire acondicionado') + Verbo transitivo cuantificado ('incrementa el consumo entre un 5% y un 20%') + Recomendación deóntica ('recomendándose regular el termostato a una temperatura templada en torno a 21-23 °C')",
       "deontic_modality": "Recomendación técnica de uso de accesorios de confort",
       "modality_markers": [
-        "incrementa el consumo de combustible",
+        "incrementa el consumo",
         "entre un 5% y un 20%",
         "recomendándose regular el termostato",
-        "en torno a 21 °C - 23 °C"
+        "21 °C - 23 °C"
       ],
       "target_subjects": [
         "conductores"
@@ -1526,7 +1523,6 @@
       "deontic_modality": "Comparativa técnica obligatoria de eficiencia aerodinámica",
       "modality_markers": [
         "más de 80-90 km/h",
-        "resulta más eficiente y económico",
         "conectar el aire acondicionado con las ventanillas cerradas"
       ],
       "target_subjects": [
@@ -1576,7 +1572,8 @@
       "deontic_modality": "Obligación de retirada de accesorio parasitario aerodinámico",
       "modality_markers": [
         "incluso vacía y sin bultos",
-        "incrementar el consumo de carburante entre un 10% y un 25%",
+        "incrementar el consumo",
+        "entre un 10% y un 25%",
         "debiendo desmontarse de inmediato"
       ],
       "target_subjects": [
@@ -1780,9 +1777,8 @@
       "syntax_pattern": "Sujeto técnico ('El sistema de Frenado Autónomo AEB') + Verbo activo de monitorización ('monitoriza la distancia y velocidad...') + Acciones secuenciales ('emitiendo una alerta al conductor y aplicando de forma autónoma la frenada a fondo...') + Condición de emergencia ('si este no reacciona ante colisión inminente')",
       "deontic_modality": "Definición operativa de sistema salvavidas obligatorio",
       "modality_markers": [
-        "frenado autónomo",
         "aplicando de forma autónoma la frenada a fondo",
-        "si este no reacciona ante una colisión inminente"
+        "colisión inminente"
       ],
       "target_subjects": [
         "conductores",

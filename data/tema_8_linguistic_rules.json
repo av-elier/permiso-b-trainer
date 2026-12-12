@@ -295,9 +295,7 @@
       "syntax_pattern": "Definición telemática seguida de mandato categórico urbano independiente de la farola ('Todo vehículo que circule... por vías urbanas, tanto suficientemente como insuficientemente iluminadas, deberá llevar encendido el corto alcance').",
       "deontic_modality": "OBLIGACIÓN TAXATIVA DE CORTO ALCANCE EN POBLADO",
       "modality_markers": [
-        "entre el ocaso y la salida del sol por vías urbanas",
-        "deberá llevar encendido el alumbrado de corto alcance",
-        "junto con el de posición"
+        "deberá llevar encendido el alumbrado de corto alcance"
       ],
       "subject_target": "Todos los vehículos a motor que circulan de noche en poblado",
       "scope_categories": [
@@ -346,8 +344,8 @@
       "syntax_pattern": "Mandato de uso de cruce con exclusión correlativa del largo alcance por suficiencia lumínica ('vías interurbanas suficientemente iluminadas... deberán utilizar obligatoriamente el corto alcance, quedando prohibida la utilización del largo alcance').",
       "deontic_modality": "OBLIGACIÓN DE CRUCE Y PROHIBICIÓN DE CARRETERA",
       "modality_markers": [
-        "el alumbrado de corto alcance o de cruce",
-        "quedando prohibida la utilización del alumbrado de largo alcance"
+        "deberán utilizar obligatoriamente",
+        "quedando prohibida"
       ],
       "subject_target": "Conductores en carreteras interurbanas iluminadas",
       "scope_categories": [
@@ -784,9 +782,7 @@
       "syntax_pattern": "Obligación reactiva anticipada con límite temporal de restablecimiento ('deberá ser sustituido obligatoriamente... tan pronto como se aprecie la posibilidad... no restableciéndose hasta cruzarse').",
       "deontic_modality": "OBLIGACIÓN PREVENTIVA DE ANTIDESLUMBRAMIENTO INMEDIATO",
       "modality_markers": [
-        "alumbrado de largo alcance",
         "deberá ser sustituido obligatoriamente",
-        "por el de corto alcance",
         "no restableciéndose"
       ],
       "subject_target": "Conductor que circula con luz de carretera",
@@ -885,8 +881,8 @@
       "syntax_pattern": "Mandato de contención cinemática con interdicción de maniobra evasiva ciega ('reducirá la velocidad... llegando a la detención total dentro de su carril... No deberá variar bruscamente su posición ni desviarse hacia el arcén').",
       "deontic_modality": "OBLIGACIÓN DE CONTENCIÓN EN EL CARRIL Y PROHIBICIÓN DE SALIDA A CIEGAS",
       "modality_markers": [
-        "reducirá la velocidad lo necesario",
-        "No deberá variar bruscamente su posición ni desviarse hacia el arcén"
+        "reducirá la velocidad",
+        "No deberá variar bruscamente su posición"
       ],
       "subject_target": "Conductor cegado por faros de otro vehículo",
       "scope_categories": [
@@ -937,8 +933,8 @@
       "deontic_modality": "PERMISIÓN RESTRINGIDA A DOS SUPUESTOS EXCLUSIVOS",
       "modality_markers": [
         "Se permite",
-        "advertir el propósito de adelantar fuera de poblado",
-        "Queda prohibido su uso con finalidades distintas a las previstas"
+        "únicamente para",
+        "Queda prohibido"
       ],
       "subject_target": "Todos los conductores",
       "scope_categories": [
@@ -990,7 +986,7 @@
       "deontic_modality": "HABILITACIÓN FACULTATIVA CONDICIONADA",
       "modality_markers": [
         "son de carácter puramente opcional",
-        "Podrá utilizarse cuando existan condiciones meteorológicas o ambientales"
+        "Podrá utilizarse"
       ],
       "subject_target": "Conductores de vehículos dotados de faros antiniebla delanteros",
       "scope_categories": [
@@ -1087,10 +1083,8 @@
       "syntax_pattern": "Permisión combinatoria abierta subordinada a la regla fija de posición ('podrá utilizarse aislada o simultáneamente con corto o largo alcance, pero en todo caso siempre con posición').",
       "deontic_modality": "FLEXIBILIDAD COMBINATORIA CON VÍNCULO OBLIGATORIO DE POSICIÓN",
       "modality_markers": [
-        "luz antiniebla delantera",
         "podrá utilizarse",
-        "deberá utilizarse siempre",
-        "con el alumbrado de posición"
+        "deberá utilizarse siempre"
       ],
       "subject_target": "Conductor que activa los faros antiniebla delanteros",
       "scope_categories": [
@@ -1142,8 +1136,7 @@
       "modality_markers": [
         "es obligatoria",
         "está rigurosamente restringido",
-        "Solamente deberá llevarse encendida",
-        "especialmente desfavorables"
+        "Solamente deberá llevarse encendida"
       ],
       "subject_target": "Todos los turismos, camiones y autobuses",
       "scope_categories": [
@@ -1242,10 +1235,10 @@
       "syntax_pattern": "Antítesis de intensidad con prohibición en grado medio y mandato en grado superlativo ('lluvia intensa: prohibido... Únicamente cuando alcance lluvia muy intensa: se permite y obliga... debiendo apagarse').",
       "deontic_modality": "PROHIBICIÓN EN GRADO INTENSO Y OBLIGACIÓN EN GRADO SUPERLATIVO",
       "modality_markers": [
-        "está prohibido utilizar la luz antiniebla trasera",
-        "'muy intensa'",
+        "está prohibido",
+        "Únicamente cuando",
         "se permite y obliga",
-        "debiendo apagarse tan pronto como amaine"
+        "debiendo apagarse"
       ],
       "subject_target": "Todos los conductores bajo precipitaciones",
       "scope_categories": [
@@ -1297,8 +1290,7 @@
       "syntax_pattern": "Prescripción de señalización óptica interior normalizada ('deberá acusarse obligatoriamente en el salpicadero mediante un testigo... de color amarillo auto, no intermitente').",
       "deontic_modality": "OBLIGACIÓN TÉCNICA DE INFORMACIÓN AL CONDUCTOR",
       "modality_markers": [
-        "deberá acusarse obligatoriamente",
-        "amarillo auto, no intermitente"
+        "deberá acusarse obligatoriamente"
       ],
       "subject_target": "Cuadro de instrumentos de todo vehículo automóvil",
       "scope_categories": [
@@ -1347,9 +1339,8 @@
       "syntax_pattern": "Definición funcional y cromática con doble escalonamiento métrico preceptivo/potestativo ('Será blanca delante y roja detrás. Es de instalación obligatoria a más de 2,10 m y opcional entre 1,80 y 2,10 m').",
       "deontic_modality": "OBLIGACIÓN MÉTRICA > 2,10 M Y POTESTATIVIDAD ENTRE 1,80 Y 2,10 M",
       "modality_markers": [
-        "Es de instalación obligatoria",
-        "en vehículos de más de 2,10 metros de anchura",
-        "de instalación opcional",
+        "instalación obligatoria",
+        "instalación opcional",
         "entre 1,80 y 2,10 metros"
       ],
       "subject_target": "Vehículos pesados, camiones, furgones y autobuses",
@@ -1400,8 +1391,7 @@
       "syntax_pattern": "Definición física óptica de reflexión pasiva seguida de regla tripartita cromática posicional ('serán siempre de color blanco los delanteros, amarillo auto los laterales y rojo los posteriores').",
       "deontic_modality": "OBLIGACIÓN TAXATIVA CROMÁTICA PASIVA",
       "modality_markers": [
-        "serán siempre de color blanco los delanteros",
-        "de color rojo los posteriores"
+        "serán siempre de color blanco"
       ],
       "subject_target": "Todos los vehículos matriculados y remolques",
       "scope_categories": [
@@ -1450,9 +1440,8 @@
       "syntax_pattern": "Prescripción morfológica diferencial identificativa ('remolques deberán llevar dos de color rojo con forma triangular... los demás vehículos llevarán de forma no triangular').",
       "deontic_modality": "OBLIGACIÓN MORFOLÓGICA EXCLUSIVA DE DISTINCIÓN DE REMOLQUE",
       "modality_markers": [
-        "dos catadióptricos de color rojo con forma triangular",
-        "catadióptricos traseros rojos",
-        "NO triangular"
+        "deberán llevar",
+        "llevarán catadióptricos traseros rojos"
       ],
       "subject_target": "Remolques, semirremolques y vehículos automóviles",
       "scope_categories": [
@@ -1502,8 +1491,8 @@
       "syntax_pattern": "Prescripción de eficacia visual nanométrica no deslumbrante ('permita leer sus caracteres de noche con tiempo claro a una distancia de 20 metros... Deberá activarse siempre conjuntamente').",
       "deontic_modality": "OBLIGACIÓN DE IDENTIFICABILIDAD NOCTURNA Y CONECTIVIDAD AUTOMÁTICA",
       "modality_markers": [
-        "llevarán un dispositivo de alumbrado de la placa posterior de matrícula",
-        "a una distancia de 20 metros",
+        "llevarán un dispositivo de alumbrado",
+        "20 metros",
         "deberá activarse siempre conjuntamente"
       ],
       "subject_target": "Todos los vehículos a motor obligados a llevar matrícula",
@@ -1554,7 +1543,7 @@
       "syntax_pattern": "Definición cromática y diferencial luminosa coordinada con técnica de preaviso de deceleración brusca ('de intensidad considerablemente superior... deberá advertirse mediante el accionamiento reiterado del freno').",
       "deontic_modality": "OBLIGACIÓN TÉCNICA DE INTENSIDAD Y REGLA DE ADVERTENCIA ACTIVA",
       "modality_markers": [
-        "La intención de inmovilizar el vehículo o de frenar su marcha de forma considerable",
+        "La intención de inmovilizar el vehículo",
         "deberá advertirse"
       ],
       "subject_target": "Todos los conductores ante detenciones imprevistas",
@@ -1604,9 +1593,7 @@
       "syntax_pattern": "Definición cromática y teleológica con enclavamiento mecánico obligatorio ('es de color blanco... Solo debe poder encenderse cuando se halle conectada la marcha atrás').",
       "deontic_modality": "OBLIGACIÓN DE ENCLAVAMIENTO MECÁNICO EXCLUSIVO",
       "modality_markers": [
-        "es de color blanco",
-        "Solo debe poder encenderse de forma automática",
-        "cuando se halle conectada la marcha atrás"
+        "Solo debe poder encenderse de forma automática"
       ],
       "subject_target": "Sistema eléctrico de iluminación de marcha atrás",
       "scope_categories": [
@@ -1655,7 +1642,7 @@
       "syntax_pattern": "Definición técnica de funcionamiento sincrónico con mandato de monitorización visual interna ('consiste en el funcionamiento simultáneo de todos los indicadores... Su activación deberá acusarse mediante un testigo rojo intermitente').",
       "deontic_modality": "DEFINICIÓN TÉCNICA Y OBLIGACIÓN DE RETROALIMENTACIÓN ÓPTICA",
       "modality_markers": [
-        "deberá acusarse en el interior del habitáculo",
+        "deberá acusarse",
         "testigo luminoso de color rojo intermitente"
       ],
       "subject_target": "Todos los vehículos a motor provistos de luz de emergencia",
@@ -1801,7 +1788,7 @@
       "deontic_modality": "OBLIGACIÓN FÍSICA DE CORRELACIÓN ENTRE VELOCIDAD Y CAMPO VISUAL",
       "modality_markers": [
         "deberá reducir obligatoriamente la velocidad",
-        "permita detener el vehículo dentro de la zona iluminada"
+        "permita detener el vehículo"
       ],
       "subject_target": "Conductor con fallo parcial del sistema de alumbrado nocturno",
       "scope_categories": [

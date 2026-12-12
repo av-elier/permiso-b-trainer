@@ -12,7 +12,7 @@
       "modality_markers": [
         "es un grave problema",
         "en más de un 25%",
-        "aumenta la frecuencia de los accidentes de tráfico e incide, de una manera especial, en su gravedad"
+        "aumenta la frecuencia de los accidentes de tráfico"
       ],
       "subject_target": "Todos los conductores y usuarios de la vía",
       "scope_categories": [
@@ -63,8 +63,8 @@
       "syntax_pattern": "Oraciones atributivas gemelas de definición delimitadora con términos correlativos antónimos ('límite superior' vs. 'límite inferior').",
       "deontic_modality": "DEFINICIÓN NORMATIVA DE LÍMITES LEGALES",
       "modality_markers": [
-        "es el límite superior de velocidad permitido",
-        "es el límite inferior de velocidad permitido"
+        "el límite superior de velocidad permitido",
+        "el límite inferior de velocidad permitido"
       ],
       "subject_target": "Todos los conductores de vehículos",
       "scope_categories": [
@@ -160,8 +160,8 @@
       "syntax_pattern": "Oración disyuntiva y distributiva con cláusula adversativa clave ('Puede ser que... pero resulte inadecuada').",
       "deontic_modality": "VALORACIÓN SITUACIONAL Y DEBER DE DILIGENCIA",
       "modality_markers": [
-        "no se adapta a las condiciones climatológicas",
-        "Puede ser que la velocidad se encuentre dentro de los límites permitidos",
+        "no se adapta",
+        "se encuentre dentro de los límites permitidos",
         "resulte inadecuada y peligrosa"
       ],
       "subject_target": "Todos los conductores",
@@ -213,7 +213,7 @@
       "deontic_modality": "DIRECTRIZ DE DOMINIO Y PREVENCIÓN",
       "modality_markers": [
         "está siempre por debajo de la velocidad máxima y por encima de la mínima",
-        "no es igual a ninguna de las dos"
+        "no es igual"
       ],
       "subject_target": "Todos los conductores diligentes",
       "scope_categories": [
@@ -310,10 +310,9 @@
       "syntax_pattern": "Oración copulativa enumerativa cerrada que establece límites absolutos y taxativos de velocidad.",
       "deontic_modality": "OBLIGACIÓN Y LÍMITE TAXATIVO",
       "modality_markers": [
-        "En autopistas y autovías",
-        "límite máximo de velocidad es de 120 km/h",
-        "mínimo de 60 km/h",
-        "3.500 kg"
+        "es de 120 km/h",
+        "el mínimo de 60 km/h",
+        "igual o inferior a 3.500 kg"
       ],
       "subject_target": "Turismos, motocicletas, autocaravanas <= 3.500 kg y pick-ups",
       "scope_categories": [
@@ -363,8 +362,8 @@
       "syntax_pattern": "Oración atributiva delimitadora con atribución de categoría intermedia de velocidad (100 km/h).",
       "deontic_modality": "LÍMITE NORMATIVO ESPECÍFICO DE CATEGORÍA",
       "modality_markers": [
-        "100 km/h para autobuses, vehículos mixtos adaptables y derivados de turismo",
-        "60 km/h"
+        "100 km/h para autobuses",
+        "El límite mínimo es de 60 km/h"
       ],
       "subject_target": "Autobuses, vehículos mixtos adaptables y derivados de turismo",
       "scope_categories": [
@@ -413,7 +412,6 @@
       "syntax_pattern": "Oración atributiva con enumeración exhaustiva de vehículos pesados y conjuntos de vehículos.",
       "deontic_modality": "LÍMITE NORMATIVO RESTRICTIVO DE TRANSPORTE PESADO Y REMOLQUES",
       "modality_markers": [
-        "En autopistas y autovías",
         "el límite máximo de velocidad es de 90 km/h",
         "superior a 3.500 kg"
       ],
@@ -465,8 +463,7 @@
       "syntax_pattern": "Oración atributiva de estandarización unificada introducida por la reforma de tráfico para simplificar los límites en red convencional.",
       "deontic_modality": "LÍMITE GENÉRICO UNIFICADO EN VÍA CONVENCIONAL",
       "modality_markers": [
-        "carreteras convencionales",
-        "el límite máximo de velocidad es de 90 km/h",
+        "es de 90 km/h",
         "el mínimo de 45 km/h",
         "igual o inferior a 3.500 kg"
       ],
@@ -566,7 +563,6 @@
       "syntax_pattern": "Oración atributiva delimitadora que impone un escalón restrictivo de 80 km/h a vehículos de carga y combinaciones.",
       "deontic_modality": "LÍMITE NORMATIVO RESTRICTIVO",
       "modality_markers": [
-        "En carreteras convencionales",
         "el límite máximo de velocidad es de 80 km/h",
         "El límite mínimo es de 40 km/h"
       ],
@@ -764,9 +760,8 @@
       "syntax_pattern": "Oración concesiva con autorización legal expresa de superación de límite ('No obstante, podrán superar dicha velocidad máxima...').",
       "deontic_modality": "LÍMITE GENERAL CON EXCEPCIÓN FACULTATIVA PARA BICICLETAS",
       "modality_markers": [
-        "carreteras convencionales es de 45 km/h",
-        "los conductores de bicicletas podrán superar dicha velocidad máxima",
-        "las circunstancias de la vía permitan"
+        "es de 45 km/h",
+        "podrán superar dicha velocidad máxima"
       ],
       "subject_target": "Ciclistas y conductores de ciclomotores",
       "scope_categories": [
@@ -816,9 +811,7 @@
       "syntax_pattern": "Oración copulativa clasificatoria con delimitación restrictiva en función de elementos mecánicos de riesgo (carencia de freno, remolque).",
       "deontic_modality": "LÍMITE NORMATIVO TÉCNICO DIFERENCIAL",
       "modality_markers": [
-        "carezcan de señalización de frenado",
-        "lleven remolque",
-        "límite máximo de 25 km/h",
+        "tienen un límite máximo de 25 km/h",
         "con carácter general es de 40 km/h"
       ],
       "subject_target": "Conductores de vehículos especiales agrícolas y de obras",
@@ -869,8 +862,7 @@
       "syntax_pattern": "Oración subordinada adjetiva de capacidad técnica con asignación de régimen preferente de velocidad.",
       "deontic_modality": "HABILITACIÓN RESTRINGIDA DE VELOCIDAD",
       "modality_markers": [
-        "vehículos especiales",
-        "superior a 60 km/h en llano",
+        "superior a 60 km/h",
         "tendrán un límite máximo de 70 km/h"
       ],
       "subject_target": "Vehículos especiales de alta velocidad (autogrúas modernas, dumpers rápidos)",
@@ -1114,7 +1106,6 @@
       "syntax_pattern": "Oración atributiva delimitadora que tipifica el primer escalón del modelo 20-30-50 de la DGT para pacificación del tráfico urbano.",
       "deontic_modality": "LÍMITE MÁXIMO URBANO DE PRIMER ESCALÓN",
       "modality_markers": [
-        "plataforma única",
         "es de 20 km/h"
       ],
       "subject_target": "Todos los vehículos a motor y ciclomotores en casco urbano",
@@ -1167,8 +1158,7 @@
         "es de 30 km/h",
         "Excepcionalmente",
         "podrá aumentar la velocidad",
-        "hasta un máximo de 50 km/h",
-        "previa señalización específica"
+        "hasta un máximo de 50 km/h"
       ],
       "subject_target": "Conductores en vías urbanas de un solo carril",
       "scope_categories": [
@@ -1220,7 +1210,7 @@
       "syntax_pattern": "Oración atributiva combinada con regla de cómputo negativo restrictivo ('a estos efectos, no serán contabilizados').",
       "deontic_modality": "LÍMITE GENERAL CON REGLA TÉCNICA DE CÓMPUTO EXCLUYENTE",
       "modality_markers": [
-        "dos o más carriles por sentido de circulación es de 50 km/h",
+        "es de 50 km/h",
         "no serán contabilizados"
       ],
       "subject_target": "Todos los conductores en vías multicarril urbanas",
@@ -1319,7 +1309,7 @@
       "syntax_pattern": "Oración prescriptiva restrictiva específica ('circularán como máximo a 40 km/h') que introduce una reducción obligatoria de 10 km/h.",
       "deontic_modality": "OBLIGACIÓN RESTRICTIVA POR NATURALEZA DE LA CARGA",
       "modality_markers": [
-        "vías urbanas con límite genérico de 50 km/h",
+        "con límite genérico de 50 km/h",
         "circularán como máximo a 40 km/h"
       ],
       "subject_target": "Conductores de vehículos de transporte de mercancías peligrosas (ADR)",
@@ -1372,9 +1362,8 @@
       "modality_markers": [
         "No se deberá entorpecer",
         "sin causa justificada",
-        "se prohíbe la circulación",
-        "en autopistas y autovías",
-        "una velocidad inferior a 60 kilómetros por hora"
+        "se prohíbe",
+        "inferior a 60 kilómetros por hora"
       ],
       "subject_target": "Todos los conductores de vehículos a motor en autopistas y autovías",
       "scope_categories": [
@@ -1620,9 +1609,8 @@
       "deontic_modality": "ALCANCE ESPACIAL Y EXTINCIÓN DE PROHIBICIÓN",
       "modality_markers": [
         "obliga desde el lugar en que esté situada",
-        "hasta la próxima señal de fin de limitación de velocidad",
-        "finaliza cuando termine el peligro señalado",
-        "finaliza al salir de la intersección con la vía con prioridad"
+        "finaliza cuando termine el peligro",
+        "finaliza al salir de la intersección"
       ],
       "subject_target": "Todos los conductores que rebasan la señal R-301",
       "scope_categories": [
@@ -1674,7 +1662,7 @@
       "deontic_modality": "OBLIGACIÓN DE VELOCIDAD MÍNIMA Y VINCULACIÓN EXCLUSIVA DE CARRIL",
       "modality_markers": [
         "obliga a circular, por lo menos, a la velocidad indicada",
-        "se refiere exclusivamente a los vehículos que circulen por dicho carril"
+        "se refiere exclusivamente a"
       ],
       "subject_target": "Conductores que circulan por la vía o carril afectado",
       "scope_categories": [
@@ -1724,9 +1712,9 @@
       "syntax_pattern": "Oraciones explicativas coordinadas de valor modal de recomendación/consejo ('recomienda... se aconseja no sobrepasar... no prohíbe ni sanciona').",
       "deontic_modality": "RECOMENDACIÓN TÉCNICA NO PUNITIVA",
       "modality_markers": [
-        "recomienda una velocidad aproximada de circulación",
-        "que se aconseja no sobrepasar",
-        "Ninguna de estas señales prohíbe ni sanciona por sí sola"
+        "recomienda una velocidad aproximada",
+        "se aconseja no sobrepasar",
+        "Ninguna de estas señales prohíbe ni sanciona"
       ],
       "subject_target": "Conductores informados",
       "scope_categories": [
@@ -1828,8 +1816,7 @@
       "modality_markers": [
         "deberá dejar entre ambos un espacio libre",
         "deberá mantener una distancia suplementaria",
-        "Se permite a las bicicletas circular en grupo",
-        "sin mantener dicha separación"
+        "Se permite a las bicicletas circular en grupo"
       ],
       "subject_target": "Todos los conductores que siguen a otro vehículo",
       "scope_categories": [
@@ -1881,8 +1868,6 @@
       "syntax_pattern": "Oración prescriptiva cuantificada ('deberán guardar separación mínima de 50 metros') seguida de enumeración taxativa tetramembre de exclusiones legales ('no será aplicable: 1, 2, 3, 4').",
       "deontic_modality": "OBLIGACIÓN CUANTIFICADA CON CATÁLOGO CERRADO DE EXCLUSIONES",
       "modality_markers": [
-        "superior a 3.500 kg",
-        "más de 10 metros de longitud",
         "deberán guardar una separación mínima",
         "de 50 metros",
         "Esta obligación no será aplicable"

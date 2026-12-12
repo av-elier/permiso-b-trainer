@@ -11,11 +11,11 @@
       "deontic_modality": "ORDEN DE PREVALENCIA Y PREFERENCIA TAXATIVA",
       "modality_markers": [
         "El orden de prioridad",
-        "agentes de la autoridad",
-        "señales circunstanciales y de balizamiento fijo o móvil",
-        "semáforos",
-        "señales verticales de circulación",
-        "marcas viales sobre el pavimento"
+        "en primer lugar",
+        "en segundo lugar",
+        "en tercer lugar",
+        "en cuarto lugar",
+        "en quinto lugar"
       ],
       "subject_target": "Todos los usuarios de las vías públicas",
       "scope_categories": [
@@ -121,7 +121,7 @@
       "syntax_pattern": "Delimitación locativa disyuntiva por trayectorias de maniobra ('Las señales situadas en el lado derecho... se aplican a toda la anchura... Sin embargo, cuando indiquen mandatos distintos... girar a la izquierda o de frente obedecerán la izquierda... girar a la derecha obedecerán la derecha').",
       "deontic_modality": "OBLIGACIÓN SELECTIVA DE OBEDIENCIA DIRECCIONAL",
       "modality_markers": [
-        "se aplican a toda la anchura",
+        "se aplican",
         "deberán obedecer la señal situada a su izquierda",
         "deberán obedecer la señal situada a su derecha"
       ],
@@ -175,7 +175,7 @@
       "syntax_pattern": "Asimilación analógica y equiparación de fuerza vinculante ('tienen fondo amarillo para alertar... Su significado y obligatoriedad legal son exactamente los mismos que los de sus señales equivalentes...').",
       "deontic_modality": "EQUIPARACIÓN TAXATIVA DE VINCULACIÓN NORMATIVA",
       "modality_markers": [
-        "Su significado y obligatoriedad legal son exactamente los mismos",
+        "son exactamente los mismos",
         "debiendo ser respetadas con idéntico rigor"
       ],
       "subject_target": "Todos los conductores que transitan por tramos en obras",
@@ -226,7 +226,6 @@
       "syntax_pattern": "Mandato omnidireccional de inmovilización con cláusula de salvaguarda física ('obliga a detenerse a todos los usuarios... que se acerquen... salvo a aquellos... que no puedan hacerlo en condiciones de seguridad').",
       "deontic_modality": "OBLIGACIÓN TAXATIVA DE DETENCIÓN UNIVERSAL",
       "modality_markers": [
-        "con el brazo levantado verticalmente",
         "obliga a detenerse",
         "salvo",
         "no puedan hacerlo",
@@ -283,7 +282,7 @@
       "deontic_modality": "OBLIGACIÓN BIDIRECCIONAL DE ALTO CON VIGENCIA EXTENDIDA",
       "modality_markers": [
         "obliga a detenerse",
-        "Esta orden permanece en vigor aunque el agente baje los brazos"
+        "permanece en vigor"
       ],
       "subject_target": "Usuarios que se aproximan de frente o por detrás del agente",
       "scope_categories": [
@@ -333,8 +332,7 @@
       "syntax_pattern": "Mandato directivo lumínico focalizado ('El balanceo de una luz... obliga a detenerse a los usuarios hacia los cuales dirija la luz').",
       "deontic_modality": "OBLIGACIÓN SELECTIVA DE DETENCIÓN FOCALIZADA",
       "modality_markers": [
-        "obliga a detenerse",
-        "agente dirija o enfoque directamente la luz"
+        "obliga a detenerse"
       ],
       "subject_target": "Usuarios de la vía enfocados por el haz oscilante del agente",
       "scope_categories": [
@@ -383,14 +381,11 @@
       "syntax_pattern": "Reglamentación cromática tricategórica coordinada con señalización gestual dinámica ('bandera roja indica calzada cerrada... amarilla necesidad de extremar precaución... verde calzada abierta... brazo hacia abajo inclinado obligación de detenerse en el lado derecho').",
       "deontic_modality": "RÉGIMEN VINCULANTE DE CONTROL DE TRÁFICO MÓVIL",
       "modality_markers": [
-        "bandera roja",
         "queda temporalmente cerrada",
-        "salvo para los vehículos de auxilio o de la propia caravana",
-        "bandera amarilla",
+        "salvo",
         "necesidad de extremar la atención y precaución",
-        "bandera verde",
-        "queda de nuevo abierta al tráfico",
-        "obligación de detenerse en el lado derecho"
+        "abierta al tráfico",
+        "obligación de detenerse"
       ],
       "subject_target": "Todos los conductores que se encuentren con caravanas o vehículos policiales",
       "scope_categories": [
@@ -493,7 +488,7 @@
       "deontic_modality": "PROHIBICIÓN TAXATIVA DE INVASIÓN DE ZONA BALIZADA",
       "modality_markers": [
         "prohíben el paso",
-        "prohibiéndose de forma terminante rebasar o cruzar la línea imaginaria"
+        "prohibiéndose de forma terminante rebasar o cruzar"
       ],
       "subject_target": "Todos los conductores que transitan junto a elementos de balizamiento",
       "scope_categories": [
@@ -642,9 +637,8 @@
       "deontic_modality": "RÉGIMEN DISYUNTIVO DE CRUCE PEATONAL",
       "modality_markers": [
         "pueden cruzar",
-        "deben apresurarse a alcanzar la acera o refugio",
-        "se abstendrán de hacerlo",
-        "prohíbe terminantemente iniciar el cruce"
+        "deben apresurarse",
+        "prohíbe terminantemente"
       ],
       "subject_target": "Peatones y usuarios de la acera",
       "scope_categories": [
@@ -746,10 +740,10 @@
       "modality_markers": [
         "obliga a detenerse",
         "a menos que",
-        "no pueda detenerse en condiciones de seguridad suficientes",
+        "no pueda detenerse",
         "obligan a los conductores a extremar la precaución",
-        "no eximen de cumplir otras señales",
-        "ceder el paso a los vehículos que se aproximen por la derecha"
+        "no eximen de cumplir",
+        "ceder el paso"
       ],
       "subject_target": "Todos los conductores ante fases amarillas de semáforo",
       "scope_categories": [
@@ -805,9 +799,8 @@
       "deontic_modality": "AUTORIZACIÓN CONDICIONADA Y MANDATO DE FLUIDEZ VIAL OBLIGATORIA",
       "modality_markers": [
         "autoriza a girar",
-        "cualquiera que sea la fase del semáforo principal",
         "obliga a ceder el paso",
-        "estará obligado a avanzar en el sentido de la flecha verde"
+        "estará obligado a avanzar"
       ],
       "subject_target": "Conductores que se sitúan en carriles controlados por flecha adicional",
       "scope_categories": [
@@ -858,10 +851,10 @@
       "syntax_pattern": "Regulación sectorial por carril con gradación de interdicción, habilitación relativa y conminación de abandono ('rigen exclusivamente sobre el carril... aspa roja prohíbe taxativamente... flecha verde permite circular pero no exime de otras señales... flecha oblicua indica obligación de cambiar').",
       "deontic_modality": "REGULACIÓN TÁCTICA DE OCUPACIÓN DE CARRILES",
       "modality_markers": [
-        "rigen exclusivamente sobre el carril",
+        "rigen exclusivamente",
         "prohíbe taxativamente",
-        "está permitido circular por ese carril",
-        "no exime de obedecer las señales de prioridad, velocidad o detención",
+        "está permitido circular",
+        "no exime de obedecer",
         "obligación de cambiarse de carril"
       ],
       "subject_target": "Conductores que circulan por calzadas con carriles reversibles o gestionados",
@@ -968,10 +961,8 @@
       "syntax_pattern": "Definición morfológica formal combinada con alcance métrico de preaviso ('tienen forma triangular... con vértice hacia arriba... se colocan entre 150 y 250 metros... imponiendo la obligación de moderar la velocidad').",
       "deontic_modality": "OBLIGACIÓN LEGAL DE CAUTELA Y AJUSTE DE VELOCIDAD",
       "modality_markers": [
-        "Su objeto es avisar",
-        "en vías interurbanas",
         "entre 150 y 250 metros",
-        "imponiendo al conductor la obligación legal de moderar la velocidad"
+        "la obligación legal de moderar la velocidad"
       ],
       "subject_target": "Todos los conductores que se aproximan a tramos conflictivos",
       "scope_categories": [
@@ -1074,12 +1065,7 @@
       "deontic_modality": "REGULACIÓN PREVENTIVA DE ESPACIOS FERROVIARIOS",
       "modality_markers": [
         "advierte del peligro",
-        "paso a nivel con barreras",
-        "paso a nivel sin barreras",
-        "P-9 con 3 franjas",
-        "P-10 con 2 franjas",
-        "P-11 con 1 franja",
-        "indica cercanía inmediata al cruce ferroviario"
+        "indica cercanía inmediata"
       ],
       "subject_target": "Todos los conductores que se aproximan a cruces con ferrocarril",
       "scope_categories": [
@@ -1131,9 +1117,9 @@
       "deontic_modality": "OBLIGACIÓN INCONDICIONADA DE INMOVILIZACIÓN FRENTE A CESIÓN CONDICIONAL",
       "modality_markers": [
         "obliga a ceder el paso",
-        "obligando a detenerse únicamente en caso de que sea necesario",
+        "obligando a detenerse únicamente",
         "impone la obligación absoluta de detener siempre el vehículo por completo",
-        "debiendo efectuarse la detención inmediatamente antes de la línea transversal continua"
+        "debiendo efectuarse la detención"
       ],
       "subject_target": "Conductores que acceden a una vía con prioridad desde una vía secundaria",
       "scope_categories": [
@@ -1186,8 +1172,7 @@
       "syntax_pattern": "Regulación asimétrica de tramos estrechos mediante par de signos complementarios opuestos ('R-5 prohíbe la entrada si obliga a detenerse al contrario... R-6 otorga la prioridad de paso sobre el sentido opuesto').",
       "deontic_modality": "PROHIBICIÓN CONDICIONAL DE ACCESO FRENTE A DERECHO DE PRIORIDAD",
       "modality_markers": [
-        "prohíbe la entrada en el tramo estrecho",
-        "si obliga a los vehículos del sentido contrario a detenerse",
+        "prohíbe la entrada",
         "otorga la prioridad de paso"
       ],
       "subject_target": "Conductores que encaran estrechamientos de calzada de un solo carril",
@@ -1239,9 +1224,9 @@
       "syntax_pattern": "Distinción jurídica entre interdicción de tránsito bilateral absoluto y veto unidireccional de acceso ('R-100 prohíbe la circulación de toda clase de vehículos en ambos sentidos... R-101 prohíbe el acceso... si bien no prohíbe en sentido contrario').",
       "deontic_modality": "INTERDICCIÓN ABSOLUTA BILATERAL FRENTE A UNILATERAL",
       "modality_markers": [
-        "prohíbe la circulación de toda clase de vehículos en ambos sentidos",
+        "prohíbe la circulación de toda clase de vehículos",
         "prohíbe el acceso",
-        "no prohíbe la circulación en sentido contrario"
+        "no prohíbe la circulación"
       ],
       "subject_target": "Toda clase de vehículos (a motor, ciclomotores, bicicletas)",
       "scope_categories": [
@@ -1293,13 +1278,10 @@
       "syntax_pattern": "Taxonomía de exclusión tipológica vehicular con cláusula de excepción expresa ('afectan únicamente al tipo de vehículo... R-102 vehículos de motor... R-103 con excepción de motocicletas sin sidecar... R-105 ciclomotores y cuadriciclos ligeros').",
       "deontic_modality": "PROHIBICIÓN SEGMENTADA POR TIPO DE HOMOLOGACIÓN VEHICULAR",
       "modality_markers": [
-        "afectan únicamente al tipo de vehículo representado",
-        "R-102",
+        "afectan únicamente",
         "prohíbe el acceso a vehículos de motor",
-        "R-103",
-        "con excepción de las motocicletas de dos ruedas sin sidecar",
-        "R-104",
-        "prohíbe la entrada exclusivamente a motocicletas"
+        "con excepción de",
+        "prohíbe la entrada exclusivamente"
       ],
       "subject_target": "Conductores según la clase técnica de su vehículo",
       "scope_categories": [
@@ -1352,11 +1334,9 @@
       "syntax_pattern": "Distinción técnica entre masa dinámica real y masa registral homologada, con extensión acumulativa a la carga saliente ('R-201 prohíbe si la masa en carga supera la cifra... R-203 a R-205 prohíben si longitud, anchura o altura incluida la carga supera').",
       "deontic_modality": "INTERDICCIÓN FÍSICA Y ESTRUCTURAL POR DIMENSIONES Y CARGA",
       "modality_markers": [
-        "prohíbe el paso de vehículos cuya masa en carga",
+        "prohíbe el paso de vehículos",
         "supere la cifra indicada",
-        "si la señal añade un pictograma de camión",
-        "Masa Máxima Autorizada (MMA)",
-        "prohíben el paso si la longitud, anchura o altura del vehículo",
+        "prohíben el paso",
         "supera la cifra señalizada"
       ],
       "subject_target": "Conductores de camiones, furgones y vehículos voluminosos",
@@ -1411,9 +1391,9 @@
       "syntax_pattern": "Precepto cuantitativo de límite cinético con catálogo tasado de causas de extinción y ligazón contextual de peligro ('prohíbe circular a velocidad superior... La limitación finaliza... Si está colocada bajo una señal de peligro, finaliza cuando termina el tramo peligroso').",
       "deontic_modality": "LIMITACIÓN CINÉTICA ESTRICTA CON CAUSALES TASADAS DE CADUCIDAD",
       "modality_markers": [
-        "prohíbe circular a una velocidad superior a la indicada en la señal",
+        "prohíbe circular a una velocidad superior",
         "La limitación finaliza",
-        "finaliza exactamente cuando termina el tramo peligroso anunciado"
+        "finaliza exactamente cuando termina el tramo peligroso"
       ],
       "subject_target": "Todos los conductores de vehículos",
       "scope_categories": [
@@ -1467,7 +1447,6 @@
       "modality_markers": [
         "prohíbe el giro a la derecha",
         "prohíbe el giro a la izquierda",
-        "incluye de forma automática",
         "prohíbe exclusivamente el cambio de sentido",
         "NO prohíbe girar a la izquierda"
       ],
@@ -1524,7 +1503,8 @@
       "modality_markers": [
         "prohíbe adelantar a los vehículos de motor",
         "salvo",
-        "prohíbe adelantar exclusivamente a los camiones cuya MMA sea superior a 3.500 kilogramos"
+        "prohíbe adelantar exclusivamente a los camiones",
+        "3.500 kilogramos"
       ],
       "subject_target": "Todos los conductores (R-305) y conductores de camiones pesados (R-306)",
       "scope_categories": [
@@ -1577,7 +1557,9 @@
       "deontic_modality": "REGULACIÓN TEMPORAL Y CATEGÓRICA DE INMOVILIZACIÓN VOLUNTARIA",
       "modality_markers": [
         "prohíbe tanto la parada como el estacionamiento",
-        "prohíbe el estacionamiento, pero PERMITE la parada"
+        "prohíbe el estacionamiento",
+        "PERMITE la parada",
+        "menos de 2 minutos"
       ],
       "subject_target": "Todos los conductores que estacionan o paran en vía urbana e interurbana",
       "scope_categories": [
@@ -1629,9 +1611,9 @@
       "deontic_modality": "OBLIGACIÓN TAXATIVA DE TRAYECTORIA EXCLUSIVA",
       "modality_markers": [
         "imponen un sentido o dirección obligatorio",
-        "prohibiendo cualquier otra maniobra diferente a la flechada",
+        "prohibiendo cualquier otra maniobra",
         "obliga a continuar de frente",
-        "prohibiendo girar a la derecha o a la izquierda"
+        "prohibiendo girar"
       ],
       "subject_target": "Todos los conductores que se aproximan a la encrucijada señalizada",
       "scope_categories": [
@@ -1686,10 +1668,10 @@
       "deontic_modality": "OBLIGACIÓN VINCULANTE FRENTE A EXCLUSIVIDAD EXCLUYENTE",
       "modality_markers": [
         "obliga a los conductores de automóviles",
-        "excepto motocicletas sin sidecar",
-        "NO prohíbe el acceso a otros usuarios",
+        "excepto",
+        "NO prohíbe el acceso",
         "obliga a los conductores de bicicletas",
-        "PROHÍBE taxativamente su uso a los demás"
+        "PROHÍBE taxativamente"
       ],
       "subject_target": "Ciclistas, peatones y conductores de automóviles",
       "scope_categories": [
@@ -1796,7 +1778,7 @@
         "velocidad máxima 120 km/h, mínima 60 km/h",
         "impone una velocidad máxima de 20 km/h",
         "otorga prioridad absoluta",
-        "prohibiendo estacionar fuera de los lugares señalizados",
+        "prohibiendo estacionar fuera",
         "limita la velocidad a 30 km/h"
       ],
       "subject_target": "Todos los conductores que acceden a autopistas o áreas urbanas residenciales",
@@ -1850,8 +1832,8 @@
       "syntax_pattern": "Contraste funcional espacial entre inicio diferido de orden y extensión longitudinal continua ('placa sin flechas indica la distancia a la que se encuentra... por el contrario, placa con dos flechas indica la longitud durante la cual se prolonga').",
       "deontic_modality": "PRECISIÓN MÉTRICA DE APLICACIÓN NORMATIVA",
       "modality_markers": [
-        "indica la distancia exacta a la que se encuentra",
-        "indica la longitud o extensión durante la cual se prolonga"
+        "indica la distancia exacta",
+        "indica la longitud o extensión"
       ],
       "subject_target": "Conductores que calculan la validez espacial del panel",
       "scope_categories": [
@@ -1902,8 +1884,8 @@
       "syntax_pattern": "Interdicción de franqueamiento físico combinada con regla de proximidad lateral para líneas dobles compuestas ('línea continua prohíbe taxativamente pisarla o atravesarla... doble discontinua delimita carril reversible... adosada deberán tener en cuenta únicamente la línea del lado de su carril').",
       "deontic_modality": "PROHIBICIÓN TAXATIVA DE INVASIÓN Y REGLA DE ADOSAMIENTO",
       "modality_markers": [
-        "prohíbe taxativamente a todos los conductores pisarla, atravesarla o circular sobre ella",
-        "deberán tener en cuenta únicamente la línea situada en el lado del carril por el que circulan"
+        "prohíbe taxativamente",
+        "deberán tener en cuenta únicamente"
       ],
       "subject_target": "Todos los conductores que circulan por vías señalizadas horizontalmente",
       "scope_categories": [
@@ -1954,9 +1936,8 @@
       "syntax_pattern": "Demarcación perimetral de inmovilización y cesión con atribución de preferencia ciclista ('línea transversal continua es una línea de detención obligatoria... discontinua indica que se debe ceder el paso si es necesario... paso para ciclistas otorga prioridad absoluta a los ciclistas').",
       "deontic_modality": "OBLIGACIÓN FÍSICA DE DETENCIÓN Y PREVALENCIA CICLISTA",
       "modality_markers": [
-        "línea transversal continua sobre la calzada es una línea de detención obligatoria",
+        "es una línea de detención obligatoria",
         "ningún vehículo debe rebasarla",
-        "línea transversal discontinua",
         "se debe ceder el paso si es necesario",
         "otorga a los ciclistas la prioridad de paso absoluta"
       ],
@@ -2010,14 +1991,10 @@
       "syntax_pattern": "Codificación cromática restrictiva de inmovilización urbana e interdicción de bloqueo de malla ('línea continua amarilla prohíbe parada y estacionamiento... discontinua prohíbe estacionamiento... zigzag prohíbe estacionamiento... cuadrícula recuerda la prohibición absoluta de penetrar si puede quedar inmovilizado').",
       "deontic_modality": "PROHIBICIÓN TAXATIVA DE ESTACIONAMIENTO Y VETO DE BLOQUEO DE ENCRUCIJADAS",
       "modality_markers": [
-        "línea continua amarilla",
         "prohíbe tanto la parada como el estacionamiento",
-        "línea discontinua amarilla",
         "permite la parada pero prohíbe el estacionamiento",
-        "marca amarilla en zigzag",
         "prohibiendo el estacionamiento",
-        "cuadrícula de líneas amarillas entrecruzadas",
-        "recuerda la prohibición absoluta de penetrar en la intersección"
+        "recuerda la prohibición absoluta de penetrar"
       ],
       "subject_target": "Todos los conductores en áreas reguladas por pintura vial amarilla",
       "scope_categories": [

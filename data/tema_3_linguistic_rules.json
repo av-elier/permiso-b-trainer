@@ -102,7 +102,7 @@
       "syntax_pattern": "Oración comparativa de desigualdad correlativa ('sufren más atropellos cuando... en solitario que cuando... acompañando a un menor').",
       "deontic_modality": "BEHAVIORAL RISK ANALYSIS",
       "modality_markers": [
-        "sufren más atropellos cuando cruzan la calzada en solitario"
+        "sufren más atropellos"
       ],
       "subject_target": "Peatones de la tercera edad",
       "scope_categories": [
@@ -151,8 +151,7 @@
       "syntax_pattern": "Oración definitoria con cláusula de relativo temporal ('intervalo que transcurre desde que... hasta que...') y cuantificación paramétrica ('oscila entre 0,5 y 1 s; media 0,75 s').",
       "deontic_modality": "TECHNICAL DEFINITION / REFERENCE STANDARD",
       "modality_markers": [
-        "su valor medio oscila entre 0,5 y 1 segundo",
-        "0,75 segundos"
+        "su valor medio oscila entre 0,5 y 1 segundo"
       ],
       "subject_target": "Cualquier conductor en condiciones psicofísicas normales",
       "scope_categories": [
@@ -247,8 +246,7 @@
       "syntax_pattern": "Oración definitoria con prótasis condicionales paralelas de proporcionalidad directa ('aumenta si aumenta el tiempo... o si aumenta la velocidad').",
       "deontic_modality": "PHYSICAL DYNAMICS / KINEMATIC PRINCIPLE",
       "modality_markers": [
-        "aumenta si aumenta el tiempo de reacción",
-        "si aumenta la velocidad"
+        "aumenta si aumenta el tiempo de reacción"
       ],
       "subject_target": "Trayectoria del vehículo antes de accionar el freno",
       "scope_categories": [
@@ -290,8 +288,7 @@
       "syntax_pattern": "Oración compuesta definitoria ('es la que recorre desde que... hasta que...') seguida de coordinación causal de factores técnicos y ambientales.",
       "deontic_modality": "PHYSICAL DYNAMICS / MECHANICAL PRINCIPLE",
       "modality_markers": [
-        "desde que el conductor acciona el pedal de freno",
-        "se detiene totalmente"
+        "depende de"
       ],
       "subject_target": "Vehículo en fase de deceleración activa",
       "scope_categories": [
@@ -436,8 +433,7 @@
       "syntax_pattern": "Oración ecuacional definitoria ('es la distancia total... equivale a la suma de A más B').",
       "deontic_modality": "TECHNICAL SYNTHESIS FORMULA",
       "modality_markers": [
-        "equivale a la suma",
-        "la distancia de reacción más la distancia de frenado"
+        "equivale a la suma"
       ],
       "subject_target": "Espacio total necesario para evitar el choque",
       "scope_categories": [
@@ -486,7 +482,7 @@
       "modality_markers": [
         "debe mantener",
         "debe equivaler a un mínimo de dos segundos",
-        "debiendo aumentarse a tres segundos o más en condiciones adversas"
+        "debiendo aumentarse"
       ],
       "subject_target": "Vehículo que circula detrás de otro en el mismo carril",
       "scope_categories": [
@@ -536,8 +532,7 @@
       "syntax_pattern": "Oración compuesta con porcentaje epidíctico ('está implicada en 20-30%') y aposición explicativa con delimitación temporal ('microsueños: periodos de 2 a 4 segundos').",
       "deontic_modality": "HIGH RISK PHENOMENON",
       "modality_markers": [
-        "está implicada en entre el 20 y el 30 por ciento",
-        "microsueños, periodos de 2 a 4 segundos"
+        "está implicada en entre el 20 y el 30 por ciento"
       ],
       "subject_target": "Conductores somnolientos o privados de sueño",
       "scope_categories": [
@@ -585,8 +580,7 @@
       "syntax_pattern": "Oración atributiva temporal con coordinación distributiva de franjas horarias circadiana ('entre las 3 y las 5 h' y 'entre las 14 y las 16 h').",
       "deontic_modality": "CHRONOBIOLOGICAL RISK ASSESSMENT",
       "modality_markers": [
-        "horas de mayor riesgo",
-        "entre las 3 y las 5 de la mañana",
+        "entre las 3 y las 5",
         "entre las 14 y las 16"
       ],
       "subject_target": "Planificación de viajes de larga distancia",
@@ -635,7 +629,7 @@
       "syntax_pattern": "Oración compuesta coordinada ilativa ('por lo que deben utilizarse preferentemente...') con contraposición farmacológica entre 1ª y 3ª generación.",
       "deontic_modality": "PHARMACOLOGICAL SAFETY RECOMMENDATION",
       "modality_markers": [
-        "deben utilizarse preferentemente antihistamínicos modernos de tercera generación sin efectos sedantes"
+        "deben utilizarse preferentemente"
       ],
       "subject_target": "Conductores alérgicos",
       "scope_categories": [
@@ -826,7 +820,6 @@
       "syntax_pattern": "Oración copulativa atributiva de límite numérico tasado con expresión dual de magnitudes métricas ('0,25 mg/l en aire o 0,50 g/l en sangre').",
       "deontic_modality": "LEGAL NUMERICAL CEILING / GENERAL STANDARD",
       "modality_markers": [
-        "la tasa máxima de alcohol permitida",
         "0,25 miligramos",
         "0,50 gramos"
       ],
@@ -876,9 +869,6 @@
       "syntax_pattern": "Oración atributiva con especificación restrictiva subjetiva y temporal ('durante los dos primeros años... es de 0,15 mg/l o 0,30 g/l').",
       "deontic_modality": "REINFORCED RESTRICTIVE STANDARD / DGT GOLDEN RULE",
       "modality_markers": [
-        "noveles",
-        "profesionales",
-        "la tasa máxima permitida",
         "0,15 miligramos",
         "0,30 gramos"
       ],
@@ -929,10 +919,8 @@
       "deontic_modality": "ABSOLUTE PROHIBITION / TASA CERO DGT",
       "modality_markers": [
         "En ningún caso",
-        "el conductor menor de edad",
         "podrá circular",
-        "0 gramos por litro",
-        "0 miligramos por litro"
+        "superior a 0 gramos por litro"
       ],
       "subject_target": "Todos los conductores menores de 18 años (VMP, patinetes, bicis, ciclomotores AM, B1)",
       "scope_categories": [
@@ -1029,9 +1017,7 @@
       "syntax_pattern": "Oración atributiva con comparativo de intensidad ('se absorbe mucho más rápidamente si...') y cuádruple prótasis condicional coordinada.",
       "deontic_modality": "PHYSIOLOGICAL VARIABILITY",
       "modality_markers": [
-        "se absorbe mucho más rápidamente",
-        "si se toma en ayunas",
-        "si la bebida es destilada"
+        "se absorbe mucho más rápidamente"
       ],
       "subject_target": "Factores moduladores de la alcoholemia",
       "scope_categories": [
@@ -1080,9 +1066,7 @@
       "deontic_modality": "LEGAL OBLIGATION / SUBJECT SCOPE",
       "modality_markers": [
         "están obligados a someterse",
-        "únicamente cuando",
-        "implicados en un accidente de tráfico",
-        "hayan cometido una infracción"
+        "únicamente cuando"
       ],
       "subject_target": "Conductores y peatones",
       "scope_categories": [
@@ -1181,9 +1165,7 @@
       "syntax_pattern": "Oración compuesta con atribución de derecho subjetivo y dos períodos condicionales antitéticos ('si el resultado es positivo... a cargo del interesado; si es negativo... a cargo de la Administración').",
       "deontic_modality": "LEGAL RIGHT AND FINANCIAL CONTINGENCY",
       "modality_markers": [
-        "tiene derecho a solicitar",
-        "correrá a cargo del interesado",
-        "correrá a cargo de la Administración"
+        "tiene derecho a solicitar"
       ],
       "subject_target": "Conductor que disiente del resultado del etilómetro",
       "scope_categories": [
@@ -1231,8 +1213,8 @@
       "syntax_pattern": "Oración copulativa de tipificación penal ('constituye un delito...') con consecuencia administrativa forzosa coordinada ('implicará la inmediata inmovilización').",
       "deontic_modality": "CRIMINAL SANCTION / COERCIVE MEASURE",
       "modality_markers": [
-        "constituye un delito tipificado en el Código Penal",
-        "implicará la inmediata inmovilización del vehículo"
+        "constituye un delito",
+        "implicará la inmediata inmovilización"
       ],
       "subject_target": "Cualquier conductor que rehúse soplar o realizar el test de drogas",
       "scope_categories": [
@@ -1427,9 +1409,7 @@
       "syntax_pattern": "Oración coordinada adversativa paralela ('presión inferior desgasta los laterales... mientras que presión excesiva desgasta el centro').",
       "deontic_modality": "TECHNICAL DEGRADATION RULE / DGT TRAP",
       "modality_markers": [
-        "inferior a la recomendada",
         "desgasta los neumáticos",
-        "presión excesiva",
         "disminuye la adherencia"
       ],
       "subject_target": "Banda de rodadura y hombros del neumático",
@@ -1480,7 +1460,7 @@
       "deontic_modality": "LEGAL NUMERICAL MINIMUM / DGT SAFETY THRESHOLD",
       "modality_markers": [
         "la profundidad mínima reglamentaria",
-        "1,6 milímetros en las ranuras principales"
+        "1,6 milímetros"
       ],
       "subject_target": "Neumáticos de turismos y furgonetas ligeras",
       "scope_categories": [
@@ -1575,7 +1555,6 @@
       "deontic_modality": "FUNCTIONAL DYNAMICS / DGT TRAP",
       "modality_markers": [
         "su ventaja primordial",
-        "no es siempre acortar la distancia de frenado",
         "mantener el control de la dirección"
       ],
       "subject_target": "Sistema ABS obligatorio en todos los turismos de la UE",
@@ -1624,7 +1603,6 @@
       "syntax_pattern": "Oración directiva doble con antítesis metodológica ('con ABS se debe pisar a fondo sin levantar el pie... mientras que sin ABS dosificando la presión').",
       "deontic_modality": "OPERATIONAL DRIVING TECHNIQUE",
       "modality_markers": [
-        "en un vehículo con ABS",
         "se debe pisar con fuerza y a fondo el pedal de freno",
         "sin levantar el pie en ningún momento"
       ],
@@ -1726,7 +1704,7 @@
       "deontic_modality": "OBLIGATION AND ERGONOMIC PROHIBITION / DGT TRAP",
       "modality_markers": [
         "debe pasar por el centro de la clavícula",
-        "está prohibido utilizar cojines, almohadillas"
+        "está prohibido"
       ],
       "subject_target": "Todos los ocupantes sujetos por cinturón de seguridad",
       "scope_categories": [
@@ -1827,7 +1805,7 @@
       "syntax_pattern": "Oración funcional con doble exigencia métrica y postural regulada ('parte superior al nivel de la coronilla y distancia no superior a 4 cm').",
       "deontic_modality": "ERGONOMIC SAFETY SPECIFICATION",
       "modality_markers": [
-        "exige que la parte superior quede al mismo nivel que la coronilla",
+        "al mismo nivel que la coronilla",
         "no supere los 4 centímetros"
       ],
       "subject_target": "Asientos dotados de reposacabezas en turismos y vehículos pesados",
