@@ -254,7 +254,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Oración subordinada temporal-condicional ('cuando todas las plazas traseras estén ya ocupadas...').",
       "deontic_modality": "PERMISSION / EXCEPTION",
-      "modality_marker": "Podrán ocupar cuando estén ocupadas",
+      "modality_markers": [
+        "Podrán ocupar el asiento delantero",
+        "todas las plazas traseras"
+      ],
       "subject_target": "Menor adicional que no cabe atrás con silla homologada",
       "scope_categories": [
         "Familias numerosas",
@@ -294,7 +297,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Oración subordinada adverbial con predicado de imposibilidad física/técnica ('cuando no sea posible instalar...').",
       "deontic_modality": "PERMISSION / EXCEPTION",
-      "modality_marker": "Podrán viajar cuando no sea posible",
+      "modality_markers": [
+        "Podrán viajar en el asiento delantero",
+        "no sea posible instalar"
+      ],
       "subject_target": "Menor de estatura <= 1,35 m",
       "scope_categories": [
         "Incompatibilidad de anchura del asiento trasero",
@@ -510,7 +516,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Oración compuesta adversativa-concesiva ('no podrán... Aunque podrán transportar... cuando el conductor sea mayor de edad...').",
       "deontic_modality": "PROHIBITION WITH EXCEPTION",
-      "modality_marker": "no podrán... Aunque podrán transportar cuando",
+      "modality_markers": [
+        "no podrán ser ocupados por más de una persona",
+        "podrán transportar",
+        "un menor de hasta siete años"
+      ],
       "subject_target": "Conductores de bicicletas y ciclos",
       "scope_categories": [
         "Ciclos monoplaza",
@@ -643,7 +653,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Coordinación de regímenes espaciales y de edad ('en vías interurbanas, y siempre en cualquier vía los menores de 16 años').",
       "deontic_modality": "OBLIGATION / DUAL REGIME",
-      "modality_marker": "estarán obligados... siempre... menores de 16",
+      "modality_markers": [
+        "estarán obligados a utilizar",
+        "vías interurbanas",
+        "siempre",
+        "menores de dieciséis años"
+      ],
       "subject_target": "Ciclistas (adultos y menores)",
       "scope_categories": [
         "Vías interurbanas (todos)",
@@ -919,7 +934,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Oración copulativa atributiva con locución modal generalizadora ('Como norma general...') y excepción cualificada ('excepto...').",
       "deontic_modality": "TECHNICAL STANDARD / NUMERICAL LIMIT",
-      "modality_marker": "Como norma general... es de 2,55 m, excepto... 2,60 m",
+      "modality_markers": [
+        "Como norma general",
+        "es de 2,55 metros",
+        "excepto",
+        "es de 2,60 metros"
+      ],
       "subject_target": "Todos los vehículos a motor y remolques (incluida la carga)",
       "scope_categories": [
         "Anchura general: 2,55 metros",
@@ -966,7 +986,13 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Oración copulativa de límite métrico con enumeración de excepciones tarifadas ('4 m, excepto 4,20 m y 4,50 m').",
       "deontic_modality": "TECHNICAL STANDARD / NUMERICAL LIMIT",
-      "modality_marker": "como norma general es de 4 metros, excepto...",
+      "modality_markers": [
+        "como norma general",
+        "es de 4 metros",
+        "excepto",
+        "4,20 metros",
+        "4,50 metros"
+      ],
       "subject_target": "Cualquier vehículo que circule por las vías públicas",
       "scope_categories": [
         "Altura estándar: 4,00 m",
@@ -1061,7 +1087,9 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Oración deóntica relativa ('cuya longitud rebase los 12 metros estarán obligados a llevar...').",
       "deontic_modality": "OBLIGATION / SIGNPOSTING",
-      "modality_marker": "estarán obligados a llevar la placa V-6",
+      "modality_markers": [
+        "estarán obligados a llevar en su parte posterior la placa V-6"
+      ],
       "subject_target": "Vehículos y conjuntos de más de 12 metros",
       "scope_categories": [
         "Señal V-6",
@@ -1248,7 +1276,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Oración de futuro negativo prohibitivo ('no sobresaldrá...') con cláusula de salvedad reglamentaria ('salvo en los casos y condiciones...').",
       "deontic_modality": "GENERAL PROHIBITION WITH EXCEPTIONS",
-      "modality_marker": "no sobresaldrá... salvo en los casos previstos",
+      "modality_markers": [
+        "Como norma general",
+        "no sobresaldrá",
+        "salvo"
+      ],
       "subject_target": "Todo tipo de carga en cualquier vehículo",
       "scope_categories": [
         "Proyección en planta (perímetro del vehículo)",
@@ -1296,7 +1328,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Estructura bimembre coordinada: prohibición total frontal/lateral ('no podrá sobresalir nada') + permisión cuantitativa posterior condicional ('10% si divisible, o 15% si indivisible').",
       "deontic_modality": "DGT GOLDEN RULE / ASYMMETRIC PERMISSION",
-      "modality_marker": "no podrá sobresalir nada... podrá sobresalir hasta 10%... o 15%",
+      "modality_markers": [
+        "no podrá sobresalir nada",
+        "por detrás podrá sobresalir",
+        "hasta un 10 por ciento",
+        "un 15 por ciento"
+      ],
       "subject_target": "Turismos, vehículos mixtos particulares, autocaravanas",
       "scope_categories": [
         "Delante: 0 cm",
@@ -1351,7 +1388,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Oración atributiva con limitación métrica absoluta ('podrán sobresalir 2 metros por la parte anterior y 3 metros por la posterior').",
       "deontic_modality": "TECHNICAL PERMISSION",
-      "modality_marker": "podrán sobresalir 2 m... y 3 m...",
+      "modality_markers": [
+        "podrán sobresalir",
+        "2 metros por la parte anterior",
+        "3 metros"
+      ],
       "subject_target": "Camiones de mercancías > 5 metros",
       "scope_categories": [
         "Parte anterior: 2 metros",
@@ -1444,7 +1485,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Estructura condicional técnica con doble cota ('podrá sobresalir hasta 40 cm por cada lateral, siempre que el ancho total no supere 2,55 m').",
       "deontic_modality": "TECHNICAL PERMISSION WITH CEILING",
-      "modality_marker": "podrá sobresalir hasta 40 cm... siempre que no supere 2,55 m",
+      "modality_markers": [
+        "podrá sobresalir",
+        "hasta 40 centímetros",
+        "siempre que",
+        "no supere 2,55 metros"
+      ],
       "subject_target": "Vehículos exclusivos de mercancías",
       "scope_categories": [
         "Saliente lateral: 40 cm máx. por lado",
@@ -1485,7 +1531,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Regulación tripartita específica para vehículos estrechos: frontal nulo, posterior métrico (25 cm) y lateral desde el eje central (50 cm).",
       "deontic_modality": "SPECIFIC TECHNICAL REGIME",
-      "modality_marker": "no podrá sobresalir por delante... máximo 25 cm detrás... no más de 50 cm lados",
+      "modality_markers": [
+        "no podrá sobresalir por delante",
+        "por detrás podrá sobresalir",
+        "25 centímetros",
+        "50 centímetros"
+      ],
       "subject_target": "Motocicletas, ciclomotores, vehículos de 3 ruedas estrechos y bicicletas",
       "scope_categories": [
         "Delante: 0 cm",
@@ -1580,7 +1631,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Oración prescriptiva pasiva refleja con distribución dual ('se colocarán transversalmente dos paneles V-20... formando una V invertida').",
       "deontic_modality": "OBLIGATION / DUAL SIGNPOSTING",
-      "modality_marker": "se colocarán dos paneles V-20 formando una V invertida",
+      "modality_markers": [
+        "Cuando la carga sobresalga longitudinalmente",
+        "se colocarán",
+        "dos paneles V-20"
+      ],
       "subject_target": "Vehículos con carga ancha sobresaliente (ej. turismos con portabicicletas ancho)",
       "scope_categories": [
         "Dos paneles V-20",
@@ -1626,7 +1681,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Condición temporal-ambiental combinada ('Entre la puesta y salida del sol o...') con prescripción lumínica cromática diferenciada (rojo atrás, blanco delante).",
       "deontic_modality": "OBLIGATION / NIGHT VISIBILITY",
-      "modality_marker": "deberá señalizarse además con luz roja... y luz blanca",
+      "modality_markers": [
+        "deberá señalizarse",
+        "con una luz roja por detrás",
+        "con una luz blanca y un reflectante blanco"
+      ],
       "subject_target": "Cualquier vehículo con carga sobresaliente de noche o con niebla/lluvia",
       "scope_categories": [
         "Noche / baja visibilidad",
@@ -1722,7 +1781,9 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Oración informativa-dispositiva con cláusula de carácter no vinculante ('su colocación es voluntaria y consta de tres señales...').",
       "deontic_modality": "VOLUNTARY STANDARD / OPTIONAL SAFETY MEASURE",
-      "modality_marker": "su uso es voluntario, no obligatorio",
+      "modality_markers": [
+        "su colocación es voluntaria"
+      ],
       "subject_target": "Vehículos pesados de mercancías, furgones y autobuses de más de 9 plazas",
       "scope_categories": [
         "Señal de ángulos muertos (DGT)",

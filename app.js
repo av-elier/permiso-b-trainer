@@ -3804,7 +3804,9 @@ document.addEventListener('DOMContentLoaded', () => {
         return String(string).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     }
 
-    // Helper: Highlight modal markers safely outside HTML tags using Unicode boundary support
+    // Helper: Highlight modal markers (verbatim phrases of the plain text) using Unicode word boundaries.
+    // Call it on the raw text, before tokenizeText(): a glossary token then nests inside its <mark>
+    // instead of splitting the marker phrase so that it no longer matches.
     function highlightMarkers(htmlText, markers, deonticClass) {
         if (!markers || markers.length === 0 || !htmlText) return htmlText;
         const validMarkers = markers
@@ -4342,13 +4344,13 @@ document.addEventListener('DOMContentLoaded', () => {
                                     </div>
                                     <div class="stmt-visual-text">
                                         <p class="stmt-source-text">
-                                            ${highlightMarkers(tokenizeText(norm.source_text_es), norm.markers, norm.deontic_class)}
+                                            ${tokenizeText(highlightMarkers(norm.source_text_es, norm.markers, norm.deontic_class))}
                                         </p>
                                     </div>
                                 </div>
                             ` : `
                                 <p class="stmt-source-text">
-                                    ${highlightMarkers(tokenizeText(norm.source_text_es), norm.markers, norm.deontic_class)}
+                                    ${tokenizeText(highlightMarkers(norm.source_text_es, norm.markers, norm.deontic_class))}
                                 </p>
                             `}
                             <div class="stmt-translation-drawer translation-peek-box" id="stmt-trans-${norm.id}" data-has-rich-content="true" title="Кликните для скрытия">

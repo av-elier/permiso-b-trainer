@@ -210,6 +210,23 @@ async function runTests() {
         }
         console.log(`  ✓ 1:1 Russian translation highlighting verified across all 38 cards (deontic marks: ${ruHighlightStats.withMark}/38, dead vocab spans: ${ruHighlightStats.withVocab}).`);
 
+        // Verify the Spanish original is highlighted just the same: every modal marker listed in the Rayos X
+        // anatomy of a card ("Marcadores modales") must light up in that card's source text
+        const esUnlit = await page.$$eval('.stmt-card', cards => cards.flatMap(c => {
+            const lit = Array.from(c.querySelectorAll('.stmt-source-text mark.marker-highlight')).map(m => m.textContent.toLowerCase());
+            const markerItems = Array.from(c.querySelectorAll('.xray-item')).filter(i => {
+                const label = i.querySelector('.xray-label');
+                return label && label.textContent.includes('Marcadores modales');
+            });
+            const markers = markerItems.flatMap(i => Array.from(i.querySelectorAll('.xray-val strong')).map(s => s.textContent.toLowerCase()));
+            const unlit = markers.filter(m => !lit.includes(m));
+            return unlit.length > 0 || lit.length === 0 ? [{ id: c.dataset.stmtId, unlit, lit: lit.length }] : [];
+        }));
+        if (esUnlit.length > 0) {
+            throw new Error(`Spanish modal markers must light up in the source text of every card, got ${JSON.stringify(esUnlit)}`);
+        }
+        console.log(`  ✓ Spanish source highlighting verified across all 38 cards: every modal marker lights up.`);
+
         // Click Prohibiciones filter
         const prohibBtn = await page.$('.reader-filter-chip.chip-prohibicion');
         if (!prohibBtn) throw new Error('Prohibiciones filter chip not found');

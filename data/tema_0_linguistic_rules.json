@@ -274,11 +274,11 @@
       "syntax_pattern": "Definición estricta de VMP ('es aquel vehículo de una o más ruedas dotado de...') + Restricciones de ocupación ('una única plaza') y propulsión ('exclusivamente por motores eléctricos') + Rango de velocidad ('entre 6 y 25 km/h') + Condición de asiento ('solo puede... si dispone de autoequilibrado') + Prohibición expresa reforzada ('tiene terminantemente prohibido circular por...')",
       "deontic_modality": "Definición restrictiva y régimen prohibitivo absoluto",
       "modality_markers": [
-        "única plaza",
+        "una única plaza",
         "exclusivamente por motores eléctricos",
         "entre 6 y 25 km/h",
-        "solo puede si",
-        "terminantemente prohibido"
+        "solo puede tener asiento si dispone de sistema de autoequilibrado",
+        "terminantemente prohibido circular"
       ],
       "target_subjects": [
         "conductores de VMP",
@@ -438,9 +438,10 @@
       "syntax_pattern": "Sujeto ('El vehículo para personas de movilidad reducida') + Definición teleológica ('es aquel proyectado y construido específicamente para...') + Parámetros restrictivos ('tara no supera los 350 kg', 'velocidad no sobrepasa los 45 km/h') + Cláusula legal negativa ('careciendo de la consideración legal de vehículo de motor')",
       "deontic_modality": "Definición legal con fines asistenciales y exclusión formal",
       "modality_markers": [
-        "específicamente para personas con disfunción",
+        "personas con disfunción o incapacidad física",
         "tara no supera los 350 kg",
-        "careciendo de la consideración de"
+        "no sobrepasa los 45 km/h",
+        "careciendo de la consideración legal de vehículo de motor"
       ],
       "target_subjects": [
         "vehículos de movilidad reducida"
@@ -492,8 +493,8 @@
       "modality_markers": [
         "marcha por raíles",
         "no se clasifica como vehículo de motor",
-        "ostenta prioridad de paso",
-        "salvo que disponga lo contrario"
+        "ostenta prioridad de paso sobre el resto de usuarios",
+        "señalización vertical o luminosa"
       ],
       "target_subjects": [
         "tranvías",
@@ -701,7 +702,7 @@
       "deontic_modality": "Definición reglamentaria y asimilación competencial",
       "modality_markers": [
         "no excede de 450 kg",
-        "550 kg para mercancías",
+        "550 kg para vehículos destinados al transporte de mercancías",
         "inferior o igual a 15 kW",
         "consideración legal de vehículo de tres ruedas"
       ],
@@ -754,8 +755,8 @@
       "syntax_pattern": "Definición canónica ('El turismo es el automóvil destinado al...') + Finalidad primordial ('transporte de personas') + Requisitos copulativos ('que tiene por lo menos cuatro ruedas y que cuenta con un máximo de nueve plazas...') + Cómputo inclusivo ('incluida la del conductor')",
       "deontic_modality": "Definición esencial y umbral numérico estricto",
       "modality_markers": [
-        "por lo menos cuatro ruedas",
-        "máximo de nueve plazas",
+        "por lo menos, cuatro ruedas",
+        "un máximo de nueve plazas autorizadas",
         "incluida la del conductor"
       ],
       "target_subjects": [
@@ -911,7 +912,7 @@
       "modality_markers": [
         "más de nueve plazas autorizadas",
         "incluida la del conductor",
-        "quedando incluido el trolebús"
+        "quedando incluido en este concepto el trolebús"
       ],
       "target_subjects": [
         "autobuses",
@@ -1118,9 +1119,8 @@
       "syntax_pattern": "Definición funcional ('El tractocamión es el automóvil concebido y construido para...') + Adverbio de enfoque primario ('principalmente el arrastre de un semirremolque') + Gerundios de acoplamiento y carencia ('apoyando este sobre su quinta rueda y careciendo por sí mismo de caja propia...')",
       "deontic_modality": "Definición de tracción y diseño vehicular",
       "modality_markers": [
-        "realizar principalmente el arrastre",
-        "arrastre de un semirremolque",
-        "careciendo de caja propia"
+        "realizar principalmente el arrastre de un semirremolque",
+        "careciendo por sí mismo de caja propia"
       ],
       "target_subjects": [
         "tractocamiones"
@@ -1169,8 +1169,8 @@
       "deontic_modality": "Clasificación normativa imperativa y régimen registral",
       "modality_markers": [
         "vehículo no autopropulsado",
-        "ligero no superior a 750 kg",
-        "superior a 750 kg exige matrícula roja",
+        "Masa Máxima Autorizada no superior a 750 kg",
+        "Masa Máxima Autorizada superior a 750 kg, que exige matrícula roja propia",
         "seguro independiente"
       ],
       "target_subjects": [
@@ -1222,8 +1222,8 @@
       "syntax_pattern": "Sujeto ('El semirremolque') + Definición técnica funcional ('es un vehículo no autopropulsado diseñado y concebido para ser acoplado a...') + Oración adjetiva de apoyo dinámico ('sobre el cual reposa directamente una parte del mismo') + Gerundio de transferencia de carga ('transfiriéndole una parte sustancial de su propia masa')",
       "deontic_modality": "Definición mecánica estricta de acoplamiento",
       "modality_markers": [
-        "diseñado para ser acoplado",
-        "reposa directamente sobre",
+        "diseñado y concebido para ser acoplado",
+        "reposa directamente",
         "transfiriéndole una parte sustancial"
       ],
       "target_subjects": [
@@ -1275,8 +1275,7 @@
       "modality_markers": [
         "conjunto de vehículos",
         "acoplado a un semirremolque",
-        "a diferencia de",
-        "vehículo rígido más remolque"
+        "a diferencia del tren de carretera"
       ],
       "target_subjects": [
         "vehículos articulados",
@@ -1326,8 +1325,8 @@
       "syntax_pattern": "Definición de caravana ('La caravana es un remolque concebido y acondicionado...') + Finalidad residencial móvil + Permisión restrictiva con adverbio enfático ('permitiéndose el uso... únicamente cuando se encuentre totalmente estacionado') + Prohibición absoluta coordinada con gerundio ('quedando terminantemente prohibido transportar pasajeros...')",
       "deontic_modality": "Autorización de uso restringida a estacionamiento y prohibición absoluta en marcha",
       "modality_markers": [
-        "únicamente cuando se encuentre totalmente estacionado",
-        "quedando terminantemente prohibido",
+        "únicamente cuando el vehículo se encuentre totalmente estacionado",
+        "terminantemente prohibido transportar pasajeros",
         "mientras esté en movimiento"
       ],
       "target_subjects": [
@@ -1431,8 +1430,7 @@
       "deontic_modality": "Diferenciación técnica morfológica de vehículos agrícolas",
       "modality_markers": [
         "de dos o más ejes",
-        "aperos y maquinaria agrícola",
-        "a diferencia de",
+        "a diferencia del motocultor",
         "un solo eje, dirigible por manceras"
       ],
       "target_subjects": [
@@ -1537,8 +1535,8 @@
       "deontic_modality": "Definición metrológica y estandarización reglamentaria",
       "modality_markers": [
         "sin conductor, pasajeros ni carga",
-        "con su dotación de combustible al 90%",
-        "resulta de añadir a la tara 75 kg"
+        "combustible (al 90%)",
+        "añadir a la tara una masa estándar legal de 75 kg"
       ],
       "target_subjects": [
         "vehículos",
@@ -1591,7 +1589,7 @@
         "masa efectiva real",
         "no puede superar bajo ningún concepto",
         "Masa Máxima Autorizada (MMA)",
-        "límite legal permitido"
+        "masa máxima legal permitida para circular por las vías públicas"
       ],
       "target_subjects": [
         "conductores",
@@ -1698,7 +1696,6 @@
       "modality_markers": [
         "transita a pie",
         "se consideran legalmente peatones",
-        "empujan a pie un ciclo o ciclomotor",
         "silla de ruedas con o sin motor"
       ],
       "target_subjects": [
@@ -1750,9 +1747,9 @@
       "syntax_pattern": "Definición de Titular ('El titular es la persona a cuyo nombre figura inscrito...') + Obligación jurídica instrumental deóntica ('sobre quien recae la obligación legal de identificar fehacientemente al conductor infractor...') + Conector de contraste funcional ('mientras que el tomador del seguro es quien suscribe el contrato...')",
       "deontic_modality": "Obligación de identificación e imputación registral",
       "modality_markers": [
-        "figura inscrito en el Registro",
+        "inscrito el vehículo en el Registro de Vehículos de la DGT",
         "obligación legal de identificar fehacientemente",
-        "tomador suscribe el contrato"
+        "suscribe el contrato de seguro obligatorio"
       ],
       "target_subjects": [
         "titulares registrales",
@@ -1803,9 +1800,10 @@
       "deontic_modality": "Definición técnica de infraestructura de alta capacidad",
       "modality_markers": [
         "exclusiva circulación de automóviles",
-        "calzadas separadas por mediana",
+        "calzadas separadas para cada sentido mediante mediana",
         "sin cruces a nivel",
-        "sin acceso directo a propiedades colindantes"
+        "sin acceso directo a las propiedades colindantes",
+        "salvo que"
       ],
       "target_subjects": [
         "usuarios de vías de alta capacidad"
@@ -1911,8 +1909,8 @@
       "deontic_modality": "Sometimiento normativo urbano sobre tramo carretero y excepción clasificatoria",
       "modality_markers": [
         "discurre por poblado",
-        "señales de entrada y salida",
-        "rigiéndose por las normas aplicables a vías urbanas",
+        "señales de entrada y salida de poblado",
+        "rigiéndose por las normas de circulación aplicables a las vías urbanas",
         "excepto las travesías"
       ],
       "target_subjects": [
@@ -1965,7 +1963,7 @@
       "modality_markers": [
         "formada por la calzada y los arcenes",
         "anchura suficiente para una fila de automóviles",
-        "franja no destinada al uso ordinario",
+        "franja lateral contigua a la calzada no destinada al uso ordinario",
         "franja longitudinal no transitable"
       ],
       "target_subjects": [

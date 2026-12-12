@@ -9,7 +9,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Definición causal analítica con cuantificación estadística e imputabilidad subjetiva ('no son sucesos debidos al azar sino evitables y previsibles... el factor humano interviene en el 70% al 90%... conllevan cuantiosos costes soportados por la sociedad').",
       "deontic_modality": "IMPUTABILIDAD CAUSAL PREVENTIVA",
-      "modality_marker": "son acontecimientos evitables y previsibles, interviene como causa determinante en 70-90%",
+      "modality_markers": [
+        "no son sucesos debidos al azar o a la casualidad",
+        "sino acontecimientos evitables y previsibles",
+        "interviene como causa determinante o desencadenante",
+        "entre el 70% y el 90% de los casos"
+      ],
       "subject_target": "Todos los conductores y usuarios de las vías públicas",
       "scope_categories": [
         "Factor humano (70-90%)",
@@ -58,7 +63,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Concentración locativa y temporal estadística ('Las carreteras convencionales son las más peligrosas concentrando más del 75% de víctimas mortales... el mayor número se registra durante los fines de semana y desplazamientos in itinere').",
       "deontic_modality": "ALERTA PREVENTIVA SITUACIONAL Y LOCATIVA",
-      "modality_marker": "concentrando más del 75% de víctimas mortales, el mayor número se registra",
+      "modality_markers": [
+        "concentrando más del 75% de las víctimas mortales",
+        "el mayor número de siniestros graves se registra"
+      ],
       "subject_target": "Conductores en vías secundarias y en horarios de ocio o conmutación",
       "scope_categories": [
         "Carreteras convencionales (75% muertos)",
@@ -107,7 +115,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Mandato imperativo universal subjetivo con salvaguarda de seguridad y cláusula de relevo organizativo ('Todo usuario que esté implicado, lo presencie o tenga conocimiento... está legalmente obligado a detenerse y prestar auxilio... salvo que la ayuda ya se encuentre debidamente organizada').",
       "deontic_modality": "OBLIGACIÓN LEGAL UNIVERSAL DE AUXILIO",
-      "modality_marker": "está legalmente obligado a detenerse y a prestar auxilio, salvo que la ayuda ya se encuentre organizada",
+      "modality_markers": [
+        "obligado a detenerse de forma inmediata",
+        "si no compromete la seguridad",
+        "prestar auxilio a las víctimas",
+        "salvo que la ayuda ya se encuentre debidamente organizada"
+      ],
       "subject_target": "Todos los usuarios de la vía (implicados, testigos y conocedores)",
       "scope_categories": [
         "Deber de auxilio",
@@ -254,7 +267,14 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Trilogía secuencial cronológica obligatoria indeformable ('regida de forma estricta por el protocolo universal P.A.S.: 1º Proteger... 2º Avisar... 3º Socorrer... Alterar este orden constituye un gravísimo error').",
       "deontic_modality": "ORDEN PROTOCOLARIO CRONOLÓGICO TAXATIVO",
-      "modality_marker": "orden cronológico e inmutable de actuación, alterar este orden constituye un gravísimo error",
+      "modality_markers": [
+        "debe seguir",
+        "está regida de forma estricta",
+        "protocolo universal P.A.S.",
+        "teléfono 112",
+        "Alterar este orden",
+        "constituye un gravísimo error"
+      ],
       "subject_target": "Todos los intervinientes en el escenario del accidente",
       "scope_categories": [
         "Protocolo P.A.S.",
@@ -354,7 +374,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Mandato cronológico preventivo de equipamiento personal previo a la exposición espacial ('Antes de salir del vehículo... están obligados a ponerse el chaleco DENTRO del habitáculo... debe guardarse en lugar accesible y NUNCA en el maletero').",
       "deontic_modality": "OBLIGACIÓN TAXATIVA DE EQUIPACIÓN PREVIA A LA EVACUACIÓN",
-      "modality_marker": "están obligados a ponerse el chaleco dentro del habitáculo, nunca en el maletero",
+      "modality_markers": [
+        "están obligados a ponerse el chaleco reflectante de alta visibilidad",
+        "DENTRO del habitáculo",
+        "debe guardarse siempre en un lugar accesible del habitáculo",
+        "NUNCA en el maletero"
+      ],
       "subject_target": "Conductores y pasajeros que se bajan del coche en vía interurbana",
       "scope_categories": [
         "Chaleco reflectante",
@@ -405,7 +430,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Regulación técnica evolutiva de señalización de emergencia estática con distancias métricas mínimas ('se utiliza el dispositivo V-16 colocado sin bajarse a la calzada... triángulos a un mínimo de 50 metros y visibles al menos a 100 metros').",
       "deontic_modality": "OBLIGACIÓN DE SEÑALIZACIÓN TEMPRANA CON DISTANCIAS REGLAMENTADAS",
-      "modality_marker": "se utiliza el dispositivo V-16 sin bajarse a la calzada, deben colocarse a un mínimo de 50 metros",
+      "modality_markers": [
+        "sin necesidad de bajarse a la calzada",
+        "deben colocarse a un mínimo de 50 metros",
+        "ser visibles al menos a 100 metros"
+      ],
       "subject_target": "Conductores de vehículos inmovilizados en calzada o arcén",
       "scope_categories": [
         "Señal V-16",
@@ -455,7 +484,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Protocolo de radiocomunicación telefónica de emergencia con checklist de datos esenciales y prohibición de corte anticipado ('debe Avisar inmediatamente al 112... facilitar localización exacta, número de vehículos, heridos y circunstancias especiales... Nunca se debe colgar hasta que el operador lo autorice').",
       "deontic_modality": "OBLIGACIÓN DE COMUNICACIÓN COMPLETA Y VERAZ",
-      "modality_marker": "debe avisar inmediatamente al 112, se deben facilitar datos precisos, nunca se debe colgar hasta autorización",
+      "modality_markers": [
+        "se debe Avisar inmediatamente a los servicios de auxilio",
+        "112",
+        "se deben facilitar datos precisos",
+        "Nunca se debe colgar la llamada hasta que el operador lo autorice expresamente"
+      ],
       "subject_target": "Personas que alertan a los servicios de rescate",
       "scope_categories": [
         "Teléfono 112",
@@ -505,7 +539,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Criterio de discriminación médica de urgencia por signos vitales con inversión paradójica de atención ('atender en primer lugar a los inconscientes o que no respiran antes que a las víctimas que gritan... puesto que gritar demuestra que están conscientes y respiran').",
       "deontic_modality": "ORDEN DE PRIORIDAD ASISTENCIAL DE EMERGENCIAS",
-      "modality_marker": "debe realizar evaluación rápida, se debe atender en primer lugar a los inconscientes antes que a los que gritan",
+      "modality_markers": [
+        "debe realizar una evaluación rápida",
+        "se debe atender en primer lugar a los heridos inconscientes",
+        "antes que a las víctimas que gritan, chillan o lloran"
+      ],
       "subject_target": "Primeros auxiliadores ante múltiples víctimas",
       "scope_categories": [
         "Triaje de heridos",
@@ -555,7 +593,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Interdicción general taxativa de movilización traumatológica con cláusula excepcional restrictiva de peligro vital ('está terminantemente prohibido mover o sacar a los heridos... Únicamente se admite como excepción cuando concurra un peligro inminente para su vida').",
       "deontic_modality": "PROHIBICIÓN TAXATIVA DE EXTRACCIÓN CON EXCEPCIÓN DE RIESGO VITAL",
-      "modality_marker": "está terminantemente prohibido mover o sacar a los heridos, únicamente se admite como excepción ante peligro inminente",
+      "modality_markers": [
+        "está terminantemente prohibido mover, cambiar de postura o sacar a los heridos",
+        "debiendo permanecer inmovilizados",
+        "Únicamente se admite como excepción extraordinaria",
+        "cuando concurra un peligro inminente y cierto para su vida"
+      ],
       "subject_target": "Auxiliadores no profesionales en el lugar del siniestro",
       "scope_categories": [
         "Prohibición de mover al herido",
@@ -655,7 +698,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Interdicción gastroentérica y farmacológica absoluta con justificación de riesgo de asfixia y bloqueo quirúrgico ('Queda terminantemente prohibido dar de comer, suministrar agua... o administrar medicamentos... puede provocar broncoaspiración e impedir una intervención quirúrgica').",
       "deontic_modality": "PROHIBICIÓN TAXATIVA DE INGESTIÓN Y MEDICACIÓN",
-      "modality_marker": "queda terminantemente prohibido dar de comer, suministrar agua o administrar medicamentos",
+      "modality_markers": [
+        "Queda terminantemente prohibido dar de comer",
+        "impedir una intervención quirúrgica de urgencia"
+      ],
       "subject_target": "Auxiliadores ante heridos con traumatismos o shock",
       "scope_categories": [
         "No dar agua ni comida",
@@ -851,7 +897,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Procedimiento biomecánico de desobstrucción faríngea anatómica ('En persona inconsciente la lengua cae hacia atrás obstruyendo... Para abrir la vía aérea se debe realizar la maniobra frente-mentón: mano en la frente... dedos bajo la barbilla elevando el mentón').",
       "deontic_modality": "TÉCNICA PRECEPTIVA DE DESOBSTRUCCIÓN DE VÍA AÉREA",
-      "modality_marker": "se debe realizar la maniobra frente-mentón, logrando hiperextensión moderada",
+      "modality_markers": [
+        "Para abrir la vía aérea de forma inmediata",
+        "se debe realizar la maniobra frente-mentón"
+      ],
       "subject_target": "Auxiliadores ante heridos que no responden",
       "scope_categories": [
         "Maniobra frente-mentón",
@@ -899,7 +948,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Protocolo sensorial trimodal con límite temporal estricto de diagnóstico ('se debe comprobar si respira utilizando la regla Ver, Oír y Sentir durante un máximo de diez segundos: Ver el pecho... Oír ruidos... Sentir el aire en la mejilla...').",
       "deontic_modality": "OBLIGACIÓN DIAGNÓSTICA SENSORIAL TEMPORIZADA",
-      "modality_marker": "se debe comprobar durante un máximo de diez segundos, se considerará en paro respiratorio",
+      "modality_markers": [
+        "se debe comprobar si la víctima respira con normalidad",
+        "durante un máximo de diez segundos",
+        "se considerará en paro respiratorio"
+      ],
       "subject_target": "Auxiliadores evaluando la respiración de una víctima inconsciente",
       "scope_categories": [
         "Ver, Oír y Sentir",
@@ -996,7 +1049,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Protocolo cuantitativo universal de soporte vital básico en ratio fija ('se debe iniciar de inmediato la RCP... pauta universal de 30 compresiones torácicas seguidas de 2 insuflaciones (30:2) a un ritmo de 100 a 120 por minuto').",
       "deontic_modality": "OBLIGACIÓN CRÍTICA VITAL EN PAUTA NUMÉRICA ESTRICTA",
-      "modality_marker": "se debe iniciar de inmediato la RCP, pauta universal de 30 compresiones y 2 insuflaciones",
+      "modality_markers": [
+        "se debe iniciar de inmediato la Reanimación Cardiopulmonar (RCP)",
+        "30 compresiones torácicas seguidas de 2 insuflaciones de rescate",
+        "entre 100 y 120 compresiones por minuto"
+      ],
       "subject_target": "Auxiliadores ante víctimas en parada cardiorrespiratoria",
       "scope_categories": [
         "Reanimación Cardiopulmonar (RCP)",
@@ -1046,7 +1103,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Prescripción biomecánica cinemática precisa con cotas de profundidad y descompresión ('debe estar sobre superficie dura... brazos completamente rectos y perpendiculares... descender el esternón entre 5 y 6 centímetros, permitiendo que se reexpanda por completo').",
       "deontic_modality": "TÉCNICA PRECEPTIVA BIOMECÁNICA DE COMPRESIÓN",
-      "modality_marker": "debe estar tendida sobre superficie dura, presiona con brazos rectos, haciendo descender 5 a 6 cm",
+      "modality_markers": [
+        "debe estar tendida boca arriba sobre una superficie dura y plana",
+        "haciendo descender el esternón entre 5 y 6 centímetros",
+        "sin despegar las manos"
+      ],
       "subject_target": "Personas que realizan el masaje cardíaco externo",
       "scope_categories": [
         "Técnica de RCP",
@@ -1147,7 +1208,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Prescripción de automatismo técnico con mandato de aislamiento eléctrico perimetral ('basta encender el equipo, colocar los parches sobre el pecho y seguir sus instrucciones de voz, asegurándose de que NADIE toque al herido durante el análisis o la descarga').",
       "deontic_modality": "OBLIGACIÓN TÉCNICA DE SEGUIMIENTO Y SEGURIDAD ELÉCTRICA",
-      "modality_marker": "basta encender y seguir sus instrucciones sonoras, asegurándose de que nadie toque al herido",
+      "modality_markers": [
+        "basta encender el equipo",
+        "seguir escrupulosamente sus instrucciones sonoras de voz",
+        "asegurándose de que NADIE toque al herido"
+      ],
       "subject_target": "Cualquier persona que socorre utilizando un DESA público",
       "scope_categories": [
         "Desfibrilador DESA",
@@ -1197,7 +1262,13 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Técnica hemostática de primera línea con prohibición de desbridamiento de coágulos ('La medida prioritaria es la PRESIÓN DIRECTA... presionar firmemente al menos diez minutos... Si se empapa jamás se debe retirar, colocando sucesivas gasas sobre la primera').",
       "deontic_modality": "TÉCNICA HEMOSTÁTICA OBLIGATORIA DE PRIMERA ELECCIÓN",
-      "modality_marker": "la medida prioritaria es la presión directa, jamás se debe retirar el primer apósito",
+      "modality_markers": [
+        "La medida prioritaria, más eficaz y de primera elección",
+        "es la PRESIÓN DIRECTA sobre el punto sangrante",
+        "durante al menos diez minutos seguidos",
+        "jamás se debe retirar",
+        "debiendo colocarse sucesivas gasas limpias"
+      ],
       "subject_target": "Auxiliadores ante heridas sangrantes abiertas",
       "scope_categories": [
         "Presión directa sobre la herida",
@@ -1248,7 +1319,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Protocolo restrictivo excepcional de contención isquémica irreversible con deberes formales de registro temporal y no ocultamiento ('El torniquete es de ÚLTIMO RECURSO en amputaciones o cuando fracase la presión... anotar la hora exacta en la frente, dejar al descubierto y NUNCA aflojarlo').",
       "deontic_modality": "TÉCNICA EXCEPCIONAL CON REGLAS DE REGISTRO ESTRICTAS",
-      "modality_marker": "es medida de último recurso, anotar obligatoriamente la hora exacta, nunca aflojarlo",
+      "modality_markers": [
+        "es una medida extrema, peligrosa y de ÚLTIMO RECURSO",
+        "solo debe aplicarse en situaciones catastróficas",
+        "anotar obligatoriamente la HORA EXACTA",
+        "NUNCA aflojarlo una vez colocado"
+      ],
       "subject_target": "Auxiliadores ante hemorragias masivas incontrolables",
       "scope_categories": [
         "Torniquete (último recurso)",
@@ -1298,7 +1374,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Reglas disyuntivas posturales según el orificio anatómico con interdicción expresa de taponamiento craneal ('En hemorragias por el oído PROHIBIDO taponar, colocar en PLS sobre el oído que sangra... En hemorragias nasales cabeza hacia DELANTE, nunca hacia atrás').",
       "deontic_modality": "PROHIBICIÓN TAXATIVA DE TAPONAMIENTO AUDITIVO Y REGLA POSTURAL NASAL",
-      "modality_marker": "terminantemente prohibido taponar el oído, cabeza ligeramente hacia delante nunca hacia atrás",
+      "modality_markers": [
+        "está terminantemente PROHIBIDO taponar el oído",
+        "inclinando la cabeza ligeramente hacia DELANTE, nunca hacia atrás"
+      ],
       "subject_target": "Auxiliadores ante traumatismos craneoencefálicos o faciales",
       "scope_categories": [
         "Otorragia (no taponar)",
@@ -1347,7 +1426,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Cuadro sintomático de colapso hemodinámico con protocolo postural compensatorio gravitacional ('presenta palidez, piel fría, pulso débil... colocar en posición antishock tumbado boca arriba con las piernas elevadas, abrigarlo y no darle de beber').",
       "deontic_modality": "OBLIGACIÓN POSTURAL Y TÉRMICA TERAPÉUTICA",
-      "modality_marker": "se debe colocar en posición antishock con las piernas elevadas, abrigarlo, no darle nunca de beber",
+      "modality_markers": [
+        "se debe colocar al herido en posición antishock (Trendelenburg)",
+        "con las piernas elevadas unos 30-45 cm",
+        "no darle nunca de beber"
+      ],
       "subject_target": "Víctimas con signos de colapso periférico",
       "scope_categories": [
         "Shock hipovolémico",
@@ -1397,7 +1480,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Presunción clínica sistemática de riesgo espinal con mandato de inmovilización axial rígida ('debe sospecharse siempre lesión en columna... La regla básica es mantener inmóvil el eje cabeza-cuello-tronco formando un bloque rígido alineado').",
       "deontic_modality": "PRINCIPIO DE PRECAUCIÓN AXIAL Y BLOQUEO CINÉTICO",
-      "modality_marker": "debe sospecharse siempre lesión de columna, la regla básica es mantener inmóvil el eje",
+      "modality_markers": [
+        "debe sospecharse siempre una lesión en la columna vertebral",
+        "La regla básica es mantener inmóvil el eje cabeza-cuello-tronco",
+        "evitando cualquier flexión"
+      ],
       "subject_target": "Auxiliadores ante politraumatizados graves",
       "scope_categories": [
         "Lesión de columna",
@@ -1496,7 +1583,13 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Protocolo terapéutico térmico con catálogo taxativo de interdicciones iatrogénicas ('enfriar inmediatamente con agua limpia 10-15 minutos... PROHIBIDO aplicar pomadas... jamás pinchar ampollas... no despegar ropa adherida... cubrir con gasas húmedas').",
       "deontic_modality": "OBLIGACIÓN TERAPÉUTICA TÉRMICA Y PROHIBICIONES TAXATIVAS",
-      "modality_marker": "se debe enfriar con agua limpia, está terminantemente prohibido aplicar pomadas, jamás pinchar ampollas",
+      "modality_markers": [
+        "Se debe enfriar inmediatamente la zona quemada",
+        "durante un período de diez a quince minutos continuados",
+        "Está terminantemente PROHIBIDO aplicar pomadas",
+        "Jamás se deben pinchar ni romper las ampollas",
+        "No se debe despegar la ropa"
+      ],
       "subject_target": "Auxiliadores atendiendo a heridos por fuego o fricción",
       "scope_categories": [
         "Quemaduras",
@@ -1549,7 +1642,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Interdicción de reducción ortopédica extrahospitalaria con mandato de fijación bivalente articular ('está terminantemente prohibido intentar recolocar los huesos... inmovilizar abarcando articulación anterior y posterior... en abiertas no empujar el hueso, cubrir con gasas').",
       "deontic_modality": "PROHIBICIÓN TAXATIVA DE REDUCCIÓN Y OBLIGACIÓN DE INMOVILIZACIÓN BIARTICULAR",
-      "modality_marker": "terminantemente prohibido intentar recolocar, se debe inmovilizar la articulación anterior y posterior",
+      "modality_markers": [
+        "terminantemente prohibido intentar recolocar",
+        "Se debe inmovilizar el miembro afectado",
+        "no se debe presionar sobre el hueso saliente ni empujarlo al interior",
+        "se cubrirá la herida con gasas estériles húmedas"
+      ],
       "subject_target": "Auxiliadores ante traumatismos óseos en carretera",
       "scope_categories": [
         "Fracturas",
@@ -1600,7 +1698,13 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Delimitación técnico-reglamentaria disyuntiva entre voluntariedad aconsejada e imperatividad selectiva por categoría vehicular ('NO es obligatorio por ley en turismos particulares, aunque sí altamente aconsejable... extintor no obligatorio en turismos, siendo obligatorio en mercancías y viajeros').",
       "deontic_modality": "CARÁCTER RECOMENDATORIO Y EXENCIÓN LEGAL EN TURISMOS",
-      "modality_marker": "no es obligatorio por ley en turismos particulares, altamente aconsejable, obligatorio en mercancías y transporte",
+      "modality_markers": [
+        "NO es obligatorio por ley",
+        "altamente aconsejable",
+        "no es obligatorio en turismos de uso privado",
+        "siendo obligatorio únicamente en vehículos de transporte de mercancías",
+        "vehículos mixtos y transporte colectivo de viajeros"
+      ],
       "subject_target": "Conductores y titulares de turismos de uso privado en España",
       "scope_categories": [
         "Botiquín no obligatorio en turismos",
@@ -1750,7 +1854,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Interdicción de tracción forzada con mandato de liberación de ataduras mecánicas y espera de medios pesados ('debe abstenerse de tirar violentamente... liberar el cinturón cortándolo si está bloqueado asegurando que el cuerpo no caiga y esperar a los equipos de excarcelación').",
       "deontic_modality": "PROHIBICIÓN DE TRACCIÓN Y DEBER DE LIBERACIÓN PASIVA",
-      "modality_marker": "debe abstenerse de tirar violentamente, liberar el cinturón cortándolo, esperar a los equipos",
+      "modality_markers": [
+        "debe abstenerse de tirar violentamente",
+        "Se debe aflojar la ropa que oprima",
+        "liberar el cinturón de seguridad",
+        "esperar a los equipos de excarcelación de bomberos"
+      ],
       "subject_target": "Auxiliadores ante vehículos deformados con atrapados",
       "scope_categories": [
         "Heridos atrapados",
@@ -1850,7 +1959,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Regulación documental convencional de siniestros sin víctimas con plazo de remisión perentorio ('deben cumplimentar la DAA... firmarlo de mutuo acuerdo, debiendo remitirse a las compañías en el plazo máximo de siete días').",
       "deontic_modality": "OBLIGACIÓN CONVENCIONAL DE TRAMITACIÓN EN PLAZO",
-      "modality_marker": "deben cumplimentar la Declaración Amistosa, debiendo remitirse en el plazo máximo de siete días",
+      "modality_markers": [
+        "deben cumplimentar la Declaración Amistosa de Accidente",
+        "debiendo remitirse a las respectivas compañías de seguros",
+        "en el plazo máximo de siete días naturales"
+      ],
       "subject_target": "Conductores implicados en colisiones con solo daños materiales",
       "scope_categories": [
         "Parte amistoso (DAA)",

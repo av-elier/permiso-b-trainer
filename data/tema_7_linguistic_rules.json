@@ -246,7 +246,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Estructura prescriptiva locativa estricta con antítesis operativa ('deberá cerciorarse al principio... deteniéndose al inicio... para luego acelerar... al final').",
       "deontic_modality": "OBLIGACIÓN TAXATIVA DE GESTIÓN TÉCNICA DEL ESPACIO",
-      "modality_marker": "deberá cerciorarse al principio, deteniéndose al inicio si fuera necesario",
+      "modality_markers": [
+        "deberá cerciorarse al principio de dicho carril",
+        "deteniéndose al inicio del mismo si fuera necesario"
+      ],
       "subject_target": "Conductor que utiliza un carril de aceleración",
       "scope_categories": [
         "Carril de aceleración",
@@ -390,7 +393,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Prescripción de posicionamiento geométrico extremo y economía temporal ('situará su vehículo lo más ceñido posible al borde derecho... en el menor espacio y tiempo').",
       "deontic_modality": "OBLIGACIÓN DE POSICIONAMIENTO GEOMÉTRICO PREVENTIVO",
-      "modality_marker": "advertirá su propósito, situará lo más ceñido posible",
+      "modality_markers": [
+        "advertirá su propósito con suficiente antelación",
+        "lo más ceñido posible al borde derecho de la calzada"
+      ],
       "subject_target": "Conductor que realiza un giro a la derecha",
       "scope_categories": [
         "Cambio de dirección",
@@ -725,7 +731,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Regla prohibitiva general con delimitación binaria cerrada de supuestos excepcionales ('Como norma general se prohíbe... Por excepción, se permite únicamente en dos supuestos...').",
       "deontic_modality": "PROHIBICIÓN GENERAL CON EXCEPCIÓN TAXATIVA BINARIA",
-      "modality_marker": "se prohíbe, por excepción se permite únicamente",
+      "modality_markers": [
+        "se prohíbe circular marcha atrás",
+        "Por excepción, se permite únicamente",
+        "fondo de saco sin salida",
+        "maniobra complementaria de la parada"
+      ],
       "subject_target": "Todos los conductores de vehículos a motor y ciclomotores",
       "scope_categories": [
         "Marcha atrás",
@@ -773,7 +784,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Permisión excepcional por causa de imposibilidad material sin limitación métrica ('podrá efectuarse con el recorrido indispensable... no existiendo limitación... e incluso pudiendo invadir un cruce').",
       "deontic_modality": "PERMISIÓN EXCEPCIONAL EXTENDIDA POR IMPOSIBILIDAD",
-      "modality_marker": "podrá efectuarse, no existiendo limitación, pudiendo invadir",
+      "modality_markers": [
+        "podrá efectuarse",
+        "con el recorrido indispensable",
+        "no existiendo en este caso limitación de distancia",
+        "pudiendo invadir un cruce de vías"
+      ],
       "subject_target": "Vehículo bloqueado en callejón o vía sin salida",
       "scope_categories": [
         "Calle sin salida",
@@ -870,7 +886,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Interdicción universal absoluta sin excepción de lugar ni pretexto ('está terminantemente prohibida... bajo cualquier circunstancia... incluso en sus arcenes... o cuando haya sobrepasado una salida').",
       "deontic_modality": "PROHIBICIÓN ABSOLUTA IMPERATIVA",
-      "modality_marker": "está terminantemente prohibida bajo cualquier circunstancia",
+      "modality_markers": [
+        "marcha atrás",
+        "está terminantemente prohibida en autopistas y autovías bajo cualquier circunstancia o pretexto"
+      ],
       "subject_target": "Todos los conductores en autopistas y autovías",
       "scope_categories": [
         "Autopistas",
@@ -1012,7 +1031,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Regla imperativa general coordinada con excepción tasada de tres cláusulas ('debe efectuarse por la izquierda. Por excepción, se permite por la derecha en tres únicos casos...').",
       "deontic_modality": "OBLIGACIÓN GENERAL CON EXCEPCIONES TASADAS PERMISIVAS",
-      "modality_marker": "debe efectuarse por la izquierda, por excepción se permite",
+      "modality_markers": [
+        "debe efectuarse por la izquierda",
+        "Por excepción, se permite adelantar por la derecha en tres únicos casos"
+      ],
       "subject_target": "Conductores que adelantan",
       "scope_categories": [
         "Adelantamiento por la derecha",
@@ -1108,7 +1130,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Mandato de ejecución dinámica y reingreso pacífico ('deberá circular a velocidad notoriamente superior... y deberá reintegrarse de modo gradual... sin obligar a otros a modificar su trayectoria').",
       "deontic_modality": "OBLIGACIÓN DE CELERIDAD DIFERENCIAL Y REINGRESO NO LESIVO",
-      "modality_marker": "deberá circular a velocidad notoriamente superior, deberá reintegrarse de modo gradual",
+      "modality_markers": [
+        "deberá circular a una velocidad notoriamente superior",
+        "deberá reintegrarse a su carril de modo gradual"
+      ],
       "subject_target": "Conductor en fase de ejecución del adelantamiento",
       "scope_categories": [
         "Ejecución de adelantamiento",
@@ -1156,7 +1181,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Obligación de distanciamiento métrico mínimo con usuarios frágiles ('estará obligado a guardar una separación lateral no inferior a 1,50 metros, ocupando parte o totalidad del carril contiguo').",
       "deontic_modality": "OBLIGACIÓN TAXATIVA DE DISTANCIA MÉTRICA MÍNIMA DE SEGURIDAD",
-      "modality_marker": "estará obligado a guardar separación no inferior a 1,50 metros",
+      "modality_markers": [
+        "Al adelantar fuera de poblado a peatones",
+        "estará obligado a guardar una separación lateral",
+        "no inferior a 1,50 metros"
+      ],
       "subject_target": "Todos los conductores que rebasan usuarios vulnerables fuera de poblado",
       "scope_categories": [
         "Ciclistas",
@@ -1298,7 +1327,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Mandato diferencial urbano entre régimen métrico fijo para dos ruedas y régimen proporcional para los demás ('a ciclos... no inferior a 1,50 metros; a otros... proporcional a la velocidad y anchura').",
       "deontic_modality": "OBLIGACIÓN DUAL: MÉTRICA FIJA PARA CICLOS Y PROPORCIONAL GENERAL",
-      "modality_marker": "deberán mantener siempre no inferior a 1,50 metros, la separación será proporcional",
+      "modality_markers": [
+        "deberán mantener siempre una separación lateral de seguridad",
+        "no inferior a 1,50 metros",
+        "la separación será proporcional a la velocidad"
+      ],
       "subject_target": "Conductores en vías urbanas",
       "scope_categories": [
         "Poblado",
@@ -1395,7 +1428,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Obligación de contención geométrica y prohibición de aceleración competitiva ('estará obligado a ceñirse al borde derecho... Se prohíbe terminantemente aumentar la velocidad... debiendo reducir si se produce peligro').",
       "deontic_modality": "OBLIGACIÓN DE FACILITACIÓN Y PROHIBICIÓN DE RESISTENCIA ACTIVA",
-      "modality_marker": "estará obligado a ceñirse, se prohíbe terminantemente aumentar la velocidad",
+      "modality_markers": [
+        "estará obligado a ceñirse al borde derecho de la calzada",
+        "Se prohíbe terminantemente",
+        "aumentar la velocidad",
+        "debiendo reducir su velocidad"
+      ],
       "subject_target": "Conductor del vehículo que es objeto de adelantamiento",
       "scope_categories": [
         "Vehículo adelantado",
@@ -1444,7 +1482,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Prescripción de desvío facultativo y protocolo gestual de habilitación de paso ('deberán aminorar... o apartarse al arcén... indicarán la posibilidad mediante intermitente derecho o moviendo el brazo de atrás adelante').",
       "deontic_modality": "OBLIGACIÓN DE APARTAMIENTO Y PROTOCOLO DE SEÑALIZACIÓN COLABORATIVA",
-      "modality_marker": "deberán aminorar o apartarse, indicarán la posibilidad",
+      "modality_markers": [
+        "deberán aminorar su marcha o apartarse al arcén transitable",
+        "indicarán la posibilidad al vehículo que les sigue"
+      ],
       "subject_target": "Conductores de camiones pesados y vehículos lentos/largos",
       "scope_categories": [
         "Vehículos pesados",
@@ -1492,7 +1533,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Interdicción de visibilidad deficiente con salvedad técnica de carriles múltiples en el mismo sentido ('a no ser que los dos sentidos estén delimitados... sin invadir la zona reservada al sentido contrario').",
       "deontic_modality": "PROHIBICIÓN CON SALVEDAD DE NO INVASIÓN FRONTAL",
-      "modality_marker": "se prohíbe adelantar, a no ser que pueda efectuarse sin invadir",
+      "modality_markers": [
+        "Se prohíbe adelantar",
+        "en las curvas y cambios de rasante de visibilidad reducida",
+        "donde la visibilidad no sea suficiente",
+        "a no ser que"
+      ],
       "subject_target": "Todos los conductores en tramos sin visibilidad",
       "scope_categories": [
         "Curvas sin visibilidad",
@@ -1540,7 +1586,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Prohibición de zona vulnerable con excepciones tasadas de velocidad ultra-lenta o dimensiones reducidas ('no será aplicable... a velocidad suficientemente reducida que permita detenerse en el acto; ni... a vehículos de dos ruedas').",
       "deontic_modality": "PROHIBICIÓN CON EXCEPCIONES TÉCNICAS ESPECÍFICAS",
-      "modality_marker": "se prohíbe adelantar, no será aplicable dicha prohibición cuando",
+      "modality_markers": [
+        "Se prohíbe adelantar",
+        "en pasos para peatones señalizados",
+        "pasos a nivel y sus proximidades",
+        "no será aplicable la prohibición en pasos para peatones"
+      ],
       "subject_target": "Todos los conductores ante pasos de peatones o vías férreas",
       "scope_categories": [
         "Pasos de peatones",
@@ -1588,7 +1639,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Interdicción de intersección con cuádruple excepción legal taxativa ('Se prohíbe en las intersecciones... salvo en cuatro supuestos: glorietas... por la derecha... calzada con prioridad R-3... vehículos de dos ruedas').",
       "deontic_modality": "PROHIBICIÓN GENERAL CON CUATRO EXCEPCIONES TASADAS",
-      "modality_marker": "se prohíbe adelantar en las intersecciones, salvo cuando",
+      "modality_markers": [
+        "Se prohíbe adelantar",
+        "en las intersecciones y sus proximidades",
+        "salvo en cuatro supuestos exclusivos",
+        "el adelantamiento deba efectuarse por la derecha"
+      ],
       "subject_target": "Todos los conductores que se aproximan a un cruce",
       "scope_categories": [
         "Intersecciones",
@@ -1637,7 +1693,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Tripartición conceptual con criterios temporales y de presencia física ('La parada es... inferior a 2 minutos sin abandonarlo; El estacionamiento es... superior a 2 minutos o abandonándolo; La detención es involuntaria...').",
       "deontic_modality": "DEFINICIÓN NORMATIVA TRIPARTITA TAXATIVA",
-      "modality_marker": "es la inmovilización voluntaria, sin que pueda abandonarlo",
+      "modality_markers": [
+        "inferior a dos minutos",
+        "sin que el conductor pueda abandonarlo",
+        "igual o superior a dos minutos",
+        "inmovilización involuntaria"
+      ],
       "subject_target": "Todos los usuarios de vehículos",
       "scope_categories": [
         "Parada",
@@ -1685,7 +1746,13 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Régimen locativo disyuntivo interurbano/urbano con reserva espacial métrica ('interurbanas: fuera de la calzada y del arcén transitable en lado derecho... urbanas: doble sentido lado derecho, sentido único ambos lados... dejando al menos 3 metros libres').",
       "deontic_modality": "OBLIGACIÓN GEOMÉTRICA DE EMPLAZAMIENTO",
-      "modality_marker": "deberán realizarse siempre fuera de la calzada, dejando al menos 3 metros libres",
+      "modality_markers": [
+        "vías interurbanas",
+        "deberán realizarse siempre fuera de la calzada",
+        "únicamente en el lado derecho",
+        "cualquiera de los dos lados",
+        "dejando siempre al menos 3 metros libres"
+      ],
       "subject_target": "Conductores que estacionan o paran",
       "scope_categories": [
         "Vías interurbanas",
@@ -1782,7 +1849,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Protocolo de seguridad activa de emergencia con veto de permanencia sobre el asfalto ('colocará el dispositivo V-16... ocupantes abandonarán únicamente si existe lugar seguro... se prohíbe terminantemente rellenar el parte en la calzada').",
       "deontic_modality": "OBLIGACIÓN DE PROTECCIÓN TECNOLÓGICA Y PROHIBICIÓN DE EXPOSICIÓN PEATONAL",
-      "modality_marker": "colocará el dispositivo V-16, se prohíbe terminantemente rellenar el parte",
+      "modality_markers": [
+        "el conductor colocará",
+        "dispositivo de preseñalización de peligro V-16",
+        "deberán abandonar el vehículo únicamente si existe un lugar seguro",
+        "se prohíbe terminantemente rellenar el parte de accidente"
+      ],
       "subject_target": "Ocupantes de vehículos accidentados o averiados",
       "scope_categories": [
         "Dispositivo V-16",

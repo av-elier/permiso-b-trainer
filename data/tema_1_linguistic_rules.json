@@ -1053,7 +1053,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Sujeto con subordinada adjetiva modal de necesidad ('Todo conductor que se vea obligado a permanecer...') + circunstancial de lugar ('en el interior de un túnel...') y de tiempo con umbral ('por un período superior a dos minutos') + mandato ('deberá interrumpir el funcionamiento del motor...') con límite temporal ('hasta que pueda...') y gerundio simultáneo de obligación accesoria ('conservando encendido el alumbrado de posición')",
       "deontic_modality": "OBLIGATION",
-      "modality_marker": "Deberá interrumpir el motor ... conservando encendido",
+      "modality_markers": [
+        "superior a dos minutos",
+        "deberá interrumpir el funcionamiento del motor",
+        "conservando encendido el alumbrado de posición"
+      ],
       "subject_target": "El conductor detenido en túnel o paso inferior",
       "scope_categories": [
         "Atascos o retenciones en túneles y recintos cerrados"
@@ -1544,7 +1548,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Pasiva refleja de prohibición ('Se prohíbe la utilización...') con temporal ('durante la conducción') y cláusula restrictiva de excepción en subjuntivo ('excepto cuando el desarrollo... tenga lugar sin emplear las manos ni usar cascos, auriculares...')",
       "deontic_modality": "PROHIBITION WITH HANDS-FREE EXCEPTION",
-      "modality_marker": "Se prohíbe ... excepto cuando tenga lugar sin emplear las manos",
+      "modality_markers": [
+        "Se prohíbe la utilización durante la conducción",
+        "excepto cuando",
+        "sin emplear las manos ni usar cascos, auriculares o instrumentos similares"
+      ],
       "subject_target": "El conductor en movimiento o detenido en semáforo/atasco",
       "scope_categories": [
         "Teléfonos inteligentes, tabletas, emisoras"

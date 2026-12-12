@@ -974,7 +974,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Oración modal mixta con permisión condicional exclusiva del carril intermedio y prohibición absoluta del carril opuesto.",
       "deontic_modality": "PROHIBICIÓN RADICAL Y PERMISIÓN EXCLUSIVA SUBORDINADA",
-      "modality_marker": "se utilizará exclusivamente para, terminantemente prohibido circular por el carril más a la izquierda",
+      "modality_markers": [
+        "EXCLUSIVAMENTE para adelantar y cambiar de dirección a la izquierda",
+        "TERMINANTEMENTE PROHIBIDO circular por el carril situado más a la izquierda"
+      ],
       "subject_target": "Todos los conductores en calzadas de tres carriles compartidos",
       "scope_categories": [
         "Sección especial de tres carriles",
@@ -1068,7 +1071,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Prescripción limitativa dirigida a vehículos pesados y largos con doble umbral técnico (MMA > 3.500 kg o longitud > 7 metros) y clausura del carril izquierdo.",
       "deontic_modality": "PROHIBICIÓN TAXATIVA POR CONDICIÓN TÉCNICA",
-      "modality_marker": "deben circular por la derecha y sólo pueden usar el inmediato, quedándoles prohibido el tercer carril",
+      "modality_markers": [
+        "Fuera de poblado",
+        "superior a 3.500 kg",
+        "deben circular por la derecha y sólo pueden usar el carril contiguo",
+        "quedándoles prohibido el tercer carril y sucesivos"
+      ],
       "subject_target": "Camiones > 3.500 kg, vehículos especiales pesados y conjuntos de vehículos > 7 metros",
       "scope_categories": [
         "Limitaciones específicas de carril",
@@ -1163,7 +1171,10 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Definición señalética descriptiva con mandato prescriptivo de alumbrado sin excepción horaria ('tanto de día como de noche').",
       "deontic_modality": "OBLIGACIÓN INSTRUMENTAL DE ALUMBRADO INDEPENDIENTE DE LA HORA",
-      "modality_marker": "delimitado por marcas dobles discontinuas, obligados a llevar encendida la luz de cruce tanto de día como de noche",
+      "modality_markers": [
+        "están obligados a llevar encendida la luz de corto alcance o cruce",
+        "tanto de día como de noche"
+      ],
       "subject_target": "Todos los conductores autorizados que circulen por carril reversible",
       "scope_categories": [
         "Carriles especiales",
@@ -1211,7 +1222,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Periodo tripartito taxativo de interpretación semiótica de señales luminosas de carril.",
       "deontic_modality": "PROHIBICIÓN / AUTORIZACIÓN / OBLIGACIÓN DE INCORPORACIÓN",
-      "modality_marker": "luz roja en aspa prohíbe y obliga a abandonar, luz verde autoriza, flecha oblicua indica la obligación",
+      "modality_markers": [
+        "prohíbe ocupar el carril y obliga a abandonarlo de inmediato",
+        "autoriza a circular por él",
+        "indica la obligación de incorporarse"
+      ],
       "subject_target": "Conductores que se aproximan o circulan bajo pórticos de carril",
       "scope_categories": [
         "Señalización luminosa de carril",
@@ -1307,7 +1322,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Definición limitativa tripartita condicionada por fin del vehículo, tonelaje (MMA <= 3.500 kg) y umbral cuantitativo de ocupación.",
       "deontic_modality": "DEFINICIÓN HABILITANTE CON CONDICIONANTES ACUMULATIVOS",
-      "modality_marker": "destinado exclusivamente, con MMA no superior a 3.500 kg, ocupados por el número mínimo",
+      "modality_markers": [
+        "destinado exclusivamente",
+        "no superior a 3.500 kg",
+        "el número mínimo de personas"
+      ],
       "subject_target": "Usuarios de automóviles de transporte de personas",
       "scope_categories": [
         "Carriles especiales",
@@ -1356,7 +1375,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Doble regla simétrica de admisión numerus clausus y prohibición expresa de composiciones con remolque e industriales.",
       "deontic_modality": "AUTORIZACIÓN RESTRINGIDA Y PROHIBICIÓN FORMAL TAXATIVA",
-      "modality_marker": "puede ser utilizado exclusivamente por, está expresamente prohibido al resto, incluidos turismos con remolque",
+      "modality_markers": [
+        "puede ser utilizado exclusivamente",
+        "está expresamente prohibido al resto de vehículos",
+        "incluyendo turismos con remolque"
+      ],
       "subject_target": "Todos los conductores",
       "scope_categories": [
         "Condiciones de admisión en carril VAO",
@@ -1451,7 +1474,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Estructura preceptiva escalonada con umbral cinemático mínimo condicionante para los carriles de la izquierda.",
       "deontic_modality": "FACULTAD CONDICIONADA A VELOCIDAD MÍNIMA OBLIGATORIA",
-      "modality_marker": "sólo podrán ser utilizados por aquellos que circulen a velocidad igual o superior, debiendo volver a la derecha",
+      "modality_markers": [
+        "sólo podrán ser utilizados por aquellos que circulen",
+        "una velocidad igual o superior a la indicada en la señal",
+        "debiendo volver a la derecha"
+      ],
       "subject_target": "Todos los conductores en pendientes ascendentes señalizadas",
       "scope_categories": [
         "Señal S-50",
@@ -1499,7 +1526,13 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Prohibición general con habilitación modal estricta para giros laterales y prohibición taxativa de parada, estacionamiento y adelantamiento.",
       "deontic_modality": "PROHIBICIÓN CON PERMISIÓN RESTRINGIDA SUBORDINADA",
-      "modality_marker": "reservado exclusivamente, únicamente para maniobras que no sean parar, estacionar, adelantar o cambiar de sentido",
+      "modality_markers": [
+        "reservado exclusivamente",
+        "cuando la línea delimitadora sea discontinua",
+        "únicamente para maniobras de cambio de dirección",
+        "tajantemente prohibido",
+        "cediendo siempre el paso"
+      ],
       "subject_target": "Conductores ordinarios frente al transporte público colectivo",
       "scope_categories": [
         "Carril reservado para autobús",
@@ -1643,7 +1676,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Conjunto imperativo cumulativo con prescripción de luces, banda de velocidad vinculante (60-80 km/h) e interdicción de maniobras laterales.",
       "deontic_modality": "OBLIGACIÓN TRIPLE CUMULATIVA CON PROHIBICIÓN DE ADELANTAR",
-      "modality_marker": "deben llevar encendida la luz de cruce día y noche, circular entre 60 y 80 km/h, tienen prohibido desplazarse lateralmente",
+      "modality_markers": [
+        "luz de cruce o corto alcance día y noche",
+        "60 km/h (mínima) y 80 km/h (máxima)",
+        "tienen prohibido desplazarse lateralmente o adelantar"
+      ],
       "subject_target": "Usuarios que circulan por carril en sentido contrario al habitual",
       "scope_categories": [
         "Régimen de circulación en sentido contrario",
@@ -1691,7 +1728,11 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Prescripción simétrica de seguridad preventiva impuesta al flujo ordinario contiguo con condicionante de carril único.",
       "deontic_modality": "OBLIGACIÓN CONDICIONAL DE ALUMBRADO Y VELOCIDAD",
-      "modality_marker": "deben llevar encendida la luz de cruce día y noche, si disponen de un solo carril... velocidad máxima 80 y mínima 60",
+      "modality_markers": [
+        "deben llevar encendida la luz de cruce día y noche",
+        "si disponen de un solo carril",
+        "un máximo de 80 km/h y un mínimo de 60 km/h"
+      ],
       "subject_target": "Conductores que marchan en el sentido normal en el carril contiguo",
       "scope_categories": [
         "Seguridad pasiva en carriles limítrofes",
@@ -1786,7 +1827,12 @@
     "linguistic_breakdown": {
       "syntax_pattern": "Mandato biforcado condicionado al criterio de perturbación grave de la circulación ('perturbando gravemente la circulación').",
       "deontic_modality": "OBLIGACIÓN DISYUNTIVA CONDICIONADA A PERTURBACIÓN GRAVE",
-      "modality_marker": "perturbando gravemente la circulación deberá circular por el arcén, si no perturba gravemente... por la calzada",
+      "modality_markers": [
+        "perturbando gravemente la circulación",
+        "deberá circular por el arcén derecho",
+        "si no perturba gravemente",
+        "deberá continuar por la calzada"
+      ],
       "subject_target": "Conductores de turismos y vehículos ligeros en emergencia mecánica",
       "scope_categories": [
         "Emergencias mecánicas en ruta",

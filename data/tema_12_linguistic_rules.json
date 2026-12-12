@@ -760,8 +760,8 @@
       "syntax_pattern": "Sujeto causal ('El calentamiento excesivo...') + Verbo principal ('provoca el fenómeno del fading') + Definición técnica ('consiste en la merma temporal drástica...') + Obligación de prevención ('debiendo prevenirse utilizando marchas cortas...')",
       "deontic_modality": "Mandato de técnica preventiva de conducción",
       "modality_markers": [
-        "provoca el fenómeno del fading",
-        "debiendo prevenirse utilizando marchas cortas"
+        "provoca el fenómeno del 'fading' o desvanecimiento",
+        "debiendo prevenirse utilizando marchas cortas y el freno motor"
       ],
       "target_subjects": [
         "conductores"
@@ -809,8 +809,8 @@
       "syntax_pattern": "Sujeto con sigla técnica ('El sistema antibloqueo ABS') + Verbos coordinados en presente ('detecta...', 'modula...', 'impide...') + Cláusula final primordial ('para permitir que el conductor mantenga... el control de la dirección')",
       "deontic_modality": "Definición técnica funcional y ventaja de seguridad activa",
       "modality_markers": [
-        "impide el patinaje",
-        "permite mantener en todo momento el control"
+        "impidiendo el patinaje",
+        "el conductor mantenga en todo momento el control de la dirección"
       ],
       "target_subjects": [
         "conductores"
@@ -858,9 +858,9 @@
       "syntax_pattern": "Construcción temporal ('Al realizar una frenada...') + Oración principal con síntoma físico ('el pedal de freno vibra...') + Deóntico imperativo ('debiendo el conductor mantener la máxima presión pisando a fondo...') + Prohibición expresa ('sin soltar jamás el pedal ni bombear')",
       "deontic_modality": "Mandato de técnica obligatoria ante frenada de emergencia",
       "modality_markers": [
-        "debiendo mantener la máxima presión",
+        "debiendo el conductor mantener la máxima presión",
         "pisando a fondo y de forma continua",
-        "sin soltar jamás"
+        "sin soltar jamás el pedal"
       ],
       "target_subjects": [
         "conductores"
@@ -959,7 +959,8 @@
       "syntax_pattern": "Sujeto técnico ('Los neumáticos') + Verbo de dotación ('incorporan en el fondo...') + Cláusula temporal de detección ('cuando la superficie... se desgasta hasta quedar enrasada...') + Conclusión deóntica ('ha alcanzado el límite... y debe sustituirse de inmediato')",
       "deontic_modality": "Criterio visual obligatorio de reemplazo",
       "modality_markers": [
-        "quedar enrasada al mismo nivel",
+        "quedar enrasada y al mismo nivel que dichos resaltes",
+        "el límite de 1,6 mm",
         "debe sustituirse de inmediato"
       ],
       "target_subjects": [
@@ -1107,9 +1108,9 @@
       "syntax_pattern": "Sujeto ('La presión de inflado') + Perífrasis de obligación ('debe comprobarse periódicamente') + Periodicidad temporal ('al menos una vez al mes') + Circunstancial modal de condición inmutable ('realizándose siempre con el neumático frío')",
       "deontic_modality": "Prescripción de mantenimiento periódico sistemático",
       "modality_markers": [
-        "debe comprobarse",
+        "debe comprobarse periódicamente",
         "al menos una vez al mes",
-        "realizándose siempre en frío"
+        "realizándose siempre con el neumático frío"
       ],
       "target_subjects": [
         "conductores"
@@ -1207,8 +1208,8 @@
       "syntax_pattern": "Sujeto sustantivado de acción ('Circular con una presión inferior...') + Verbo activo múltiple ('provoca un desgaste...', 'eleva...', 'incrementa...', 'sobrecalienta...') + Enumeración coordinada de consecuencias mecánicas y dinámicas",
       "deontic_modality": "Advertencia técnica imperativa",
       "modality_markers": [
-        "presión inferior a la recomendada",
-        "desgaste en los bordes u hombros"
+        "presión de inflado inferior a la recomendada por el fabricante",
+        "desgaste acelerado y prematuro en los bordes u hombros exteriores"
       ],
       "target_subjects": [
         "conductores"
@@ -1256,9 +1257,8 @@
       "syntax_pattern": "Sujeto ('Circular con una presión superior...') + Verbos de efecto ('desgasta...', 'merma...', 'torna...', 'hace...') + Localización del desgaste ('la franja central de la banda de rodadura')",
       "deontic_modality": "Advertencia técnica sobre exceso de presión",
       "modality_markers": [
-        "presión superior a la estipulada",
-        "desgasta la franja central",
-        "merma la adherencia"
+        "superior a la estipulada",
+        "la franja central"
       ],
       "target_subjects": [
         "conductores"
@@ -1306,10 +1306,7 @@
       "syntax_pattern": "Sujeto ('Los turismos') + Perífrasis obligatoria ('están obligados a llevar como dotación') + Disyunción de tres alternativas homologadas excluyentes ('o bien... o bien... o bien...')",
       "deontic_modality": "Obligación de equipamiento con alternativas tasadas",
       "modality_markers": [
-        "están obligados a llevar",
-        "o bien rueda completa",
-        "o bien rueda temporal",
-        "o bien sistema alternativo"
+        "están obligados a llevar como dotación reglamentaria"
       ],
       "target_subjects": [
         "conductores",
@@ -1607,7 +1604,7 @@
       "syntax_pattern": "Sujeto ('La batería') + Función ('almacena energía... para suministrar...') + Cláusula copulativa explicativa del alternador ('siendo el alternador el encargado de recargarla...')",
       "deontic_modality": "Definición técnica y funcional",
       "modality_markers": [
-        "el alternador es el encargado",
+        "siendo el alternador el encargado de recargarla continuamente",
         "mientras el motor permanece en marcha"
       ],
       "target_subjects": [
@@ -1755,8 +1752,8 @@
       "syntax_pattern": "Sujeto sintomático ('La salida continua de humo espeso azulado...') + Circunstancial de régimen térmico ('con el motor a temperatura normal') + Verbo de diagnóstico inequívoco ('denota que el motor está quemando aceite...') + Causa mecánica",
       "deontic_modality": "Principio diagnóstico técnico",
       "modality_markers": [
-        "salida continua de humo azulado",
-        "denota que está quemando aceite"
+        "salida continua de humo espeso de color azulado o blanco-azulado",
+        "denota que el motor está quemando aceite lubricante"
       ],
       "target_subjects": [
         "conductores"
@@ -1804,9 +1801,10 @@
       "syntax_pattern": "Sujeto ('La emisión de humo negro...') + Verbo diagnóstico ('indica una combustión incompleta...') + Causa primordial ('originada habitualmente por una mezcla excesivamente rica o filtro sucio...')",
       "deontic_modality": "Principio diagnóstico técnico de combustión",
       "modality_markers": [
-        "humo negro al acelerar",
-        "combustión incompleta",
-        "filtro de aire sucio"
+        "emisión acusada de humo negro",
+        "combustión incompleta del carburante",
+        "una mezcla excesivamente rica",
+        "filtro de aire sucio u obstruido"
       ],
       "target_subjects": [
         "conductores"
@@ -1855,8 +1853,8 @@
       "syntax_pattern": "Sujeto ('Unos amortiguadores en mal estado') + Serie de verbos lesivos coordinados ('aumentan la distancia...', 'provocan balanceo...', 'deslumbran de noche...', 'producen desgaste irregular a parches...')",
       "deontic_modality": "Advertencia técnico-legal sobre elemento de seguridad crítica",
       "modality_markers": [
-        "aumentan la distancia de frenado hasta un 50%",
-        "desgaste irregular a parches"
+        "aumentan la distancia de frenado hasta en un 50%",
+        "desgaste irregular a parches en la banda de rodadura de los neumáticos"
       ],
       "target_subjects": [
         "conductores"
